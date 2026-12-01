@@ -38,3 +38,7 @@ Do not claim universal uniqueness or any scientifically validated personality in
 ## Reference contract v1
 
 The proposed exact ASCII serialization and SHA-256 digest are specified and tested in [technical contracts](TECHNICAL_CONTRACTS.md). Weighted sampling and the full composer are still unimplemented.
+
+## M2 draft implementation
+
+The reference demo implements digest v1, SHA-256 counter-based weighted rejection sampling, symbolic birth/day signals, a 2/4/3 integer theme weighting experiment, and same-theme sentence composition (60/40 composition/complete). This differs from the earlier proposed full weighting formula and omits quotes; see [message prototype](MESSAGE_PROTOTYPE.md) for limitations and verification. Production scoring and compatibility remain open.

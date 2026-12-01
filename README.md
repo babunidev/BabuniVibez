@@ -4,7 +4,7 @@ A little wisdom for every day, personally woven for you.
 
 With BabuniVibez, my aim is to bring the world's philosophical, cultural and symbolic traditions together in one quiet daily message. A birthday and a preferred notification time should be enough to begin. The application is intended to work entirely on the device, without accounts, network access or developer-held personal data.
 
-**Creative:** Babuni · **Status (2026-12-01):** technical contracts in progress; SQLite schema and synthetic contract tests exist, but no runnable mobile application or curated library yet.
+**Creative:** Babuni · **Status (2026-12-01):** first executable offline message prototype in Python; mobile application and reviewed content library not yet available.
 
 ## Project documentation
 
@@ -15,6 +15,7 @@ With BabuniVibez, my aim is to bring the world's philosophical, cultural and sym
 | [Architecture](docs/ARCHITECTURE.md) | Proposed offline system |
 | [Technical contracts](docs/TECHNICAL_CONTRACTS.md) | Data schema, dates and seed format |
 | [Platform feasibility](docs/PLATFORM_FEASIBILITY.md) | Offline scheduling constraints and remaining spike |
+| [Message prototype](docs/MESSAGE_PROTOTYPE.md) | Run the offline development demo |
 | [Algorithm](docs/ALGORITHM.md) | Deterministic symbolic personalization |
 | [Content](docs/CONTENT.md) | Wisdom library and production strategy |
 | [Content standard](docs/CONTENT_STANDARD.md) | Provenance, rights and editorial review |

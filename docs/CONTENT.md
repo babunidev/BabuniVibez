@@ -32,3 +32,7 @@ Track work in [production ledger](CONTENT_PRODUCTION_LEDGER.md). New content pac
 ## M1 schema
 
 An executable, empty [SQLite schema](../knowledge/schema/schema.sql) now defines the initial relationships and eligibility view. See [technical contracts](TECHNICAL_CONTRACTS.md) for validation still required before shipping. No actual cultural content or source rights have been approved.
+
+## M2 draft fixture
+
+[Prototype content](../content/prototype.json) contains 12 defined themes, 24 complete original draft messages and 36 fragments. Three templates are inserted by the demo compiler. All remain draft and excluded from eligible_text; none is approved for shipping. See [message prototype](MESSAGE_PROTOTYPE.md).

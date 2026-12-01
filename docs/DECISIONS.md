@@ -31,3 +31,7 @@ Proposals originate in the concept discussion and ChatGPT (GPT-6.2) planning. Re
 ## M1 development baseline — 2026-12-01
 
 The continuation of M1 authorizes technical exploration, not final approval of all proposals. P001–P007 remain pending product/device review. For the reversible prototype, use birth-date-only input, a synthetic 128-bit seed, Gregorian 1901–2100 test range, en locale, Lunar New Year convention, reduced 1–9 date numerology, schema v1 and SHA-256 digest v1. A 30-message iOS queue is an experimental parameter. These are ChatGPT (GPT-6.2) implementation proposals; see [contracts](TECHNICAL_CONTRACTS.md) and [platform feasibility](PLATFORM_FEASIBILITY.md). No OS support or production content is certified.
+
+## M2 draft experiment — 2026-12-01
+
+Continue with a standard-library Python reference CLI, isolated draft-only SQLite compilation, a 1975–2030 Chinese New Year subset, provisional editorial theme mappings, 2/4/3 integer weighting and 60/40 composition/complete split. These are reversible ChatGPT (GPT-6.2) prototype choices, not approval of cultural mappings, final release algorithms, source rights or a reduced content target. M1 mobile feasibility and product decisions remain open.

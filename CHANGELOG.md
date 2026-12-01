@@ -15,3 +15,10 @@ Documentation foundation drafted by ChatGPT (GPT-6.2) following Babuni's creativ
 - Added source-backed mobile platform feasibility review and updated milestone status.
 
 ChatGPT (GPT-6.2): four synthetic Python/SQLite tests passed; mobile SDK and device verification pending. No runtime application or content library released.
+
+### Offline message prototype (M2)
+- Added draft-only Python CLI, in-memory fixture compiler, deterministic weighted selection and representative calendar rules.
+- Added 12 themes, 24 complete draft messages, 36 fragments and three templates.
+- Added five automated tests including a 1,000-output simulation, and documented source attribution and limitations.
+
+ChatGPT (GPT-6.2): five tests passed in Python 3.13.5 / SQLite 3.46.1. No content approval, production artifact, mobile build or release.

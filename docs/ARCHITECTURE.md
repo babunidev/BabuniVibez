@@ -53,3 +53,7 @@ Build and test on supported devices before asserting platform compatibility. Aud
 ## M1 contract prototype
 
 See [technical contracts](TECHNICAL_CONTRACTS.md) for executable SQLite schema v1 and tested seed format, and [platform feasibility](PLATFORM_FEASIBILITY.md) for the documentation-backed mobile feasibility review. The schema is a prototype, not an installed app database. Native build and device checks remain pending.
+
+## M2 development prototype
+
+An executable standard-library Python CLI compiles draft JSON into an in-memory SQLite fixture, computes symbolic signals and composes one daily message. This is not the mobile runtime or production compiler. See [message prototype](MESSAGE_PROTOTYPE.md).
