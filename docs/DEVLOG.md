@@ -1,5 +1,11 @@
 # Development journal
 
+## 2026-12-01 — Technical contracts (M1)
+
+With the repository structure in place, the next step was to make the data boundaries concrete. ChatGPT (GPT-6.2) reviewed Flutter, Android, Apple and Hong Kong Observatory documentation, drafted provisional date and locale conventions, created an executable SQLite schema and a reference SHA-256 seed contract, and ran synthetic tests. The schema separates source rights, review state, translation provenance, thematic mappings and composition rules.
+
+Verification: Python 3.13.5 / SQLite 3.46.1, four passing tests (`python3 knowledge/schema/test_contract.py`, equivalent local staging files). No Flutter/Dart, Android device tooling or Xcode available; no native build or device test. The tests verify schema constraints and seed inputs, not editorial truth or the full composer. M1 remains open for platform spike and review. Details: [technical contracts](TECHNICAL_CONTRACTS.md), [platform feasibility](PLATFORM_FEASIBILITY.md). No release, no cultural source imports, no personal data. Provisional calendar range, locale and scheduling parameters are not final human decisions.
+
 ## 2026-12-01 — Establishing BabuniVibez
 
 The starting point for this project was my wish for a single positive message every morning. Rather than building a horoscope app with dozens of controls, the idea is to bring different cultural, spiritual and philosophical traditions together behind a simple interface. The application should be completely self-contained, and personal details should never reach me as the developer.

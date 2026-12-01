@@ -27,3 +27,7 @@
 | P011 | Explicit local copy/share and current-day cache | Proposed; verify privacy impact |
 
 Proposals originate in the concept discussion and ChatGPT (GPT-6.2) planning. Recording them does not constitute explicit approval. Keep accepted, rejected and superseded decisions with dates and reasons.
+
+## M1 development baseline — 2026-12-01
+
+The continuation of M1 authorizes technical exploration, not final approval of all proposals. P001–P007 remain pending product/device review. For the reversible prototype, use birth-date-only input, a synthetic 128-bit seed, Gregorian 1901–2100 test range, en locale, Lunar New Year convention, reduced 1–9 date numerology, schema v1 and SHA-256 digest v1. A 30-message iOS queue is an experimental parameter. These are ChatGPT (GPT-6.2) implementation proposals; see [contracts](TECHNICAL_CONTRACTS.md) and [platform feasibility](PLATFORM_FEASIBILITY.md). No OS support or production content is certified.

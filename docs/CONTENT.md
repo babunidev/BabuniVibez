@@ -28,3 +28,7 @@ Inventory source -> verify cultural context and rights -> extract/author -> clas
 Initial proposed target: 10 documented systems, 500 symbolic mappings, 2,000 verified quotations, 1,000 proverbs/teachings, 1,000 original affirmations, 2,000 fragments, 100 templates, 40 themes, 500 observances. Long-term ambition: 50+ systems, tens of thousands of approved texts/fragments and 20+ languages. These are aspirational quantities, not achieved counts; reduce launch scope rather than weaken quality. English first for prototype, German and Swedish proposed for first public release.
 
 Track work in [production ledger](CONTENT_PRODUCTION_LEDGER.md). New content packs arrive in application releases only.
+
+## M1 schema
+
+An executable, empty [SQLite schema](../knowledge/schema/schema.sql) now defines the initial relationships and eligibility view. See [technical contracts](TECHNICAL_CONTRACTS.md) for validation still required before shipping. No actual cultural content or source rights have been approved.

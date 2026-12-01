@@ -49,3 +49,7 @@ iOS: prototype a bounded precomputed queue of dated local notifications; refresh
 ## Verification
 
 Build and test on supported devices before asserting platform compatibility. Audit merged Android manifest, iOS entitlements, dependencies, storage and network traffic. No application exists yet.
+
+## M1 contract prototype
+
+See [technical contracts](TECHNICAL_CONTRACTS.md) for executable SQLite schema v1 and tested seed format, and [platform feasibility](PLATFORM_FEASIBILITY.md) for the documentation-backed mobile feasibility review. The schema is a prototype, not an installed app database. Native build and device checks remain pending.

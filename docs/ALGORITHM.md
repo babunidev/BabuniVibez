@@ -34,3 +34,7 @@ Proposed mix: 60% original modular compositions, 25% verified quote plus separat
 Use deterministic look-back or bounded local content IDs, avoiding a long personal diary. Test identical input reproducibility, different seeds, same birthday, leap days, calendar boundaries, local time changes, missing locale, missing rules, database upgrade and fallback. Measure duplicates, source balance, theme distributions, fragment collisions and grammatical coherence. Human review of stratified output samples is required; combinatorial counts alone are not quality evidence.
 
 Do not claim universal uniqueness or any scientifically validated personality inference.
+
+## Reference contract v1
+
+The proposed exact ASCII serialization and SHA-256 digest are specified and tested in [technical contracts](TECHNICAL_CONTRACTS.md). Weighted sampling and the full composer are still unimplemented.

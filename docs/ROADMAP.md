@@ -4,8 +4,8 @@ The project should establish a reliable foundation before building an expansive 
 
 | Milestone | State |
 | --- | --- |
-| M0 — Repository foundation | Documentation prepared; verify commit |
-| M1 — Technical and data contracts | Planned |
+| M0 — Repository foundation | Completed — foundation commit 6567ba1 |
+| M1 — Technical and data contracts | In progress — schema and digest prototype tested; mobile spike and review pending |
 | M2 — First end-to-end message prototype | Planned |
 | M3 — Offline mobile experience | Planned |
 | M4 — World Wisdom Library production | Planned |
@@ -72,4 +72,4 @@ New traditions, texts, calendars and languages through versioned app updates; no
 3. Implement and test deterministic date/selection engine.
 4. Prototype Android/iOS local notification behaviour early, in parallel if resources allow.
 
-No implementation or tests have occurred at foundation stage.
+M1 evidence: [technical contracts](TECHNICAL_CONTRACTS.md) and [platform feasibility](PLATFORM_FEASIBILITY.md). The schema and digest contract have four passing synthetic tests; the mobile spike and review are outstanding. M2 implementation has not started.

@@ -1,0 +1,17 @@
+PRAGMA foreign_keys = ON;
+PRAGMA user_version = 1;
+CREATE TABLE metadata (key TEXT PRIMARY KEY NOT NULL, value TEXT NOT NULL);
+CREATE TABLE traditions (id TEXT PRIMARY KEY NOT NULL, label TEXT NOT NULL, convention TEXT NOT NULL);
+CREATE TABLE sources (id TEXT PRIMARY KEY NOT NULL, tradition_id TEXT REFERENCES traditions(id), title TEXT NOT NULL, edition TEXT NOT NULL, attribution TEXT NOT NULL, citation TEXT NOT NULL, rights_basis TEXT NOT NULL, review_evidence TEXT NOT NULL, status TEXT NOT NULL CHECK(status IN ('draft','blocked','approved')));
+CREATE TABLE themes (id TEXT PRIMARY KEY NOT NULL, definition TEXT NOT NULL);
+CREATE TABLE symbols (id TEXT PRIMARY KEY NOT NULL, tradition_id TEXT NOT NULL REFERENCES traditions(id), source_id TEXT NOT NULL REFERENCES sources(id), label TEXT NOT NULL);
+CREATE TABLE symbol_rules (id TEXT PRIMARY KEY NOT NULL, symbol_id TEXT NOT NULL REFERENCES symbols(id), version INTEGER NOT NULL CHECK(version>0), start_date TEXT NOT NULL, end_date TEXT NOT NULL CHECK(end_date>=start_date), convention TEXT NOT NULL, rule_json TEXT NOT NULL CHECK(json_valid(rule_json)));
+CREATE TABLE symbol_themes (symbol_id TEXT NOT NULL REFERENCES symbols(id), theme_id TEXT NOT NULL REFERENCES themes(id), weight INTEGER NOT NULL CHECK(weight BETWEEN 1 AND 1000), PRIMARY KEY(symbol_id,theme_id));
+CREATE TABLE calendar_events (id TEXT PRIMARY KEY NOT NULL, source_id TEXT NOT NULL REFERENCES sources(id), symbol_id TEXT NOT NULL REFERENCES symbols(id), date TEXT NOT NULL, convention TEXT NOT NULL);
+CREATE TABLE wisdom_entries (id TEXT PRIMARY KEY NOT NULL, source_id TEXT NOT NULL REFERENCES sources(id), kind TEXT NOT NULL CHECK(kind IN ('quote','proverb','paraphrase','original','fragment')), status TEXT NOT NULL CHECK(status IN ('draft','blocked','approved')), review_evidence TEXT NOT NULL, tone TEXT NOT NULL, version INTEGER NOT NULL CHECK(version>0));
+CREATE TABLE translations (entry_id TEXT NOT NULL REFERENCES wisdom_entries(id), locale TEXT NOT NULL, text TEXT NOT NULL CHECK(length(trim(text))>0), source_id TEXT NOT NULL REFERENCES sources(id), status TEXT NOT NULL CHECK(status IN ('draft','blocked','approved')), review_evidence TEXT NOT NULL, PRIMARY KEY(entry_id,locale));
+CREATE TABLE entry_themes (entry_id TEXT NOT NULL REFERENCES wisdom_entries(id), theme_id TEXT NOT NULL REFERENCES themes(id), PRIMARY KEY(entry_id,theme_id));
+CREATE TABLE fragments (entry_id TEXT PRIMARY KEY NOT NULL REFERENCES wisdom_entries(id), role TEXT NOT NULL CHECK(role IN ('observation','reflection','encouragement')), grammar_json TEXT NOT NULL CHECK(json_valid(grammar_json)), metaphor_family TEXT NOT NULL);
+CREATE TABLE templates (id TEXT PRIMARY KEY NOT NULL, locale TEXT NOT NULL, roles_json TEXT NOT NULL CHECK(json_valid(roles_json)), status TEXT NOT NULL CHECK(status IN ('draft','blocked','approved')), review_evidence TEXT NOT NULL);
+CREATE TABLE compatibility_rules (id TEXT PRIMARY KEY NOT NULL, locale TEXT NOT NULL, rule_json TEXT NOT NULL CHECK(json_valid(rule_json)));
+CREATE VIEW eligible_text AS SELECT e.id,e.kind,t.locale,t.text FROM wisdom_entries e JOIN sources s ON s.id=e.source_id JOIN translations t ON t.entry_id=e.id JOIN sources ts ON ts.id=t.source_id WHERE e.status='approved' AND t.status='approved' AND s.status='approved' AND ts.status='approved' AND length(trim(e.review_evidence))>0 AND length(trim(t.review_evidence))>0 AND length(trim(s.review_evidence))>0 AND length(trim(ts.review_evidence))>0 AND length(trim(s.rights_basis))>0 AND length(trim(ts.rights_basis))>0;
