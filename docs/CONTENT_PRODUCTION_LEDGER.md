@@ -22,3 +22,7 @@ States: planned, researching, drafted, blocked, reviewed, approved, compiled, re
 ### 2026-12-01 — W06 update
 
 State: in progress. Reviewed-text compiler and nine synthetic tests implemented; five existing demo tests rerun. No approved cultural or editorial corpus exists; no production content database generated. Rule approval metadata, template compatibility validation, rights notices and corpus expansion still outstanding. See [compiler](CONTENT_COMPILER.md).
+
+### 2026-12-01 — K01 / W03 / W04 draft expansion
+
+K01: 40 draft definitions (12 previous + 28 new). W03: 120 complete original draft messages and 160 draft fragments (96 and 124 new). W04: ten draft templates (seven added, including one length-constrained variant). Draft targets met, human editorial and independent cultural review pending. No approval or rights clearance asserted. W06: 10,000-output synthetic simulation (759 distinct texts, all themes/templates exercised), five prototype and nine compiler tests passed. Production rule/template compilation still blocked. See [message prototype](MESSAGE_PROTOTYPE.md).

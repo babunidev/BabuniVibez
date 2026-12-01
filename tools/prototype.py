@@ -18,6 +18,20 @@ NEW_YEAR = dict(zip(range(1975, 2031), (
 ANIMALS = 'rat ox tiger rabbit dragon snake horse goat monkey rooster dog pig'.split()
 ELEMENTS = 'wood fire earth metal water'.split()
 THEMES = 'courage patience kindness balance curiosity renewal rest gratitude creativity hope clarity connection'.split()
+RELATED = dict(zip(THEMES, (
+    'resilience confidence perseverance', 'acceptance moderation humility',
+    'compassion forgiveness generosity', 'harmony simplicity self_respect',
+    'wonder learning', 'change growth', 'peace presence', 'joy optimism',
+    'freedom flexibility', 'purpose trust', 'integrity understanding', 'friendship belonging')))
+RELATED = {k: v.split() for k,v in RELATED.items()}
+ALL_THEMES = sorted(set(THEMES) | {t for group in RELATED.values() for t in group})
+TEMPLATES = [
+    ['observation','encouragement'], ['reflection','encouragement'],
+    ['observation','reflection','encouragement'], ['reflection'],
+    ['encouragement'], ['observation','reflection'], ['encouragement','reflection'],
+    ['reflection','observation','encouragement'], ['encouragement','observation','reflection'],
+    ['observation','encouragement'],  # short variant: 120-character cap
+]
 WEST = [(120,'aquarius','curiosity'),(219,'pisces','kindness'),(321,'aries','courage'),(420,'taurus','patience'),(521,'gemini','creativity'),(621,'cancer','connection'),(723,'leo','hope'),(823,'virgo','clarity'),(923,'libra','balance'),(1023,'scorpio','renewal'),(1122,'sagittarius','curiosity'),(1222,'capricorn','patience')]
 
 
@@ -44,16 +58,18 @@ def profile(value):
                 animal = ANIMALS[(year-1984) % 12]
                 element = ELEMENTS[((year-1984) % 10)//2]
                 topics.extend([THEMES[(year-1984) % 12], THEMES[((year-1984) % 10)//2 + 7]])
-    return {'western': sign, 'chinese': animal, 'element': element, 'weekday': value.isoweekday(), 'number': number, 'themes': sorted(set(topics))}
+    return {'western': sign, 'chinese': animal, 'element': element, 'weekday': value.isoweekday(), 'number': number, 'themes': sorted(set(topics) | {t for topic in topics for t in RELATED[topic]})}
 
 
-def digest(birth, day, seed):
+def digest(birth, day, seed, rules=1, content=1):
     if len(seed) != 32 or any(c not in '0123456789abcdef' for c in seed):
         raise ValueError('seed must be 32 lowercase hexadecimal characters')
     b, d = date.fromisoformat(birth), date.fromisoformat(day)
     if b.isoformat() != birth or d.isoformat() != day or not date(1901,1,1) <= b <= d <= date(2100,12,31):
         raise ValueError('invalid or unsupported date')
-    return hashlib.sha256(f'BV1|{birth}|{day}|{seed}|1|1'.encode('ascii')).digest()
+    if any(type(v) is not int or v < 1 for v in (rules, content)):
+        raise ValueError('positive integer versions required')
+    return hashlib.sha256(f'BV1|{birth}|{day}|{seed}|{rules}|{content}'.encode('ascii')).digest()
 
 
 class Draw:
@@ -83,17 +99,39 @@ def compile_fixture():
     """Compile draft-only text into an ephemeral DB; never mark it approved."""
     db = sqlite3.connect(':memory:')
     db.executescript((ROOT/'knowledge/schema/schema.sql').read_text(encoding='utf-8'))
-    db.execute("INSERT INTO sources VALUES ('draft.original',NULL,'M2 draft text','1','BabuniVibez / ChatGPT','content/prototype.json','original draft; review pending','','draft')")
+    db.execute("INSERT INTO sources VALUES ('draft.original',NULL,'M2 draft text','1','BabuniVibez / ChatGPT','content/prototype.json; content/prototype_expansion.psv','original draft; review pending','','draft')")
     data = json.loads((ROOT/'content/prototype.json').read_text(encoding='utf-8'))
     if sorted(data) != sorted(THEMES):
-        raise ValueError('theme mismatch')
+        raise ValueError('base theme mismatch')
+    for group in data.values():
+        for role in ('observation','reflection','encouragement'):
+            group[role] = [group[role]]
+    expanded = set()
+    for line in (ROOT/'content/prototype_expansion.psv').read_text(encoding='utf-8').splitlines():
+        if not line or line.startswith('#'):
+            continue
+        theme, *values = line.split('|')
+        if theme in expanded:
+            raise ValueError('duplicate expansion theme')
+        expanded.add(theme)
+        if theme in THEMES and len(values) == 2:
+            data[theme]['messages'].append(values[0])
+            data[theme]['reflection'].append(values[1])
+        elif theme not in data and len(values) == 8:
+            definition, m1, m2, m3, obs, ref, enc, extra = values
+            data[theme] = dict(definition=definition, messages=[m1,m2,m3],
+                               observation=[obs], reflection=[ref,extra], encouragement=[enc])
+        else:
+            raise ValueError('invalid expansion row')
+    if sorted(data) != ALL_THEMES or expanded != set(ALL_THEMES):
+        raise ValueError('expanded theme mismatch')
     seen = set()
     for theme, group in sorted(data.items()):
-        if set(group) != {'definition','messages','observation','reflection','encouragement'} or len(group['messages']) != 2:
+        if set(group) != {'definition','messages','observation','reflection','encouragement'} or [len(group[r]) for r in ('messages','observation','reflection','encouragement')] != [3,1,2,1]:
             raise ValueError('invalid content group')
         db.execute('INSERT INTO themes VALUES (?,?)', ('theme.'+theme,group['definition']))
         for role in ('messages','observation','reflection','encouragement'):
-            texts = group[role] if role == 'messages' else [group[role]]
+            texts = group[role]
             for i, text in enumerate(texts):
                 if not isinstance(text,str) or not text.strip() or text != text.strip() or not text.endswith('.') or text.casefold() in seen:
                     raise ValueError('invalid or duplicate draft text')
@@ -105,7 +143,7 @@ def compile_fixture():
                 db.execute('INSERT INTO entry_themes VALUES (?,?)',(key,'theme.'+theme))
                 if kind == 'fragment':
                     db.execute('INSERT INTO fragments VALUES (?,?,?,?)',(key,role,'{"unit":"sentence"}',theme))
-    for i, roles in enumerate([['observation','encouragement'],['reflection','encouragement'],['observation','reflection','encouragement']]):
+    for i, roles in enumerate(TEMPLATES):
         db.execute('INSERT INTO templates VALUES (?,?,?,?,?)',(f'draft.template.{i}','en',json.dumps(roles),'draft',''))
     db.commit()
     assert not db.execute('PRAGMA foreign_key_check').fetchall()
@@ -114,9 +152,9 @@ def compile_fixture():
 
 
 def message(db,birth,day,seed):
-    random = Draw(digest(birth,day,seed))
+    random = Draw(digest(birth,day,seed,2,2))
     b, d = profile(date.fromisoformat(birth)), profile(date.fromisoformat(day))
-    themes = sorted(THEMES)
+    themes = ALL_THEMES
     # Editorial experimental weights, not a claim about personality.
     theme = random.choose(themes,[2+4*(t in b['themes'])+3*(t in d['themes']) for t in themes])
     rows = db.execute("SELECT e.id,t.text,f.role FROM wisdom_entries e JOIN translations t ON t.entry_id=e.id JOIN entry_themes et ON et.entry_id=e.id LEFT JOIN fragments f ON f.entry_id=e.id WHERE et.theme_id=? AND e.status='draft' AND t.status='draft' AND t.locale='en' ORDER BY e.id",('theme.'+theme,)).fetchall()
@@ -126,7 +164,7 @@ def message(db,birth,day,seed):
         template, roles = random.choose(templates)
         selected = [random.choose([r for r in rows if r[2]==role]) for role in json.loads(roles)]
         text = ' '.join(r[1] for r in selected)
-        if len(text)>300:
+        if len(text) > (120 if template == 'draft.template.9' else 300):
             selected = [random.choose(complete)]
             template = 'fallback'
     else:

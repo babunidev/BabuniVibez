@@ -30,8 +30,13 @@ class PrototypeTests(unittest.TestCase):
 
     def test_drafts_never_eligible(self):
         self.assertEqual(self.db.execute('SELECT count(*) FROM eligible_text').fetchone()[0],0)
-        self.assertEqual(self.db.execute('SELECT count(*) FROM wisdom_entries').fetchone()[0],60)
-        self.assertEqual(self.db.execute('SELECT count(*) FROM templates').fetchone()[0],3)
+        self.assertEqual(self.db.execute('SELECT count(*) FROM wisdom_entries').fetchone()[0],280)
+        self.assertEqual(self.db.execute('SELECT count(*) FROM templates').fetchone()[0],10)
+        self.assertEqual(self.db.execute("SELECT count(*) FROM wisdom_entries WHERE kind='original'").fetchone()[0],120)
+        self.assertEqual(self.db.execute('SELECT count(*) FROM fragments').fetchone()[0],160)
+        self.assertEqual(self.db.execute('SELECT count(*) FROM themes').fetchone()[0],40)
+        self.assertEqual(self.db.execute("SELECT text FROM translations WHERE entry_id='draft.courage.messages.0'").fetchone()[0], 'A small brave choice is enough for today.')
+        self.assertNotEqual(digest('2000-02-29','2026-12-01','00'*16), digest('2000-02-29','2026-12-01','00'*16,2,2))
 
     def test_invalid_input(self):
         for birth in ['2027-01-01','1900-02-29','20000229']:
@@ -41,17 +46,19 @@ class PrototypeTests(unittest.TestCase):
             digest('1990-03-15','2026-12-01','ZZ'*16)
 
     def test_simulation(self):
-        texts, themes = set(), set()
-        for i in range(1000):
+        texts, themes, templates = set(), set(), set()
+        for i in range(10000):
             day = (date(2026,1,1)+timedelta(days=i%365)).isoformat()
             result = message(self.db,'1990-03-15',day,f'{i:032x}')
             self.assertTrue(result['draft'])
             self.assertLessEqual(len(result['text']),300)
             texts.add(result['text'])
             themes.add(result['theme'])
-        self.assertEqual(len(themes),12)
-        self.assertEqual(len(texts),60)
-        print(f'Simulation: 1000 outputs, {len(texts)} distinct texts, {len(themes)} themes')
+            templates.add(result['template'])
+        self.assertEqual(len(themes),40)
+        self.assertGreater(len(texts),300)
+        self.assertTrue({f'draft.template.{i}' for i in range(10)} <= templates)
+        print(f'Simulation: 10000 outputs, {len(texts)} distinct texts, {len(themes)} themes')
 
 
 if __name__ == '__main__':

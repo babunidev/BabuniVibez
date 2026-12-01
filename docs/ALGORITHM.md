@@ -42,3 +42,7 @@ The proposed exact ASCII serialization and SHA-256 digest are specified and test
 ## M2 draft implementation
 
 The reference demo implements digest v1, SHA-256 counter-based weighted rejection sampling, symbolic birth/day signals, a 2/4/3 integer theme weighting experiment, and same-theme sentence composition (60/40 composition/complete). This differs from the earlier proposed full weighting formula and omits quotes; see [message prototype](MESSAGE_PROTOTYPE.md) for limitations and verification. Production scoring and compatibility remain open.
+
+## Expanded reference demo (M2)
+
+The 12 initial editorial symbolic themes are supplemented by 28 related themes. The original positional mapping stays unchanged; related themes are added as an editorial association rather than a new cultural claim. The draft selector retains integer weights 2/4/3 and 60/40 composition/complete selection; the expanded demo uses rules/content versions 2/2 in the SHA-256 seed. Each theme has one observation, two reflections and one encouragement, plus three complete messages. Ten draft template definitions include one short observation/encouragement variant (120 characters, complete-message fallback); the other templates have a 300-character limit. Existing entry IDs remain stable. Advanced semantic compatibility, historical source verification, repetition avoidance and the production runtime remain pending.

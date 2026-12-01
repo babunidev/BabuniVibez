@@ -39,3 +39,7 @@ Continue with a standard-library Python reference CLI, isolated draft-only SQLit
 ## M2 compiler baseline — 2026-12-01
 
 For this reversible development stage, ChatGPT (GPT-6.2) chose a strict text-only compiler with an English original fallback candidate, deterministic sorted serialization, atomic no-overwrite publication, and rejection of rule/event/compatibility data and approved templates until their review contracts exist. No final release or human approval of content is implied. See [compiler](CONTENT_COMPILER.md).
+
+## M2 expanded demo — 2026-12-01
+
+ChatGPT (GPT-6.2) used three complete messages and four sentence fragments per theme (one observation, two reflections, one encouragement), extending the editorial mappings with related themes. Added seven template definitions, including a short observation/encouragement variant with a 120-character cap; other compositions retain the 300-character cap. Expanded demo rules/content version 2/2. These are reversible prototype decisions, not final approved product or cultural rules. Historical source and editorial approval remain separate.

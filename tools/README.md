@@ -5,3 +5,7 @@ Planned deterministic database builder, schema/source validators and simulation 
 ## Reviewed-text builder
 
 `python3 tools/build_database.py --help` documents the strict reviewed JSONL build. See [compiler](../docs/CONTENT_COMPILER.md) for accepted inputs and restrictions. `python3 tools/test_build_database.py` runs synthetic tests. The draft demo is not a production source.
+
+## Expanded demo
+
+The draft reference CLI now combines the base JSON and pipe-separated expansion data. Run `python3 tools/test_prototype.py` for the 10,000-output simulation. All outputs remain marked draft; never use the fixture as reviewed JSONL input.

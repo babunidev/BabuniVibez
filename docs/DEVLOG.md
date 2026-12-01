@@ -1,5 +1,12 @@
 # Development journal
 
+## 2026-12-01 — Expanding the first message library (M2)
+
+The message engine now has a broader vocabulary for a daily positive thought. ChatGPT (GPT-6.2) wrote 28 new theme definitions, 96 complete messages and 124 sentence fragments, retained the earlier text IDs, and added seven template definitions and draft editorial related-theme mappings. Each theme has three complete messages, one observation, two reflections and one encouragement. All writing is original draft content, not attributed historical quotations or independently reviewed cultural wisdom.
+
+Verification: Python 3.13.5 / SQLite 3.46.1 on Linux. `python3 tools/test_prototype.py` (5/5) and `python3 tools/test_build_database.py` (9/9) passed. 10,000 simulated messages covered all 40 themes and all ten template IDs and yielded 759 distinct texts. Exact source and fixture Git blob hashes matched the tested files. The rules/content versions were advanced to 2/2 for the demo, so the chosen message may differ from the first demo. No content was approved or bundled for release; cultural source review, rule and template compilation, and human editorial quality checks remain pending. See [message prototype](MESSAGE_PROTOTYPE.md).
+
+
 ## 2026-12-01 — Separating drafts from distributable content (M2)
 
 With the first message experiment committed, my next priority was a reliable boundary between the development library and the material that can be bundled with the app. ChatGPT (GPT-6.2) implemented a JSONL-to-SQLite compiler that physically excludes unapproved text and its unused sources, checks source and translation review fields, validates referential integrity and refuses to publish a database without a reviewed English original fallback candidate. This is a technical gate, not cultural, legal or human editorial approval.

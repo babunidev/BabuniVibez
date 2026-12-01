@@ -7,3 +7,7 @@ M2: `python3 tools/test_prototype.py` runs five synthetic tests including a 1,00
 ## M2 compiler checks
 
 `python3 tools/test_build_database.py`: nine passing synthetic tests in Python 3.13.5 / SQLite 3.46.1. `python3 tools/test_prototype.py`: five passing tests rerun, including 1,000 outputs. See [compiler](../docs/CONTENT_COMPILER.md). No mobile or human editorial review is claimed.
+
+## M2 expanded library regression
+
+Five prototype tests and nine compiler tests passed on Python 3.13.5 / SQLite 3.46.1. The updated simulation generated 10,000 outputs (759 distinct, 40 themes, ten template IDs). Counts and stable original ID are tested; the v1 digest vector remains covered. No semantic or human editorial approval claimed.

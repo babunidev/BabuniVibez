@@ -4,7 +4,7 @@ A little wisdom for every day, personally woven for you.
 
 With BabuniVibez, my aim is to bring the world's philosophical, cultural and symbolic traditions together in one quiet daily message. A birthday and a preferred notification time should be enough to begin. The application is intended to work entirely on the device, without accounts, network access or developer-held personal data.
 
-**Creative:** Babuni · **Status (2026-12-01):** first executable offline message prototype in Python; mobile application and reviewed content library not yet available.
+**Creative:** Babuni · **Status (2026-12-01):** expanded offline reference prototype, 40 draft themes, 120 original messages, 160 fragments, 10 templates; reviewed-text compiler tested. No mobile app or production content approval yet.
 
 ## Project documentation
 

@@ -29,3 +29,10 @@ ChatGPT (GPT-6.2): five tests passed in Python 3.13.5 / SQLite 3.46.1. No conten
 - No production content approvals, database release or mobile build.
 
 Implemented, documented and tested by ChatGPT (GPT-6.2).
+
+### Expanded message library (M2)
+- Added 28 draft themes, 96 complete original messages and 124 sentence fragments; totals 40 themes, 120 complete messages and 160 fragments.
+- Added seven draft templates (one length-constrained variant), related-theme mappings, and explicit rules/content version 2/2 for the expanded demo while retaining the v1 digest test and existing text IDs.
+- Five prototype tests and nine reviewed-text compiler tests passed; 10,000 synthetic outputs yielded 759 distinct texts, covered all 40 themes and exercised all ten templates. No content promoted to approved status.
+
+Implemented, drafted and tested by ChatGPT (GPT-6.2).

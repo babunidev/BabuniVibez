@@ -38,3 +38,11 @@ M1 mobile spike remains open; M2 is in progress.
 ## Follow-up — reviewed-text compiler
 
 The separate [compiler](CONTENT_COMPILER.md) now implements a first fail-closed production-input text subset. The original demonstration remains unchanged and draft-only; content targets, rule and template compilation and independent reviews remain open. Five prototype tests were rerun successfully alongside nine compiler tests.
+
+## Follow-up — expanded draft library
+
+2026-12-01. The initial 12/24/36/3 quantities and original CLI sample above describe the historical first version. Current [expansion data](../content/prototype_expansion.psv) adds 28 themes, 96 complete messages, 124 fragments and seven template definitions (one is a short variant of an existing role pattern). The demo now has 40 themes, 120 complete messages, 160 fragments and ten template IDs. For the original 12 themes, existing text IDs are retained and new records appended. For the other themes, three original messages and four fragments per theme are defined. The 12 initial positional theme assignments remain unchanged and each can add related editorial themes; these are not historical cultural claims. Rules/content versions 2/2 are used for current messages; the v1 digest test remains stable.
+
+Current actual CLI output for the original example arguments: "You can value quiet companionship as much as conversation." Theme: connection; template: complete.
+
+Five prototype tests and nine compiler tests passed (Python 3.13.5 / SQLite 3.46.1, Linux). In a 10,000-output synthetic simulation, 759 distinct texts occurred, all 40 themes and ten template IDs were exercised. Tests verify counts, draft exclusion, stable original text ID, version changes and structural constraints, not semantic quality. Repetition and limited cultural coverage remain; no new cultural source review or mobile build. Draft quantity targets met; M2 acceptance requires reviewed content and production rule/template support.

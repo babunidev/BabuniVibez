@@ -40,3 +40,7 @@ An executable, empty [SQLite schema](../knowledge/schema/schema.sql) now defines
 ## M2 reviewed-text compilation
 
 The [compiler](CONTENT_COMPILER.md) now supports a strict reviewed-text subset of schema v1. The experimental JSON library remains draft-only and separate. No approved JSONL corpus exists yet; rule and approved-template compilation is disabled. See the production ledger for remaining work.
+
+## M2 expanded draft library
+
+The reference demo now loads the original JSON and [draft expansion file](../content/prototype_expansion.psv), yielding 40 theme definitions, 120 complete original messages and 160 fragments, and ten template definitions. Existing text IDs are preserved. This exceeds the draft quantity goals, not the reviewed-content acceptance gate. The pipe-separated development fixture is not a production JSONL source. No historical quotations or new cultural datasets have been imported in this stage.
