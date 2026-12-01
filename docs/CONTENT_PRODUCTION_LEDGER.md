@@ -36,3 +36,7 @@ K02, K03, K04: researching; five candidate references recorded, no source approv
 ### 2026-12-01 — Direct library
 
 Incorporated in the new builder: existing 280 original text records, nine historical excerpts from nine sources, eighteen original reflections and 201 Chinese New Year dates. No manual approval stage. Continue expanding actual material.
+
+### 2026-12-01 — Expansion batch 2
+
+13 additional historical-work references, 26 original inspired reflections, no additional verbatim quotes. Total expected 333 text records. References are bibliographic pointers, not independently verified editions. Direct builder includes the new collection without manual approvals.

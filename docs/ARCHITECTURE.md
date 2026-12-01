@@ -63,3 +63,7 @@ An executable standard-library Python CLI compiles draft JSON into an in-memory 
 ## M2 compilation boundary
 
 The [reviewed-text compiler](CONTENT_COMPILER.md) now creates a local SQLite artifact from reviewed JSONL rows. It is separate from the draft demo and intentionally blocks unsupported rules and approved templates. No production mobile runtime or database exists yet.
+
+## Mobile data bridge
+
+`tools/export_mobile.py` exports the direct SQLite library as bundled JSON with symbolic constants. This proposed mobile transport permits an in-memory client without requiring a native SQLite plugin for the first prototype. It is not a change to the canonical library source. Export execution and mobile reader are outstanding.

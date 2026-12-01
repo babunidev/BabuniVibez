@@ -1,0 +1,331 @@
+{
+  "sources": [
+    {
+      "id": "wisdom.bacon",
+      "tradition": "Renaissance philosophy",
+      "author": "Francis Bacon",
+      "title": "Essays",
+      "edition": "1625",
+      "url": "https://www.gutenberg.org/ebooks/575",
+      "rights": "Original BabuniVibez reflections inspired by historical works; no third-party translation text reproduced."
+    },
+    {
+      "id": "wisdom.montaigne",
+      "tradition": "French Renaissance philosophy",
+      "author": "Michel de Montaigne",
+      "title": "Essays",
+      "edition": "Charles Cotton translation, 1685–1686",
+      "url": "https://www.gutenberg.org/ebooks/3600",
+      "rights": "Original BabuniVibez reflections inspired by historical works; no third-party translation text reproduced."
+    },
+    {
+      "id": "wisdom.seneca",
+      "tradition": "Stoicism",
+      "author": "Seneca",
+      "title": "On the Shortness of Life",
+      "edition": "Historical Latin work",
+      "url": "https://en.wikisource.org/wiki/De_Brevitate_Vitae",
+      "rights": "Original BabuniVibez reflections inspired by historical works; no third-party translation text reproduced."
+    },
+    {
+      "id": "wisdom.aesop",
+      "tradition": "Greek fable tradition",
+      "author": "Aesop (traditional attribution)",
+      "title": "Aesop's Fables",
+      "edition": "George Fyler Townsend, 1867",
+      "url": "https://www.gutenberg.org/ebooks/21",
+      "rights": "Original BabuniVibez reflections inspired by historical works; no third-party translation text reproduced."
+    },
+    {
+      "id": "wisdom.thoreau",
+      "tradition": "American transcendentalism",
+      "author": "Henry David Thoreau",
+      "title": "Walden",
+      "edition": "1854",
+      "url": "https://www.gutenberg.org/ebooks/205",
+      "rights": "Original BabuniVibez reflections inspired by historical works; no third-party translation text reproduced."
+    },
+    {
+      "id": "wisdom.emerson",
+      "tradition": "American transcendentalism",
+      "author": "Ralph Waldo Emerson",
+      "title": "Essays: First Series",
+      "edition": "1841",
+      "url": "https://www.gutenberg.org/ebooks/2944",
+      "rights": "Original BabuniVibez reflections inspired by historical works; no third-party translation text reproduced."
+    },
+    {
+      "id": "wisdom.tagore",
+      "tradition": "Bengali literature",
+      "author": "Rabindranath Tagore",
+      "title": "Gitanjali",
+      "edition": "English edition, 1912",
+      "url": "https://www.gutenberg.org/ebooks/7164",
+      "rights": "Original BabuniVibez reflections inspired by historical works; no third-party translation text reproduced."
+    },
+    {
+      "id": "wisdom.rumi",
+      "tradition": "Persian Sufi poetry",
+      "author": "Jalal al-Din Rumi",
+      "title": "The Masnavi",
+      "edition": "Historical Persian work",
+      "url": "https://en.wikisource.org/wiki/Author:Jalal_al-Din_Rumi",
+      "rights": "Original BabuniVibez reflections inspired by historical works; no third-party translation text reproduced."
+    },
+    {
+      "id": "wisdom.saadi",
+      "tradition": "Persian ethical literature",
+      "author": "Saadi",
+      "title": "Gulistan",
+      "edition": "Historical Persian work",
+      "url": "https://en.wikisource.org/wiki/Author:Saadi",
+      "rights": "Original BabuniVibez reflections inspired by historical works; no third-party translation text reproduced."
+    },
+    {
+      "id": "wisdom.aristotle",
+      "tradition": "Ancient Greek philosophy",
+      "author": "Aristotle",
+      "title": "Nicomachean Ethics",
+      "edition": "Historical Greek work",
+      "url": "https://www.gutenberg.org/ebooks/8438",
+      "rights": "Original BabuniVibez reflections inspired by historical works; no third-party translation text reproduced."
+    },
+    {
+      "id": "wisdom.plato",
+      "tradition": "Ancient Greek philosophy",
+      "author": "Plato",
+      "title": "Apology",
+      "edition": "Benjamin Jowett translation",
+      "url": "https://www.gutenberg.org/ebooks/1656",
+      "rights": "Original BabuniVibez reflections inspired by historical works; no third-party translation text reproduced."
+    },
+    {
+      "id": "wisdom.mencius",
+      "tradition": "Confucian philosophy",
+      "author": "Mencius",
+      "title": "Mencius",
+      "edition": "Historical Chinese work",
+      "url": "https://en.wikisource.org/wiki/Author:Mencius",
+      "rights": "Original BabuniVibez reflections inspired by historical works; no third-party translation text reproduced."
+    },
+    {
+      "id": "wisdom.zhuangzi",
+      "tradition": "Taoist philosophy",
+      "author": "Zhuangzi",
+      "title": "Zhuangzi",
+      "edition": "Historical Chinese work",
+      "url": "https://en.wikisource.org/wiki/Author:Zhuangzi",
+      "rights": "Original BabuniVibez reflections inspired by historical works; no third-party translation text reproduced."
+    }
+  ],
+  "entries": [
+    {
+      "id": "adaptation.bacon.1",
+      "source_id": "wisdom.bacon",
+      "kind": "adaptation",
+      "theme": "learning",
+      "locator": "Of Studies",
+      "text": "Study can enrich experience when knowledge is applied with judgment."
+    },
+    {
+      "id": "adaptation.bacon.2",
+      "source_id": "wisdom.bacon",
+      "kind": "adaptation",
+      "theme": "learning",
+      "locator": "Of Studies",
+      "text": "Let something you learn today find a place in ordinary life."
+    },
+    {
+      "id": "adaptation.montaigne.1",
+      "source_id": "wisdom.montaigne",
+      "kind": "adaptation",
+      "theme": "understanding",
+      "locator": "Of Experience",
+      "text": "Experience can teach us to pay closer attention to our own habits and judgments."
+    },
+    {
+      "id": "adaptation.montaigne.2",
+      "source_id": "wisdom.montaigne",
+      "kind": "adaptation",
+      "theme": "understanding",
+      "locator": "Of Experience",
+      "text": "An ordinary experience may offer something worth understanding."
+    },
+    {
+      "id": "adaptation.seneca.1",
+      "source_id": "wisdom.seneca",
+      "kind": "adaptation",
+      "theme": "presence",
+      "locator": "On the Shortness of Life",
+      "text": "Time spent attentively can be more meaningful than time spent merely accumulating obligations."
+    },
+    {
+      "id": "adaptation.seneca.2",
+      "source_id": "wisdom.seneca",
+      "kind": "adaptation",
+      "theme": "presence",
+      "locator": "On the Shortness of Life",
+      "text": "Give a meaningful moment your undivided attention."
+    },
+    {
+      "id": "adaptation.aesop.1",
+      "source_id": "wisdom.aesop",
+      "kind": "adaptation",
+      "theme": "kindness",
+      "locator": "The Lion and the Mouse",
+      "text": "Help can come from unexpected places, and small acts of kindness can matter greatly."
+    },
+    {
+      "id": "adaptation.aesop.2",
+      "source_id": "wisdom.aesop",
+      "kind": "adaptation",
+      "theme": "kindness",
+      "locator": "The Lion and the Mouse",
+      "text": "Value the modest ways in which people help one another."
+    },
+    {
+      "id": "adaptation.thoreau.1",
+      "source_id": "wisdom.thoreau",
+      "kind": "adaptation",
+      "theme": "simplicity",
+      "locator": "Where I Lived, and What I Lived For",
+      "text": "A deliberate life can make room for the things we find genuinely important."
+    },
+    {
+      "id": "adaptation.thoreau.2",
+      "source_id": "wisdom.thoreau",
+      "kind": "adaptation",
+      "theme": "simplicity",
+      "locator": "Where I Lived, and What I Lived For",
+      "text": "Notice which ordinary things deserve your attention."
+    },
+    {
+      "id": "adaptation.emerson.1",
+      "source_id": "wisdom.emerson",
+      "kind": "adaptation",
+      "theme": "confidence",
+      "locator": "Self-Reliance",
+      "text": "Independent judgment can coexist with thoughtful attention to other voices."
+    },
+    {
+      "id": "adaptation.emerson.2",
+      "source_id": "wisdom.emerson",
+      "kind": "adaptation",
+      "theme": "confidence",
+      "locator": "Self-Reliance",
+      "text": "Give your considered opinion a fair hearing."
+    },
+    {
+      "id": "adaptation.tagore.1",
+      "source_id": "wisdom.tagore",
+      "kind": "adaptation",
+      "theme": "wonder",
+      "locator": "Gitanjali",
+      "text": "The ordinary world can offer occasions for wonder and appreciation."
+    },
+    {
+      "id": "adaptation.tagore.2",
+      "source_id": "wisdom.tagore",
+      "kind": "adaptation",
+      "theme": "wonder",
+      "locator": "Gitanjali",
+      "text": "Allow a familiar sight to surprise you today."
+    },
+    {
+      "id": "adaptation.rumi.1",
+      "source_id": "wisdom.rumi",
+      "kind": "adaptation",
+      "theme": "connection",
+      "locator": "Masnavi, general themes",
+      "text": "Stories can help people recognize shared experiences beneath their differences."
+    },
+    {
+      "id": "adaptation.rumi.2",
+      "source_id": "wisdom.rumi",
+      "kind": "adaptation",
+      "theme": "connection",
+      "locator": "Masnavi, general themes",
+      "text": "Make room for a moment of genuine understanding."
+    },
+    {
+      "id": "adaptation.saadi.1",
+      "source_id": "wisdom.saadi",
+      "kind": "adaptation",
+      "theme": "compassion",
+      "locator": "Gulistan, general ethical themes",
+      "text": "Consideration for others can give everyday choices a deeper meaning."
+    },
+    {
+      "id": "adaptation.saadi.2",
+      "source_id": "wisdom.saadi",
+      "kind": "adaptation",
+      "theme": "compassion",
+      "locator": "Gulistan, general ethical themes",
+      "text": "A thoughtful response can honor another person's dignity."
+    },
+    {
+      "id": "adaptation.aristotle.1",
+      "source_id": "wisdom.aristotle",
+      "kind": "adaptation",
+      "theme": "moderation",
+      "locator": "Book II",
+      "text": "Good habits develop through repeated choices suited to the circumstances."
+    },
+    {
+      "id": "adaptation.aristotle.2",
+      "source_id": "wisdom.aristotle",
+      "kind": "adaptation",
+      "theme": "moderation",
+      "locator": "Book II",
+      "text": "Consider what a proportionate response might look like today."
+    },
+    {
+      "id": "adaptation.plato.1",
+      "source_id": "wisdom.plato",
+      "kind": "adaptation",
+      "theme": "curiosity",
+      "locator": "Apology",
+      "text": "Examining our assumptions can make room for a more thoughtful life."
+    },
+    {
+      "id": "adaptation.plato.2",
+      "source_id": "wisdom.plato",
+      "kind": "adaptation",
+      "theme": "curiosity",
+      "locator": "Apology",
+      "text": "Let a question lead you toward understanding rather than certainty."
+    },
+    {
+      "id": "adaptation.mencius.1",
+      "source_id": "wisdom.mencius",
+      "kind": "adaptation",
+      "theme": "compassion",
+      "locator": "General ethical themes",
+      "text": "The impulse to care for another can be cultivated through ordinary actions."
+    },
+    {
+      "id": "adaptation.mencius.2",
+      "source_id": "wisdom.mencius",
+      "kind": "adaptation",
+      "theme": "compassion",
+      "locator": "General ethical themes",
+      "text": "Give a small opportunity for care your attention."
+    },
+    {
+      "id": "adaptation.zhuangzi.1",
+      "source_id": "wisdom.zhuangzi",
+      "kind": "adaptation",
+      "theme": "flexibility",
+      "locator": "General philosophical themes",
+      "text": "A different perspective can reveal possibilities hidden by familiar assumptions."
+    },
+    {
+      "id": "adaptation.zhuangzi.2",
+      "source_id": "wisdom.zhuangzi",
+      "kind": "adaptation",
+      "theme": "flexibility",
+      "locator": "General philosophical themes",
+      "text": "Allow one familiar question to have more than one answer."
+    }
+  ]
+}

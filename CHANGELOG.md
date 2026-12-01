@@ -50,3 +50,9 @@ Research, code, tests and documentation by ChatGPT (GPT-6.2).
 - Recorded provenance and licenses, updated repository instructions and roadmap. Static calendar validation: 201 entries and all 56 old dates match. No new Python runtime or mobile device test claimed.
 
 Research, implementation and documentation by ChatGPT (GPT-6.2).
+
+### World wisdom expansion and mobile export
+- Added 13 historical-work references and 26 original inspired reflections; no new verbatim quotations.
+- Direct builder loads multiple world_wisdom JSON collections; content version 4, rules version 3.
+- Added local JSON export of the complete library and symbolic constants for a future mobile client.
+- Static source counts checked; Python export and mobile build not executed in this session.

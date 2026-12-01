@@ -39,11 +39,11 @@ def build():
                        [(i,'original.babunivibez',k,th.removeprefix('theme.'),r,t,'original project collection') for i,k,th,r,t in rows])
         db.executemany('INSERT INTO templates VALUES (?,?,?)',
                        [(i,r,120 if i=='draft.template.9' else 300) for i,r in original.execute('SELECT id,roles_json FROM templates ORDER BY id')])
-    material = json.loads((ROOT/'content/world_wisdom.json').read_text(encoding='utf-8'))
-    for s in material['sources']:
+    materials = [json.loads(p.read_text(encoding='utf-8')) for p in sorted((ROOT/'content').glob('world_wisdom*.json'))]
+    for s in [s for material in materials for s in material['sources']]:
         db.execute('INSERT INTO sources VALUES (?,?,?,?,?,?,?)',
                    [s[k] for k in ('id','tradition','author','title','edition','url','rights')])
-    for e in material['entries']:
+    for e in [e for material in materials for e in material['entries']]:
         db.execute('INSERT INTO texts VALUES (?,?,?,?,?,?,?)',
                    (e['id'],e['source_id'],e['kind'],e['theme'],None,e['text'],e['locator']))
     calendar = json.loads((ROOT/'knowledge/chinese_new_year.json').read_text(encoding='utf-8'))
@@ -54,7 +54,7 @@ def build():
     db.executemany('INSERT INTO chinese_new_year VALUES (?,?,?)',
                    [(int(y),d,calendar['source']) for y,d in sorted(calendar['dates'].items())])
     db.executemany('INSERT INTO metadata VALUES (?,?)',
-                   [('schema_version','2'),('content_version','3'),('rules_version','3'),('locale','en')])
+                   [('schema_version','2'),('content_version','4'),('rules_version','3'),('locale','en')])
     db.commit()
     return db
 

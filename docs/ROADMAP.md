@@ -79,3 +79,7 @@ M2 rule foundation: five candidate references and seven passing standalone tests
 ## Current implementation queue after D006
 
 Use [DIRECT_LIBRARY.md](DIRECT_LIBRARY.md) as the active M2 implementation. Continue incorporating historical sources, calendars, traditions and translations directly. Prioritize a working offline mobile prototype and rich source content over approval infrastructure. No manual review gate for individual entries. M1 mobile SDK/device feasibility remains outstanding; no mobile release yet.
+
+## Direct library expansion and mobile bridge
+
+Added 26 original inspired reflections associated with 13 additional historical-work references. The direct library now expects 333 text records. A mobile JSON export script is implemented but not yet executed. Next implement the mobile-side deterministic reader and minimal interface, and verify export/runtime behavior. Continue expanding actual world wisdom in parallel; no manual content approvals.

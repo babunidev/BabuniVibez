@@ -4,7 +4,7 @@ A little wisdom for every day, personally woven for you.
 
 With BabuniVibez, my aim is to bring the world's philosophical, cultural and symbolic traditions together in one quiet daily message. A birthday and a preferred notification time should be enough to begin. The application is intended to work entirely on the device, without accounts, network access or developer-held personal data.
 
-**Creative:** Babuni · **Status (2026-12-01):** direct offline library and daily reference engine; original texts, sourced world wisdom and Chinese New Year dates are usable without manual approvals. Mobile app not built yet.
+**Creative:** Babuni · **Status (2026-12-01):** direct offline library with 333 text records and mobile JSON export source code; no mobile app built yet.
 
 ## Project documentation
 

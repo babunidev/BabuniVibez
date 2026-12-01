@@ -51,3 +51,7 @@ ChatGPT (GPT-6.2) proposed five whitelisted date predicates, exact-row SHA-256 r
 ## D006 — Direct use of available material — 2026-12-01
 
 The creative explicitly rejects per-entry manual approvals, review bureaucracy and artificial content restrictions. Use available, lawfully reusable cultural material directly and integrate it into the message engine. No human approval flag, review hash or review sign-off is a requirement for using a source. Maintain accurate attribution and applicable license notices; choose positive daily wisdom as requested from the beginning. This supersedes approval-related portions of earlier M1/M2 proposals and the old review-gated compiler. Existing source and text work is usable directly. Lightweight technical verification remains ordinary development, not a permission barrier. ChatGPT (GPT-6.2) implemented the direct library approach in tools/library.py, using schema 2 and content/rules versions 3/3; these versioning and selection details are implementation choices, not separate creative requirements.
+
+## Mobile transport experiment — 2026-12-01
+
+ChatGPT (GPT-6.2) added an optional bundled JSON export for the first mobile reader to reduce native dependency complexity. SQLite remains the reference builder. This is a reversible implementation choice; no final mobile storage decision or device verification implied. Content version 4 and rules version 3.

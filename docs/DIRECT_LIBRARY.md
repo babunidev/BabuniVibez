@@ -22,3 +22,9 @@ All inputs above are synthetic. Alternatively omit --database to compile in memo
 ## Implementation and evidence
 
 ChatGPT (GPT-6.2) researched the source editions, transcribed the date table, wrote the direct builder and selector, and revised the project direction. Static data check: 201 consecutive year values; all dates fall within Jan 21–Feb 20; all 56 previous boundary values match. The Python execution environment could not resolve GitHub for a local checkout, so no complete runtime or device test is claimed in this commit. No generated database binary or mobile app has been committed. The intended selection mix, calendar convention and schema version are implementation choices. Actual platform scheduling remains outstanding.
+
+## Content version 4 and mobile export
+
+The builder now reads all `content/world_wisdom*.json` collections. [Expansion](../content/world_wisdom_expansion.json) adds 13 historical-work references and 26 original inspired reflections (not verbatim quotations). Expected totals: 333 text records, 22 historical-work references, 9 exact-quote records, 44 inspired reflections, 120 original messages and 160 fragments. The new references are bibliographic pointers; no new edition verification is claimed. Content version 4, rules version 3.
+
+Run `python3 tools/export_mobile.py app/assets/wisdom.json` to export the content tables and symbolic constants as a self-contained JSON asset. This is a proposed alternative transport format for mobile integration; SQLite remains the reference builder. No asset was generated or Python execution verified in this session. The future app must bundle its asset, never download it at runtime.

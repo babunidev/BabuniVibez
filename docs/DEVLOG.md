@@ -1,5 +1,12 @@
 # Development journal
 
+## 2026-12-01 — Expanding world wisdom and preparing mobile data
+
+The direct approach lets my library grow without individual approval steps. ChatGPT (GPT-6.2) added 13 references to historical works and 26 original reflections inspired by their broad themes. These are not verbatim quotes or claims of exact passage translation. The direct builder now reads multiple collections and a new export script prepares a self-contained JSON representation of the SQLite content and symbolic constants for a future mobile client.
+
+Static verification: 13 new source records and 26 text records constructed; no Python runtime, export file generation or mobile build executed in this session. The source references are bibliographic pointers, not newly verified editions. Content version 4, rules version 3. No personal data, network runtime or approval procedure added.
+
+
 ## 2026-12-01 — Use the world's available wisdom directly
 
 The direction is simpler than the previous approval-oriented process: my intention is to use the available material rather than spend development time creating individual content approvals. ChatGPT (GPT-6.2) changed the contributor rules and active build, researched historical translations, added nine excerpts and eighteen source-inspired original reflections, and expanded the Chinese New Year table to 201 year boundaries. The direct SQLite library incorporates existing original writing, source metadata, quotes and calendar information without manual approval records. The historical compiler remains in the repository as superseded work.
