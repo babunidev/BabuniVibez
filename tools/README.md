@@ -9,3 +9,7 @@ Planned deterministic database builder, schema/source validators and simulation 
 ## Expanded demo
 
 The draft reference CLI now combines the base JSON and pipe-separated expansion data. Run `python3 tools/test_prototype.py` for the 10,000-output simulation. All outputs remain marked draft; never use the fixture as reviewed JSONL input.
+
+## Rule contract
+
+`python3 tools/test_rule_contract.py` runs the new standalone date rule, review hash and template feasibility tests. See [rule review](../docs/RULE_REVIEW.md). Not yet wired into the production compiler.

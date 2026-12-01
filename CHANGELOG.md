@@ -36,3 +36,10 @@ Implemented, documented and tested by ChatGPT (GPT-6.2).
 - Five prototype tests and nine reviewed-text compiler tests passed; 10,000 synthetic outputs yielded 759 distinct texts, covered all 40 themes and exercised all ten templates. No content promoted to approved status.
 
 Implemented, drafted and tested by ChatGPT (GPT-6.2).
+
+### Rule and template review foundation (M2)
+- Recorded five candidate cultural/calendar references, including source scope and redistribution limitations. No new dataset imported.
+- Added standalone typed date predicates, exact-row review hash matching and structural template feasibility checks.
+- Seven synthetic rule-contract tests passed in Python 3.13.5. Production compiler integration, source approvals and full regression remain pending.
+
+Research, code, tests and documentation by ChatGPT (GPT-6.2).

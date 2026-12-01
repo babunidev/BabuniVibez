@@ -33,3 +33,7 @@ The example source path is reserved for future reviewed JSONL data; it does not 
 Python 3.13.5 / SQLite 3.46.1 in the Linux development sandbox: nine new compiler tests passed (physical exclusion, byte-identical builds with reversed input order on the same runtime, missing fallback, missing rights, orphan, unsupported rules, no overwrite, duplicate text, duplicate JSON key); five existing prototype tests passed, including 1,000 synthetic outputs with 60 distinct texts. Exact tested code, schema and prototype inputs matched committed Git blob hashes. Reproducibility across different SQLite versions/platforms is not established.
 
 Still required: source and cultural verification; real reviewed JSONL corpus; independent rule approval metadata; semantic compatibility and locale fallback validation; legal attribution notices; reviewed content quotas; mobile runtime and device verification. M2 remains in progress.
+
+## Rule contract follow-up
+
+Standalone typed validation and review-binding helpers now exist; see [rule review](RULE_REVIEW.md). They have not yet been integrated into this compiler. The text-only gate and existing rejection of rule/event/compatibility data and approved templates remain in force.

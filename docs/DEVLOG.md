@@ -1,5 +1,12 @@
 # Development journal
 
+## 2026-12-01 — Making cultural rules reviewable (M2)
+
+The larger library needs a way to distinguish the facts of a calendar from the symbolic meaning chosen for a message. ChatGPT (GPT-6.2) reviewed five candidate references, recorded their scope and rights limitations, implemented five typed date predicates, a content-bound review hash and a structural template feasibility check. The Chinese lunar New Year and Start of Spring conventions remain distinct; no new dataset or historical quotation was imported.
+
+Verification: seven tests passed with Python 3.13.5 in local staging (`python3 tools/test_rule_contract.py` equivalent staging path). Both tested Python files match the Git blob hashes. The sandbox could not clone GitHub directly; only the new standalone tests were executed in this session. Earlier compiler and demo tests were not rerun. The reviewed-text compiler is unchanged and still rejects unsupported rule and approved-template input. No review or rights clearance, production artifact, mobile build or release. See [rule review](RULE_REVIEW.md).
+
+
 ## 2026-12-01 — Expanding the first message library (M2)
 
 The message engine now has a broader vocabulary for a daily positive thought. ChatGPT (GPT-6.2) wrote 28 new theme definitions, 96 complete messages and 124 sentence fragments, retained the earlier text IDs, and added seven template definitions and draft editorial related-theme mappings. Each theme has three complete messages, one observation, two reflections and one encouragement. All writing is original draft content, not attributed historical quotations or independently reviewed cultural wisdom.

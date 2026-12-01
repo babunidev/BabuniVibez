@@ -1,0 +1,51 @@
+{
+  "checked_on": "2026-12-01",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "candidate.usno.gregorian",
+      "title": "Leap Years",
+      "publisher": "US Naval Observatory",
+      "url": "https://aa.usno.navy.mil/faq/leap_years",
+      "scope": "Gregorian leap-year arithmetic; reference only, no copied prose",
+      "rights": "Reference only; no third-party text or dataset imported.",
+      "status": "draft"
+    },
+    {
+      "id": "candidate.hko.convention",
+      "title": "What year is it today?",
+      "publisher": "Hong Kong Observatory",
+      "url": "https://www.weather.gov.hk/en/education/astronomy-and-time/time-service/00506-what-year-is-it-today.html",
+      "scope": "60-year cycle and Lunar New Year vs Spring Commences distinction",
+      "rights": "Reference only; HKO website terms require separate review for redistribution.",
+      "status": "draft"
+    },
+    {
+      "id": "candidate.hko.tables",
+      "title": "Gregorian-Lunar Calendar Conversion Table",
+      "publisher": "Hong Kong Observatory",
+      "url": "https://www.weather.gov.hk/en/gts/time/conversion.htm",
+      "scope": "Independent boundary check, 1901–2100",
+      "rights": "Reference only; https://www.weather.gov.hk/en/readme/readme.htm. No HKO data imported in this stage.",
+      "status": "draft"
+    },
+    {
+      "id": "candidate.chinesezodiac.calendar",
+      "title": "Open Chinese Calendar Data 1901–2100",
+      "publisher": "ChineseZodiac.com",
+      "url": "https://chinesezodiac.com/data/chinese-calendar",
+      "scope": "Version 1.0.0; computed daily data, New Year summaries; existing 56-date draft subset needs comparison",
+      "rights": "Publisher declares CC BY 4.0 including commercial use; credit, modification disclosure and dataset provenance review still required.",
+      "status": "draft"
+    },
+    {
+      "id": "candidate.almanac.western",
+      "title": "Zodiac Signs and Dates: All 12 Signs",
+      "publisher": "Farmers' Almanac",
+      "url": "https://www.farmersalmanac.com/birthday-astrology",
+      "scope": "Conventional approximate birth-date bands; not an ephemeris",
+      "rights": "Reference only; no text copied. Validate exact project band convention independently.",
+      "status": "draft"
+    }
+  ]
+}

@@ -11,3 +11,7 @@ M2: `python3 tools/test_prototype.py` runs five synthetic tests including a 1,00
 ## M2 expanded library regression
 
 Five prototype tests and nine compiler tests passed on Python 3.13.5 / SQLite 3.46.1. The updated simulation generated 10,000 outputs (759 distinct, 40 themes, ten template IDs). Counts and stable original ID are tested; the v1 digest vector remains covered. No semantic or human editorial approval claimed.
+
+## M2 rule contract checks
+
+Seven standalone tests passed under Python 3.13.5, with exact tested Git blob matches. Earlier prototype/compiler suites were not rerun in this stage. No cultural review or mobile verification implied. See [rule review](../docs/RULE_REVIEW.md).

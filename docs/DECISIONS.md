@@ -43,3 +43,7 @@ For this reversible development stage, ChatGPT (GPT-6.2) chose a strict text-onl
 ## M2 expanded demo — 2026-12-01
 
 ChatGPT (GPT-6.2) used three complete messages and four sentence fragments per theme (one observation, two reflections, one encouragement), extending the editorial mappings with related themes. Added seven template definitions, including a short observation/encouragement variant with a 120-character cap; other compositions retain the 300-character cap. Expanded demo rules/content version 2/2. These are reversible prototype decisions, not final approved product or cultural rules. Historical source and editorial approval remain separate.
+
+## M2 rule review baseline — 2026-12-01
+
+ChatGPT (GPT-6.2) proposed five whitelisted date predicates, exact-row SHA-256 review binding and a same-theme/same-locale template feasibility gate. These are tested standalone prototype choices. Annual-band boundary exclusion semantics require comparison with the existing demo before migration. Review authorization, source linkage, conflict checks, production compiler integration and final cultural decisions remain open. No source or content is approved by this entry.

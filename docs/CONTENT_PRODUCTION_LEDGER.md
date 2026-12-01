@@ -26,3 +26,7 @@ State: in progress. Reviewed-text compiler and nine synthetic tests implemented;
 ### 2026-12-01 — K01 / W03 / W04 draft expansion
 
 K01: 40 draft definitions (12 previous + 28 new). W03: 120 complete original draft messages and 160 draft fragments (96 and 124 new). W04: ten draft templates (seven added, including one length-constrained variant). Draft targets met, human editorial and independent cultural review pending. No approval or rights clearance asserted. W06: 10,000-output synthetic simulation (759 distinct texts, all themes/templates exercised), five prototype and nine compiler tests passed. Production rule/template compilation still blocked. See [message prototype](MESSAGE_PROTOTYPE.md).
+
+### 2026-12-01 — K02 / K03 / K04 / W06 rule foundation
+
+K02, K03, K04: researching; five candidate references recorded, no source approved and no additional boundary data imported. W06: in progress; seven standalone rule/template contract tests passed. Compiler integration and independent review remain pending. See [rule review](RULE_REVIEW.md).

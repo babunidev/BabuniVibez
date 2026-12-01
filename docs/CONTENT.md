@@ -44,3 +44,7 @@ The [compiler](CONTENT_COMPILER.md) now supports a strict reviewed-text subset o
 ## M2 expanded draft library
 
 The reference demo now loads the original JSON and [draft expansion file](../content/prototype_expansion.psv), yielding 40 theme definitions, 120 complete original messages and 160 fragments, and ten template definitions. Existing text IDs are preserved. This exceeds the draft quantity goals, not the reviewed-content acceptance gate. The pipe-separated development fixture is not a production JSONL source. No historical quotations or new cultural datasets have been imported in this stage.
+
+## Cultural reference candidates
+
+The [source register](../knowledge/source_candidates.json) records five references for Gregorian arithmetic, Chinese calendar conventions and approximate Western solar bands. All remain draft research records; no extra cultural data is bundled. See [rule review](RULE_REVIEW.md) for scope, rights and outstanding checks.
