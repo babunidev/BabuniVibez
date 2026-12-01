@@ -1,5 +1,7 @@
 # Technical and data contracts — v1 draft
 
+> **Current direction (D006):** Per-entry manual approval and review-hash requirements are superseded. Use available, lawfully reusable material directly with source attribution. The active build is [DIRECT_LIBRARY.md](DIRECT_LIBRARY.md); older workflow details below are historical.
+
 2026-12-01. Executable prototype contracts, not final product decisions. P001–P007 remain open for release; the following choices establish a reversible M1 development baseline. No mobile app is built.
 
 ## Civil dates and profile

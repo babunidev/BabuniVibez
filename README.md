@@ -4,7 +4,7 @@ A little wisdom for every day, personally woven for you.
 
 With BabuniVibez, my aim is to bring the world's philosophical, cultural and symbolic traditions together in one quiet daily message. A birthday and a preferred notification time should be enough to begin. The application is intended to work entirely on the device, without accounts, network access or developer-held personal data.
 
-**Creative:** Babuni · **Status (2026-12-01):** expanded offline reference prototype, 40 draft themes, 120 original messages, 160 fragments, 10 templates; reviewed-text compiler tested. No mobile app or production content approval yet.
+**Creative:** Babuni · **Status (2026-12-01):** direct offline library and daily reference engine; original texts, sourced world wisdom and Chinese New Year dates are usable without manual approvals. Mobile app not built yet.
 
 ## Project documentation
 
@@ -18,7 +18,8 @@ With BabuniVibez, my aim is to bring the world's philosophical, cultural and sym
 | [Message prototype](docs/MESSAGE_PROTOTYPE.md) | Run the offline development demo |
 | [Algorithm](docs/ALGORITHM.md) | Deterministic symbolic personalization |
 | [Content](docs/CONTENT.md) | Wisdom library and production strategy |
-| [Content compiler](docs/CONTENT_COMPILER.md) | Reviewed-text database build and verification |
+| [Direct library](docs/DIRECT_LIBRARY.md) | Active build and message engine |
+| [Content compiler](docs/CONTENT_COMPILER.md) | Historical review-gated compiler (superseded) |
 | [Rule review](docs/RULE_REVIEW.md) | Source candidates, typed rule contracts and template validation |
 | [Content standard](docs/CONTENT_STANDARD.md) | Provenance, rights and editorial review |
 | [Privacy](docs/PRIVACY.md) | Local-only data and release gates |
@@ -30,4 +31,4 @@ With BabuniVibez, my aim is to bring the world's philosophical, cultural and sym
 
 Contributors start with [AGENTS.md](AGENTS.md) and [documentation rules](docs/DOCUMENTATION.md).
 
-The existing [MIT license](LICENSE) is preserved. Third-party knowledge and quotations must have separately verified redistribution rights before inclusion.
+The existing [MIT license](LICENSE) is preserved. Third-party material retains its source, edition and applicable license; reusable material is incorporated directly.

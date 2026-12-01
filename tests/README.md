@@ -15,3 +15,7 @@ Five prototype tests and nine compiler tests passed on Python 3.13.5 / SQLite 3.
 ## M2 rule contract checks
 
 Seven standalone tests passed under Python 3.13.5, with exact tested Git blob matches. Earlier prototype/compiler suites were not rerun in this stage. No cultural review or mobile verification implied. See [rule review](../docs/RULE_REVIEW.md).
+
+## Current direction (D006)
+
+The review-gated workflow is historical. The active local builder and reference runtime are `tools/library.py`; see [direct library](../docs/DIRECT_LIBRARY.md). Technical checks are not editorial permission gates. No new Python runtime test was executed for this commit.

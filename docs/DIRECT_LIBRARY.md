@@ -1,0 +1,24 @@
+# Direct offline wisdom library
+
+2026-12-01 — current reference implementation. The creative asked to use the available material directly, without manual approval steps. The old review infrastructure is retained only as historical development work.
+
+## Material now included
+
+- 40 themes, 120 original complete messages, 160 sentence fragments and 10 templates from the existing project.
+- 9 historical quote excerpts and 18 original source-inspired reflections from Stoicism, Taoism, Buddhism, Confucianism, Hindu traditions, Jewish/Christian scripture, Islam and Old Norse literature. See [source data](../content/world_wisdom.json) for each author, edition, passage and link. Quotations are brief excerpts of historical translations; adaptations are distinct original text.
+- 201 factual Chinese New Year boundaries from 1900 to 2100. [Data and attribution](../knowledge/chinese_new_year.json) include the publisher's CC BY 4.0 notice for 1901–2100, the published table reference, and the 1900 context. The 56 previous values match the expanded transcription. Future dates may be revised.
+
+No human approval flags or reviewer records. Source identity, attribution and real reuse terms remain part of the content.
+
+## Run locally
+
+```sh
+python3 tools/library.py --build /tmp/wisdom.sqlite
+python3 tools/library.py --database /tmp/wisdom.sqlite --birth 1990-03-15 --day 2026-12-01 --seed 00000000000000000000000000000000
+```
+
+All inputs above are synthetic. Alternatively omit --database to compile in memory. The database is a local SQLite schema-2 artifact containing sources, themes, texts, templates, calendar dates and metadata; it contains no user records. Daily generation uses a local date and seed. The historical quotation path preserves attribution separately from the original reflection. Symbolic mappings are creative associations rather than claims about a person's actual traits. The build reuses the existing prototype fixture reader solely for original source data; its historical approval fields do not enter the new database.
+
+## Implementation and evidence
+
+ChatGPT (GPT-6.2) researched the source editions, transcribed the date table, wrote the direct builder and selector, and revised the project direction. Static data check: 201 consecutive year values; all dates fall within Jan 21–Feb 20; all 56 previous boundary values match. The Python execution environment could not resolve GitHub for a local checkout, so no complete runtime or device test is claimed in this commit. No generated database binary or mobile app has been committed. The intended selection mix, calendar convention and schema version are implementation choices. Actual platform scheduling remains outstanding.

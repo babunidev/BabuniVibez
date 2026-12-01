@@ -1,0 +1,303 @@
+{
+  "sources": [
+    {
+      "id": "wisdom.marcus",
+      "tradition": "Stoicism",
+      "author": "Marcus Aurelius",
+      "title": "Meditations",
+      "edition": "George Long, 1862",
+      "url": "https://www.gutenberg.org/files/15877/15877-h/15877-h.htm",
+      "rights": "Historical English translation, public domain in US and ordinary EU copyright terms; preserve edition and attribution."
+    },
+    {
+      "id": "wisdom.epictetus",
+      "tradition": "Stoicism",
+      "author": "Epictetus",
+      "title": "Enchiridion",
+      "edition": "Elizabeth Carter, 1758",
+      "url": "https://classics.mit.edu/Epictetus/epicench.html",
+      "rights": "Historical English translation, public domain in US and ordinary EU copyright terms; preserve edition and attribution."
+    },
+    {
+      "id": "wisdom.laozi",
+      "tradition": "Taoism",
+      "author": "Laozi (traditional attribution)",
+      "title": "Tao Teh King",
+      "edition": "James Legge, 1891",
+      "url": "https://www.gutenberg.org/ebooks/216",
+      "rights": "Historical English translation, public domain in US and ordinary EU copyright terms; preserve edition and attribution."
+    },
+    {
+      "id": "wisdom.dhammapada",
+      "tradition": "Buddhism",
+      "author": "Dhammapada (traditional Buddhist verses)",
+      "title": "Dhammapada",
+      "edition": "F. Max Müller, 1881 translation",
+      "url": "https://www.gutenberg.org/ebooks/2017",
+      "rights": "Historical English translation, public domain in US and ordinary EU copyright terms; preserve edition and attribution."
+    },
+    {
+      "id": "wisdom.confucius",
+      "tradition": "Confucianism",
+      "author": "Confucius",
+      "title": "The Sayings of Confucius",
+      "edition": "Leonard A. Lyall, 1909",
+      "url": "https://www.gutenberg.org/ebooks/24055",
+      "rights": "Historical English translation, public domain in US and ordinary EU copyright terms; preserve edition and attribution."
+    },
+    {
+      "id": "wisdom.gita",
+      "tradition": "Hindu traditions",
+      "author": "Bhagavad Gita (traditional text)",
+      "title": "The Song Celestial",
+      "edition": "Edwin Arnold, 1885",
+      "url": "https://en.wikisource.org/wiki/The_Bhagavad_Gita_(Arnold_translation)/Chapter_2",
+      "rights": "Historical English translation, public domain in US and ordinary EU copyright terms; preserve edition and attribution."
+    },
+    {
+      "id": "wisdom.proverbs",
+      "tradition": "Jewish and Christian scriptural wisdom",
+      "author": "Book of Proverbs",
+      "title": "American Standard Version",
+      "edition": "1901 edition",
+      "url": "https://www.biblicalrecord.com/asv/proverbs/15/",
+      "rights": "Historical English translation, public domain in US and ordinary EU copyright terms; preserve edition and attribution."
+    },
+    {
+      "id": "wisdom.quran",
+      "tradition": "Islam",
+      "author": "Quran",
+      "title": "The Meaning of the Glorious Koran",
+      "edition": "Marmaduke Pickthall, 1930",
+      "url": "https://corpus.quran.com/translation.jsp?chapter=94&verse=5",
+      "rights": "Historical English translation, public domain in US and ordinary EU copyright terms; preserve edition and attribution."
+    },
+    {
+      "id": "wisdom.havamal",
+      "tradition": "Old Norse literature",
+      "author": "Hávamál (anonymous traditional poem)",
+      "title": "The Elder or Poetic Edda",
+      "edition": "Olive Bray, 1908",
+      "url": "https://wevikings.com/library/havamal/olive-bray-1908/",
+      "rights": "Historical English translation, public domain in US and ordinary EU copyright terms; preserve edition and attribution."
+    }
+  ],
+  "entries": [
+    {
+      "id": "quote.marcus.1",
+      "source_id": "wisdom.marcus",
+      "kind": "quote",
+      "theme": "change",
+      "locator": "Book IV",
+      "text": "The universe is transformation: life is opinion."
+    },
+    {
+      "id": "adaptation.marcus.1",
+      "source_id": "wisdom.marcus",
+      "kind": "adaptation",
+      "theme": "change",
+      "locator": "Book IV",
+      "text": "Change can be approached with curiosity rather than resistance."
+    },
+    {
+      "id": "adaptation.marcus.2",
+      "source_id": "wisdom.marcus",
+      "kind": "adaptation",
+      "theme": "change",
+      "locator": "Book IV",
+      "text": "A different perspective can make room for a different response."
+    },
+    {
+      "id": "quote.epictetus.1",
+      "source_id": "wisdom.epictetus",
+      "kind": "quote",
+      "theme": "acceptance",
+      "locator": "Section 1",
+      "text": "Some things are in our control and others not."
+    },
+    {
+      "id": "adaptation.epictetus.1",
+      "source_id": "wisdom.epictetus",
+      "kind": "adaptation",
+      "theme": "acceptance",
+      "locator": "Section 1",
+      "text": "Give your attention to the choices that are genuinely yours."
+    },
+    {
+      "id": "adaptation.epictetus.2",
+      "source_id": "wisdom.epictetus",
+      "kind": "adaptation",
+      "theme": "acceptance",
+      "locator": "Section 1",
+      "text": "You need not carry responsibility for every circumstance around you."
+    },
+    {
+      "id": "quote.laozi.1",
+      "source_id": "wisdom.laozi",
+      "kind": "quote",
+      "theme": "perseverance",
+      "locator": "Chapter 64 (excerpt)",
+      "text": "the journey of a thousand li commenced with a single step."
+    },
+    {
+      "id": "adaptation.laozi.1",
+      "source_id": "wisdom.laozi",
+      "kind": "adaptation",
+      "theme": "perseverance",
+      "locator": "Chapter 64 (excerpt)",
+      "text": "A meaningful journey can begin with a modest action."
+    },
+    {
+      "id": "adaptation.laozi.2",
+      "source_id": "wisdom.laozi",
+      "kind": "adaptation",
+      "theme": "perseverance",
+      "locator": "Chapter 64 (excerpt)",
+      "text": "What looks enormous from far away may become manageable one step at a time."
+    },
+    {
+      "id": "quote.dhammapada.1",
+      "source_id": "wisdom.dhammapada",
+      "kind": "quote",
+      "theme": "compassion",
+      "locator": "Verse 5",
+      "text": "For hatred does not cease by hatred at any time: hatred ceases by love, this is an old rule."
+    },
+    {
+      "id": "adaptation.dhammapada.1",
+      "source_id": "wisdom.dhammapada",
+      "kind": "adaptation",
+      "theme": "compassion",
+      "locator": "Verse 5",
+      "text": "A patient response can interrupt a cycle of hostility."
+    },
+    {
+      "id": "adaptation.dhammapada.2",
+      "source_id": "wisdom.dhammapada",
+      "kind": "adaptation",
+      "theme": "compassion",
+      "locator": "Verse 5",
+      "text": "Compassion can guide a response without requiring you to surrender your boundaries."
+    },
+    {
+      "id": "quote.confucius.1",
+      "source_id": "wisdom.confucius",
+      "kind": "quote",
+      "theme": "learning",
+      "locator": "Book I, opening saying",
+      "text": "To learn and then do, is not that a pleasure?"
+    },
+    {
+      "id": "adaptation.confucius.1",
+      "source_id": "wisdom.confucius",
+      "kind": "adaptation",
+      "theme": "learning",
+      "locator": "Book I, opening saying",
+      "text": "Knowledge can become more meaningful when you bring it into daily life."
+    },
+    {
+      "id": "adaptation.confucius.2",
+      "source_id": "wisdom.confucius",
+      "kind": "adaptation",
+      "theme": "learning",
+      "locator": "Book I, opening saying",
+      "text": "An opportunity to practice what you have learned can be a small delight."
+    },
+    {
+      "id": "quote.gita.1",
+      "source_id": "wisdom.gita",
+      "kind": "quote",
+      "theme": "purpose",
+      "locator": "Chapter II, passage corresponding to 2.47",
+      "text": "Let right deeds be Thy motive, not the fruit which comes from them."
+    },
+    {
+      "id": "adaptation.gita.1",
+      "source_id": "wisdom.gita",
+      "kind": "adaptation",
+      "theme": "purpose",
+      "locator": "Chapter II, passage corresponding to 2.47",
+      "text": "An action may have value even when its outcome is uncertain."
+    },
+    {
+      "id": "adaptation.gita.2",
+      "source_id": "wisdom.gita",
+      "kind": "adaptation",
+      "theme": "purpose",
+      "locator": "Chapter II, passage corresponding to 2.47",
+      "text": "Let the care you put into your work matter alongside its result."
+    },
+    {
+      "id": "quote.proverbs.1",
+      "source_id": "wisdom.proverbs",
+      "kind": "quote",
+      "theme": "kindness",
+      "locator": "Proverbs 15:1",
+      "text": "A soft answer turneth away wrath; But a grievous word stirreth up anger."
+    },
+    {
+      "id": "adaptation.proverbs.1",
+      "source_id": "wisdom.proverbs",
+      "kind": "adaptation",
+      "theme": "kindness",
+      "locator": "Proverbs 15:1",
+      "text": "A calm word can leave room for a conversation to change direction."
+    },
+    {
+      "id": "adaptation.proverbs.2",
+      "source_id": "wisdom.proverbs",
+      "kind": "adaptation",
+      "theme": "kindness",
+      "locator": "Proverbs 15:1",
+      "text": "You can express a firm idea without making it a harsh one."
+    },
+    {
+      "id": "quote.quran.1",
+      "source_id": "wisdom.quran",
+      "kind": "quote",
+      "theme": "hope",
+      "locator": "94:5 (English rendering)",
+      "text": "But lo! with hardship goeth ease,"
+    },
+    {
+      "id": "adaptation.quran.1",
+      "source_id": "wisdom.quran",
+      "kind": "adaptation",
+      "theme": "hope",
+      "locator": "94:5 (English rendering)",
+      "text": "Even in difficult circumstances, leave space for moments of relief."
+    },
+    {
+      "id": "adaptation.quran.2",
+      "source_id": "wisdom.quran",
+      "kind": "adaptation",
+      "theme": "hope",
+      "locator": "94:5 (English rendering)",
+      "text": "A challenging day can still contain a welcome moment of ease."
+    },
+    {
+      "id": "quote.havamal.1",
+      "source_id": "wisdom.havamal",
+      "kind": "quote",
+      "theme": "clarity",
+      "locator": "Stanza 10 (excerpt; line breaks normalized)",
+      "text": "A better burden can no man bear on the way than his mother wit;"
+    },
+    {
+      "id": "adaptation.havamal.1",
+      "source_id": "wisdom.havamal",
+      "kind": "adaptation",
+      "theme": "clarity",
+      "locator": "Stanza 10 (excerpt; line breaks normalized)",
+      "text": "Understanding is something you can carry into unfamiliar places."
+    },
+    {
+      "id": "adaptation.havamal.2",
+      "source_id": "wisdom.havamal",
+      "kind": "adaptation",
+      "theme": "clarity",
+      "locator": "Stanza 10 (excerpt; line breaks normalized)",
+      "text": "The knowledge you have gained through experience can be a quiet resource today."
+    }
+  ]
+}

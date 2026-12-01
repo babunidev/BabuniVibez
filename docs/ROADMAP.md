@@ -6,7 +6,7 @@ The project should establish a reliable foundation before building an expansive 
 | --- | --- |
 | M0 — Repository foundation | Completed — foundation commit 6567ba1 |
 | M1 — Technical and data contracts | In progress — schema and digest prototype tested; mobile spike and review pending |
-| M2 — First end-to-end message prototype | In progress — draft targets met; standalone rule/template validation tested; compiler integration and reviews pending |
+| M2 — First end-to-end message prototype | Direct offline library implemented; expand cultural material and verify engine |
 | M3 — Offline mobile experience | Planned |
 | M4 — World Wisdom Library production | Planned |
 | M5 — Composition quality and localization | Planned |
@@ -16,17 +16,17 @@ The project should establish a reliable foundation before building an expansive 
 
 ## M1 — Technical and data contracts
 
-- Review open decisions; establish supported birth date range, calendar conventions, locales, content schema and stable ID/version rules.
+- Establish supported birth date range, calendar conventions, locales, content schema and stable ID/version rules.
 - Spike Flutter/SQLite integration and platform notification feasibility, particularly iOS queue exhaustion; document actual SDKs and dependencies.
 - Define source/rights registry, synthetic fixtures, deterministic random algorithm and content acceptance tests.
-- Exit: reviewed contracts, documented prototype findings and clear outstanding decisions.
+- Exit: documented contracts, prototype findings and clear outstanding decisions.
 
 ## M2 — First end-to-end message prototype
 
 - Implement pure domain engine: Gregorian date validation, weekday, approximate Western solar bands, documented Chinese zodiac boundary, date numerology and theme mappings.
-- Create a small original, reviewed content set: at least 40 themes defined, 100 complete messages, 150 sentence fragments, 10 templates, safe fallbacks (targets subject to review).
+- Create a usable original content set: at least 40 themes defined, 100 complete messages, 150 sentence fragments, 10 templates, safe fallbacks (targets subject to review).
 - Implement source validation, SQLite compilation, deterministic selection and CLI simulation without mobile UI.
-- Exit: reproducible build and fixed test vectors, no network dependency, coherent reviewed messages, known calendar ambiguities handled.
+- Exit: reproducible build and fixed test vectors, no network dependency, coherent positive messages, known calendar ambiguities handled.
 
 ## M3 — Offline mobile experience
 
@@ -37,10 +37,10 @@ The project should establish a reliable foundation before building an expansive 
 
 ## M4 — World Wisdom Library production
 
-- Use [ledger](CONTENT_PRODUCTION_LEDGER.md) to research, verify and approve sources in batches.
-- Expand across traditions; document distinct calendar rules and confidence/applicability. Build translations only for approved content.
+- Use [ledger](CONTENT_PRODUCTION_LEDGER.md) to research and incorporate usable sources in batches.
+- Expand across traditions; document distinct calendar rules and confidence/applicability. Build translations from usable material.
 - Aim for launch quantities in [content plan](CONTENT.md), prioritizing review quality over count.
-- Exit: every shipped record approved, rights/provenance present, no dangling references, reproducible artifact.
+- Exit: rights/provenance present, no dangling references, reproducible artifact.
 
 ## M5 — Composition quality and localization
 
@@ -72,6 +72,10 @@ New traditions, texts, calendars and languages through versioned app updates; no
 3. Implement and test deterministic date/selection engine.
 4. Prototype Android/iOS local notification behaviour early, in parallel if resources allow.
 
-M1 evidence: [technical contracts](TECHNICAL_CONTRACTS.md) and [platform feasibility](PLATFORM_FEASIBILITY.md). The schema and digest contract have four passing synthetic tests; the mobile spike and review are outstanding. M2 first working draft demo is implemented: see [message prototype](MESSAGE_PROTOTYPE.md). The first [reviewed-text compiler](CONTENT_COMPILER.md) is tested. Draft quantity targets are met: 40 themes, 120 original messages, 160 fragments, 10 templates. Review content, mappings and sources, implement independently reviewed rules and compatible templates, and complete production compiler before M2 exit.
+M1 evidence: [technical contracts](TECHNICAL_CONTRACTS.md) and [platform feasibility](PLATFORM_FEASIBILITY.md). The schema and digest contract have four passing synthetic tests; the mobile spike and review are outstanding. M2 first working draft demo is implemented: see [message prototype](MESSAGE_PROTOTYPE.md). The first [reviewed-text compiler](CONTENT_COMPILER.md) is tested. Draft quantity targets are met: 40 themes, 120 original messages, 160 fragments, 10 templates. The manual approval workflow is superseded by D006; the active direct library uses available material.
 
-M2 rule foundation: five candidate references and seven passing standalone tests are documented in [rule review](RULE_REVIEW.md). Next integrate persisted, source-linked review metadata and typed rules/templates into the compiler; rerun all regressions, compare date boundaries and obtain reviews before closing M2.
+M2 rule foundation: five candidate references and seven passing standalone tests are documented in [rule review](RULE_REVIEW.md). The approval-based integration proposal is superseded by D006.
+
+## Current implementation queue after D006
+
+Use [DIRECT_LIBRARY.md](DIRECT_LIBRARY.md) as the active M2 implementation. Continue incorporating historical sources, calendars, traditions and translations directly. Prioritize a working offline mobile prototype and rich source content over approval infrastructure. No manual review gate for individual entries. M1 mobile SDK/device feasibility remains outstanding; no mobile release yet.

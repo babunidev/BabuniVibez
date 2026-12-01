@@ -43,3 +43,10 @@ Implemented, drafted and tested by ChatGPT (GPT-6.2).
 - Seven synthetic rule-contract tests passed in Python 3.13.5. Production compiler integration, source approvals and full regression remain pending.
 
 Research, code, tests and documentation by ChatGPT (GPT-6.2).
+
+### Direct use of world wisdom (D006)
+- Removed manual content approval from the active workflow; historical compiler retained for reproducibility only.
+- Added direct SQLite schema-2 builder and deterministic daily selector, nine historical excerpts, eighteen original source-inspired reflections and 201 Chinese New Year boundaries.
+- Recorded provenance and licenses, updated repository instructions and roadmap. Static calendar validation: 201 entries and all 56 old dates match. No new Python runtime or mobile device test claimed.
+
+Research, implementation and documentation by ChatGPT (GPT-6.2).

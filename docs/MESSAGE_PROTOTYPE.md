@@ -1,5 +1,7 @@
 # M2 — first offline message prototype
 
+> **Current direction (D006):** Per-entry manual approval and review-hash requirements are superseded. Use available, lawfully reusable material directly with source attribution. The active build is [DIRECT_LIBRARY.md](DIRECT_LIBRARY.md); older workflow details below are historical.
+
 2026-12-01. Executable development experiment, not mobile runtime or approved content library.
 
 ## Run locally

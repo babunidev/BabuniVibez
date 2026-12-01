@@ -1,17 +1,9 @@
-# Content and cultural standard
+# Content standard
 
-## Editorial rules
+The aim is to use the world's available wisdom, not build a bureaucracy around it. My direction is to incorporate usable material directly across cultures, philosophies, religions and literature.
 
-Messages encourage courage, kindness, rest, patience, hope, agency and reflection. Avoid guaranteed outcomes, fate claims, diagnoses, medical or financial instructions, bad-luck warnings, shame, stereotypes, religious superiority or pressure. Keep language natural, concise and warm without toxic positivity. Do not assume someone's emotional state or imply that hardship is spiritually deserved.
+Use publicly available material with a lawful reuse basis, including public-domain works, openly licensed data and original writing. Record title, author or tradition, edition or translator, passage locator, source URL and applicable attribution/license. Keep exact historical quotations distinct from original reflections and adaptations. No manual approval flag, reviewer sign-off or approval hash is required. Do not invent a quotation or falsely attribute original writing to a historical figure.
 
-Distinguish exact quotation, translation, paraphrase, documented proverb and original BabuniVibez writing. Never attribute a composite message to a historical author. Do not invent a quotation or cultural origin. Quotes remain intact; original reflections are separated visually and in metadata.
+The daily output is positive inspiration, not a prediction or claim of scientific personality assessment. Include a broad range of traditions and perspectives; select passages and themes suited to the requested daily experience. The active offline build is documented in [DIRECT_LIBRARY.md](DIRECT_LIBRARY.md).
 
-## Rights and provenance gate
-
-Every third-party entry must have a specific source and documented redistribution basis for intended markets, including translator/edition rights. Public domain status varies by jurisdiction; old original texts do not automatically clear modern translations. Unknown rights, uncertain attribution, culturally restricted knowledge and unclear licenses remain blocked. MIT software license does not grant rights to third-party material. Include required attribution/notices in the app package and a local readable source record.
-
-For living and Indigenous traditions, use culturally appropriate, publicly shareable and authorized sources, respecting community restrictions and avoiding false equivalences. Distinguish historical documentation from contemporary practice. Escalate unresolved cultural or legal issues instead of guessing.
-
-## Review and validation
-
-Required metadata: stable ID, entry type, locale, text, themes, source reference or original authorship, rights status, editorial review, cultural review where applicable, translation relationship and version. Fragments also need role, grammatical/person/tense constraints, tone and compatibility tags. Review every shipped entry, translations included. Automated checks reject duplicates, orphaned IDs, empty texts, unapproved rights/review state and invalid template links. AI may assist research and drafting, but generated text is not source evidence. Reviewers and source evidence must be recorded before approval.
+This standard supersedes the earlier approval-gated standard (preserved in Git history). Technical checks can help catch broken data and software defects; they are not a cultural or editorial clearance process.

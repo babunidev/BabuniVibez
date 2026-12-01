@@ -1,5 +1,7 @@
 # Content production ledger
 
+> **Current direction (D006):** Per-entry manual approval and review-hash requirements are superseded. Use available, lawfully reusable material directly with source attribution. The active build is [DIRECT_LIBRARY.md](DIRECT_LIBRARY.md); older workflow details below are historical.
+
 Initialized 2026-12-01. No source has been cleared for production. A candidate Chinese calendar boundary subset is present in the draft prototype. This is a work register, not a claim of completed research.
 
 | ID | Work package | State | Acceptance |
@@ -30,3 +32,7 @@ K01: 40 draft definitions (12 previous + 28 new). W03: 120 complete original dra
 ### 2026-12-01 — K02 / K03 / K04 / W06 rule foundation
 
 K02, K03, K04: researching; five candidate references recorded, no source approved and no additional boundary data imported. W06: in progress; seven standalone rule/template contract tests passed. Compiler integration and independent review remain pending. See [rule review](RULE_REVIEW.md).
+
+### 2026-12-01 — Direct library
+
+Incorporated in the new builder: existing 280 original text records, nine historical excerpts from nine sources, eighteen original reflections and 201 Chinese New Year dates. No manual approval stage. Continue expanding actual material.

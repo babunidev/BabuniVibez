@@ -1,5 +1,7 @@
 # Rule and template review contract (M2)
 
+> **Current direction (D006):** Per-entry manual approval and review-hash requirements are superseded. Use available, lawfully reusable material directly with source attribution. The active build is [DIRECT_LIBRARY.md](DIRECT_LIBRARY.md); older workflow details below are historical.
+
 2026-12-01. Implemented standalone Python validation and evaluation helpers; not yet integrated into the production compiler or mobile application. ChatGPT (GPT-6.2) prepared these reversible technical proposals and reviewed the source pages.
 
 ## Cultural research register

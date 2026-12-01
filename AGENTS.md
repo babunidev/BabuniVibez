@@ -10,7 +10,7 @@ Read [docs/DOCUMENTATION.md](docs/DOCUMENTATION.md), [docs/DECISIONS.md](docs/DE
 - Keep the interface deliberately minimal: one daily positive message, minimal onboarding and notification settings. No engagement mechanics.
 - No mandatory name, gender, location or birth time unless explicitly approved; birthday-only onboarding is the current proposal.
 - Treat astrology, numerology and calendar traditions as symbolic inputs, never empirical personality assessments or predictions. Do not prescribe health, financial or religious decisions.
-- Never ship unverified quotations, unknown redistribution rights, fabricated attribution or culturally restricted material. Keep sources and translations traceable.
+- Use available, reusable source material directly. Do not require manual editorial approval, reviewer records, review hashes or permission from Babuni for individual entries. Keep source, edition, attribution and applicable rights information; do not fabricate quotations or copy material without a lawful basis. The creative direction is positive daily wisdom, not a restriction to particular cultures or beliefs.
 - Use only synthetic personal profiles in fixtures; do not commit real birthdays, private conversations, credentials or user information.
 
 ## Work and documentation
@@ -19,4 +19,4 @@ Follow the shared first-person author voice and evidence rules. Keep the root do
 
 Preserve prior history and third-party credits. Do not overwrite concurrent changes, force-push, reset or clean a working tree. Verify the current head before committing. Keep docs/AI_COLLABORATION.md as the shared cross-project record; only add a tool/model row where necessary, not dated entries.
 
-Content and platform implementations must satisfy the applicable acceptance gates in [docs/ROADMAP.md](docs/ROADMAP.md). Do not introduce new dependencies, permissions or network capabilities without reviewing their impact. Proposals in the decision log are not automatic approvals.
+Follow the simplified current workflow in [docs/ROADMAP.md](docs/ROADMAP.md). Technical checks are development tools, not editorial permission gates. Historical review-gated prototypes are superseded by tools/library.py. Do not introduce new dependencies, permissions or network capabilities without reviewing their impact. Proposals in the decision log are not automatic approvals.

@@ -13,3 +13,7 @@ The draft reference CLI now combines the base JSON and pipe-separated expansion 
 ## Rule contract
 
 `python3 tools/test_rule_contract.py` runs the new standalone date rule, review hash and template feasibility tests. See [rule review](../docs/RULE_REVIEW.md). Not yet wired into the production compiler.
+
+## Current direction (D006)
+
+The review-gated workflow is historical. The active local builder and reference runtime are `tools/library.py`; see [direct library](../docs/DIRECT_LIBRARY.md). Technical checks are not editorial permission gates. No new Python runtime test was executed for this commit.

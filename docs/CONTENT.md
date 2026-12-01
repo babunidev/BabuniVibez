@@ -1,5 +1,7 @@
 # World Wisdom Library
 
+> **Current direction (D006):** Per-entry manual approval and review-hash requirements are superseded. Use available, lawfully reusable material directly with source attribution. The active build is [DIRECT_LIBRARY.md](DIRECT_LIBRARY.md); older workflow details below are historical.
+
 My aim is to bring together as many documented, shareable sources of human wisdom as practical without flattening the cultures from which they come. Coverage is deliberately broad; no claim to contain every tradition or every name.
 
 ## Collections and workstreams
@@ -48,3 +50,7 @@ The reference demo now loads the original JSON and [draft expansion file](../con
 ## Cultural reference candidates
 
 The [source register](../knowledge/source_candidates.json) records five references for Gregorian arithmetic, Chinese calendar conventions and approximate Western solar bands. All remain draft research records; no extra cultural data is bundled. See [rule review](RULE_REVIEW.md) for scope, rights and outstanding checks.
+
+## Current direct-use library
+
+The active builder includes 40 themes, 120 original complete messages, 160 fragments, 10 templates, 9 historical quote excerpts, 18 original source-inspired reflections and 201 Chinese New Year dates. No individual content approval is required.

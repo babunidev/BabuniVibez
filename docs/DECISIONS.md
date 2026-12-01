@@ -47,3 +47,7 @@ ChatGPT (GPT-6.2) used three complete messages and four sentence fragments per t
 ## M2 rule review baseline — 2026-12-01
 
 ChatGPT (GPT-6.2) proposed five whitelisted date predicates, exact-row SHA-256 review binding and a same-theme/same-locale template feasibility gate. These are tested standalone prototype choices. Annual-band boundary exclusion semantics require comparison with the existing demo before migration. Review authorization, source linkage, conflict checks, production compiler integration and final cultural decisions remain open. No source or content is approved by this entry.
+
+## D006 — Direct use of available material — 2026-12-01
+
+The creative explicitly rejects per-entry manual approvals, review bureaucracy and artificial content restrictions. Use available, lawfully reusable cultural material directly and integrate it into the message engine. No human approval flag, review hash or review sign-off is a requirement for using a source. Maintain accurate attribution and applicable license notices; choose positive daily wisdom as requested from the beginning. This supersedes approval-related portions of earlier M1/M2 proposals and the old review-gated compiler. Existing source and text work is usable directly. Lightweight technical verification remains ordinary development, not a permission barrier. ChatGPT (GPT-6.2) implemented the direct library approach in tools/library.py, using schema 2 and content/rules versions 3/3; these versioning and selection details are implementation choices, not separate creative requirements.

@@ -1,5 +1,7 @@
 # Personalization and composition algorithm
 
+> **Current direction (D006):** Per-entry manual approval and review-hash requirements are superseded. Use available, lawfully reusable material directly with source attribution. The active build is [DIRECT_LIBRARY.md](DIRECT_LIBRARY.md); older workflow details below are historical.
+
 Status: design proposal.
 
 ## Inputs and outputs
@@ -46,3 +48,7 @@ The reference demo implements digest v1, SHA-256 counter-based weighted rejectio
 ## Expanded reference demo (M2)
 
 The 12 initial editorial symbolic themes are supplemented by 28 related themes. The original positional mapping stays unchanged; related themes are added as an editorial association rather than a new cultural claim. The draft selector retains integer weights 2/4/3 and 60/40 composition/complete selection; the expanded demo uses rules/content versions 2/2 in the SHA-256 seed. Each theme has one observation, two reflections and one encouragement, plus three complete messages. Ten draft template definitions include one short observation/encouragement variant (120 characters, complete-message fallback); the other templates have a 300-character limit. Existing entry IDs remain stable. Advanced semantic compatibility, historical source verification, repetition avoidance and the production runtime remain pending.
+
+## Current daily selection
+
+The direct engine uses content/rules versions 3/3, civil month/day western bands and Chinese New Year boundaries. Proposed selection probabilities: 25% historical excerpt plus original reflection, 60% composed original text, 15% complete text or adaptation. Source attribution remains distinct. No approval records are consulted.

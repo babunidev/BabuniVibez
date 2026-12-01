@@ -1,5 +1,12 @@
 # Development journal
 
+## 2026-12-01 — Use the world's available wisdom directly
+
+The direction is simpler than the previous approval-oriented process: my intention is to use the available material rather than spend development time creating individual content approvals. ChatGPT (GPT-6.2) changed the contributor rules and active build, researched historical translations, added nine excerpts and eighteen source-inspired original reflections, and expanded the Chinese New Year table to 201 year boundaries. The direct SQLite library incorporates existing original writing, source metadata, quotes and calendar information without manual approval records. The historical compiler remains in the repository as superseded work.
+
+Verification: static calendar count, range and comparison against all 56 previous date values passed in the connector script. No Python runtime test of the new library was executed because the local environment could not resolve GitHub for checkout. No generated database binary, native mobile build or release. Actual source attribution remains in the bundled data. See [direct library](DIRECT_LIBRARY.md).
+
+
 ## 2026-12-01 — Making cultural rules reviewable (M2)
 
 The larger library needs a way to distinguish the facts of a calendar from the symbolic meaning chosen for a message. ChatGPT (GPT-6.2) reviewed five candidate references, recorded their scope and rights limitations, implemented five typed date predicates, a content-bound review hash and a structural template feasibility check. The Chinese lunar New Year and Start of Spring conventions remain distinct; no new dataset or historical quotation was imported.
