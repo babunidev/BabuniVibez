@@ -22,3 +22,10 @@ ChatGPT (GPT-6.2): four synthetic Python/SQLite tests passed; mobile SDK and dev
 - Added five automated tests including a 1,000-output simulation, and documented source attribution and limitations.
 
 ChatGPT (GPT-6.2): five tests passed in Python 3.13.5 / SQLite 3.46.1. No content approval, production artifact, mobile build or release.
+
+### Reviewed content compiler (M2)
+- Added JSONL-to-SQLite reviewed-text builder with fail-closed eligibility, source/translation filtering, canonical content hash and non-overwriting publication.
+- Added nine synthetic compiler tests; five existing prototype tests also passed. Rule and approved-template compilation remains blocked until review/compatibility contracts are implemented.
+- No production content approvals, database release or mobile build.
+
+Implemented, documented and tested by ChatGPT (GPT-6.2).

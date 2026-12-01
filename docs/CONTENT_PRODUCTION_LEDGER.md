@@ -18,3 +18,7 @@ Initialized 2026-12-01. No source has been cleared for production. A candidate C
 | W06 | Content build and simulation | Drafted (isolated fixture; 1,000 outputs) | Reproducible artifact and quality report |
 
 States: planned, researching, drafted, blocked, reviewed, approved, compiled, released. Only mark an entry approved with recorded evidence; never infer approval from a discussion. Maintain per-source or per-batch IDs, reviewers, rights, counts and commit evidence as production starts. No personal user data.
+
+### 2026-12-01 — W06 update
+
+State: in progress. Reviewed-text compiler and nine synthetic tests implemented; five existing demo tests rerun. No approved cultural or editorial corpus exists; no production content database generated. Rule approval metadata, template compatibility validation, rights notices and corpus expansion still outstanding. See [compiler](CONTENT_COMPILER.md).

@@ -38,3 +38,7 @@ Known vector: 2000-02-29, 2026-12-01, 32 zero hex digits, versions 1/1 -> 6c8b4e
 Run from repository root: `python3 knowledge/schema/test_contract.py`. Four contract tests passed in the development sandbox using Python 3.13.5 / SQLite 3.46.1: date/input validation, digest vector and variation, eligibility gates, foreign keys and duplicate translation rejection. No Flutter or native mobile SDK available in this environment. No source clearance, device tests, complete algorithm, production database or release.
 
 See [platform feasibility](PLATFORM_FEASIBILITY.md) and [roadmap](ROADMAP.md). M1 remains in progress pending mobile spike and review.
+
+## M2 follow-up
+
+The original M1 status above is historical. The [message prototype](MESSAGE_PROTOTYPE.md) now implements a draft-only weighted selector and the separate [reviewed-text compiler](CONTENT_COMPILER.md) implements a restricted JSONL build. Neither establishes mobile readiness or editorial approval; the full rule compiler and production corpus remain pending.

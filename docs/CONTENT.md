@@ -36,3 +36,7 @@ An executable, empty [SQLite schema](../knowledge/schema/schema.sql) now defines
 ## M2 draft fixture
 
 [Prototype content](../content/prototype.json) contains 12 defined themes, 24 complete original draft messages and 36 fragments. Three templates are inserted by the demo compiler. All remain draft and excluded from eligible_text; none is approved for shipping. See [message prototype](MESSAGE_PROTOTYPE.md).
+
+## M2 reviewed-text compilation
+
+The [compiler](CONTENT_COMPILER.md) now supports a strict reviewed-text subset of schema v1. The experimental JSON library remains draft-only and separate. No approved JSONL corpus exists yet; rule and approved-template compilation is disabled. See the production ledger for remaining work.

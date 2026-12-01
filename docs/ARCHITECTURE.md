@@ -57,3 +57,7 @@ See [technical contracts](TECHNICAL_CONTRACTS.md) for executable SQLite schema v
 ## M2 development prototype
 
 An executable standard-library Python CLI compiles draft JSON into an in-memory SQLite fixture, computes symbolic signals and composes one daily message. This is not the mobile runtime or production compiler. See [message prototype](MESSAGE_PROTOTYPE.md).
+
+## M2 compilation boundary
+
+The [reviewed-text compiler](CONTENT_COMPILER.md) now creates a local SQLite artifact from reviewed JSONL rows. It is separate from the draft demo and intentionally blocks unsupported rules and approved templates. No production mobile runtime or database exists yet.

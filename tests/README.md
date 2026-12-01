@@ -3,3 +3,7 @@
 Planned synthetic calendar fixtures, content validation, deterministic composition, privacy and notification acceptance tests. Never use real user data. See [roadmap](../docs/ROADMAP.md). Initial schema and digest checks are colocated with the schema: `python3 knowledge/schema/test_contract.py`. Four synthetic tests passed; see [technical contracts](../docs/TECHNICAL_CONTRACTS.md). No mobile tests yet.
 
 M2: `python3 tools/test_prototype.py` runs five synthetic tests including a 1,000-output simulation. All five passed locally. No production or device tests yet.
+
+## M2 compiler checks
+
+`python3 tools/test_build_database.py`: nine passing synthetic tests in Python 3.13.5 / SQLite 3.46.1. `python3 tools/test_prototype.py`: five passing tests rerun, including 1,000 outputs. See [compiler](../docs/CONTENT_COMPILER.md). No mobile or human editorial review is claimed.

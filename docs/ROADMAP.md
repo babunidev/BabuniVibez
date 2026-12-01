@@ -6,7 +6,7 @@ The project should establish a reliable foundation before building an expansive 
 | --- | --- |
 | M0 — Repository foundation | Completed — foundation commit 6567ba1 |
 | M1 — Technical and data contracts | In progress — schema and digest prototype tested; mobile spike and review pending |
-| M2 — First end-to-end message prototype | In progress — executable draft demo; content, source review and production compiler pending |
+| M2 — First end-to-end message prototype | In progress — draft demo and reviewed-text compiler tested; content expansion, rule approval and template compilation pending |
 | M3 — Offline mobile experience | Planned |
 | M4 — World Wisdom Library production | Planned |
 | M5 — Composition quality and localization | Planned |
@@ -72,4 +72,4 @@ New traditions, texts, calendars and languages through versioned app updates; no
 3. Implement and test deterministic date/selection engine.
 4. Prototype Android/iOS local notification behaviour early, in parallel if resources allow.
 
-M1 evidence: [technical contracts](TECHNICAL_CONTRACTS.md) and [platform feasibility](PLATFORM_FEASIBILITY.md). The schema and digest contract have four passing synthetic tests; the mobile spike and review are outstanding. M2 first working draft demo is implemented: see [message prototype](MESSAGE_PROTOTYPE.md). Expand content to targets, review mappings and sources, and implement production compiler before M2 exit.
+M1 evidence: [technical contracts](TECHNICAL_CONTRACTS.md) and [platform feasibility](PLATFORM_FEASIBILITY.md). The schema and digest contract have four passing synthetic tests; the mobile spike and review are outstanding. M2 first working draft demo is implemented: see [message prototype](MESSAGE_PROTOTYPE.md). The first [reviewed-text compiler](CONTENT_COMPILER.md) is tested. Expand content to targets, review mappings and sources, implement independently reviewed rules and compatible templates, and complete production compiler before M2 exit.

@@ -35,3 +35,7 @@ The continuation of M1 authorizes technical exploration, not final approval of a
 ## M2 draft experiment — 2026-12-01
 
 Continue with a standard-library Python reference CLI, isolated draft-only SQLite compilation, a 1975–2030 Chinese New Year subset, provisional editorial theme mappings, 2/4/3 integer weighting and 60/40 composition/complete split. These are reversible ChatGPT (GPT-6.2) prototype choices, not approval of cultural mappings, final release algorithms, source rights or a reduced content target. M1 mobile feasibility and product decisions remain open.
+
+## M2 compiler baseline — 2026-12-01
+
+For this reversible development stage, ChatGPT (GPT-6.2) chose a strict text-only compiler with an English original fallback candidate, deterministic sorted serialization, atomic no-overwrite publication, and rejection of rule/event/compatibility data and approved templates until their review contracts exist. No final release or human approval of content is implied. See [compiler](CONTENT_COMPILER.md).

@@ -34,3 +34,7 @@ SHA-256 seed contract v1 and deterministic rejection sampling; theme weight 2 un
 Python 3.13.5 / SQLite 3.46.1: five new tests passed, including Chinese boundary/element checks, fixed hash vector, date validation, draft exclusion and a 1,000-output synthetic simulation. Simulation covered 12 themes and all 60 possible distinct texts. The small library has only 60 outputs, so repetition is currently high; not a claim of production quality or uniqueness. Tests cover representative boundaries, not all years. No Flutter or native build, mobile device test, or release.
 
 M1 mobile spike remains open; M2 is in progress.
+
+## Follow-up — reviewed-text compiler
+
+The separate [compiler](CONTENT_COMPILER.md) now implements a first fail-closed production-input text subset. The original demonstration remains unchanged and draft-only; content targets, rule and template compilation and independent reviews remain open. Five prototype tests were rerun successfully alongside nine compiler tests.

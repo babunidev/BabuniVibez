@@ -1,5 +1,12 @@
 # Development journal
 
+## 2026-12-01 — Separating drafts from distributable content (M2)
+
+With the first message experiment committed, my next priority was a reliable boundary between the development library and the material that can be bundled with the app. ChatGPT (GPT-6.2) implemented a JSONL-to-SQLite compiler that physically excludes unapproved text and its unused sources, checks source and translation review fields, validates referential integrity and refuses to publish a database without a reviewed English original fallback candidate. This is a technical gate, not cultural, legal or human editorial approval.
+
+Verification: nine compiler tests and five existing prototype tests passed in Python 3.13.5 / SQLite 3.46.1 on Linux. Commands: `python3 tools/test_build_database.py`, `python3 tools/test_prototype.py`. Tested source and fixture Git blob hashes matched the staged repository tree. Reversed input order produced identical SQLite bytes in this environment. No mobile build or production database. The rule and approved-template paths fail closed because independent review/compatibility metadata is still missing. Full content quotas, source review and device checks remain open. See [compiler](CONTENT_COMPILER.md).
+
+
 ## 2026-12-01 — First generated messages (M2)
 
 With the contracts in place, the next step was to see whether a birthday and a daily date could produce a coherent message entirely offline. ChatGPT (GPT-6.2) implemented the reference Python CLI, original draft texts, temporary SQLite compilation, calendar calculations and deterministic weighted selection. The Chinese New Year subset uses attributed CC BY 4.0 candidate data. The first demo generated an actual message from synthetic inputs. No content was approved or shipped.

@@ -18,6 +18,7 @@ With BabuniVibez, my aim is to bring the world's philosophical, cultural and sym
 | [Message prototype](docs/MESSAGE_PROTOTYPE.md) | Run the offline development demo |
 | [Algorithm](docs/ALGORITHM.md) | Deterministic symbolic personalization |
 | [Content](docs/CONTENT.md) | Wisdom library and production strategy |
+| [Content compiler](docs/CONTENT_COMPILER.md) | Reviewed-text database build and verification |
 | [Content standard](docs/CONTENT_STANDARD.md) | Provenance, rights and editorial review |
 | [Privacy](docs/PRIVACY.md) | Local-only data and release gates |
 | [Roadmap](docs/ROADMAP.md) | Milestones and acceptance criteria |
