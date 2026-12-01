@@ -1,0 +1,75 @@
+# Roadmap
+
+The project should establish a reliable foundation before building an expansive library. Milestones below are proposed work order, not dates or release commitments.
+
+| Milestone | State |
+| --- | --- |
+| M0 — Repository foundation | Documentation prepared; verify commit |
+| M1 — Technical and data contracts | Planned |
+| M2 — First end-to-end message prototype | Planned |
+| M3 — Offline mobile experience | Planned |
+| M4 — World Wisdom Library production | Planned |
+| M5 — Composition quality and localization | Planned |
+| M6 — Device verification and privacy | Planned |
+| M7 — First public release | Planned |
+| M8 — Content expansion | Planned |
+
+## M1 — Technical and data contracts
+
+- Review open decisions; establish supported birth date range, calendar conventions, locales, content schema and stable ID/version rules.
+- Spike Flutter/SQLite integration and platform notification feasibility, particularly iOS queue exhaustion; document actual SDKs and dependencies.
+- Define source/rights registry, synthetic fixtures, deterministic random algorithm and content acceptance tests.
+- Exit: reviewed contracts, documented prototype findings and clear outstanding decisions.
+
+## M2 — First end-to-end message prototype
+
+- Implement pure domain engine: Gregorian date validation, weekday, approximate Western solar bands, documented Chinese zodiac boundary, date numerology and theme mappings.
+- Create a small original, reviewed content set: at least 40 themes defined, 100 complete messages, 150 sentence fragments, 10 templates, safe fallbacks (targets subject to review).
+- Implement source validation, SQLite compilation, deterministic selection and CLI simulation without mobile UI.
+- Exit: reproducible build and fixed test vectors, no network dependency, coherent reviewed messages, known calendar ambiguities handled.
+
+## M3 — Offline mobile experience
+
+- Scaffold app, private profile store, onboarding, home and settings.
+- Integrate bundled database and engine; schedule/cancel local notifications and handle clock changes, denied permission and deletion.
+- Prototype Android and iOS independently; document degraded delivery where OS limits apply.
+- Exit: airplane-mode device demonstration, stable daily text and minimal navigation. No backend.
+
+## M4 — World Wisdom Library production
+
+- Use [ledger](CONTENT_PRODUCTION_LEDGER.md) to research, verify and approve sources in batches.
+- Expand across traditions; document distinct calendar rules and confidence/applicability. Build translations only for approved content.
+- Aim for launch quantities in [content plan](CONTENT.md), prioritizing review quality over count.
+- Exit: every shipped record approved, rights/provenance present, no dangling references, reproducible artifact.
+
+## M5 — Composition quality and localization
+
+- Expand templates, compatibility rules, semantic repetition tests and bounded fallback.
+- Simulate at least 100,000 synthetic profile-day combinations as a proposed initial gate; expand toward millions as performance permits. Report collision, repetition, theme and source distributions, fallback rate and sample review.
+- Review English, then proposed German/Swedish localizations; verify grammar and accessibility.
+- Exit: report with accepted thresholds and human-reviewed sample; no known blocking safety or attribution defects.
+
+## M6 — Device verification and privacy
+
+- Test real release builds on Android and iOS: first-launch offline, local notifications across reboot/time-zone/DST, profile edits/deletion, upgrade, backup exclusions, permissions, screen reader and locale changes.
+- Audit network traffic and dependency permissions. Record actual environments and failures; no guaranteed exact alarms or indefinite iOS personalized delivery.
+- Exit: privacy gates in [PRIVACY.md](PRIVACY.md) pass and notification limitations explicitly accepted.
+
+## M7 — First public release
+
+- Finalize store disclosures, content attribution and licensing, supported devices, branding and version.
+- Build signed offline packages; publish only after explicit release approval. No server.
+- Exit: actual publication verified, release notes and changelog updated.
+
+## M8 — Content expansion
+
+New traditions, texts, calendars and languages through versioned app updates; no runtime downloads. Re-run all gates per release.
+
+## Immediate implementation queue
+
+1. Resolve P001–P007 as necessary for prototype; capture acceptance criteria.
+2. Create schemas and small original content fixture.
+3. Implement and test deterministic date/selection engine.
+4. Prototype Android/iOS local notification behaviour early, in parallel if resources allow.
+
+No implementation or tests have occurred at foundation stage.

@@ -1,0 +1,22 @@
+# Design
+
+What matters to me is a calm experience with almost nothing to configure.
+
+## Proposed interaction
+
+1. Onboarding: enter a valid full birth date, select the local daily notification time or leave notifications disabled, explain local-only storage, then grant notification permission when appropriate.
+2. Home: today's date and one short, readable positive message. Reopening on the same local day preserves the message.
+3. Settings: edit birthday, notification time, notification enabled, language (system default) and erase local profile. No sign-in.
+4. Optional copy/share of the text only through an explicit OS action; exclude personal metadata and never transmit automatically.
+
+No streaks, feeds, social systems, ads, scoring, horoscope menus, upselling or push campaigns. Do not ask for belief, gender or location.
+
+## Visual direction (proposal)
+
+Quiet typography, generous spacing, accessible contrast, system text scaling, light/dark support, minimal motion and no mandatory illustrations. Content should remain readable with long translations and screen readers. One to three short sentences, not a long reading. No claim of scientific authority.
+
+## Edge states
+
+Handle invalid/future birthday, leap-day births, unsupported date ranges, missing content locale, denied notifications, profile changes and deletion without coercion. Offline core remains usable even with notifications denied. No requirement to grant unrelated permissions.
+
+Visual identity, typography and palette remain open. No UI has been implemented.

@@ -1,0 +1,30 @@
+# World Wisdom Library
+
+My aim is to bring together as many documented, shareable sources of human wisdom as practical without flattening the cultures from which they come. Coverage is deliberately broad; no claim to contain every tradition or every name.
+
+## Collections and workstreams
+
+| Collection | Examples of research candidates |
+| --- | --- |
+| Birth symbolism | Western and Chinese zodiac, five elements, weekday and month symbolism, date numerology |
+| Calendars | Gregorian, lunar and lunisolar traditions, Hebrew, Islamic, Indian and regional observances; only supported conventions |
+| Philosophy | Stoicism, Greek philosophy, Taoism, Confucianism, Ubuntu, secular humanism |
+| Religious and contemplative wisdom | Buddhist, Hindu, Christian, Jewish, Islamic/Sufi and other documented traditions |
+| Literature and folklore | Rights-cleared historical poetry, proverbs, fables and regionally documented wisdom |
+| Original writing | Affirmations, observations, reflections, encouragement, templates |
+
+Research Japanese, Vietnamese, Tibetan, Persian, Norse, Egyptian, Mesoamerican, African and Indigenous traditions with specific provenance and cultural context. Public visibility alone does not grant permission to reuse sacred or restricted knowledge. Avoid generic labels or invented ancient traditions; verify claims with suitable primary and scholarly sources.
+
+## Schema proposal
+
+Canonical JSON or JSONL source files, stable IDs, UTF-8. SQLite tables: traditions, sources, symbols, symbol_rules, themes, symbol_themes, calendar_events, wisdom_entries, fragments, templates, translations, compatibility_rules and metadata. Explicit relational constraints, locale and rights indexes, deterministic build order.
+
+Sources carry author/community, work, edition, translator, URL or citation, date, jurisdiction, rights basis and review state. Wisdom entries carry ID, exact text, kind, source, theme IDs, locale, tone, attribution and status. Original text explicitly marked original. Symbol rules carry version, range, input requirements, convention and source links.
+
+## Production
+
+Inventory source -> verify cultural context and rights -> extract/author -> classify -> translate and review -> approve -> validate -> compile -> simulate -> release. Draft, blocked and rejected entries are excluded from shipped data. See [content standard](CONTENT_STANDARD.md).
+
+Initial proposed target: 10 documented systems, 500 symbolic mappings, 2,000 verified quotations, 1,000 proverbs/teachings, 1,000 original affirmations, 2,000 fragments, 100 templates, 40 themes, 500 observances. Long-term ambition: 50+ systems, tens of thousands of approved texts/fragments and 20+ languages. These are aspirational quantities, not achieved counts; reduce launch scope rather than weaken quality. English first for prototype, German and Swedish proposed for first public release.
+
+Track work in [production ledger](CONTENT_PRODUCTION_LEDGER.md). New content packs arrive in application releases only.

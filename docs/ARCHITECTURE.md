@@ -1,0 +1,51 @@
+# Architecture
+
+Status: proposed, not implemented.
+
+The application should contain everything needed to produce the daily message. No server is part of the design.
+
+```text
+Local UI + OS notification adapter
+               |
+Daily message service / profile controller
+               |
+Birth rules + civil calendar + daily influences
+               |
+Theme weighting + deterministic selection + composer
+               |
+Read-only bundled wisdom database
+```
+
+## Boundaries
+
+| Component | Responsibility |
+| --- | --- |
+| Profile store | Minimal private local settings; never part of content database |
+| Symbolic engine | Pure date-based rules with named traditions, versions and applicability |
+| Daily context | Local civil date, supported calendar and astronomical rules |
+| Wisdom repository | Read-only bundled data; locale and theme queries |
+| Composer | Deterministic weighted selection, compatibility and safe fallback |
+| Notification adapters | Native scheduling, cancellation, permissions and time-zone handling |
+| UI | Onboarding, daily message, minimal settings, accessibility |
+| Build pipeline | Validate human-readable content and compile immutable versioned artifact |
+
+Proposed stack: Flutter/Dart, SQLite, Python standard-library-first content tooling. Evaluate actual dependency permissions, licenses, SDK support and offline operation before adoption. Keep the domain engine independent of UI and SQLite adapters; inject clock, profile and content version.
+
+## Source layout
+
+- app/: mobile code and tests once scaffolded
+- knowledge/: sources, symbolic systems, calendars and themes
+- content/: editorial text, templates and translations
+- tools/: offline build/validation/simulation scripts (development environment may use internet for research)
+- tests/: cross-layer fixtures and acceptance checks
+
+Content artifacts should be reproducible, schema-versioned and generated from canonical sources. No runtime downloads. Store generated database separately from editable personal settings; upgrades must handle profile migrations and preserve the already selected message for the current day where possible.
+
+## Notification risk
+
+Android: prototype local alarm scheduling, permission/Doze/exact-time behaviour, reboot, time-zone changes and missed alarms. Do not promise exact delivery.
+iOS: prototype a bounded precomputed queue of dated local notifications; refresh on app launch. Background refresh is not guaranteed. A generic recurring reminder may be used after the queue ends, but that is a degraded mode and needs a product decision. Indefinitely personalized notifications without reopening or a server are not guaranteed. Test current OS limits on devices.
+
+## Verification
+
+Build and test on supported devices before asserting platform compatibility. Audit merged Android manifest, iOS entitlements, dependencies, storage and network traffic. No application exists yet.
