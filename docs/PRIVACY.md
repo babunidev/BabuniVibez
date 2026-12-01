@@ -23,3 +23,7 @@ Deletion cancels pending reminders and removes profile, seed, derived cache and 
 ## Release evidence
 
 Airplane mode first-launch, generation, scheduling and reset; inspect permissions/dependencies; capture network traffic during app flows; test backup exclusions and deletion, reboot and app update. Use synthetic profiles. Distinguish OS/app store traffic from app-originated traffic. No privacy claim is considered verified until tested on actual release builds.
+
+## Mobile prototype status
+
+The source uses one local SharedPreferencesAsync profile record, with removal on reset, and bundled assets. No app-authored HTTP calls are present. Platform backup exclusion is not implemented or verified; system preferences may be included in OS backups. The prototype is for synthetic profiles only until native privacy configuration and device checks are completed. No native notification scheduling or pending notifications exist yet. See [mobile prototype](MOBILE_PROTOTYPE.md).

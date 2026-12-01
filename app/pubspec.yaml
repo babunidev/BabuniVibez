@@ -1,0 +1,19 @@
+name: babunivibez
+description: A quiet entirely local daily wisdom experience.
+publish_to: none
+version: 0.1.0+1
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+  flutter: '>=3.24.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  crypto: 3.0.6
+  shared_preferences: 2.5.3
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/wisdom.json

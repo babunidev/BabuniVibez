@@ -56,3 +56,11 @@ Research, implementation and documentation by ChatGPT (GPT-6.2).
 - Direct builder loads multiple world_wisdom JSON collections; content version 4, rules version 3.
 - Added local JSON export of the complete library and symbolic constants for a future mobile client.
 - Static source counts checked; Python export and mobile build not executed in this session.
+
+### Mobile source foundation (M3)
+- Added Flutter package, local Dart daily selector and minimal birthday/message/settings UI.
+- Bundled 333 text records, 40 themes, 24 sources, 201 calendar dates and 10 templates as JSON.
+- Added local profile preference, reminder-time preference, copy and deletion; no native notification delivery yet.
+- Static asset checks passed in connector; Flutter SDK unavailable, no Dart analysis, mobile build or runtime verification.
+
+Source and documentation by ChatGPT (GPT-6.2).

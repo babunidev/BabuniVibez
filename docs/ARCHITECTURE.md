@@ -67,3 +67,7 @@ The [reviewed-text compiler](CONTENT_COMPILER.md) now creates a local SQLite art
 ## Mobile data bridge
 
 `tools/export_mobile.py` exports the direct SQLite library as bundled JSON with symbolic constants. This proposed mobile transport permits an in-memory client without requiring a native SQLite plugin for the first prototype. It is not a change to the canonical library source. Export execution and mobile reader are outstanding.
+
+## M3 implementation
+
+The first [Flutter source prototype](MOBILE_PROTOTYPE.md) bundles the content as JSON and implements the reference selection design in Dart. SharedPreferencesAsync is the experimental local profile adapter; SQLite stays in the development toolchain. Native runner, notification and backup integration remain pending. No runtime network client added.

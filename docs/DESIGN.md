@@ -20,3 +20,7 @@ Quiet typography, generous spacing, accessible contrast, system text scaling, li
 Handle invalid/future birthday, leap-day births, unsupported date ranges, missing content locale, denied notifications, profile changes and deletion without coercion. Offline core remains usable even with notifications denied. No requirement to grant unrelated permissions.
 
 Visual identity, typography and palette remain open. No UI has been implemented.
+
+## First mobile source experiment
+
+A minimal Material 3 UI now exists in source: birthday entry, one daily message, optional source details, copy and settings for birthday, preferred reminder time and local deletion. Light/dark palettes use muted greens. The reminder time explicitly states scheduling is not implemented. Visual and interaction behavior has not been tested on devices. See [mobile prototype](MOBILE_PROTOTYPE.md).

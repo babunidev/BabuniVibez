@@ -1,5 +1,12 @@
 # Development journal
 
+## 2026-12-01 — First mobile source prototype
+
+The next step for my idea was to move beyond the command line into a small daily experience. ChatGPT (GPT-6.2) assembled the complete existing library as a bundled JSON asset, wrote the deterministic Dart selector and created a minimal Flutter screen for birthday setup, one daily message, source details and settings. The birthday, local random seed and preferred reminder time are stored in one local preference record. Actual notification scheduling is not implemented. The first visual experiment uses muted greens and Material 3.
+
+Verification: the connector checked 333 unique text IDs, 40 themes, 24 sources, source/theme references, 201 calendar dates and 10 templates. The asset was assembled directly from canonical data rather than through an executed Python exporter. Flutter, Dart and adb were unavailable in the Linux sandbox. No Dart analysis, mobile build, cross-language parity, device verification or publication. Native runners, backup exclusion and notification scheduling remain outstanding; use synthetic profiles until privacy checks are complete. See [mobile prototype](MOBILE_PROTOTYPE.md).
+
+
 ## 2026-12-01 — Expanding world wisdom and preparing mobile data
 
 The direct approach lets my library grow without individual approval steps. ChatGPT (GPT-6.2) added 13 references to historical works and 26 original reflections inspired by their broad themes. These are not verbatim quotes or claims of exact passage translation. The direct builder now reads multiple collections and a new export script prepares a self-contained JSON representation of the SQLite content and symbolic constants for a future mobile client.

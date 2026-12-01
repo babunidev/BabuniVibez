@@ -7,7 +7,7 @@ The project should establish a reliable foundation before building an expansive 
 | M0 — Repository foundation | Completed — foundation commit 6567ba1 |
 | M1 — Technical and data contracts | In progress — schema and digest prototype tested; mobile spike and review pending |
 | M2 — First end-to-end message prototype | Direct offline library implemented; expand cultural material and verify engine |
-| M3 — Offline mobile experience | Planned |
+| M3 — Offline mobile experience | In progress — Flutter source and bundled data present; native runners/build and notifications pending |
 | M4 — World Wisdom Library production | Planned |
 | M5 — Composition quality and localization | Planned |
 | M6 — Device verification and privacy | Planned |
@@ -83,3 +83,5 @@ Use [DIRECT_LIBRARY.md](DIRECT_LIBRARY.md) as the active M2 implementation. Cont
 ## Direct library expansion and mobile bridge
 
 Added 26 original inspired reflections associated with 13 additional historical-work references. The direct library now expects 333 text records. A mobile JSON export script is implemented but not yet executed. Next implement the mobile-side deterministic reader and minimal interface, and verify export/runtime behavior. Continue expanding actual world wisdom in parallel; no manual content approvals.
+
+M3 source foundation: [mobile prototype](MOBILE_PROTOTYPE.md). Bundled asset is present, and Dart/UI source is implemented. Generate native runners, verify dependency resolution and engine parity, implement offline scheduling and backup exclusions. No device build yet. Continue library growth without individual approvals.

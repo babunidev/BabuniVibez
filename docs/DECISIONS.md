@@ -55,3 +55,7 @@ The creative explicitly rejects per-entry manual approvals, review bureaucracy a
 ## Mobile transport experiment — 2026-12-01
 
 ChatGPT (GPT-6.2) added an optional bundled JSON export for the first mobile reader to reduce native dependency complexity. SQLite remains the reference builder. This is a reversible implementation choice; no final mobile storage decision or device verification implied. Content version 4 and rules version 3.
+
+## M3 source experiment — 2026-12-01
+
+ChatGPT (GPT-6.2) implemented a Flutter source prototype using bundled JSON, crypto 3.0.6, SharedPreferencesAsync via shared_preferences 2.5.3, a muted green Material 3 palette and English UI. This is a reversible implementation choice. Native notification delivery and backup exclusion are pending; the preferred time is stored only. No final visual identity or privacy verification implied.

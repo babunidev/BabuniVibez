@@ -28,3 +28,7 @@ ChatGPT (GPT-6.2) researched the source editions, transcribed the date table, wr
 The builder now reads all `content/world_wisdom*.json` collections. [Expansion](../content/world_wisdom_expansion.json) adds 13 historical-work references and 26 original inspired reflections (not verbatim quotations). Expected totals: 333 text records, 22 historical-work references, 9 exact-quote records, 44 inspired reflections, 120 original messages and 160 fragments. The new references are bibliographic pointers; no new edition verification is claimed. Content version 4, rules version 3.
 
 Run `python3 tools/export_mobile.py app/assets/wisdom.json` to export the content tables and symbolic constants as a self-contained JSON asset. This is a proposed alternative transport format for mobile integration; SQLite remains the reference builder. No asset was generated or Python execution verified in this session. The future app must bundle its asset, never download it at runtime.
+
+## Bundled mobile data
+
+The [first mobile prototype](MOBILE_PROTOTYPE.md) includes `app/assets/wisdom.json`, assembled directly from canonical source data by the connector. It contains 333 text records and all current constants; no Python exporter execution or parity check was performed for this asset. The Dart implementation reads it locally. No new historical material was added in this step.

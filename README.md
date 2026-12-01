@@ -4,7 +4,7 @@ A little wisdom for every day, personally woven for you.
 
 With BabuniVibez, my aim is to bring the world's philosophical, cultural and symbolic traditions together in one quiet daily message. A birthday and a preferred notification time should be enough to begin. The application is intended to work entirely on the device, without accounts, network access or developer-held personal data.
 
-**Creative:** Babuni · **Status (2026-12-01):** direct offline library with 333 text records and mobile JSON export source code; no mobile app built yet.
+**Creative:** Babuni · **Status (2026-12-01):** first Flutter source prototype with bundled 333-record offline library; mobile build and native notifications still pending.
 
 ## Project documentation
 
@@ -18,6 +18,7 @@ With BabuniVibez, my aim is to bring the world's philosophical, cultural and sym
 | [Message prototype](docs/MESSAGE_PROTOTYPE.md) | Run the offline development demo |
 | [Algorithm](docs/ALGORITHM.md) | Deterministic symbolic personalization |
 | [Content](docs/CONTENT.md) | Wisdom library and production strategy |
+| [Mobile prototype](docs/MOBILE_PROTOTYPE.md) | Flutter source and bundled data |
 | [Direct library](docs/DIRECT_LIBRARY.md) | Active build and message engine |
 | [Content compiler](docs/CONTENT_COMPILER.md) | Historical review-gated compiler (superseded) |
 | [Rule review](docs/RULE_REVIEW.md) | Source candidates, typed rule contracts and template validation |
