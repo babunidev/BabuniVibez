@@ -28,3 +28,7 @@ ChatGPT (GPT-6.2) ported the engine, wrote the UI and static module, and added a
 1,000 synthetic profile-day outputs: 470 distinct texts, all 40 themes represented, 592 composed, 255 quote/reflection and 153 complete. Checks included invalid/future dates, leap weekday, Chinese New Year boundary, same-input stability, valid IDs and quote sources. UI syntax and referenced HTML IDs were checked. No real-browser rendering, native Web Crypto execution, Python exporter run, Python/JS full parity or device test is claimed. No manual content approval process.
 
 W1 source is implemented. W2 installation/offline caching and W3 browser/security verification remain outstanding. Run locally using [web setup](../web/README.md).
+
+## W2 follow-up
+
+The historical W1 limitations above are partly superseded: [manifest and offline cache](PWA_INSTALLATION.md) are now implemented in source. Real-browser installation, Web Crypto and offline reload remain unverified.

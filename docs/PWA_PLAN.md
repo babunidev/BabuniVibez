@@ -57,3 +57,7 @@ The actual deployment platform, subdomain, visual identity and implementation la
 ## W1 progress (2026-12-02)
 
 Static [web core](WEB_CORE.md) source is implemented. The first implementation uses dependency-free JavaScript ES modules, a generated public data module, localStorage and native Web Crypto. It is not installable or verified offline after reload yet. W2 will add manifest, icons, precache and installation guidance. No subdomain or hosting change.
+
+## W2 progress (2026-12-02)
+
+The [installation layer](PWA_INSTALLATION.md) is implemented: manifest, icons, install guidance, ten-asset versioned cache and readiness reporting. Mocked worker lifecycle checks passed; actual browser installation and offline reload still require W3. No hosting or landing-page deployment.

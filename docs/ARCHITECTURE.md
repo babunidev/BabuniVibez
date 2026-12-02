@@ -77,3 +77,7 @@ The first [Flutter source prototype](MOBILE_PROTOTYPE.md) bundles the content as
 ## W1 web implementation (2026-12-02)
 
 The [web core](WEB_CORE.md) uses static ES modules and a bundled data module. LocalStorage holds the birthday and seed. Web Crypto and BigInt implement the deterministic selector. No runtime fetch or external service; service worker and manifest are W2 work. Native source remains deferred.
+
+## W2 installation layer (2026-12-02)
+
+The [PWA installation layer](PWA_INSTALLATION.md) adds a standalone manifest and scoped versioned ten-asset cache. A controlling worker reports readiness; cache updates activate naturally after old clients close. Public asset fingerprints prevent mismatched release packages. Real-browser execution remains unverified.

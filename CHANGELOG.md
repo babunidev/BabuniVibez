@@ -75,3 +75,8 @@ Source and documentation by ChatGPT (GPT-6.2).
 - Included the existing 333 text records and complete symbolic data as a static module; added canonical export tool.
 - Added restrictive meta CSP and responsive light/dark layout; no API, runtime fetch, backend or external dependencies.
 - Staged JavaScript engine exercised on 1,000 synthetic inputs with a SHA-256 test shim; UI syntax and HTML IDs checked. Browser execution, installation, service worker and public hosting pending.
+
+### W2 — Offline PWA installation layer — 2026-12-02
+- Added standalone manifest, local 180/192/512 PNG icons and browser install/help UI.
+- Added scoped versioned service worker cache, ten-asset release fingerprint checks, readiness reporting and natural update activation.
+- Added cache fingerprint refresh tool. Staged worker simulation passed with mocked browser APIs; real browser/device verification and deployment pending.

@@ -8,8 +8,8 @@ The first release is a single installable web app distributed through babuni.dev
 | --- | --- |
 | W0 — Foundation and content reference | Existing: repository, Python reference, 333 bundled texts |
 | W1 — Web application core | Source implemented; synthetic engine checks passed, browser verification pending |
-| W2 — Installable offline PWA | Next: manifest, icons, cache and updates |
-| W3 — Security and browser verification | Planned: HTTPS, local storage, offline and privacy checks |
+| W2 — Installable offline PWA | Source implemented; simulated cache lifecycle checks passed; actual install/offline reload pending |
+| W3 — Security and browser verification | Next: actual browser install/reload, HTTPS headers, privacy checks |
 | W4 — babuni.dev landing page and first web publication | Planned; hosting and deployment not configured |
 | W5 — World Wisdom Library and localization | Ongoing content expansion; no per-entry approvals |
 | N1 — Native Android and iOS | Deferred until funding exists |

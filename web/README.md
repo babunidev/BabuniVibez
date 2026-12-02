@@ -1,6 +1,6 @@
-# Web application core
+# Web application and PWA
 
-W1 source prototype (2026-12-02). No package manager, server API or external runtime dependencies.
+W1/W2 source prototype (2026-12-02). No package manager, server API or external runtime dependencies.
 
 From the repository root:
 
@@ -12,6 +12,8 @@ Open http://localhost:8080/ in a modern browser. This local server is for develo
 
 The existing 333-record library is included in wisdom-data.mjs, with its source and license information. To regenerate from the canonical source collections, run `python3 tools/export_web.py /tmp/wisdom-data-new.mjs`, then replace the web asset deliberately. The script has not been executed in this session; the current web asset was generated directly from the existing bundled JSON.
 
-The core is not yet a full PWA: it has no manifest, service worker, installation UI or verified offline reload. After the static modules load, no network request is needed for daily calculation. Browser storage retains the birthday and a local seed; it can be cleared or evicted. No notifications in the web release.
+Manifest, icons, service worker and install UI are present. Open once online and wait for “Offline ready” before trying offline reload. Actual browser installation/offline reload remains unverified. After the static modules load, no network request is needed for daily calculation. Browser storage retains the birthday and a local seed; it can be cleared or evicted. No notifications in the web release.
+
+After any public asset or worker-body change, run `python3 tools/refresh_web_cache.py` from the repository root before deployment. Deploy the exact bytes together; serve sw.js with revalidation and the correct JavaScript MIME type. See [PWA installation](../docs/PWA_INSTALLATION.md).
 
 See [web core](../docs/WEB_CORE.md) and [PWA plan](../docs/PWA_PLAN.md).

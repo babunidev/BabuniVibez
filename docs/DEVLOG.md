@@ -1,5 +1,12 @@
 # Development journal
 
+## 2026-12-02 — Install directly from the browser
+
+The first publication should feel like an app without requiring an app store. ChatGPT (GPT-6.2) created a provisional olive-and-sun icon in three PNG sizes, the standalone manifest, browser install guidance, a versioned offline cache and an update indicator. Every precached file must match its expected release fingerprint, so an interrupted download does not replace the previous complete version.
+
+Verification: all ten staged Git fingerprints matched; manifest and install UI structure checked. The staged worker passed simulated installation, failure rollback, activation, cached navigation, readiness and missing-file handling using mocked browser APIs and digest. The first test URL shim was corrected; no worker code change was needed. A real Chromium executable is installed locally but the sandbox could not resolve GitHub for checkout, so no browser or device install/reload was verified. The cache refresh utility was not executed; no deployment. The existing library and native prototype are unchanged. See [PWA installation](PWA_INSTALLATION.md).
+
+
 ## 2026-12-02 — First web application core
 
 The first web implementation now follows my decision to publish outside app stores. ChatGPT (GPT-6.2) ported the deterministic selection engine, created the birthday and daily-message interface, included the existing complete library as a static module and added local profile storage and deletion. The initial interface uses English and the previous muted-green visual direction. No native work or content approval bureaucracy was introduced.

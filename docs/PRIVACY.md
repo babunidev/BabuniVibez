@@ -37,3 +37,7 @@ Initial download and static updates use HTTPS. The app sends no personal inputs 
 ## W1 source implementation
 
 The web core uses a single origin-local storage record for birthday and seed, no network API, and a restrictive meta CSP. Reset removes the record; browser storage may fail or be cleared by the user/OS. HTTP header configuration, browser network inspection and offline verification remain W3 work. See [web core](WEB_CORE.md).
+
+## W2 offline cache
+
+The worker precaches only ten public assets and omits credentials/referrers in its explicit download requests. No personal data enter the cache. Local profile storage is separate. Real browser/network and host header verification remain outstanding. See [PWA installation](PWA_INSTALLATION.md).

@@ -30,3 +30,7 @@ A minimal Material 3 UI now exists in source: birthday entry, one daily message,
 ## Active W1 web experience
 
 The web prototype implements one birthday input, one daily message, copy, optional source details and local profile settings. No notification-time control. English, muted greens, serif wisdom text and system light/dark theme are provisional. See [web core](WEB_CORE.md); browser rendering is not yet verified.
+
+## W2 installation experience
+
+The web prototype now has a provisional olive-and-sun app icon, install button, manual installation instructions and offline/update status. No timed reminder control or push service. See [PWA installation](PWA_INSTALLATION.md).

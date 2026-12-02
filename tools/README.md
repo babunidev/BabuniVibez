@@ -23,3 +23,7 @@ Mobile asset preparation: `python3 tools/export_mobile.py app/assets/wisdom.json
 ## Web data export
 
 `python3 tools/export_web.py /tmp/wisdom-data-new.mjs` generates the public static module from the canonical reference export. It refuses to overwrite an existing destination. The initial web asset was generated directly from the existing bundled JSON; the Python exporter has not yet been executed for it.
+
+## PWA cache refresh
+
+Run `python3 tools/refresh_web_cache.py` after public web asset or worker-body changes. It computes the Git blob fingerprints and updates the versioned worker header. Not executed in the W2 session; the initial fingerprints came from staged Git objects.

@@ -67,3 +67,7 @@ My first publication should be a web app available directly through babuni.dev, 
 ## W1 implementation choices — 2026-12-02
 
 ChatGPT (GPT-6.2) chose dependency-free JavaScript ES modules, one localStorage profile record, a static data module, and the previous English/muted-green visual direction. No API or runtime fetch. This replaces the proposed IndexedDB approach for the small first profile; future storage changes are possible. W2 will add the PWA installation layer. No deployment or final visual identity decision.
+
+## W2 implementation choices — 2026-12-02
+
+ChatGPT (GPT-6.2) used an original provisional sun icon, relative manifest scope/start URL, scoped release-specific caches, Git blob SHA-1 version consistency checks, browser install guidance and natural worker activation rather than forcing updates. These are implementation choices; SHA-1 fingerprints are not authentication and real browser compatibility remains unverified. No new dependencies or remote APIs.
