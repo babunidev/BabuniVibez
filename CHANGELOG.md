@@ -85,3 +85,7 @@ Source and documentation by ChatGPT (GPT-6.2).
 - Added loopback static server, nginx HTTPS configuration example and local HTTP, Node and Chromium smoke-test tools.
 - Improved offline status handling when update registration fails; clear stale rendered message/source content on profile reset/edit.
 - Refreshed all ten public asset fingerprints. Node native Web Crypto and HTTP checks passed with a synthetic fixture; nginx syntax passed with temporary certificate paths. Chromium navigation blocked by environment policy; no browser verification or deployment claimed.
+
+### W4 — Portfolio landing-page preparation — 2026-12-02
+- Prepared project tile and four curated reader modules on babuni.dev branch babunivibez-landing, commit 8936d36.
+- Recorded proposed public addresses, deferred live install link, snapshot transfer limitation and publication sequence. Portfolio main and its existing snapshot unchanged; no deployment or Astro build.

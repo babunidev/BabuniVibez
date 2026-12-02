@@ -1,0 +1,21 @@
+# W4 — Portfolio landing page and first publication
+
+2026-12-02 — preparation only.
+
+The first release should be accessible from my portfolio, without app-store distribution. The existing babuni.dev reader provides an appropriate landing page. ChatGPT (GPT-6.2) inspected the actual portfolio catalog and prepared a new project identity in [babunidev/babuni.dev](https://github.com/babunidev/babuni.dev), on branch [babunivibez-landing](https://github.com/babunidev/babuni.dev/tree/babunivibez-landing), commit [8936d36](https://github.com/babunidev/babuni.dev/commit/8936d3649885e2abaef56a4dd91f7f462bacac6d). The project page is intended to be at `https://www.babuni.dev/projects/babunivibez/`; the separate application origin remains proposed as `https://vibez.babuni.dev/`.
+
+## Reader integration
+
+The branch adds the semantic ID babunivibez, a provisional olive tint, nine topic keywords and four curated modules (overview, installation, privacy, source/development links). No grid behavior changes or custom artwork. The curated content links to the public source revision 8b13ce8e4c35dfec1fd43d45233b85ab83fc73d2. The install instructions state that public installation is not available yet. No broken or unverified live install link.
+
+The portfolio has a daily automatic publication workflow on main. Its main branch was verified unchanged at 2b6eec12b45f112c65d192c00888edb8599a4c5b after the preparation branch was created. The attempted expansion of the 4.3 MB shared repository snapshot failed with a connector transfer error; the existing snapshot remains byte-for-byte unchanged. The curated modules are the working fallback; the connection is marked needs-confirmation for technical snapshot setup, not an unknown source. A later normal checkout can switch it to connected and run the existing content:sync command, updating mapping and snapshot together. Static identity and JSON checks passed (27 unique IDs, matching mapping entries and four new modules). No Astro build, CI run or browser test was performed for this branch.
+
+## Publication sequence
+
+1. On a normal checkout of BabuniVibez, run the checks in [web security](WEB_SECURITY.md) with the full library. Verify actual offline reload, profile deletion and update behavior in Chromium and Safari/iOS.
+2. Provision only the separate app origin with HTTPS. Use the existing static hosting infrastructure if authorized and suitable; no new paid service is required by the app design. The [nginx example](../deploy/nginx/babunivibez.conf.example) is not deployed. Adapt its root to a versioned release directory or current symlink and preserve unrelated sites and their services.
+3. Upload only the eleven public assets listed in the nginx example, byte-for-byte. Verify DNS, certificate renewal, response headers, MIME types, exact asset fingerprints and local offline use on the deployed host. Minimize logging and do not add analytics or backend.
+4. After the app URL works, add a resources module with id play and a single explicit Open / install BabuniVibez link in the portfolio catalog. The existing project reader already renders the first play resource link as a page-level call to action. Update the installation copy to reflect actual availability. Complete standard document snapshot synchronization if desired.
+5. Run npm run content:check, npm run test:grid and npm run build on the portfolio branch. Merge only for authorized publication; the daily publication job otherwise remains unchanged. Verify the served project page and app link after the actual deployment.
+
+No DNS changes, VPS access, certificate provisioning, CI publication, main merge or public app hosting were performed. W3 browser checks remain open and W4 landing-page source preparation is complete, not publication.

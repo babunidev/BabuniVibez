@@ -1,5 +1,10 @@
 # Development journal
 
+## 2026-12-02 — A landing page inside the portfolio
+
+The web app needs a small place where visitors can discover and install it, so the existing babuni.dev reader is a natural fit for my first release. ChatGPT (GPT-6.2) added the project identity and four curated modules on a separate portfolio branch (8936d36), with a provisional olive tint and no new grid behavior. The daily automatic publisher follows main, which remains unchanged. The large shared repository snapshot could not be uploaded through the connector; pinned public source links provide the interim content. Identity and JSON consistency checks passed, but the Astro build and live publication have not been performed. The app install link remains unavailable until HTTPS hosting works. See [publication plan](LAUNCH.md).
+
+
 ## 2026-12-02 — Preparing secure static hosting
 
 The first publication needs only static files and local calculation. ChatGPT (GPT-6.2) prepared an nginx HTTPS example, a loopback server and development-only verification scripts. Two small UI improvements clear old rendered content on profile reset/edit and preserve readiness reporting when the browser cannot check for updates. The public cache fingerprints were refreshed.

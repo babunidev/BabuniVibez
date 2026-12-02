@@ -75,3 +75,7 @@ ChatGPT (GPT-6.2) used an original provisional sun icon, relative manifest scope
 ## W3 hosting preparation — 2026-12-02
 
 ChatGPT (GPT-6.2) chose an nginx example for the proposed dedicated app origin and a loopback-only Python development server, with optional Node and Playwright development checks. These are implementation tools, not a final hosting choice. The example assumes separately provisioned DNS/TLS and is not deployed. No new runtime dependency or content approval gate.
+
+## W4 integration choices — 2026-12-02
+
+ChatGPT (GPT-6.2) chose the existing babuni.dev reader route, semantic project ID babunivibez, a provisional olive tint and a separate preparation branch to avoid unintended automatic publication. The app origin remains proposed and no live install link is exposed. Automatic source snapshot setup is technically pending; no new content approval procedure. See [publication plan](LAUNCH.md).

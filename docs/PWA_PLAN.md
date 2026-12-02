@@ -65,3 +65,7 @@ The [installation layer](PWA_INSTALLATION.md) is implemented: manifest, icons, i
 ## W3 progress (2026-12-02)
 
 [Static hosting configuration and checks](WEB_SECURITY.md) are implemented. Local fixture HTTP/Node checks and nginx syntax passed. Actual Chromium navigation was blocked by the development environment, leaving browser and device verification open. The proposed subdomain has not been configured or deployed.
+
+## W4 progress (2026-12-02)
+
+The existing portfolio reader is the proposed landing page. A separate branch contains the new project and four curated modules; main is unchanged because it is automatically published daily. The app URL is not live. See [publication plan](LAUNCH.md).
