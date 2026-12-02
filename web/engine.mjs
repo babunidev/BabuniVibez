@@ -71,7 +71,11 @@ export class WisdomLibrary {
     this.boundaries = new Map(data.chinese_new_year.map(r=>[r.year,r.month_day]));
     this.texts = [...data.texts].sort(byId);
     this.translations = data.translations ?? {};
-    this.localized = new Map(Object.entries(this.translations).map(([locale,entries])=>[locale,this.themes.map(theme=>this.texts.filter(r=>r.theme===theme&&r.kind==='original'&&r.role===null&&typeof entries[r.id]==='string'&&entries[r.id].trim()).map(r=>({...r,text:entries[r.id]})))]));
+    for(const locale of ['de','sv']){
+      const entries=this.translations[locale];
+      if(!entries||Object.keys(entries).length!==this.texts.length||this.texts.some(r=>typeof entries[r.id]!=='string'||!entries[r.id].trim()))
+        throw new Error('Incomplete translation bundle: '+locale);
+    }
     this.templates = [...data.templates].sort(byId).map(t=>({...t,roles:JSON.parse(t.roles_json)}));
     this.quotes = this.texts.filter(r=>r.kind==='quote');
     this.byTheme = new Map(this.themes.map(t=>[t,this.texts.filter(r=>r.theme===t && r.kind!=='quote')]));
@@ -97,20 +101,22 @@ export class WisdomLibrary {
     return {western:westernSign,chinese,element,number,weekday:weekday+1,
       themes:new Set([...topics,...topics.flatMap(t=>related[t])])};
   }
+  // Select using the English reference library, then render the same IDs in the requested language.
   async daily(birth, day, seed, locale='en') {
+    const result=await this.selectDaily(birth,day,seed);
+    if(locale!=='de'&&locale!=='sv')return result;
+    const parts=result.ids.map(id=>this.translations[locale][id]);
+    if(result.mode==='quote'){
+      return {...result,quote:parts[0],reflection:parts[1],
+        text:formatQuote(parts[0],locale)+' '+parts[1],translatedQuote:true};
+    }
+    return {...result,text:parts.join(' ')};
+  }
+  async selectDaily(birth, day, seed) {
     if(!validProfile({birth,seed},day)) throw new RangeError('Invalid profile');
     const rng=new Draw(await hash(encoder.encode(['BV1',birth,day,seed,this.meta.rules_version,this.meta.content_version].join('|'))));
     const b=this.profile(birth).themes,d=this.profile(day).themes;
     const weight=t=>2+(b.has(t)?4:0)+(d.has(t)?3:0);
-    if(locale!=='en'&&this.localized.has(locale)){
-      const pools=this.localized.get(locale);
-      const themes=this.themes.filter((t,i)=>pools[i].length);
-      if(themes.length){
-        const theme=await rng.choose(themes,themes.map(weight));
-        const entry=await rng.choose(pools[this.themes.indexOf(theme)]);
-        return {mode:'complete',theme,ids:[entry.id],text:entry.text,source:null,locator:null};
-      }
-    }
     let mode=this.quotes.length ? await rng.choose(['quote','compose','complete'],[25,60,15])
       : await rng.choose(['compose','complete'],[60,40]);
     if(mode==='quote'){
@@ -182,7 +188,107 @@ const UI_TEXT = {
     "Offline setup failed. Reconnect and reopen.": "Offline-Einrichtung fehlgeschlagen. Stelle die Verbindung wieder her und öffne die App erneut.",
     "Offline setup is unavailable. Use HTTPS or localhost.": "Die Offline-Einrichtung ist nicht verfügbar. Verwende HTTPS oder localhost.",
     "Language": "Sprache",
-    "Preview: 80 translated original messages. Historical quotations and composed messages are currently available in English.": "Vorschau: 80 übersetzte Originalnachrichten. Historische Zitate und zusammengesetzte Nachrichten sind derzeit auf Englisch verfügbar."
+    "Inspired by": "Inspiriert von",
+    "Translated from the recorded English edition by BabuniVibez / ChatGPT.": "Aus der angegebenen englischen Ausgabe übersetzt von BabuniVibez / ChatGPT.",
+    "BabuniVibez — A little wisdom for every day": "BabuniVibez – Ein wenig Weisheit für jeden Tag",
+    "BabuniVibez needs local JavaScript to calculate your daily message.": "BabuniVibez benötigt lokales JavaScript zur Berechnung deines Tagesgedankens.",
+    "Chinese lunisolar calendar": "Chinesischer Lunisolarkalender",
+    "Ancient Greek philosophy": "Antike griechische Philosophie",
+    "Renaissance philosophy": "Philosophie der Renaissance",
+    "American transcendentalism": "Amerikanischer Transzendentalismus",
+    "Taoism": "Daoismus",
+    "French Renaissance philosophy": "Französische Renaissancephilosophie",
+    "Japanese aesthetics and tea culture": "Japanische Ästhetik und Teekultur",
+    "Bengali literature": "Bengalische Literatur",
+    "Greek fable tradition": "Griechische Fabeltradition",
+    "Confucianism": "Konfuzianismus",
+    "Buddhism": "Buddhismus",
+    "Stoicism": "Stoa",
+    "Hindu traditions": "Hinduistische Traditionen",
+    "Old Norse literature": "Altnordische Literatur",
+    "Confucian philosophy": "Konfuzianische Philosophie",
+    "Jewish and Christian scriptural wisdom": "Jüdische und christliche Schriftweisheit",
+    "Islam": "Islam",
+    "Persian Sufi poetry": "Persische Sufi-Dichtung",
+    "Persian ethical literature": "Persische ethische Literatur",
+    "Taoist philosophy": "Daoistische Philosophie",
+    "1901–2100 plus 1900 context": "1901–2100 mit Kontext für 1900",
+    "D. P. Chase translation, first published 1847": "Übersetzung von D. P. Chase, erstmals 1847 veröffentlicht",
+    "1625, historical English text": "1625, historischer englischer Text",
+    "1841, historical English text": "1841, historischer englischer Text",
+    "James Legge, 1891 translation": "James Legge, Übersetzung von 1891",
+    "Charles Cotton translation, W. C. Hazlitt edition, 1877": "Übersetzung von Charles Cotton, Ausgabe von W. C. Hazlitt, 1877",
+    "1906, original English text": "1906, englischer Originaltext",
+    "1912 English rendering by the author": "Englische Fassung des Autors von 1912",
+    "1854, historical English text": "1854, historischer englischer Text",
+    "M2 collection": "M2-Sammlung",
+    "Historical Greek work": "Historisches griechisches Werk",
+    "F. Max Müller, 1881 translation": "F. Max Müller, Übersetzung von 1881",
+    "Historical Chinese work": "Historisches chinesisches Werk",
+    "Charles Cotton translation, 1685–1686": "Übersetzung von Charles Cotton, 1685–1686",
+    "Benjamin Jowett translation": "Übersetzung von Benjamin Jowett",
+    "1901 edition": "Ausgabe von 1901",
+    "Historical Persian work": "Historisches persisches Werk",
+    "Historical Latin work": "Historisches lateinisches Werk",
+    "English edition, 1912": "Englische Ausgabe, 1912",
+    "The Lion and the Mouse": "Der Löwe und die Maus",
+    "Book II": "Buch II",
+    "Book II (excerpt)": "Buch II (Auszug)",
+    "Of Studies": "Über das Studium",
+    "Book I, opening saying": "Buch I, erster Spruch",
+    "Verse 5": "Vers 5",
+    "Self-Reliance": "Selbstvertrauen",
+    "Self-Reliance (short excerpt; footnote omitted)": "Selbstvertrauen (kurzer Auszug; Fußnote ausgelassen)",
+    "Section 1": "Abschnitt 1",
+    "Chapter II, passage corresponding to 2.47": "Kapitel II, Passage entsprechend 2,47",
+    "Stanza 10 (excerpt; line breaks normalized)": "Strophe 10 (Auszug; Zeilenumbrüche vereinheitlicht)",
+    "Chapter 64 (excerpt)": "Kapitel 64 (Auszug)",
+    "Chapter 33": "Kapitel 33",
+    "Book IV": "Buch IV",
+    "General ethical themes": "Allgemeine ethische Themen",
+    "Of Experience": "Über die Erfahrung",
+    "Of Solitude": "Über die Einsamkeit",
+    "I. The Cup of Humanity": "I. Die Tasse der Menschlichkeit",
+    "Apology": "Apologie",
+    "Proverbs 15:1": "Sprüche 15,1",
+    "94:5 (English rendering)": "94,5 (englische Übertragung)",
+    "Masnavi, general themes": "Masnavi, allgemeine Themen",
+    "Gulistan, general ethical themes": "Gulistan, allgemeine ethische Themen",
+    "On the Shortness of Life": "Über die Kürze des Lebens",
+    "Poem 69": "Gedicht 69",
+    "Where I Lived, and What I Lived For": "Wo ich lebte und wofür ich lebte",
+    "General philosophical themes": "Allgemeine philosophische Themen",
+    "original project collection": "Originalsammlung des Projekts",
+    "W5 original project collection": "W5-Originalsammlung des Projekts",
+    "W5 multilingual original collection": "W5-Mehrsprachigkeits-Originalsammlung",
+    "Laozi (traditional attribution)": "Laozi (traditionelle Zuschreibung)",
+    "Aesop (traditional attribution)": "Äsop (traditionelle Zuschreibung)",
+    "Dhammapada (traditional Buddhist verses)": "Dhammapada (traditionelle buddhistische Verse)",
+    "Bhagavad Gita (traditional text)": "Bhagavad Gita (traditioneller Text)",
+    "Hávamál (anonymous traditional poem)": "Hávamál (anonymes überliefertes Gedicht)",
+    "Chinese New Year dates": "Daten des chinesischen Neujahrs",
+    "Nicomachean Ethics": "Nikomachische Ethik",
+    "Essays": "Essays",
+    "Essays: First Series": "Essays: Erste Reihe",
+    "Tao Teh King": "Dao De Jing",
+    "The Book of Tea": "Das Buch vom Tee",
+    "Original daily messages": "Eigene Tagesnachrichten",
+    "Aesop's Fables": "Äsops Fabeln",
+    "The Sayings of Confucius": "Die Sprüche des Konfuzius",
+    "Enchiridion": "Handbüchlein",
+    "The Song Celestial": "Der himmlische Gesang",
+    "The Elder or Poetic Edda": "Die ältere oder Lieder-Edda",
+    "Meditations": "Selbstbetrachtungen",
+    "American Standard Version": "American Standard Version (Bibelübersetzung)",
+    "The Meaning of the Glorious Koran": "Die Bedeutung des ehrwürdigen Korans",
+    "The Masnavi": "Masnavi",
+    "Original project writing": "Eigene Texte des Projekts",
+    "Original BabuniVibez reflections inspired by historical works; no third-party translation text reproduced.": "Eigene Reflexionen von BabuniVibez, inspiriert von historischen Werken; keine fremden Übersetzungstexte übernommen.",
+    "Historical English translation, public domain in US and ordinary EU copyright terms; preserve edition and attribution.": "Historische englische Übersetzung, nach US-Recht und regulärer EU-Schutzfrist gemeinfrei; Ausgabe und Zuschreibung beibehalten.",
+    "Historical work or translation published before 1931; original wording public domain in the US and ordinary Swedish/EU term (author or translator deceased more than 70 years). Only the short historical excerpt, not modern editorial notes or Gutenberg branding. Original accompanying reflections by BabuniVibez / ChatGPT.": "Historisches Werk oder Übersetzung, vor 1931 veröffentlicht; ursprünglicher Wortlaut nach US-Recht und regulärer schwedischer/EU-Schutzfrist gemeinfrei (Autor oder Übersetzer seit über 70 Jahren verstorben). Nur der kurze historische Auszug, keine modernen redaktionellen Anmerkungen oder Gutenberg-Marken. Eigene begleitende Reflexionen von BabuniVibez / ChatGPT.",
+    "Chinese calendar data by chinesezodiac.com, CC BY 4.0, https://chinesezodiac.com/data/chinese-calendar. https://creativecommons.org/licenses/by/4.0/ Transcribed Gregorian month/day values only for 1901–2100. The 1900 date is listed separately by the publisher from pinyin.info; used only as factual prior-year context. Future dates may be revised.": "Chinesische Kalenderdaten von chinesezodiac.com, CC BY 4.0, https://chinesezodiac.com/data/chinese-calendar. https://creativecommons.org/licenses/by/4.0/ Nur gregorianische Monats- und Tageswerte für 1901–2100 übertragen. Das Datum von 1900 führt der Herausgeber gesondert aus pinyin.info auf; es dient nur als sachlicher Vorjahreskontext. Zukünftige Daten können revidiert werden.",
+    "Original source title": "Originaltitel der Quelle",
+    "Recorded source wording": "Aufgezeichneter Quellenwortlaut"
   },
   "sv": {
     "A little wisdom for every day.": "Lite visdom för varje dag.",
@@ -229,7 +335,111 @@ const UI_TEXT = {
     "Offline setup failed. Reconnect and reopen.": "Offlineinstallationen misslyckades. Anslut igen och öppna appen på nytt.",
     "Offline setup is unavailable. Use HTTPS or localhost.": "Offlineinstallationen är inte tillgänglig. Använd HTTPS eller localhost.",
     "Language": "Språk",
-    "Preview: 80 translated original messages. Historical quotations and composed messages are currently available in English.": "Förhandsversion: 80 översatta originalmeddelanden. Historiska citat och sammansatta meddelanden finns för närvarande på engelska."
+    "Inspired by": "Inspirerad av",
+    "Translated from the recorded English edition by BabuniVibez / ChatGPT.": "Översatt från den angivna engelska utgåvan av BabuniVibez / ChatGPT.",
+    "BabuniVibez — A little wisdom for every day": "BabuniVibez – Lite visdom för varje dag",
+    "BabuniVibez needs local JavaScript to calculate your daily message.": "BabuniVibez behöver lokalt JavaScript för att beräkna dagens tanke.",
+    "Chinese lunisolar calendar": "Kinesisk lunisolarkalender",
+    "Ancient Greek philosophy": "Antik grekisk filosofi",
+    "Renaissance philosophy": "Renässansfilosofi",
+    "American transcendentalism": "Amerikansk transcendentalism",
+    "Taoism": "Daoism",
+    "French Renaissance philosophy": "Fransk renässansfilosofi",
+    "Japanese aesthetics and tea culture": "Japansk estetik och tekultur",
+    "Bengali literature": "Bengalisk litteratur",
+    "Greek fable tradition": "Grekisk fabeltradition",
+    "Confucianism": "Konfucianism",
+    "Buddhism": "Buddhism",
+    "Stoicism": "Stoicism",
+    "Hindu traditions": "Hinduiska traditioner",
+    "Old Norse literature": "Fornnordisk litteratur",
+    "Confucian philosophy": "Konfuciansk filosofi",
+    "Jewish and Christian scriptural wisdom": "Judisk och kristen skriftvisdom",
+    "Islam": "Islam",
+    "Persian Sufi poetry": "Persisk sufipoesi",
+    "Persian ethical literature": "Persisk etisk litteratur",
+    "Taoist philosophy": "Daoistisk filosofi",
+    "1901–2100 plus 1900 context": "1901–2100 med 1900 som bakgrund",
+    "D. P. Chase translation, first published 1847": "D. P. Chases översättning, först utgiven 1847",
+    "1625, historical English text": "1625, historisk engelsk text",
+    "1841, historical English text": "1841, historisk engelsk text",
+    "James Legge, 1891 translation": "James Legge, översättning från 1891",
+    "Charles Cotton translation, W. C. Hazlitt edition, 1877": "Charles Cottons översättning, W. C. Hazlitts utgåva, 1877",
+    "1906, original English text": "1906, engelsk originaltext",
+    "1912 English rendering by the author": "Författarens engelska version från 1912",
+    "1854, historical English text": "1854, historisk engelsk text",
+    "M2 collection": "M2-samlingen",
+    "Historical Greek work": "Historiskt grekiskt verk",
+    "F. Max Müller, 1881 translation": "F. Max Müller, översättning från 1881",
+    "Historical Chinese work": "Historiskt kinesiskt verk",
+    "Charles Cotton translation, 1685–1686": "Charles Cottons översättning, 1685–1686",
+    "Benjamin Jowett translation": "Benjamin Jowetts översättning",
+    "1901 edition": "Utgåva från 1901",
+    "Historical Persian work": "Historiskt persiskt verk",
+    "Historical Latin work": "Historiskt latinskt verk",
+    "English edition, 1912": "Engelsk utgåva, 1912",
+    "The Lion and the Mouse": "Lejonet och musen",
+    "Book II": "Bok II",
+    "Book II (excerpt)": "Bok II (utdrag)",
+    "Of Studies": "Om studier",
+    "Book I, opening saying": "Bok I, inledande utsaga",
+    "Verse 5": "Vers 5",
+    "Self-Reliance": "Självtillit",
+    "Self-Reliance (short excerpt; footnote omitted)": "Självtillit (kort utdrag; fotnot utelämnad)",
+    "Section 1": "Avsnitt 1",
+    "Chapter II, passage corresponding to 2.47": "Kapitel II, avsnitt motsvarande 2.47",
+    "Stanza 10 (excerpt; line breaks normalized)": "Strof 10 (utdrag; radbrytningar normaliserade)",
+    "Chapter 64 (excerpt)": "Kapitel 64 (utdrag)",
+    "Chapter 33": "Kapitel 33",
+    "Book IV": "Bok IV",
+    "General ethical themes": "Allmänna etiska teman",
+    "Of Experience": "Om erfarenhet",
+    "Of Solitude": "Om ensamhet",
+    "I. The Cup of Humanity": "I. Mänsklighetens kopp",
+    "Apology": "Försvarstal",
+    "Proverbs 15:1": "Ordspråksboken 15:1",
+    "94:5 (English rendering)": "94:5 (engelsk återgivning)",
+    "Masnavi, general themes": "Masnavi, allmänna teman",
+    "Gulistan, general ethical themes": "Gulistan, allmänna etiska teman",
+    "On the Shortness of Life": "Om livets korthet",
+    "Poem 69": "Dikt 69",
+    "Where I Lived, and What I Lived For": "Var jag bodde och vad jag levde för",
+    "General philosophical themes": "Allmänna filosofiska teman",
+    "original project collection": "Projektets originalsamling",
+    "W5 original project collection": "W5-projektets originalsamling",
+    "W5 multilingual original collection": "W5:s flerspråkiga originalsamling",
+    "Laozi (traditional attribution)": "Laozi (traditionell tillskrivning)",
+    "Aesop (traditional attribution)": "Aisopos (traditionell tillskrivning)",
+    "Dhammapada (traditional Buddhist verses)": "Dhammapada (traditionella buddhistiska verser)",
+    "Bhagavad Gita (traditional text)": "Bhagavad Gita (traditionell text)",
+    "Hávamál (anonymous traditional poem)": "Hávamál (anonym traditionell dikt)",
+    "Chinese New Year dates": "Datum för kinesiskt nyår",
+    "Nicomachean Ethics": "Den nikomachiska etiken",
+    "Essays": "Essäer",
+    "Essays: First Series": "Essäer: första serien",
+    "Tao Teh King": "Dao De Jing",
+    "The Book of Tea": "Teboken",
+    "Original daily messages": "Egna dagliga budskap",
+    "Aesop's Fables": "Aisopos fabler",
+    "The Sayings of Confucius": "Konfucius samtal",
+    "Enchiridion": "Handbok",
+    "The Song Celestial": "Den himmelska sången",
+    "The Elder or Poetic Edda": "Den äldre eller poetiska Eddan",
+    "Meditations": "Självbetraktelser",
+    "American Standard Version": "American Standard Version (bibelöversättning)",
+    "The Meaning of the Glorious Koran": "Den härliga Koranens innebörd",
+    "The Masnavi": "Masnavi",
+    "Original project writing": "Projektets egna texter",
+    "Original BabuniVibez reflections inspired by historical works; no third-party translation text reproduced.": "BabuniVibez egna reflektioner inspirerade av historiska verk; inga översättningstexter från tredje part återgivna.",
+    "Historical English translation, public domain in US and ordinary EU copyright terms; preserve edition and attribution.": "Historisk engelsk översättning, fri från upphovsrätt i USA och enligt ordinarie EU-skyddstid; bevara utgåva och tillskrivning.",
+    "Historical work or translation published before 1931; original wording public domain in the US and ordinary Swedish/EU term (author or translator deceased more than 70 years). Only the short historical excerpt, not modern editorial notes or Gutenberg branding. Original accompanying reflections by BabuniVibez / ChatGPT.": "Historiskt verk eller översättning publicerad före 1931; ursprunglig ordalydelse fri från upphovsrätt i USA och enligt ordinarie svensk/EU-skyddstid (författaren eller översättaren avled för mer än 70 år sedan). Endast det korta historiska utdraget, inga moderna redaktionella kommentarer eller Gutenbergs varumärken. Egna medföljande reflektioner av BabuniVibez / ChatGPT.",
+    "Chinese calendar data by chinesezodiac.com, CC BY 4.0, https://chinesezodiac.com/data/chinese-calendar. https://creativecommons.org/licenses/by/4.0/ Transcribed Gregorian month/day values only for 1901–2100. The 1900 date is listed separately by the publisher from pinyin.info; used only as factual prior-year context. Future dates may be revised.": "Kinesiska kalenderdata från chinesezodiac.com, CC BY 4.0, https://chinesezodiac.com/data/chinese-calendar. https://creativecommons.org/licenses/by/4.0/ Endast gregorianska månads- och dagsvärden för 1901–2100 har överförts. Datumet för 1900 anges separat av utgivaren från pinyin.info; det används endast som faktisk bakgrund för föregående år. Framtida datum kan revideras.",
+    "Original source title": "Källans originaltitel",
+    "Recorded source wording": "Källans angivna ordalydelse"
   }
 };
 export const translate = (text,locale='en') => UI_TEXT[locale]?.[text] ?? text;
+
+export function formatQuote(text,locale='en'){
+  return locale==='de'?'„'+text+'“':locale==='sv'?'”'+text+'”':'“'+text+'”';
+}

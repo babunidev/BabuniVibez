@@ -40,3 +40,7 @@ The direct builder now preserves optional fragment roles from world_wisdom colle
 ## W5 content v6
 
 The direct English builder includes forty additional complete originals. Web export also includes content/web_translations.json (80 German and 80 Swedish messages). The canonical comparison normalizes JSON tuples/lists; prior v5 comparison failed at symbolism. Content v6, rules v3, 477 English records. Localized selection is implemented in the web engine; the Python reference remains English. See [localization](LOCALIZATION.md).
+
+## Complete localization of content v6
+
+The English canonical library is unchanged. The web translation map now covers all 477 record IDs for both de and sv; same daily IDs in all three languages. The Python English reference remains unchanged. The web exporter and canonical content comparison include the complete map. See [localization](LOCALIZATION.md).

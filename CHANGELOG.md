@@ -131,3 +131,8 @@ Claude Code (Claude Opus 5.5): new worker test passed locally and fails against 
 ### W4 — First live deployment (2026-12-02)
 - Added `deploy/setup_vibez_site.sh`: one-time sudo setup of the dedicated directory, nginx site, certificate and renewal check, with baseline checks of other sites and rollback when `nginx -t` fails.
 - Deployed the CI-verified release (commit 769a68c, content v6) to https://vibez.babuni.dev/; live security headers, exact bytes and path restrictions verified. Details in docs/HOSTING.md.
+
+### Full English, German and Swedish library — 2026-12-02
+- Translated the remaining 397 records into German and Swedish: all 477 entries now have all three language versions (1,431 text versions).
+- Shared the unchanged English daily selection across locales; all three modes now render locally in each language. Localized source details, quotation translation provenance and copy attribution; removed preview notice.
+- Preserved English content/rule versions; refreshed offline cache, extended release metadata and automated coverage/identity tests. New CI result pending; no deployment.

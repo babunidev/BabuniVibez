@@ -20,6 +20,10 @@ def main():
     assert module.startswith(prefix)
     bundle = normalize(json.loads(module[len(prefix):].strip().removesuffix(';')))
     canonical = normalize(json.loads(json.dumps(export_web_data())))
+    ids = {row['id'] for row in bundle['texts']}
+    for locale in ('de', 'sv'):
+        assert set(bundle['translations'][locale]) == ids
+        assert all(isinstance(v, str) and v.strip() for v in bundle['translations'][locale].values())
     for key in canonical:
         assert canonical[key] == bundle[key], f'Web content differs from canonical export: {key}'
     print(f"PASS: canonical SQLite export matches bundled web data ({len(bundle['texts'])} texts)")

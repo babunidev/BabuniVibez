@@ -134,3 +134,7 @@ Scope: documentation and directory entry points only; no runtime implementation 
 ## 2026-12-02 — Handing off the remaining external work
 
 For the first public release, the remaining work requires access outside the current ChatGPT session. ChatGPT (GPT-6.2) verified the successful v6 CI run and prepared the developer brief covering the current release, server and DNS setup, live verification, physical devices, and portfolio integration against its advancing main branch. The handoff leaves native development deferred and the ongoing content program separate. No live deployment was performed.
+
+## 2026-12-02 — Three equal languages
+
+The first beta is live thanks to the separate hosting work documented in HOSTING.md, and the portfolio publication is recorded in LAUNCH.md. My next direction is for English, German and Swedish to have equal content rather than separate reduced previews. ChatGPT (GPT-6.2) translated all remaining 397 records per language, including original messages, fragments, historical excerpts and inspired reflections, then updated the web engine to render the same daily selection across languages. English source IDs, texts and version numbers are unchanged; the former German/Swedish preview selection changes to the common algorithm. Historical translations are based on the recorded English editions, explicitly labeled. Static coverage and syntax checks passed; new CI, independent language review, installed-device verification and deployment remain outstanding. No production change was performed in this session.

@@ -1,6 +1,6 @@
 // Node.js 22+ development smoke test with native Web Crypto and the current data module.
 import assert from 'node:assert/strict';
-import { WisdomLibrary, parseCivil, validProfile, newSeed } from '../web/engine.mjs';
+import { WisdomLibrary, parseCivil, validProfile, newSeed, formatQuote } from '../web/engine.mjs';
 import data from '../web/wisdom-data.mjs';
 
 const library = new WisdomLibrary(data);
@@ -23,16 +23,29 @@ assert.match(newSeed(),/^[0-9a-f]{32}$/);
 console.log(JSON.stringify({runtime:process.version,records:data.texts.length,profiles:1000,distinct:texts.size,modes}));
 
 for(const locale of ['de','sv']){
-  const themes=new Set(), ids=new Set();
+  const themes=new Set(), modes=new Set(), used=new Set();
+  assert.equal(Object.keys(data.translations[locale]).length,data.texts.length);
+  assert.ok(data.texts.every(r=>data.translations[locale][r.id]?.trim()));
   for(let i=0;i<1000;i++){
     const seed=i.toString(16).padStart(32,'0');
+    const en=await library.daily('1990-03-15','2026-12-02',seed,'en');
     const a=await library.daily('1990-03-15','2026-12-02',seed,locale);
     assert.deepEqual(a,await library.daily('1990-03-15','2026-12-02',seed,locale));
-    assert.equal(a.text,data.translations[locale][a.ids[0]]);
-    assert.equal(a.mode,'complete');
-    themes.add(a.theme);ids.add(a.ids[0]);
+    assert.deepEqual(a.ids,en.ids);
+    assert.equal(a.theme,en.theme);
+    assert.equal(a.mode,en.mode);
+    assert.deepEqual(a.source,en.source);
+    assert.equal(a.locator,en.locator);
+    const parts=a.ids.map(id=>data.translations[locale][id]);
+    if(a.mode==='quote'){
+      assert.equal(a.quote,parts[0]);assert.equal(a.reflection,parts[1]);
+      assert.equal(a.translatedQuote,true);
+      assert.equal(a.text,formatQuote(parts[0],locale)+' '+parts[1]);
+    }else{
+      assert.equal(a.text,parts.join(' '));
+    }
+    themes.add(a.theme);modes.add(a.mode);a.ids.forEach(id=>used.add(id));
   }
-  assert.equal(themes.size,40);
-  assert.equal(Object.keys(data.translations[locale]).length,80);
-  console.log('PASS: '+locale+' localized complete messages across '+themes.size+' themes ('+ids.size+' distinct IDs)');
+  assert.equal(themes.size,40);assert.equal(modes.size,3);
+  console.log('PASS: '+locale+' full translation coverage, all 3 modes, identical daily IDs, '+used.size+' IDs exercised');
 }

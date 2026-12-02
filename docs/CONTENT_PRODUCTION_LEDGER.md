@@ -48,3 +48,7 @@ Added `content/world_wisdom_w5.json`: eight historical quote entries from Bacon,
 ### 2026-12-02 — W5 multilingual batch (content v6)
 
 Forty new original messages, one per theme, and German/Swedish translations of these plus forty previous originals. English totals 477 records: 160 full originals, 240 fragments, 60 adaptations, 17 quotes. Translation map has 80 entries per language; not 160 new source records. Same 32 sources, 40 themes, rules v3. Localized complete-message selection and interface added. No quote or fragment translations yet. Static IDs and counts checked; CI pending. See [localization](LOCALIZATION.md).
+
+### 2026-12-02 — Complete three-language coverage
+
+Existing 477 English IDs preserved. Added 397 German and 397 Swedish translations to the previous 80 per language; coverage now 477/477 in each, 1,431 text versions total. All 160 complete originals, 240 fragments, 60 adaptations and 17 excerpts are translated. ChatGPT (GPT-6.2) translated quotes from the recorded English editions and the app labels this provenance. Independent linguistic review not performed. All modes enabled in the web selector; CI and deployment pending. No new historical source or English text records.

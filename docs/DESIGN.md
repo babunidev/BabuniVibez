@@ -38,3 +38,7 @@ The web prototype now has a provisional olive-and-sun app icon, install button, 
 ## Multilingual preview
 
 English, Deutsch and Svenska are selectable before and after onboarding. The chosen language is stored locally. Translated interface and installation status are included; German/Swedish use eighty complete originals each until other categories are translated. A visible preview note explains this. Bibliographic metadata remains as recorded. See [localization](LOCALIZATION.md).
+
+## Complete three-language experience
+
+The former German/Swedish preview is superseded by equal content in all three languages, including composed and historical messages. Switching language preserves the selected IDs and source. Localized quotation provenance identifies new translations of the recorded English editions. Source details preserve original titles and wording where needed. All changes remain offline and no additional onboarding is introduced.

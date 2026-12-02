@@ -91,3 +91,7 @@ ChatGPT (GPT-6.2) chose to expand every existing theme evenly with observation a
 ## W5 localization implementation choice — 2026-12-02
 
 ChatGPT (GPT-6.2) chose English as default, a separate local language preference and a first complete-message-only preview in German and Swedish. The language can change selected message IDs; birthday and seed remain unchanged. This reversible choice avoids mixed-language messages until quote and fragment translations are available. No translation service or separate locale download.
+
+## D008 — Complete English, German and Swedish content — 2026-12-02
+
+My direction is to make all existing application content available in English, German and Swedish. The limited localization preview is superseded. ChatGPT (GPT-6.2) implemented equal translation coverage and a single language-independent daily selection, retaining English as the reference for deterministic selection and template length checks. The locale changes wording, not IDs, theme or source. New project translations of recorded English quotations retain their provenance. Developer documentation, native apps and publication of this new release are separate from this decision.

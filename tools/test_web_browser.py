@@ -70,12 +70,15 @@ def run(executable, engine='chromium'):
                 expect(page.locator('#offline-state')).to_have_text('Offline bereit')
                 assert page.locator('html').get_attribute('lang') == 'de'
                 german = page.locator('#message').inner_text()
+                assert german.strip() and german != initial
+                assert page.locator('#translation-note').count() == 0
                 page.reload(wait_until='load')
                 expect(page.locator('#message')).to_have_text(german)
                 expect(page.locator('#offline-state')).to_have_text('Offline bereit', timeout=10000)
                 page.locator('#language').select_option('sv')
                 expect(page.locator('#daily')).to_be_visible()
                 assert page.locator('html').get_attribute('lang') == 'sv'
+                assert page.locator('#message').inner_text() != initial
                 expect(page.locator('#offline-state')).to_have_text('Redo offline')
                 page.locator('#language').select_option('en')
                 expect(page.locator('#message')).to_have_text(initial)

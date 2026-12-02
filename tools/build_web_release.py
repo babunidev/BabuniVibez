@@ -55,6 +55,7 @@ def read_release(root=ROOT):
         'rules_version': metadata['rules_version'],
         'public_files': len(PUBLIC),
         'texts': len(data['texts']),
+        'language_records': {'en': len(data['texts']), **{locale: len(entries) for locale, entries in data.get('translations', {}).items()}},
         'themes': len(data['themes']),
         'sources': len(data['sources']),
     }, sort_keys=True, indent=2) + '\n').encode('utf-8')

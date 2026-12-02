@@ -1,5 +1,5 @@
 import data from './wisdom-data.mjs';
-import {WisdomLibrary,civilDate,validProfile,newSeed,translate} from './engine.mjs';
+import {WisdomLibrary,civilDate,validProfile,newSeed,translate,formatQuote} from './engine.mjs';
 
 const $ = id => document.getElementById(id);
 const key = 'babunivibez.profile.v1';
@@ -16,7 +16,7 @@ function applyLanguage(){
     if(node.id==='offline-state'||node.id==='status'||node.id==='details-title')continue;
     node.textContent=t(original);
   }
-  $('translation-note').hidden=locale==='en';
+  document.title=t('BabuniVibez — A little wisdom for every day');
   window.dispatchEvent(new Event('vibez-language'));
 }
 $('language').addEventListener('change',()=>{
@@ -63,8 +63,8 @@ async function renderDaily(note='') {
     if(token!==revision)return;
     current=message; renderedDay=day;
     $('today').textContent=new Intl.DateTimeFormat(locale,{dateStyle:'full'}).format(new Date());
-    $('message').textContent=message.quote?'“'+message.quote+'”':message.text;
-    showField('attribution',message.source?(message.quote?'':'Inspired by ')+message.source.author+' · '+message.source.title:'');
+    $('message').textContent=message.quote?formatQuote(message.quote,locale):message.text;
+    showField('attribution',message.source?(message.quote?'':t('Inspired by')+' ')+t(message.source.author)+' · '+t(message.source.title)+(message.translatedQuote?' · '+t('Translated from the recorded English edition by BabuniVibez / ChatGPT.'):''):'');
     showField('reflection',message.reflection);
     $('source').hidden=!message.source;
     $('daily').hidden=false; status(note);
@@ -78,11 +78,15 @@ function showDetails(title,sources,locator='') {
   for(const s of sources){
     const article=document.createElement('article');
     const heading=document.createElement('h3');
-    heading.textContent=s.title;
+    heading.textContent=t(s.title);
     article.append(heading);
-    for(const text of [s.author,s.tradition,s.edition,locator,s.rights,s.url]){
+    for(const text of [t(s.author),t(s.tradition),t(s.edition),t(locator),t(s.rights),s.url, ...(t(s.title)!==s.title?[t('Original source title')+': '+s.title]:[])]){
       if(!text)continue;
       const p=document.createElement('p'); p.textContent=text; article.append(p);
+    }
+    if(current?.translatedQuote && sources.length===1 && current.source?.id===s.id){
+      const p=document.createElement('p');p.textContent=t('Translated from the recorded English edition by BabuniVibez / ChatGPT.');article.append(p);
+      const original=document.createElement('p');original.textContent=t('Recorded source wording')+': ';const wording=document.createElement('span');wording.lang='en';wording.textContent=data.texts.find(r=>r.id===current.ids[0]).text;original.append(wording);article.append(original);
     }
     $('details-body').append(article);
   }
@@ -115,7 +119,7 @@ $('erase').addEventListener('click',()=>{
 $('copy').addEventListener('click',async()=>{
   if(!current)return;
   try {
-    const text=current.text+(current.source?(current.quote?'\n— ':'\nInspired by ')+current.source.author:'');
+    const text=current.text+(current.source?(current.quote?'\n— ':'\n'+t('Inspired by')+' ')+t(current.source.author)+(current.translatedQuote?'\n'+t('Translated from the recorded English edition by BabuniVibez / ChatGPT.'):''):'');
     await navigator.clipboard.writeText(text);
     status('Copied.');
   }catch{status('Clipboard unavailable. You can select and copy the message.');}
