@@ -6,8 +6,9 @@ Read [docs/DOCUMENTATION.md](docs/DOCUMENTATION.md), [docs/DECISIONS.md](docs/DE
 
 ## Non-negotiable product boundaries
 
-- The released app is self-contained and offline. No runtime network calls, remote APIs, backend, accounts, telemetry, analytics, ads, remote crash reporting, or developer-held user data.
-- Keep the interface deliberately minimal: one daily positive message, minimal onboarding and notification settings. No engagement mechanics.
+- First release is an installable Progressive Web App (PWA), distributed through babuni.dev. Native Android/iOS development and store publication are deferred until the project has funding. See D007 and docs/PWA_PLAN.md.
+- HTTPS is permitted for initial PWA installation and static application updates only. Daily computation must work offline after caching. No personal data uploads, remote APIs, backend, accounts, telemetry, analytics, ads, remote crash reporting or push subscriptions. Static hosting may see ordinary HTTP metadata; minimize logs and disclose residual limits.
+- Keep the interface deliberately minimal: one daily positive message, minimal onboarding and local profile settings; no fake or unreliable scheduled reminder controls in the first PWA. No engagement mechanics.
 - No mandatory name, gender, location or birth time unless explicitly approved; birthday-only onboarding is the current proposal.
 - Treat astrology, numerology and calendar traditions as symbolic inputs, never empirical personality assessments or predictions. Do not prescribe health, financial or religious decisions.
 - Use available, reusable source material directly. Do not require manual editorial approval, reviewer records, review hashes or permission from Babuni for individual entries. Keep source, edition, attribution and applicable rights information; do not fabricate quotations or copy material without a lawful basis. The creative direction is positive daily wisdom, not a restriction to particular cultures or beliefs.

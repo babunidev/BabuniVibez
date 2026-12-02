@@ -64,3 +64,8 @@ Research, implementation and documentation by ChatGPT (GPT-6.2).
 - Static asset checks passed in connector; Flutter SDK unavailable, no Dart analysis, mobile build or runtime verification.
 
 Source and documentation by ChatGPT (GPT-6.2).
+
+### PWA-first project direction — 2026-12-02
+- Replaced native-first release roadmap with an installable, offline-capable web app distributed through babuni.dev.
+- Deferred native Android/iOS development until funded; preserved existing Flutter prototype and content.
+- Documented first-load/update HTTPS exceptions, offline notification limitations and proposed hosting/security architecture. Planning only; no web deployment.

@@ -4,20 +4,20 @@ The idea behind BabuniVibez is to give each person a small moment of positivity 
 
 ## Creative direction
 
-- One positive, personal daily message, optionally delivered at a preferred time.
+- One positive, personal daily message whenever the installed web app is opened. Timed background delivery is a longer-term native feature.
 - Draw from cultural calendars, zodiac systems, numerology, philosophy, religions, proverbs, literature and original writing.
 - Bundle all runtime knowledge and calculations with the application.
-- No connection to the internet by the app, no accounts and no collection of user information by the developer.
+- Initial HTTPS installation and static updates only; daily use offline, no accounts or personal-data upload.
 - Keep the experience minimal and avoid predictions, fear, guilt and supernatural certainty.
 
 ## Personalization boundary
 
 The initial proposal uses the complete birth date alone, plus a random local seed to diversify identical birth dates. Name-day and name numerology require a name and often a regional convention; they are deferred, not silently approximated. Gender is unnecessary for the proposed systems and would introduce unjustified stereotypes. Full natal charts usually require more data than a date; omit unsupported calculations or explicitly model ambiguity. Do not infer identity or belief from a birthday.
 
-Messages are original compositions or clearly attributed, rights-cleared quotations. They are encouragement, not an authoritative reading of someone's destiny. Different users can receive different messages; uniqueness across every installation is neither verifiable nor guaranteed without coordination.
+Messages are original compositions or clearly attributed, lawfully reusable quotations. They are encouragement, not an authoritative reading of someone's destiny. Different users can receive different messages; uniqueness across every installation is neither verifiable nor guaranteed without coordination.
 
 ## Success
 
-A person installs the app, enters minimal information, and receives something thoughtful every day without an internet connection. No account or ongoing interaction is needed. The library can grow through releases without changing that experience.
+A person installs the web app from babuni.dev, enters a birthday and receives something thoughtful whenever they open it, even without an internet connection. No account or ongoing interaction is needed. The library can grow through releases without changing that experience.
 
 See [design](DESIGN.md), [architecture](ARCHITECTURE.md) and [decisions](DECISIONS.md).

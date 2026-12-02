@@ -1,5 +1,7 @@
 # Platform feasibility — offline delivery
 
+> **2026-12-02 — D007:** PWA-first supersedes the native-first release plan. Existing Flutter work is retained as a deferred prototype. The public web app requires HTTPS for initial installation and updates; daily computation and profile storage remain local. Closed-app timed notifications are deferred rather than introducing a push backend. See [PWA plan](PWA_PLAN.md).
+
 2026-12-01. Documentation review, not a mobile device spike. Flutter, Dart, adb and Xcode were not available in the development sandbox. Python 3.13.5 and SQLite 3.46.1 were available. No SDK versions or dependencies have been pinned and no mobile SDK build is claimed.
 
 ## Flutter and SQLite

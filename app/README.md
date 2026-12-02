@@ -1,4 +1,6 @@
-# Mobile prototype
+# Deferred native mobile prototype
+
+> D007 (2026-12-02): Native development is deferred until project funding. The active first release is a [PWA](../docs/PWA_PLAN.md). Preserve this code and bundled library; do not generate native runners for the current release.
 
 The first Flutter/Dart source prototype is present. It bundles [wisdom.json](assets/wisdom.json) with 333 texts, 40 themes, 24 source records (22 historical works, original writing and calendar provenance), 201 Chinese New Year dates and 10 templates. It needs no runtime server or downloaded content.
 

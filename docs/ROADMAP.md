@@ -1,5 +1,39 @@
 # Roadmap
 
+## Active roadmap — PWA first (D007, 2026-12-02)
+
+The first release is a single installable web app distributed through babuni.dev. Native Android and iOS work is deferred until the project has funding. See [PWA plan](PWA_PLAN.md).
+
+| Milestone | State |
+| --- | --- |
+| W0 — Foundation and content reference | Existing: repository, Python reference, 333 bundled texts |
+| W1 — Web application core | Next: deterministic local engine and minimal UI |
+| W2 — Installable offline PWA | Planned: manifest, icons, cache and updates |
+| W3 — Security and browser verification | Planned: HTTPS, local storage, offline and privacy checks |
+| W4 — babuni.dev landing page and first web publication | Planned; hosting and deployment not configured |
+| W5 — World Wisdom Library and localization | Ongoing content expansion; no per-entry approvals |
+| N1 — Native Android and iOS | Deferred until funding exists |
+
+### W1–W2
+
+Port the current deterministic engine and bundled library to the web; preserve stable IDs and versions. Build birthday setup, one daily message, copy/source details and profile deletion. Add installation and full offline precache. No push server or timed reminder control in the PWA.
+
+### W3–W4
+
+Verify real-browser install and offline reload, security headers, local profile deletion, update consistency and actual network requests. Provide landing page on existing portfolio and proposed isolated subdomain. No external tracking. Deployment is not performed by this planning change.
+
+### W5
+
+Continue direct use of reusable cultural material, improve message variety and add translations. Ship content updates as static versioned bundles.
+
+### N1 — Future funded native release
+
+Revisit Flutter, Android/iOS builds and native notifications when funding supports distribution. Preserve earlier source and findings. Do not spend current development effort on native runners, app store setup or native plugin verification.
+
+---
+
+## Historical native-first roadmap (superseded)
+
 The project should establish a reliable foundation before building an expansive library. Milestones below are proposed work order, not dates or release commitments.
 
 | Milestone | State |

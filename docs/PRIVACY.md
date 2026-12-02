@@ -1,12 +1,14 @@
 # Privacy and offline operation
 
+> **2026-12-02 — D007:** PWA-first supersedes the native-first release plan. Existing Flutter work is retained as a deferred prototype. The public web app requires HTTPS for initial installation and updates; daily computation and profile storage remain local. Closed-app timed notifications are deferred rather than introducing a push backend. See [PWA plan](PWA_PLAN.md).
+
 A central part of my idea is that the developer never needs to know a person's birthday. The app must work without connecting to anything.
 
-## Required boundaries
+## Historical native privacy boundaries
 
 No backend, account, network API, analytics, ads, trackers, remote crash reporting, remote push service, device fingerprint or location access. Android release must omit INTERNET permission; review merged manifest. iOS has no equivalent universal internet-permission switch: audit dependencies and code and test traffic. No external runtime assets or fonts.
 
-## Local data proposal
+## Historical native local data proposal
 
 | Data | Location | Purpose |
 | --- | --- | --- |
@@ -27,3 +29,7 @@ Airplane mode first-launch, generation, scheduling and reset; inspect permission
 ## Mobile prototype status
 
 The source uses one local SharedPreferencesAsync profile record, with removal on reset, and bundled assets. No app-authored HTTP calls are present. Platform backup exclusion is not implemented or verified; system preferences may be included in OS backups. The prototype is for synthetic profiles only until native privacy configuration and device checks are completed. No native notification scheduling or pending notifications exist yet. See [mobile prototype](MOBILE_PROTOTYPE.md).
+
+## Active PWA privacy boundary
+
+Initial download and static updates use HTTPS. The app sends no personal inputs or messages to the host; ordinary hosting request metadata may exist. Browser storage may be cleared or evicted, and browser/OS backup behavior cannot be guaranteed by the application. No remote push. Dedicated origin, restrictive CSP, minimal logs and verified offline readiness are planned; no deployment or verification yet. See [PWA plan](PWA_PLAN.md).

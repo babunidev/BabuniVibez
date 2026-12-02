@@ -1,5 +1,10 @@
 # Development journal
 
+## 2026-12-02 — Web app first
+
+The first publication should be possible without paying for app-store access. My decision is to distribute a single installable web app through babuni.dev and return to native Android/iOS development once the project has funding. ChatGPT (GPT-6.2) checked browser documentation and restructured the roadmap, including offline installation, origin isolation, local profile storage and security. A browser cannot reliably deliver a timed notification while closed and offline, so the first release presents a daily message on opening rather than adding a push backend. The existing Flutter source and library are preserved. Native plugin drafts from the interrupted work were not committed to main. No web application or landing page has been deployed. See [PWA plan](PWA_PLAN.md).
+
+
 ## 2026-12-01 — First mobile source prototype
 
 The next step for my idea was to move beyond the command line into a small daily experience. ChatGPT (GPT-6.2) assembled the complete existing library as a bundled JSON asset, wrote the deterministic Dart selector and created a minimal Flutter screen for birthday setup, one daily message, source details and settings. The birthday, local random seed and preferred reminder time are stored in one local preference record. Actual notification scheduling is not implemented. The first visual experiment uses muted greens and Material 3.

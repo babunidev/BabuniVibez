@@ -1,5 +1,7 @@
 # Design
 
+> **2026-12-02 — D007:** PWA-first supersedes the native-first release plan. Existing Flutter work is retained as a deferred prototype. The public web app requires HTTPS for initial installation and updates; daily computation and profile storage remain local. Closed-app timed notifications are deferred rather than introducing a push backend. See [PWA plan](PWA_PLAN.md).
+
 What matters to me is a calm experience with almost nothing to configure.
 
 ## Proposed interaction
