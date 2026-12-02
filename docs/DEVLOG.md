@@ -1,5 +1,10 @@
 # Development journal
 
+## 2026-12-02 — Preparing a separate VPS release
+
+The first app should reuse my existing hosting without disturbing the other projects. ChatGPT (GPT-6.2) inspected the portfolio's Nginx/Certbot setup, wrote a checked release staging and activation tool and prepared dedicated HTTP/HTTPS site templates. Three synthetic tests passed locally, including rollback and rejection of invalid packages; Git hashes matched the tested scripts. The existing portfolio is publicly reachable, but the proposed app origin could not be reached through the available web tool. No SSH or DNS administration access is available here, so no production command or certificate setup was executed. See [hosting setup](HOSTING.md).
+
+
 ## 2026-12-02 — First verified web release build
 
 The previous browser limitation was overcome through GitHub Actions. ChatGPT (GPT-6.2) inspected the successful run 46884809772 for the full library and recorded the actual Chromium offline reload, profile edit and erase, HTTP and engine results. A checked release ZIP now exists as an Actions artifact. These are automated Chromium observations, not physical-device acceptance; no public host or portfolio page has been published. See [web release evidence](WEB_RELEASE.md).

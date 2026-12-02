@@ -36,3 +36,7 @@ CI source is implemented; its actual run outcome must be read from GitHub Action
 - Release artifact babunivibez-web (ID 15605695430) uploaded successfully; 31,024 bytes (outer Actions artifact ZIP), expires 2026-12-16 12:48:56 UTC. Cache version w3-2c8757ba864e, content version 4, rules version 3, 333 texts, 40 themes, 24 sources, eleven public files. Artifact SHA-256: faa7a0f7d45709b0524bb3fca3526a1be9567b4d02e6eebaf0735b55e7c3ae1f.
 
 This is evidence for the tested application revision, not a physical-device installation, Safari/iOS test or production security audit. No DNS, HTTPS host, public app, or portfolio merge has been changed.
+
+## Staging on the VPS
+
+The checked inner ZIP can now be staged and activated using [the dedicated installer](HOSTING.md). Three local synthetic staging/rollback tests passed. No server activation has occurred.

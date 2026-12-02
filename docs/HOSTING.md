@@ -1,0 +1,46 @@
+# Dedicated VPS deployment
+
+2026-12-02 — deployment prepared, not executed on production.
+
+The existing babuni.dev deployment uses Nginx, Certbot, separate release directories and a deployment identity scoped to the portfolio. ChatGPT (GPT-6.2) inspected the hosting documentation and prepared a separate BabuniVibez release root. Reusing the portfolio's CI credential for a new site is not authorized or required. The public portfolio was reachable; the proposed vibez.babuni.dev URL could not be opened from the available web tool. This is not a DNS diagnosis. No SSH or DNS administration connection is available in this session.
+
+## First setup
+
+Keep the portfolio, Arcanite Brothers, Morkahja and their services and certificates unchanged. Verify the VPS host identity through the existing trusted SSH setup. Create only the new site directory; use an appropriately scoped local owner for future deployments. Do not copy secrets into the repository. Set the DNS A record for vibez.babuni.dev to the verified existing VPS address. Add AAAA only if the corresponding IPv6 listener is configured and reachable. Do not change other DNS records.
+
+The commands assume the administrator has obtained the checked source and the inner babunivibez-web.zip from the successful [CI run](https://github.com/babunidev/BabuniVibez/actions/runs/46884809772). GitHub's Actions download is an outer archive containing that inner ZIP. Verify the actual host's nginx include paths, current site names, DNS and Certbot installation before running any administrator command.
+
+```sh
+sudo install -d -m 755 /var/www/babunivibez /var/www/babunivibez/acme
+# From the checked-out project on the server:
+id=$(sudo python3 deploy/install_release.py stage /path/to/babunivibez-web.zip)
+sudo python3 deploy/install_release.py activate "$id"
+```
+
+Staging verifies all fourteen archive members and their SHA-256 manifest, including the ten precached files' worker fingerprints. It refuses unexpected files, duplicate names and excessive uncompressed size. Each release is stored under releases/<release-id>/; the current symlink points only at its public/ directory. Staging does not change current. Activation validates the staged release and atomically switches the symlink, printing the previous target. Use the same activate command with an earlier release ID to roll back. Old releases are retained. The archive checks detect corruption and inconsistency, not malicious authorship; obtain the ZIP from the verified project workflow. The root must be administered only by trusted users.
+
+## HTTPS bootstrap
+
+After confirming the DNS record reaches the correct VPS, copy [the bootstrap example](../deploy/nginx/babunivibez-bootstrap.conf.example) to a new nginx site file (e.g. /etc/nginx/sites-available/babunivibez) and enable only that site with the normal sites-enabled symlink. Confirm there is no existing conflicting server_name. Run nginx -t before reloading. The bootstrap responds only to ACME HTTP challenge paths; the app is not exposed over plain HTTP.
+
+```sh
+sudo nginx -t && sudo systemctl reload nginx
+sudo certbot certonly --webroot -w /var/www/babunivibez/acme -d vibez.babuni.dev
+```
+
+Check the actual certificate file paths. Replace only the bootstrap site file with [the final HTTPS example](../deploy/nginx/babunivibez.conf.example); adapt IPv6 listening if required. The final configuration retains the HTTP challenge location for webroot renewals and redirects other HTTP requests to HTTPS. Do not overwrite another site's file. Check syntax and reload. Test renewal for the new certificate and verify its nginx reload hook; the existing renewal setup must remain intact.
+
+```sh
+sudo nginx -t && sudo systemctl reload nginx
+sudo certbot renew --cert-name vibez.babuni.dev --dry-run
+curl -fsSI https://vibez.babuni.dev/
+curl -fsSI https://vibez.babuni.dev/sw.js
+```
+
+Verify the exact served bytes against the release's SHA256SUMS, actual security headers, MIME types, HTTPS redirects, nonpublic 404s and the browser offline smoke experience. Recheck the existing portfolio and Arcanite Brothers after the reload. Only after the app works should the portfolio's installation module link to it. Later static releases use stage then activate; no normal nginx restart is necessary.
+
+## Verification
+
+Three local synthetic deployment tests passed under Python 3.13: stage/activate/rollback and idempotent staging; rejection of a tampered package and an unexpected path; preservation of an unmanaged current directory. The tested script blobs match Git exactly. The new CI step runs these tests alongside existing web checks. The revised nginx templates are not yet syntax-tested on the target server. The 100 MiB staging cap and release ID derived from the checksum manifest are implementation choices; neither constrains the cultural content collection in development.
+
+No production commands, SSH login, DNS change, certificate issuance, live nginx reload or portfolio merge has been performed.

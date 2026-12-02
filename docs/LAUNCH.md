@@ -27,3 +27,7 @@ The [web release tool and CI workflow](WEB_RELEASE.md) package the eleven exact 
 ## First verified artifact
 
 The release workflow completed successfully in [run 46884809772](https://github.com/babunidev/BabuniVibez/actions/runs/46884809772), including actual full-library Chromium offline reload. Artifact 15605695430 is available from the run until 2026-12-16. See [release evidence](WEB_RELEASE.md#verified-first-ci-run--2026-12-02). Physical-device/Safari checks and actual host provisioning remain outstanding; the portfolio branch is unchanged.
+
+## VPS handoff
+
+The existing hosting documentation confirms an independent Nginx release-root model. The [dedicated hosting instructions](HOSTING.md) and tested staging/activation script now prepare a separate Vibez site with rollback and ACME webroot bootstrap. The current tool access does not provide SSH or DNS administration; no host configuration has changed.

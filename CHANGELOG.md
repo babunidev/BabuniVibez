@@ -97,3 +97,8 @@ Source and documentation by ChatGPT (GPT-6.2).
 
 ### Verification — first web release build (2026-12-02)
 - CI run 46884809772 passed the complete 333-record Node/HTTP checks, three release packaging tests and actual Chromium offline reload/profile smoke test. Release artifact 15605695430 uploaded. No public deployment.
+
+### W4 — Dedicated deployment handoff (2026-12-02)
+- Added checked ZIP staging, atomic current-link activation and rollback; three isolated deployment tests passed locally.
+- Added HTTP ACME bootstrap template and updated the separate HTTPS site example to use current/ and preserve ACME renewals.
+- Added deployment tests to CI and documented VPS handoff. No live infrastructure changes.

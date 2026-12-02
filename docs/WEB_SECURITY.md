@@ -45,3 +45,7 @@ Run the committed checks on a normal checkout, verify the full production bundle
 ## First real browser verification
 
 The full committed bundle passed the actual Chromium offline smoke test in [run 46884809772](https://github.com/babunidev/BabuniVibez/actions/runs/46884809772), replacing the earlier blocked local navigation as the current Chromium evidence. Node and HTTP checks also passed on the full library. See [verified release evidence](WEB_RELEASE.md#verified-first-ci-run--2026-12-02). Physical-device installation, Safari/iOS, production HTTPS and live hosting remain unverified.
+
+## Hosting handoff
+
+The nginx example now points at the dedicated current symlink and retains a separate ACME webroot challenge location. See [hosting setup](HOSTING.md). The earlier syntax-check evidence applies to the earlier template, not this revised live configuration.

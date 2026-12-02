@@ -29,6 +29,7 @@ jobs:
           node tools/test_web_engine.mjs
           python tools/test_web_http.py
           python tools/test_web_release.py
+          python deploy/test_install_release.py
       - name: Install development-only browser
         run: |
           python -m pip install playwright==1.65.3
