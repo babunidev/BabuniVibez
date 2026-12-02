@@ -26,3 +26,7 @@ Visual identity, typography and palette remain open. No UI has been implemented.
 ## First mobile source experiment
 
 A minimal Material 3 UI now exists in source: birthday entry, one daily message, optional source details, copy and settings for birthday, preferred reminder time and local deletion. Light/dark palettes use muted greens. The reminder time explicitly states scheduling is not implemented. Visual and interaction behavior has not been tested on devices. See [mobile prototype](MOBILE_PROTOTYPE.md).
+
+## Active W1 web experience
+
+The web prototype implements one birthday input, one daily message, copy, optional source details and local profile settings. No notification-time control. English, muted greens, serif wisdom text and system light/dark theme are provisional. See [web core](WEB_CORE.md); browser rendering is not yet verified.

@@ -69,3 +69,9 @@ Source and documentation by ChatGPT (GPT-6.2).
 - Replaced native-first release roadmap with an installable, offline-capable web app distributed through babuni.dev.
 - Deferred native Android/iOS development until funded; preserved existing Flutter prototype and content.
 - Documented first-load/update HTTPS exceptions, offline notification limitations and proposed hosting/security architecture. Planning only; no web deployment.
+
+### W1 — Web application core — 2026-12-02
+- Added static HTML/CSS/JavaScript core, deterministic daily engine, local birthday/seed storage, reset, source details and copy.
+- Included the existing 333 text records and complete symbolic data as a static module; added canonical export tool.
+- Added restrictive meta CSP and responsive light/dark layout; no API, runtime fetch, backend or external dependencies.
+- Staged JavaScript engine exercised on 1,000 synthetic inputs with a SHA-256 test shim; UI syntax and HTML IDs checked. Browser execution, installation, service worker and public hosting pending.

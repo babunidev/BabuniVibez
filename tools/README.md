@@ -19,3 +19,7 @@ The draft reference CLI now combines the base JSON and pipe-separated expansion 
 The review-gated workflow is historical. The active local builder and reference runtime are `tools/library.py`; see [direct library](../docs/DIRECT_LIBRARY.md). Technical checks are not editorial permission gates. No new Python runtime test was executed for this commit.
 
 Mobile asset preparation: `python3 tools/export_mobile.py app/assets/wisdom.json` (fresh output path). The script exports content and symbolic constants only, no user data. Not executed in the current development session.
+
+## Web data export
+
+`python3 tools/export_web.py /tmp/wisdom-data-new.mjs` generates the public static module from the canonical reference export. It refuses to overwrite an existing destination. The initial web asset was generated directly from the existing bundled JSON; the Python exporter has not yet been executed for it.

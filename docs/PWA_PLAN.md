@@ -53,3 +53,7 @@ References: [Apple Web Push](https://developer.apple.com/documentation/usernotif
 6. Funded native phase: reconsider Android and iOS, app-store costs, native local notification scheduling, private storage and OS compatibility. Reuse canonical content and deterministic contract; earlier Flutter source is available, not a tested native build.
 
 The actual deployment platform, subdomain, visual identity and implementation language are proposals. ChatGPT (GPT-6.2) prepared this revised plan using platform documentation. No web source, landing page or live deployment is created by this planning change.
+
+## W1 progress (2026-12-02)
+
+Static [web core](WEB_CORE.md) source is implemented. The first implementation uses dependency-free JavaScript ES modules, a generated public data module, localStorage and native Web Crypto. It is not installable or verified offline after reload yet. W2 will add manifest, icons, precache and installation guidance. No subdomain or hosting change.

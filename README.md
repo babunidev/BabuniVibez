@@ -4,7 +4,7 @@ A little wisdom for every day, personally woven for you.
 
 With BabuniVibez, my aim is to bring the world's philosophical, cultural and symbolic traditions together in one quiet daily message. A birthday is enough to begin. My first release will be an installable web app distributed from babuni.dev, with the entire wisdom library and daily calculation available offline after initial installation. No account or personal-data upload is needed. Native apps are deferred until the project has funding.
 
-**Creative:** Babuni · **Status (2026-12-02):** PWA-first plan established; 333-record bundled library and earlier Flutter source retained. PWA implementation and hosting pending.
+**Creative:** Babuni · **Status (2026-12-02):** first web core implemented with 333 bundled texts. Installation, offline reload and public hosting remain pending.
 
 ## Project documentation
 
@@ -18,6 +18,7 @@ With BabuniVibez, my aim is to bring the world's philosophical, cultural and sym
 | [Message prototype](docs/MESSAGE_PROTOTYPE.md) | Run the offline development demo |
 | [Algorithm](docs/ALGORITHM.md) | Deterministic symbolic personalization |
 | [Content](docs/CONTENT.md) | Wisdom library and production strategy |
+| [Web core](docs/WEB_CORE.md) | Local web prototype and development instructions |
 | [PWA plan](docs/PWA_PLAN.md) | First release architecture, installation and security |
 | [Mobile prototype](docs/MOBILE_PROTOTYPE.md) | Deferred Flutter source and bundled data |
 | [Direct library](docs/DIRECT_LIBRARY.md) | Active build and message engine |

@@ -33,3 +33,7 @@ The source uses one local SharedPreferencesAsync profile record, with removal on
 ## Active PWA privacy boundary
 
 Initial download and static updates use HTTPS. The app sends no personal inputs or messages to the host; ordinary hosting request metadata may exist. Browser storage may be cleared or evicted, and browser/OS backup behavior cannot be guaranteed by the application. No remote push. Dedicated origin, restrictive CSP, minimal logs and verified offline readiness are planned; no deployment or verification yet. See [PWA plan](PWA_PLAN.md).
+
+## W1 source implementation
+
+The web core uses a single origin-local storage record for birthday and seed, no network API, and a restrictive meta CSP. Reset removes the record; browser storage may fail or be cleared by the user/OS. HTTP header configuration, browser network inspection and offline verification remain W3 work. See [web core](WEB_CORE.md).

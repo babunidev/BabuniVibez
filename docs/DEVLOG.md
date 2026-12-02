@@ -1,5 +1,12 @@
 # Development journal
 
+## 2026-12-02 — First web application core
+
+The first web implementation now follows my decision to publish outside app stores. ChatGPT (GPT-6.2) ported the deterministic selection engine, created the birthday and daily-message interface, included the existing complete library as a static module and added local profile storage and deletion. The initial interface uses English and the previous muted-green visual direction. No native work or content approval bureaucracy was introduced.
+
+Verification: the staged engine ran in a JavaScript isolate with a SHA-256 test shim (known vectors matched); 1,000 synthetic results included 470 distinct texts, all 40 themes, 592 compositions, 255 quote/reflection messages and 153 complete messages. Date boundaries, stable selection, source IDs, UI syntax and HTML IDs were checked. Native browser Web Crypto, UI rendering, Python export and full cross-language parity were not executed. No service worker, manifest, deployment or installation verification yet. See [web core](WEB_CORE.md).
+
+
 ## 2026-12-02 — Web app first
 
 The first publication should be possible without paying for app-store access. My decision is to distribute a single installable web app through babuni.dev and return to native Android/iOS development once the project has funding. ChatGPT (GPT-6.2) checked browser documentation and restructured the roadmap, including offline installation, origin isolation, local profile storage and security. A browser cannot reliably deliver a timed notification while closed and offline, so the first release presents a daily message on opening rather than adding a push backend. The existing Flutter source and library are preserved. Native plugin drafts from the interrupted work were not committed to main. No web application or landing page has been deployed. See [PWA plan](PWA_PLAN.md).

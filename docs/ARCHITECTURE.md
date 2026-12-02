@@ -73,3 +73,7 @@ The [reviewed-text compiler](CONTENT_COMPILER.md) now creates a local SQLite art
 ## M3 implementation
 
 The first [Flutter source prototype](MOBILE_PROTOTYPE.md) bundles the content as JSON and implements the reference selection design in Dart. SharedPreferencesAsync is the experimental local profile adapter; SQLite stays in the development toolchain. Native runner, notification and backup integration remain pending. No runtime network client added.
+
+## W1 web implementation (2026-12-02)
+
+The [web core](WEB_CORE.md) uses static ES modules and a bundled data module. LocalStorage holds the birthday and seed. Web Crypto and BigInt implement the deterministic selector. No runtime fetch or external service; service worker and manifest are W2 work. Native source remains deferred.
