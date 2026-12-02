@@ -138,3 +138,7 @@ For the first public release, the remaining work requires access outside the cur
 ## 2026-12-02 — Three equal languages
 
 The first beta is live thanks to the separate hosting work documented in HOSTING.md, and the portfolio publication is recorded in LAUNCH.md. My next direction is for English, German and Swedish to have equal content rather than separate reduced previews. ChatGPT (GPT-6.2) translated all remaining 397 records per language, including original messages, fragments, historical excerpts and inspired reflections, then updated the web engine to render the same daily selection across languages. English source IDs, texts and version numbers are unchanged; the former German/Swedish preview selection changes to the common algorithm. Historical translations are based on the recorded English editions, explicitly labeled. Static coverage and syntax checks passed; new CI, independent language review, installed-device verification and deployment remain outstanding. No production change was performed in this session.
+
+## 2026-12-02 — Three-language release verified
+
+ChatGPT (GPT-6.2) inspected the successful multilingual CI run 46933342565. All three message modes preserve daily IDs across the complete library, and the Chromium and WebKit offline checks passed. The checked release artifact is ready for the existing administrator deployment process; no live update or physical-device acceptance was performed in this session.

@@ -136,3 +136,6 @@ Claude Code (Claude Opus 5.5): new worker test passed locally and fails against 
 - Translated the remaining 397 records into German and Swedish: all 477 entries now have all three language versions (1,431 text versions).
 - Shared the unchanged English daily selection across locales; all three modes now render locally in each language. Localized source details, quotation translation provenance and copy attribution; removed preview notice.
 - Preserved English content/rule versions; refreshed offline cache, extended release metadata and automated coverage/identity tests. New CI result pending; no deployment.
+
+### Verification — full multilingual release
+- CI run 46933342565 passed canonical export, cross-language deterministic identity, Chromium/WebKit offline checks and release staging. Verified release artifact available; production deployment not confirmed.
