@@ -1,0 +1,96 @@
+"""Local Chromium smoke test. Playwright is a development-only dependency."""
+import argparse
+import json
+import shutil
+import threading
+from urllib.parse import urlsplit
+from serve_web import Handler, MIME, PAGE_CSP, ThreadingHTTPServer
+
+KEY = 'babunivibez.profile.v1'
+BIRTH = '1990-03-15'  # Synthetic test profile.
+
+
+def run(executable):
+    from playwright.sync_api import sync_playwright, expect
+    hits = []
+
+    class TestHandler(Handler):
+        def serve(self, head):
+            hits.append((self.command, self.path, self.headers.get('Cookie')))
+            super().serve(head)
+
+    with ThreadingHTTPServer(('127.0.0.1', 0), TestHandler) as server:
+        thread = threading.Thread(target=server.serve_forever, daemon=True)
+        thread.start()
+        origin = f'http://127.0.0.1:{server.server_port}'
+        try:
+            with sync_playwright() as p:
+                browser = p.chromium.launch(executable_path=executable, headless=True)
+                context = browser.new_context(viewport={'width': 390, 'height': 844})
+                errors, external = [], []
+                context.on('request', lambda r: external.append(r.url)
+                           if urlsplit(r.url).netloc != urlsplit(origin).netloc else None)
+                page = context.new_page()
+                page.on('pageerror', lambda e: errors.append(str(e)))
+                response = page.goto(origin + '/')
+                assert response.headers['content-security-policy'] == PAGE_CSP
+                assert response.headers['x-content-type-options'] == 'nosniff'
+                expect(page.locator('#welcome')).to_be_visible()
+                expect(page.locator('#offline-state')).to_have_text('Offline ready', timeout=20000)
+                assert page.evaluate('!!navigator.serviceWorker.controller')
+                assert page.evaluate('''async () => {
+                    const names = await caches.keys();
+                    const cache = await caches.open(names.find(n => n.startsWith('babunivibez:')));
+                    return (await cache.keys()).length;
+                }''') == len(MIME) - 1
+                page.locator('#birthday').fill(BIRTH)
+                page.locator('#birthday-form button[type=submit]').click()
+                expect(page.locator('#daily')).to_be_visible()
+                initial = page.locator('#message').inner_text()
+                assert initial.strip()
+                profile = json.loads(page.evaluate('(key) => localStorage.getItem(key)', KEY))
+                assert profile['birth'] == BIRTH and len(profile['seed']) == 32
+                page.locator('#credits').click()
+                expect(page.locator('#details')).to_be_visible()
+                assert page.locator('#details-body article').count() > 0
+                page.locator('#details .close').click()
+                # The normal reload must use the cached app and real Web Crypto.
+                context.set_offline(True)
+                page.reload(wait_until='load')
+                expect(page.locator('#daily')).to_be_visible()
+                expect(page.locator('#message')).to_have_text(initial)
+                expect(page.locator('#offline-state')).to_have_text('Offline ready', timeout=10000)
+                page.locator('#settings-button').click()
+                page.locator('#edit').click()
+                page.locator('#birthday').fill('2000-02-29')
+                page.locator('#birthday-form button[type=submit]').click()
+                expect(page.locator('#daily')).to_be_visible()
+                updated = json.loads(page.evaluate('(key) => localStorage.getItem(key)', KEY))
+                assert updated == {'birth': '2000-02-29', 'seed': profile['seed']}
+                page.locator('#settings-button').click()
+                page.locator('#erase').click()
+                expect(page.locator('#welcome')).to_be_visible()
+                assert page.evaluate('(key) => localStorage.getItem(key)', KEY) is None
+                page.reload(wait_until='load')
+                expect(page.locator('#welcome')).to_be_visible()
+                expect(page.locator('#offline-state')).to_have_text('Offline ready', timeout=10000)
+                assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+                assert not errors, errors
+                assert not external, external
+                allowed = {'/' + name for name in MIME} | {'/'}
+                assert all(method in ('GET', 'HEAD') and path in allowed and not cookie
+                           for method, path, cookie in hits), hits
+                assert all(BIRTH not in path and profile['seed'] not in path for _, path, _ in hits)
+                print(f'PASS: Chromium {browser.version}; offline reload, stable message, edit, erase, credits, headers, public-only requests ({len(hits)}), mobile viewport')
+                context.close()
+                browser.close()
+        finally:
+            server.shutdown()
+            thread.join()
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--chromium', default=shutil.which('chromium') or shutil.which('chromium-browser'))
+    args = parser.parse_args()
+    run(args.chromium)

@@ -81,3 +81,7 @@ The [web core](WEB_CORE.md) uses static ES modules and a bundled data module. Lo
 ## W2 installation layer (2026-12-02)
 
 The [PWA installation layer](PWA_INSTALLATION.md) adds a standalone manifest and scoped versioned ten-asset cache. A controlling worker reports readiness; cache updates activate naturally after old clients close. Public asset fingerprints prevent mismatched release packages. Real-browser execution remains unverified.
+
+## W3 hosting preparation
+
+The [static hosting example and verification tools](WEB_SECURITY.md) separate page and worker CSP and expose only known public assets. Local HTTP and Node fixture checks passed; no actual public host or real-browser execution verified.

@@ -42,6 +42,8 @@ if(!('serviceWorker' in navigator)){
   state('Offline installation is unavailable in this browser.');
 }else{
   navigator.serviceWorker.addEventListener('controllerchange',()=>{checkOffline();checkUpdate();});
+  // Already-controlled offline pages can report readiness without an update check.
+  if(navigator.serviceWorker.controller)checkOffline();
   navigator.serviceWorker.register('./sw.js',{scope:'./',updateViaCache:'none'}).then(reg=>{
     registration=reg;
     checkUpdate();checkOffline();
@@ -53,12 +55,16 @@ if(!('serviceWorker' in navigator)){
           state('Offline setup failed. Reconnect and reopen.');
       });
     });
-    if(reg.installing)reg.installing.addEventListener('statechange',()=>{
+    const initialWorker=reg.installing;
+    if(initialWorker)initialWorker.addEventListener('statechange',()=>{
       checkUpdate();
-      if(reg.installing?.state==='redundant'&&!navigator.serviceWorker.controller)
+      if(initialWorker.state==='redundant'&&!navigator.serviceWorker.controller)
         state('Offline setup failed. Reconnect and reopen.');
     });
-  }).catch(()=>state('Offline setup is unavailable. Use HTTPS or localhost.'));
+  }).catch(()=>{
+    if(navigator.serviceWorker.controller)checkOffline();
+    else state('Offline setup is unavailable. Use HTTPS or localhost.');
+  });
   window.addEventListener('focus',()=>{installVisibility();checkOffline();checkUpdate();});
   document.addEventListener('visibilitychange',()=>{if(!document.hidden){installVisibility();checkOffline();checkUpdate();}});
 }

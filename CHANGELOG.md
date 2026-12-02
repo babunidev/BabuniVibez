@@ -80,3 +80,8 @@ Source and documentation by ChatGPT (GPT-6.2).
 - Added standalone manifest, local 180/192/512 PNG icons and browser install/help UI.
 - Added scoped versioned service worker cache, ten-asset release fingerprint checks, readiness reporting and natural update activation.
 - Added cache fingerprint refresh tool. Staged worker simulation passed with mocked browser APIs; real browser/device verification and deployment pending.
+
+### W3 — Static hosting and verification preparation — 2026-12-02
+- Added loopback static server, nginx HTTPS configuration example and local HTTP, Node and Chromium smoke-test tools.
+- Improved offline status handling when update registration fails; clear stale rendered message/source content on profile reset/edit.
+- Refreshed all ten public asset fingerprints. Node native Web Crypto and HTTP checks passed with a synthetic fixture; nginx syntax passed with temporary certificate paths. Chromium navigation blocked by environment policy; no browser verification or deployment claimed.

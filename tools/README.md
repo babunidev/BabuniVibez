@@ -27,3 +27,7 @@ Mobile asset preparation: `python3 tools/export_mobile.py app/assets/wisdom.json
 ## PWA cache refresh
 
 Run `python3 tools/refresh_web_cache.py` after public web asset or worker-body changes. It computes the Git blob fingerprints and updates the versioned worker header. Not executed in the W2 session; the initial fingerprints came from staged Git objects.
+
+## Static web verification
+
+Run `python3 tools/test_web_http.py` and `node tools/test_web_engine.mjs` (Node 22+). Optional `python3 tools/test_web_browser.py` requires Playwright and Chromium as development-only tools. Local server: `python3 tools/serve_web.py --port 8080`. See [web security](../docs/WEB_SECURITY.md) for tested scope and limitations.

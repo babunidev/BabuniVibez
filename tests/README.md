@@ -19,3 +19,7 @@ Seven standalone tests passed under Python 3.13.5, with exact tested Git blob ma
 ## Current direction (D006)
 
 The review-gated workflow is historical. The active local builder and reference runtime are `tools/library.py`; see [direct library](../docs/DIRECT_LIBRARY.md). Technical checks are not editorial permission gates. No new Python runtime test was executed for this commit.
+
+## W3 web checks
+
+Local HTTP and Node native Web Crypto smoke tests passed with a reconstructed source checkout and 38-text synthetic fixture. nginx example syntax passed with temporary TLS files. Chromium navigation was blocked before app load, not a passing browser test. The complete production asset remains to be exercised in a normal checkout. See [web security](../docs/WEB_SECURITY.md).

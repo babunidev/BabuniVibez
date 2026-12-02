@@ -18,6 +18,10 @@ function persist(p) {
 function showWelcome(isEdit=false) {
   ++revision;
   edit=isEdit; current=null; renderedDay='';
+  $('today').textContent=''; $('message').textContent='';
+  showField('attribution',''); showField('reflection','');
+  $('source').hidden=true; $('details-body').replaceChildren();
+  if($('details').open)$('details').close();
   $('welcome').hidden=false; $('daily').hidden=true; $('settings-button').hidden=true;
   $('birthday').max=civilDate();
   $('birthday').value=isEdit?profile.birth:'';

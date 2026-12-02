@@ -61,3 +61,7 @@ Static [web core](WEB_CORE.md) source is implemented. The first implementation u
 ## W2 progress (2026-12-02)
 
 The [installation layer](PWA_INSTALLATION.md) is implemented: manifest, icons, install guidance, ten-asset versioned cache and readiness reporting. Mocked worker lifecycle checks passed; actual browser installation and offline reload still require W3. No hosting or landing-page deployment.
+
+## W3 progress (2026-12-02)
+
+[Static hosting configuration and checks](WEB_SECURITY.md) are implemented. Local fixture HTTP/Node checks and nginx syntax passed. Actual Chromium navigation was blocked by the development environment, leaving browser and device verification open. The proposed subdomain has not been configured or deployed.

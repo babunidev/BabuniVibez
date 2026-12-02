@@ -71,3 +71,7 @@ ChatGPT (GPT-6.2) chose dependency-free JavaScript ES modules, one localStorage 
 ## W2 implementation choices — 2026-12-02
 
 ChatGPT (GPT-6.2) used an original provisional sun icon, relative manifest scope/start URL, scoped release-specific caches, Git blob SHA-1 version consistency checks, browser install guidance and natural worker activation rather than forcing updates. These are implementation choices; SHA-1 fingerprints are not authentication and real browser compatibility remains unverified. No new dependencies or remote APIs.
+
+## W3 hosting preparation — 2026-12-02
+
+ChatGPT (GPT-6.2) chose an nginx example for the proposed dedicated app origin and a loopback-only Python development server, with optional Node and Playwright development checks. These are implementation tools, not a final hosting choice. The example assumes separately provisioned DNS/TLS and is not deployed. No new runtime dependency or content approval gate.

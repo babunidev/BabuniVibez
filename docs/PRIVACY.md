@@ -41,3 +41,7 @@ The web core uses a single origin-local storage record for birthday and seed, no
 ## W2 offline cache
 
 The worker precaches only ten public assets and omits credentials/referrers in its explicit download requests. No personal data enter the cache. Local profile storage is separate. Real browser/network and host header verification remain outstanding. See [PWA installation](PWA_INSTALLATION.md).
+
+## W3 privacy preparation
+
+The nginx example disables access logging for the proposed app virtual host and limits public files. Page connections are prohibited by CSP; worker downloads remain same-origin. Error/upstream logs and actual host configuration remain unverified. Profile reset/edit now also clears previously rendered message/source content. Real-browser checks were blocked at navigation; see [web security](WEB_SECURITY.md).

@@ -1,5 +1,12 @@
 # Development journal
 
+## 2026-12-02 — Preparing secure static hosting
+
+The first publication needs only static files and local calculation. ChatGPT (GPT-6.2) prepared an nginx HTTPS example, a loopback server and development-only verification scripts. Two small UI improvements clear old rendered content on profile reset/edit and preserve readiness reporting when the browser cannot check for updates. The public cache fingerprints were refreshed.
+
+Verification: the sandbox could not resolve GitHub for checkout; exact source was reconstructed and checked against Git hashes, using a local 38-text synthetic library and temporary icons. Node 22.16.0 ran 1,000 profile/day pairs twice with native Web Crypto; deterministic results and references passed. The local HTTP response checks passed for all eleven fixture files, and nginx -t accepted the example with temporary certificate paths/ports. Chromium 144 launched but navigation was denied with ERR_BLOCKED_BY_ADMINISTRATOR before the page loaded. No browser/device installation or offline reload was verified. The repository's full library and icons remain unchanged. No hosting or landing-page change. See [web security](WEB_SECURITY.md).
+
+
 ## 2026-12-02 — Install directly from the browser
 
 The first publication should feel like an app without requiring an app store. ChatGPT (GPT-6.2) created a provisional olive-and-sun icon in three PNG sizes, the standalone manifest, browser install guidance, a versioned offline cache and an update indicator. Every precached file must match its expected release fingerprint, so an interrupted download does not replace the previous complete version.
