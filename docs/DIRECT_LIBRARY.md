@@ -44,3 +44,7 @@ The direct English builder includes forty additional complete originals. Web exp
 ## Complete localization of content v6
 
 The English canonical library is unchanged. The web translation map now covers all 477 record IDs for both de and sv; same daily IDs in all three languages. The Python English reference remains unchanged. The web exporter and canonical content comparison include the complete map. See [localization](LOCALIZATION.md).
+
+## Content version 7
+
+The direct loader includes content/world_wisdom_w6.json (178 new records) and the canonical web translation map covers all 655 records in both German and Swedish. Source edition metadata and new locators are localized. Rules version 3 unchanged; the content version change can select a different message on the update day. The web bundle is 655 records, 40 themes, 36 source records; the deferred native asset is not updated. Automated export/runtime verification is pending.

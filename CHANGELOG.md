@@ -144,3 +144,8 @@ Claude Code (Claude Opus 5.5): new worker test passed locally and fails against 
 - Moved date above the star, reduced copy/source actions to accessible icons, and moved settings to a bottom-right toggle.
 - Moved branding, language, credits, offline and installation information into the expanded settings state; linked the project credit to the portfolio.
 - Kept source dialog close control visible independently of its scrolling content; exposed original-message source records. Added browser regression assertions and recorded creative's installation feedback. New CI/deployment pending.
+
+### Content v7 — multilingual library expansion
+- Added 40 complete originals, 120 fragments, six historical quotations and twelve associated original reflections, fully translated into German and Swedish.
+- Increased the library from 477 to 655 records per language, added four bibliographic source records and localized their metadata and new locators.
+- Advanced content version to 7, preserved rules version 3, previous content IDs, offline design and UI. Refreshed cache fingerprints. Static consistency checks passed; new CI and deployment pending.

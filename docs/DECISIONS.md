@@ -99,3 +99,7 @@ My direction is to make all existing application content available in English, G
 ## D009 — Minimal daily interface — 2026-12-02
 
 My installed-app test showed that the core experience works and that the ordinary screen should contain less application information. The date belongs above the star, followed by the message and small copy/source icons. Settings belongs at bottom right; only opening settings reveals the brand, language controls, source library, installation information and linked project credit. The source library must be closable without scrolling to its end. ChatGPT (GPT-6.2) implemented a toggled inline settings area, sticky bottom controls and a separate scrolling source-dialog body. Source attribution remains accessible through the source icon and copy text. This is a UI-only update; message selection, translations and stored profile remain unchanged.
+
+## Content expansion — 2026-12-02
+
+My direction is to expand the entire wisdom library beyond the initial 477 entries while maintaining equal language coverage. ChatGPT (GPT-6.2) chose a batch of 178 additions: all forty themes receive four original records each, with more concrete everyday imagery, and six historical excerpts receive two accompanying reflections each. Every addition is translated immediately. The content version advances to 7; rules and the minimalist interface remain unchanged. This batch size and mix are implementation choices, not a final size limit.

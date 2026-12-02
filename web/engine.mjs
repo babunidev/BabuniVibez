@@ -288,7 +288,23 @@ const UI_TEXT = {
     "Historical work or translation published before 1931; original wording public domain in the US and ordinary Swedish/EU term (author or translator deceased more than 70 years). Only the short historical excerpt, not modern editorial notes or Gutenberg branding. Original accompanying reflections by BabuniVibez / ChatGPT.": "Historisches Werk oder Übersetzung, vor 1931 veröffentlicht; ursprünglicher Wortlaut nach US-Recht und regulärer schwedischer/EU-Schutzfrist gemeinfrei (Autor oder Übersetzer seit über 70 Jahren verstorben). Nur der kurze historische Auszug, keine modernen redaktionellen Anmerkungen oder Gutenberg-Marken. Eigene begleitende Reflexionen von BabuniVibez / ChatGPT.",
     "Chinese calendar data by chinesezodiac.com, CC BY 4.0, https://chinesezodiac.com/data/chinese-calendar. https://creativecommons.org/licenses/by/4.0/ Transcribed Gregorian month/day values only for 1901–2100. The 1900 date is listed separately by the publisher from pinyin.info; used only as factual prior-year context. Future dates may be revised.": "Chinesische Kalenderdaten von chinesezodiac.com, CC BY 4.0, https://chinesezodiac.com/data/chinese-calendar. https://creativecommons.org/licenses/by/4.0/ Nur gregorianische Monats- und Tageswerte für 1901–2100 übertragen. Das Datum von 1900 führt der Herausgeber gesondert aus pinyin.info auf; es dient nur als sachlicher Vorjahreskontext. Zukünftige Daten können revidiert werden.",
     "Original source title": "Originaltitel der Quelle",
-    "Recorded source wording": "Aufgezeichneter Quellenwortlaut"
+    "Recorded source wording": "Aufgezeichneter Quellenwortlaut",
+    "Lebanese-American literature": "Libanesisch-amerikanische Literatur",
+    "British philosophy": "Britische Philosophie",
+    "The Prophet": "Der Prophet",
+    "Stray Birds": "Verirrte Vögel",
+    "On Liberty": "Über die Freiheit",
+    "Sadhana: The Realisation of Life": "Sadhana: Die Verwirklichung des Lebens",
+    "1923, original English text": "1923, englischer Originaltext",
+    "1916 English edition by the author": "Englische Ausgabe des Autors von 1916",
+    "1859 work, historical English text": "Werk von 1859, historischer englischer Text",
+    "1913, historical English text": "1913, historischer englischer Text",
+    "On Work": "Über die Arbeit",
+    "On Marriage (excerpt)": "Über die Ehe (Auszug)",
+    "Poem 65": "Gedicht 65",
+    "Chapter II — Of the Liberty of Thought and Discussion": "Kapitel II – Über die Gedanken- und Diskussionsfreiheit",
+    "Passage beginning “This world-song”": "Passage beginnend mit „This world-song“",
+    "W6 original project collection": "W6-Originalsammlung des Projekts"
   },
   "sv": {
     "A little wisdom for every day.": "Lite visdom för varje dag.",
@@ -435,7 +451,23 @@ const UI_TEXT = {
     "Historical work or translation published before 1931; original wording public domain in the US and ordinary Swedish/EU term (author or translator deceased more than 70 years). Only the short historical excerpt, not modern editorial notes or Gutenberg branding. Original accompanying reflections by BabuniVibez / ChatGPT.": "Historiskt verk eller översättning publicerad före 1931; ursprunglig ordalydelse fri från upphovsrätt i USA och enligt ordinarie svensk/EU-skyddstid (författaren eller översättaren avled för mer än 70 år sedan). Endast det korta historiska utdraget, inga moderna redaktionella kommentarer eller Gutenbergs varumärken. Egna medföljande reflektioner av BabuniVibez / ChatGPT.",
     "Chinese calendar data by chinesezodiac.com, CC BY 4.0, https://chinesezodiac.com/data/chinese-calendar. https://creativecommons.org/licenses/by/4.0/ Transcribed Gregorian month/day values only for 1901–2100. The 1900 date is listed separately by the publisher from pinyin.info; used only as factual prior-year context. Future dates may be revised.": "Kinesiska kalenderdata från chinesezodiac.com, CC BY 4.0, https://chinesezodiac.com/data/chinese-calendar. https://creativecommons.org/licenses/by/4.0/ Endast gregorianska månads- och dagsvärden för 1901–2100 har överförts. Datumet för 1900 anges separat av utgivaren från pinyin.info; det används endast som faktisk bakgrund för föregående år. Framtida datum kan revideras.",
     "Original source title": "Källans originaltitel",
-    "Recorded source wording": "Källans angivna ordalydelse"
+    "Recorded source wording": "Källans angivna ordalydelse",
+    "Lebanese-American literature": "Libanesisk-amerikansk litteratur",
+    "British philosophy": "Brittisk filosofi",
+    "The Prophet": "Profeten",
+    "Stray Birds": "Strövande fåglar",
+    "On Liberty": "Om friheten",
+    "Sadhana: The Realisation of Life": "Sadhana: Livets förverkligande",
+    "1923, original English text": "1923, engelsk originaltext",
+    "1916 English edition by the author": "Författarens engelska utgåva från 1916",
+    "1859 work, historical English text": "Verk från 1859, historisk engelsk text",
+    "1913, historical English text": "1913, historisk engelsk text",
+    "On Work": "Om arbetet",
+    "On Marriage (excerpt)": "Om äktenskapet (utdrag)",
+    "Poem 65": "Dikt 65",
+    "Chapter II — Of the Liberty of Thought and Discussion": "Kapitel II – Om tankens och diskussionens frihet",
+    "Passage beginning “This world-song”": "Avsnitt som börjar med ”This world-song”",
+    "W6 original project collection": "W6-projektets originalsamling"
   }
 };
 export const translate = (text,locale='en') => UI_TEXT[locale]?.[text] ?? text;
