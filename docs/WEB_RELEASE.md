@@ -52,3 +52,7 @@ The existing browser smoke test now accepts `--engine webkit --bundled` in addit
 ## Content v5 and v6 verification
 
 Run 46903902830 passed WebKit but the web job failed at the canonical export symbolism comparison. Content v6 normalizes the canonical structure through JSON to account for tuple/list differences and includes multilingual selection tests. The new CI outcome remains to be verified; do not treat v5 as an uploaded successful release artifact.
+
+## Verified content v6 release — 2026-12-02
+
+[Run 46920031587](https://github.com/babunidev/BabuniVibez/actions/runs/46920031587), revision f2a3912d4698752fe7cd9786ef14955ecc21ed26, completed successfully in both Chromium and Linux WebKit jobs. Canonical export matches all 477 English records; 1,000 English inputs produced 602 distinct texts; German and Swedish each exercised 80 IDs across 40 themes. Both browser tests included offline language switching and persistence. HTTP and actual release staging checks passed. Artifact 15625107922 expires 2026-12-16 15:53:43 UTC. The latest handoff is [developer brief](DEVELOPER_BRIEF.md). No physical-device or live-host verification.

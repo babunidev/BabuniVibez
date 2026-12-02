@@ -4,7 +4,7 @@ A little wisdom for every day, personally woven for you.
 
 With BabuniVibez, my aim is to bring the world's philosophical, cultural and symbolic traditions together in one quiet daily message. A birthday is enough to begin. My first release will be an installable web app distributed from babuni.dev, with the entire wisdom library and daily calculation available offline after initial installation. No account or personal-data upload is needed. Native apps are deferred until the project has funding.
 
-**Creative:** Babuni · **Status (2026-12-02):** content v6 includes 477 English records and a German/Swedish preview (80 complete messages per language). Prior Chromium/WebKit offline checks passed; new multilingual CI and public deployment pending.
+**Creative:** Babuni · **Status (2026-12-02):** content v6 and multilingual Chromium/WebKit offline checks passed. A developer brief covers remaining live deployment, device verification and portfolio publication.
 
 ## Project documentation
 
@@ -20,6 +20,7 @@ With BabuniVibez, my aim is to bring the world's philosophical, cultural and sym
 | [Content](docs/CONTENT.md) | Wisdom library and production strategy |
 | [Web release](docs/WEB_RELEASE.md) | Reproducible release package and automated checks |
 | [Hosting setup](docs/HOSTING.md) | Dedicated VPS release and HTTPS setup |
+| [Developer brief](docs/DEVELOPER_BRIEF.md) | Remaining external deployment and device tasks |
 | [Publication plan](docs/LAUNCH.md) | Portfolio integration and deployment sequence |
 | [Web security](docs/WEB_SECURITY.md) | Hosting configuration and actual test evidence |
 | [PWA installation](docs/PWA_INSTALLATION.md) | Manifest, icons, offline cache and updates |

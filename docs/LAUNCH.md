@@ -31,3 +31,7 @@ The release workflow completed successfully in [run 46884809772](https://github.
 ## VPS handoff
 
 The existing hosting documentation confirms an independent Nginx release-root model. The [dedicated hosting instructions](HOSTING.md) and tested staging/activation script now prepare a separate Vibez site with rollback and ACME webroot bootstrap. The current tool access does not provide SSH or DNS administration; no host configuration has changed.
+
+## External developer handoff
+
+The latest verified v6 release, administrator tasks, physical-device tests and portfolio integration requirements are consolidated in [DEVELOPER_BRIEF.md](DEVELOPER_BRIEF.md). Use that brief for the current release rather than the older historical artifact references. The portfolio main has advanced since the preparation branch; integrate against the current head. No production change.

@@ -122,3 +122,7 @@ The starting point for this project was my wish for a single positive message ev
 ChatGPT (GPT-6.2) helped turn that direction into an initial architecture, content production approach and milestone plan, and prepared the repository documentation using the existing Morkahja contributor and documentation conventions. The existing MIT license was retained. Birthday-only personalization, a private installation seed, Flutter, SQLite and deterministic text composition are proposals rather than final technical decisions.
 
 Scope: documentation and directory entry points only; no runtime implementation or content import. Evidence: GitHub repository inspection (initial root contained LICENSE), Morkahja AGENTS.md, DOCUMENTATION.md and AI_COLLABORATION.md, and the foundation commit containing this entry. No builds, runtime tests, source clearance or device tests performed. No deployment or release. Platform notification limitations, rights review and local storage details remain open.
+
+## 2026-12-02 — Handing off the remaining external work
+
+For the first public release, the remaining work requires access outside the current ChatGPT session. ChatGPT (GPT-6.2) verified the successful v6 CI run and prepared the developer brief covering the current release, server and DNS setup, live verification, physical devices, and portfolio integration against its advancing main branch. The handoff leaves native development deferred and the ongoing content program separate. No live deployment was performed.

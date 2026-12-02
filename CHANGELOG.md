@@ -116,3 +116,7 @@ Source and documentation by ChatGPT (GPT-6.2).
 - Added forty complete original messages and eighty translations per language (German and Swedish), covering all forty themes.
 - Added local language selection, translated UI and offline status, deterministic translated complete-message pools; English retains full quote/composition modes.
 - Included translation map in canonical web exporter; normalized tuple/list comparison after the v5 symbolism mismatch. Updated cache fingerprints and multilingual Node/Chromium/WebKit checks; new CI results pending.
+
+### Developer handoff — 2026-12-02
+- Consolidated outstanding VPS/DNS/TLS setup, live security checks, real-device acceptance, portfolio synchronization and publication into docs/DEVELOPER_BRIEF.md.
+- Recorded successful content v6 CI and release artifact. No production changes.
