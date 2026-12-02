@@ -35,3 +35,7 @@ All 178 new entries are written in English and translated into German and Swedis
 ## Content v8
 
 All 116 new records have German and Swedish translations; the library is 771/771 in each language, including the new traditional sayings and their reflections. New source descriptors, locators and rights text are localized. Historical sayings are rendered from recorded English wording, not represented as independently authenticated original-language quotations. Full independent linguistic review remains outstanding.
+
+## Content v9
+
+All 229 additions have matching German and Swedish text, bringing each language to 1,000 entries (3,000 text versions). New source metadata and locators are localized, with original work titles retained in source details. The five historical excerpts are project translations from recorded English wording; the remaining associated reflections are original writing, not historical quotations. All old translations are preserved. Selection remains independent of language; content version 9 can change the selected message on the update day. No external translation or independent native-speaker review.

@@ -64,3 +64,7 @@ The next release has all 477 entries in English, German and Swedish. The release
 ## Full-language release verification — 2026-12-02
 
 [CI run 46933342565](https://github.com/babunidev/BabuniVibez/actions/runs/46933342565) passed both Chromium and WebKit jobs on revision 7070caa4a0fc3a3d65e1d85d1f3d66491231468a. Canonical export matched all 477 records. English selection over 1,000 synthetic profiles yielded 602 distinct results (596 composed, 261 quote, 143 complete); 1,000 inputs per translated language confirmed full coverage, identical daily IDs, all three modes and 374 distinct exercised IDs per locale. Both browsers passed offline/profile/language checks. HTTP, worker and actual release staging checks passed. Release artifact 15636725470, babunivibez-web, expires 2026-12-16T17:27:39Z; outer artifact digest sha256:eea98860426a3a20a8887d08c2e3bb1f25cbfe495b813666b3a25d14a87cbfcf. Cache locale-full-980219002ce7, content/rules 6/3, 477 entries per language. Production update and physical-device verification remain unconfirmed.
+
+## Content v8 verification
+
+[Run 46950286124](https://github.com/babunidev/BabuniVibez/actions/runs/46950286124) passed the web and WebKit jobs on revision b594a2f78cc8f078f0effbeed80395b047af23b5, including full-library checks, HTTP responses, both browser offline/profile checks, release packaging and staging/activation in a temporary directory. Live deployment was not independently verified. Content v9 requires a new successful run.

@@ -159,3 +159,10 @@ Claude Code (Claude Opus 5.5): new worker test passed locally and fails against 
 - Added 12 sourced proverbs/maxims, 24 original accompanying reflections, 40 complete originals and 40 independent fragments, all in English, German and Swedish.
 - Increased the library from 655 to 771 records per language and source records from 36 to 45. Localized new source metadata.
 - Retained all previous entries, rules v3 and D010 update behavior; advanced content version to 8 and refreshed offline asset fingerprints. Static checks passed; CI and deployment pending.
+
+### Content v9 — 1,000-entry multilingual milestone
+- Added 80 original complete messages, 120 independent fragments, five historical excerpts and 24 original source-inspired reflections.
+- Added nine bibliographic sources and localized source descriptors, locators and rights text. Expanded all 40 themes evenly with five original records each.
+- Increased the library from 771 to 1,000 records per language (3,000 text versions); 54 source records.
+- Preserved existing IDs, English text and German/Swedish translations, rules v3, local profile and update behavior. Advanced content version to 9 and refreshed cache fingerprints.
+- Added automated milestone, source-reference and quotation/reflection assertions. Static consistency checks passed; new CI and deployment pending.

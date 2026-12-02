@@ -52,3 +52,7 @@ The direct loader includes content/world_wisdom_w6.json (178 new records) and th
 ## Content version 8
 
 The direct loader includes world_wisdom_w7_proverbs.json and world_wisdom_w7_original.json; the canonical web translation map covers all 771 records. Proverbs use the existing quote/reflection mechanism. Nine new source records bring the total to 45. Rules version 3 and D010 one-tap update behavior remain unchanged. The content version changes to 8, so a release can change the message selected on the update day. The native asset remains deferred. Runtime checks pending.
+
+## Content version 9
+
+The direct loader includes `world_wisdom_w8_original.json` and `world_wisdom_w8_voices.json`. The English canonical collection contains 1,000 records: 320 complete originals, 520 fragments, 120 adaptations and 40 quotation records; 54 source records and the same 40 themes. Both translated maps cover all 1,000 IDs. Content/rules versions 9/3; the new cache fingerprints cover the bundled data and localized source dictionary. Selection on the update day may change because the content version changes. No change to the selection algorithm, interface or deferred native asset. Static structural verification passed; new CI and deployment pending.

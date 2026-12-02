@@ -147,3 +147,7 @@ The content expansion adds 178 records in each language (655 records per languag
 ## Content v8 — routine release
 
 Content v8 expands the library to 771 records per language (2,313 versions), 45 source records and the same 40 themes. It preserves D010: a ready update prompts for one-tap activation once the new worker is installed. Deploy only the successful v8 artifact using the existing authorized staging/activation procedure, verify served bytes, language switching and the update experience, and update the portfolio counts after live verification. Content version changes can change that day's selection without erasing the profile. No DNS/TLS changes are needed.
+
+## Content v9 — 1,000-entry milestone
+
+The current source reaches 1,000 records in each language (3,000 text versions) and 54 sources. Previous content-v8 verification passed in [run 46950286124](https://github.com/babunidev/BabuniVibez/actions/runs/46950286124); v9 requires its own successful CI artifact. Deploy the verified inner ZIP via the existing authorized staging/activation procedure, confirm live bytes, offline readiness, language switching and the D010 update prompt, and update the portfolio counts after verification. Content/rules 9/3; local profiles preserved. No DNS/TLS changes or native builds needed.

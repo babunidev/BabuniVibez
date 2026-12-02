@@ -1,5 +1,9 @@
 # Development journal
 
+## 2026-12-02 — A thousand entries in every language
+
+The next goal for my wisdom library was one thousand records in each language, with cultural diversity kept in view. ChatGPT (GPT-6.2) wrote eighty complete original messages and one hundred twenty composable fragments across all forty themes, five documented historical excerpts and twenty-four original reflections associated with nine new sources. These bring Japanese ethics, African American autobiography and social thought, South African literature, North Indian Bhakti poetry, Tibetan folk literature, Philippine social thought, Persian ethical writing and disability literature into the collection. Original reflections remain distinct from quotations; four sources are bibliographic inspiration only. All 229 additions were drafted in English, German and Swedish. Static checks confirmed 1,000 unique IDs, full translation coverage, no duplicate new English texts, valid themes and sources, and complete quote/reflection pairing. Full edition retrieval was unavailable for some material; indexed passages supported the excerpts. Independent linguistic and bibliographic review, runtime CI and live deployment of v9 remain outstanding. The preceding v8 CI passed in run 46950286124.
+
 ## 2026-12-02 — Updates you cannot miss
 
 After the multilingual update went live, my installed app still looked the same. The update was waiting for every window to be fully closed, and its button was hidden in the settings area. I asked for a full-screen message in the middle of the screen instead. Claude Code (Claude Opus 5.5) built the overlay with a single **Update now** button that activates the new version and reloads every open window at once. A local test with two versions in Chrome showed the overlay, the reload and an unchanged profile.

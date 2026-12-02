@@ -1,0 +1,348 @@
+{
+  "sources": [
+    {
+      "id": "edition.w8.nitobe",
+      "tradition": "Japanese ethical literature",
+      "author": "Inazo Nitobe",
+      "title": "Bushido, the Soul of Japan",
+      "edition": "1905 revised English edition",
+      "url": "https://www.gutenberg.org/ebooks/12096",
+      "rights": "Historical public-domain excerpt from the recorded edition; no modern editorial material reproduced. German and Swedish are new project translations of the recorded English text; accompanying reflections are original BabuniVibez / ChatGPT writing."
+    },
+    {
+      "id": "edition.w8.washington",
+      "tradition": "African American autobiography",
+      "author": "Booker T. Washington",
+      "title": "Up from Slavery: An Autobiography",
+      "edition": "1901 English work",
+      "url": "https://www.gutenberg.org/ebooks/2376",
+      "rights": "Historical public-domain excerpt from the recorded edition; no modern editorial material reproduced. German and Swedish are new project translations of the recorded English text; accompanying reflections are original BabuniVibez / ChatGPT writing."
+    },
+    {
+      "id": "edition.w8.schreiner",
+      "tradition": "South African literature",
+      "author": "Olive Schreiner",
+      "title": "The Story of an African Farm",
+      "edition": "1883 English novel",
+      "url": "https://www.gutenberg.org/ebooks/1441",
+      "rights": "Historical public-domain excerpt from the recorded edition; no modern editorial material reproduced. German and Swedish are new project translations of the recorded English text; accompanying reflections are original BabuniVibez / ChatGPT writing."
+    },
+    {
+      "id": "edition.w8.kabir",
+      "tradition": "North Indian Bhakti poetry",
+      "author": "Kabir",
+      "title": "Songs of Kabir",
+      "edition": "Rabindranath Tagore, 1915 English translation",
+      "url": "https://www.gutenberg.org/ebooks/6519",
+      "rights": "Historical public-domain excerpt from the recorded edition; no modern editorial material reproduced. German and Swedish are new project translations of the recorded English text; accompanying reflections are original BabuniVibez / ChatGPT writing."
+    },
+    {
+      "id": "edition.w8.tibet",
+      "tradition": "Tibetan folk literature",
+      "author": "Traditional tale (collected and translated by W. F. O’Connor)",
+      "title": "Folk tales from Tibet",
+      "edition": "W. F. O’Connor, 1906 English collection",
+      "url": "https://www.gutenberg.org/ebooks/75000",
+      "rights": "Historical public-domain excerpt from the recorded edition; no modern editorial material reproduced. German and Swedish are new project translations of the recorded English text; accompanying reflections are original BabuniVibez / ChatGPT writing."
+    },
+    {
+      "id": "edition.w8.rizal",
+      "tradition": "Philippine literature and social thought",
+      "author": "José Rizal",
+      "title": "The Indolence of the Filipino",
+      "edition": "1890 essay; Charles Derbyshire English translation",
+      "url": "https://www.gutenberg.org/ebooks/6885",
+      "rights": "Bibliographic reference only. All associated reflections are original BabuniVibez / ChatGPT writing; no passage from the cited edition is reproduced."
+    },
+    {
+      "id": "edition.w8.saadi",
+      "tradition": "Persian ethical literature",
+      "author": "Saadi",
+      "title": "Gulistan",
+      "edition": "Edward Rehatsek, 1888 English translation",
+      "url": "https://classics.mit.edu/Sadi/gulistan.4.iii.html",
+      "rights": "Bibliographic reference only. All associated reflections are original BabuniVibez / ChatGPT writing; no passage from the cited edition is reproduced."
+    },
+    {
+      "id": "edition.w8.keller",
+      "tradition": "American disability literature",
+      "author": "Helen Keller",
+      "title": "The Story of My Life",
+      "edition": "1903 English work; bibliographic reference only",
+      "url": "https://www.gutenberg.org/ebooks/2397",
+      "rights": "Bibliographic reference only. All associated reflections are original BabuniVibez / ChatGPT writing; no passage from the cited edition is reproduced."
+    },
+    {
+      "id": "edition.w8.dubois",
+      "tradition": "African American social thought",
+      "author": "W. E. B. Du Bois",
+      "title": "The Souls of Black Folk",
+      "edition": "1903 English work; bibliographic reference only",
+      "url": "https://www.gutenberg.org/ebooks/408",
+      "rights": "Bibliographic reference only. All associated reflections are original BabuniVibez / ChatGPT writing; no passage from the cited edition is reproduced."
+    }
+  ],
+  "entries": [
+    {
+      "id": "quote.w8.nitobe.1",
+      "source_id": "edition.w8.nitobe",
+      "kind": "quote",
+      "theme": "kindness",
+      "role": null,
+      "text": "In its highest form, politeness almost approaches love.",
+      "locator": "Politeness"
+    },
+    {
+      "id": "adaptation.w8.nitobe.1",
+      "source_id": "edition.w8.nitobe",
+      "kind": "adaptation",
+      "theme": "kindness",
+      "role": null,
+      "text": "Consideration becomes meaningful when it grows from genuine interest in another person's feelings.",
+      "locator": "Politeness"
+    },
+    {
+      "id": "adaptation.w8.nitobe.2",
+      "source_id": "edition.w8.nitobe",
+      "kind": "adaptation",
+      "theme": "kindness",
+      "role": null,
+      "text": "A courteous word can express something warmer than good manners alone.",
+      "locator": "Politeness"
+    },
+    {
+      "id": "quote.w8.washington.1",
+      "source_id": "edition.w8.washington",
+      "kind": "quote",
+      "theme": "generosity",
+      "role": null,
+      "text": "those who are happiest are those who do the most for others.",
+      "locator": "Passage beginning “Before the end of the year” (excerpt)"
+    },
+    {
+      "id": "adaptation.w8.washington.1",
+      "source_id": "edition.w8.washington",
+      "kind": "adaptation",
+      "theme": "generosity",
+      "role": null,
+      "text": "Giving another person an opportunity to use their abilities can be a meaningful source of satisfaction.",
+      "locator": "Passage beginning “Before the end of the year” (excerpt)"
+    },
+    {
+      "id": "adaptation.w8.washington.2",
+      "source_id": "edition.w8.washington",
+      "kind": "adaptation",
+      "theme": "generosity",
+      "role": null,
+      "text": "Your knowledge may be most rewarding when it becomes useful to someone beyond yourself.",
+      "locator": "Passage beginning “Before the end of the year” (excerpt)"
+    },
+    {
+      "id": "quote.w8.schreiner.1",
+      "source_id": "edition.w8.schreiner",
+      "kind": "quote",
+      "theme": "rest",
+      "role": null,
+      "text": "I have worked at the old farm from the sun’s rising till its setting, but I have had time to think, and time to feel.",
+      "locator": "Waldo's account of his journey, passage beginning “Work is good”"
+    },
+    {
+      "id": "adaptation.w8.schreiner.1",
+      "source_id": "edition.w8.schreiner",
+      "kind": "adaptation",
+      "theme": "rest",
+      "role": null,
+      "text": "A day's work deserves intervals in which thought, feeling and imagination can move freely.",
+      "locator": "Waldo's account of his journey, passage beginning “Work is good”"
+    },
+    {
+      "id": "adaptation.w8.schreiner.2",
+      "source_id": "edition.w8.schreiner",
+      "kind": "adaptation",
+      "theme": "rest",
+      "role": null,
+      "text": "Useful work is only one part of a life rich enough to notice its surroundings.",
+      "locator": "Waldo's account of his journey, passage beginning “Work is good”"
+    },
+    {
+      "id": "quote.w8.kabir.1",
+      "source_id": "edition.w8.kabir",
+      "kind": "quote",
+      "theme": "connection",
+      "role": null,
+      "text": "The river and its waves are one",
+      "locator": "Line beginning “The river and its waves” (excerpt)"
+    },
+    {
+      "id": "adaptation.w8.kabir.1",
+      "source_id": "edition.w8.kabir",
+      "kind": "adaptation",
+      "theme": "connection",
+      "role": null,
+      "text": "Different movements may belong to a larger current without losing their individuality.",
+      "locator": "Line beginning “The river and its waves” (excerpt)"
+    },
+    {
+      "id": "adaptation.w8.kabir.2",
+      "source_id": "edition.w8.kabir",
+      "kind": "adaptation",
+      "theme": "connection",
+      "role": null,
+      "text": "A shared world can contain many distinct forms of life.",
+      "locator": "Line beginning “The river and its waves” (excerpt)"
+    },
+    {
+      "id": "quote.w8.tibet.1",
+      "source_id": "edition.w8.tibet",
+      "kind": "quote",
+      "theme": "gratitude",
+      "role": null,
+      "text": "This grain is in return for your kindness to me.",
+      "locator": "Dialogue beginning “This grain is in return” (excerpt)"
+    },
+    {
+      "id": "adaptation.w8.tibet.1",
+      "source_id": "edition.w8.tibet",
+      "kind": "adaptation",
+      "theme": "gratitude",
+      "role": null,
+      "text": "Gratitude sometimes takes the practical form of a gift suited to another person's needs.",
+      "locator": "Dialogue beginning “This grain is in return” (excerpt)"
+    },
+    {
+      "id": "adaptation.w8.tibet.2",
+      "source_id": "edition.w8.tibet",
+      "kind": "adaptation",
+      "theme": "gratitude",
+      "role": null,
+      "text": "Remembering a past kindness can bring warmth into a new encounter.",
+      "locator": "Dialogue beginning “This grain is in return” (excerpt)"
+    },
+    {
+      "id": "adaptation.w8.rizal.1",
+      "source_id": "edition.w8.rizal",
+      "kind": "adaptation",
+      "theme": "understanding",
+      "role": null,
+      "text": "Before judging another person's effort, consider the circumstances in which it was made.",
+      "locator": "Essay on circumstances and social conditions"
+    },
+    {
+      "id": "adaptation.w8.rizal.2",
+      "source_id": "edition.w8.rizal",
+      "kind": "adaptation",
+      "theme": "understanding",
+      "role": null,
+      "text": "A difficulty may become clearer when we look beyond the person experiencing it.",
+      "locator": "Essay on circumstances and social conditions"
+    },
+    {
+      "id": "adaptation.w8.rizal.3",
+      "source_id": "edition.w8.rizal",
+      "kind": "adaptation",
+      "theme": "understanding",
+      "role": null,
+      "text": "A thoughtful explanation makes room for conditions as well as choices.",
+      "locator": "Essay on circumstances and social conditions"
+    },
+    {
+      "id": "adaptation.w8.rizal.4",
+      "source_id": "edition.w8.rizal",
+      "kind": "adaptation",
+      "theme": "understanding",
+      "role": null,
+      "text": "People flourish more readily when the conditions around them allow their abilities to develop.",
+      "locator": "Essay on circumstances and social conditions"
+    },
+    {
+      "id": "adaptation.w8.saadi.1",
+      "source_id": "edition.w8.saadi",
+      "kind": "adaptation",
+      "theme": "moderation",
+      "role": null,
+      "text": "The value of a quiet afternoon need not be measured by what it adds to your possessions.",
+      "locator": "Chapter III — On the Excellence of Contentment"
+    },
+    {
+      "id": "adaptation.w8.saadi.2",
+      "source_id": "edition.w8.saadi",
+      "kind": "adaptation",
+      "theme": "moderation",
+      "role": null,
+      "text": "Contentment can leave ambition intact while making room for what is already sufficient.",
+      "locator": "Chapter III — On the Excellence of Contentment"
+    },
+    {
+      "id": "adaptation.w8.saadi.3",
+      "source_id": "edition.w8.saadi",
+      "kind": "adaptation",
+      "theme": "moderation",
+      "role": null,
+      "text": "A modest meal enjoyed in good company can be richer than its ingredients suggest.",
+      "locator": "Chapter III — On the Excellence of Contentment"
+    },
+    {
+      "id": "adaptation.w8.keller.1",
+      "source_id": "edition.w8.keller",
+      "kind": "adaptation",
+      "theme": "wonder",
+      "role": null,
+      "text": "There are many ways to discover beauty, and sight is only one of them.",
+      "locator": "Autobiographical passages about learning and sensory experience"
+    },
+    {
+      "id": "adaptation.w8.keller.2",
+      "source_id": "edition.w8.keller",
+      "kind": "adaptation",
+      "theme": "wonder",
+      "role": null,
+      "text": "A familiar object can reveal new qualities when explored through a different sense.",
+      "locator": "Autobiographical passages about learning and sensory experience"
+    },
+    {
+      "id": "adaptation.w8.keller.3",
+      "source_id": "edition.w8.keller",
+      "kind": "adaptation",
+      "theme": "wonder",
+      "role": null,
+      "text": "Wonder belongs to the experience of discovery rather than to any single way of perceiving.",
+      "locator": "Autobiographical passages about learning and sensory experience"
+    },
+    {
+      "id": "adaptation.w8.keller.4",
+      "source_id": "edition.w8.keller",
+      "kind": "adaptation",
+      "theme": "wonder",
+      "role": null,
+      "text": "An attentive teacher can open a world of possibilities without deciding which ones a learner must pursue.",
+      "locator": "Autobiographical passages about learning and sensory experience"
+    },
+    {
+      "id": "adaptation.w8.dubois.1",
+      "source_id": "edition.w8.dubois",
+      "kind": "adaptation",
+      "theme": "learning",
+      "role": null,
+      "text": "Learning can broaden a person's choices beyond the immediate demands of a task.",
+      "locator": "Of the Training of Black Men"
+    },
+    {
+      "id": "adaptation.w8.dubois.2",
+      "source_id": "edition.w8.dubois",
+      "kind": "adaptation",
+      "theme": "learning",
+      "role": null,
+      "text": "A worthwhile education makes room for practical skill and independent thought.",
+      "locator": "Of the Training of Black Men"
+    },
+    {
+      "id": "adaptation.w8.dubois.3",
+      "source_id": "edition.w8.dubois",
+      "kind": "adaptation",
+      "theme": "learning",
+      "role": null,
+      "text": "Knowledge can help people participate more fully in the life of their communities.",
+      "locator": "Of the Training of Black Men"
+    }
+  ]
+}

@@ -111,3 +111,7 @@ My direction is to expand the entire wisdom library beyond the initial 477 entri
 ## Library expansion, content v8 — 2026-12-02
 
 My direction remains a substantially larger library. ChatGPT (GPT-6.2) chose 12 documented sayings/maxims and 24 associated reflections plus two original records for each of the 40 existing themes. All additions are available in the three languages; proverbs use the existing quotation mode. The proposed next milestone remains 1,000 records per language, not a final limit. The current D010 update feature, interface and rules are preserved.
+
+## Library milestone, content v9 — 2026-12-02
+
+My direction is to reach the proposed 1,000-entry milestone in all three languages while maintaining cultural diversity. ChatGPT (GPT-6.2) chose two complete messages and three fragments for each of the existing forty themes, five historical excerpts and twenty-four original source-inspired reflections. Nine new bibliographic records include four inspiration-only sources, with no copied passages from those works. Content version advances to 9; rules version 3, local profile, minimal interface and D010 are unchanged. The batch mix is an implementation choice, not a final library limit.

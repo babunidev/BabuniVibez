@@ -6,12 +6,12 @@ The first release is a single installable web app distributed through babuni.dev
 
 | Milestone | State |
 | --- | --- |
-| W0 — Foundation and content reference | Existing: repository, Python reference, 771 bundled English records |
+| W0 — Foundation and content reference | Existing: repository, Python reference, 1,000 bundled English records |
 | W1 — Web application core | Implemented; full-library Node and Chromium checks passed |
 | W2 — Installable offline PWA | Implemented; Chromium offline reload passed; installed-device checks pending |
 | W3 — Security and browser verification | Chromium and WebKit offline and multilingual CI passed; live HTTPS headers, exact bytes and path restrictions verified on vibez.babuni.dev; creative's installation and core interaction test reported; device/OS details and airplane-mode acceptance pending |
 | W4 — babuni.dev landing page and first web publication | App live at https://vibez.babuni.dev/ (2026-12-02, see [hosting](HOSTING.md#live-deployment--2026-12-02)); linked from https://www.babuni.dev/projects/babunivibez/ (babuni.dev eb7d16b) |
-| W5 — World Wisdom Library and localization | Content v8: 771 records per language (2,313 text versions), 45 source records, including 12 added proverbs/maxims; new CI/deployment pending. Proposed milestone: 1,000 per language. |
+| W5 — World Wisdom Library and localization | Content v9: **1,000-entry milestone reached in source**; 1,000 records per language (3,000 text versions), 54 source records. New CI/deployment pending. Continue improving diversity and quality beyond the milestone. |
 | N1 — Native Android and iOS | Deferred until funding exists |
 
 ### W1–W2

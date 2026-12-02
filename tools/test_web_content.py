@@ -21,6 +21,17 @@ def main():
     bundle = normalize(json.loads(module[len(prefix):].strip().removesuffix(';')))
     canonical = normalize(json.loads(json.dumps(export_web_data())))
     ids = {row['id'] for row in bundle['texts']}
+    assert len(ids) == len(bundle['texts'])
+    assert len(ids) >= 1000, 'Multilingual milestone regressed'
+    sources = {row['id'] for row in bundle['sources']}
+    themes = {row['id'] for row in bundle['themes']}
+    assert len(themes) == 40
+    assert all(row['source_id'] in sources and row['theme'] in themes
+               and row['text'].strip() for row in bundle['texts'])
+    reflection_pools = {(row['source_id'], row['theme'])
+                        for row in bundle['texts'] if row['kind'] == 'adaptation'}
+    assert all((row['source_id'], row['theme']) in reflection_pools
+               for row in bundle['texts'] if row['kind'] == 'quote')
     for locale in ('de', 'sv'):
         assert set(bundle['translations'][locale]) == ids
         assert all(isinstance(v, str) and v.strip() for v in bundle['translations'][locale].values())
