@@ -83,3 +83,7 @@ ChatGPT (GPT-6.2) chose the existing babuni.dev reader route, semantic project I
 ## W4 deployment implementation choices — 2026-12-02
 
 ChatGPT (GPT-6.2) chose a separate versioned release root, checksum-derived release identifiers, atomic symlink activation, a 100 MiB archive staging cap and ACME webroot bootstrap. These choices preserve the existing portfolio deployment and its credentials. The new site still requires administrator setup; no production access or actual hosting change is implied.
+
+## W5 content expansion — 2026-12-02
+
+ChatGPT (GPT-6.2) chose to expand every existing theme evenly with observation and encouragement fragments, and to add eight historical excerpt editions with two original reflections each. Content version 5, rules version 3. Existing sources and IDs preserved, including separate bibliographic records where editions differ. No manual editorial approval. Localization remains a separate development step.

@@ -1,5 +1,10 @@
 # Development journal
 
+## 2026-12-02 — More voices in the daily message
+
+With the previous Chromium and WebKit checks and real release staging passing in run 46897943577, development of my daily wisdom library continues while hosting remains unavailable. ChatGPT (GPT-6.2) selected eight historical excerpts from named Project Gutenberg editions, including Japanese tea culture through Kakuzo Okakura, wrote sixteen accompanying reflections and eighty original fragments distributed across the forty existing themes. Excerpt wording was checked against retrieved source text; this does not certify every historical entry or the entire copyright status of every jurisdiction. The new collection is used directly, with no individual editorial approval. Content version 5 changes the deterministic daily selection; rules stay at 3. The web bundle has 437 records. Static checks confirmed unique text/record IDs and valid source/theme/quote-reflection relationships. Canonical export comparison added to CI; runtime results for v5 pending. The deferred native asset remains unchanged. No deployment.
+
+
 ## 2026-12-02 — Verifying the other browser engine
 
 With the server setup still outside the current tool access, work on my first web release continues through browser compatibility and the actual release package. ChatGPT (GPT-6.2) extended the smoke test to Playwright WebKit, added an independent CI job and included staging and activation of the generated ZIP in a temporary directory in the existing release job. The WebKit job does not pretend to be a physical iPhone, and no server credentials or deployment steps were introduced. The new CI results remain to be inspected.

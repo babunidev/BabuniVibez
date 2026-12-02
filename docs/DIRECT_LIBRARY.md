@@ -32,3 +32,7 @@ Run `python3 tools/export_mobile.py app/assets/wisdom.json` to export the conten
 ## Bundled mobile data
 
 The [first mobile prototype](MOBILE_PROTOTYPE.md) includes `app/assets/wisdom.json`, assembled directly from canonical source data by the connector. It contains 333 text records and all current constants; no Python exporter execution or parity check was performed for this asset. The Dart implementation reads it locally. No new historical material was added in this step.
+
+## W5 content v5
+
+The direct builder now preserves optional fragment roles from world_wisdom collections. The new W5 collection adds eight historical excerpts, sixteen inspired reflections and eighty original fragments. Web bundle totals 437, with 32 source records and the same 40 themes, 201 calendar dates and 10 templates. Cache and content version updated; native asset intentionally remains at v4. A semantic comparison of the canonical exporter and the web bundle is now a CI step; no claim of v5 execution until results arrive.

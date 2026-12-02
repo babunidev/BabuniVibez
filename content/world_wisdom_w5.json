@@ -1,0 +1,990 @@
+{
+  "sources": [
+    {
+      "id": "edition.bacon1625",
+      "tradition": "Renaissance philosophy",
+      "author": "Francis Bacon",
+      "title": "Essays",
+      "edition": "1625, historical English text",
+      "url": "https://www.gutenberg.org/cache/epub/575/pg575-images.html",
+      "rights": "Historical work or translation published before 1931; original wording public domain in the US and ordinary Swedish/EU term (author or translator deceased more than 70 years). Only the short historical excerpt, not modern editorial notes or Gutenberg branding. Original accompanying reflections by BabuniVibez / ChatGPT."
+    },
+    {
+      "id": "edition.emerson1841",
+      "tradition": "American transcendentalism",
+      "author": "Ralph Waldo Emerson",
+      "title": "Essays: First Series",
+      "edition": "1841, historical English text",
+      "url": "https://www.gutenberg.org/files/16643/16643-h/16643-h.htm",
+      "rights": "Historical work or translation published before 1931; original wording public domain in the US and ordinary Swedish/EU term (author or translator deceased more than 70 years). Only the short historical excerpt, not modern editorial notes or Gutenberg branding. Original accompanying reflections by BabuniVibez / ChatGPT."
+    },
+    {
+      "id": "edition.thoreau1854",
+      "tradition": "American transcendentalism",
+      "author": "Henry David Thoreau",
+      "title": "Walden",
+      "edition": "1854, historical English text",
+      "url": "https://www.gutenberg.org/cache/epub/205/pg205-images.html",
+      "rights": "Historical work or translation published before 1931; original wording public domain in the US and ordinary Swedish/EU term (author or translator deceased more than 70 years). Only the short historical excerpt, not modern editorial notes or Gutenberg branding. Original accompanying reflections by BabuniVibez / ChatGPT."
+    },
+    {
+      "id": "edition.tagore1912",
+      "tradition": "Bengali literature",
+      "author": "Rabindranath Tagore",
+      "title": "Gitanjali",
+      "edition": "1912 English rendering by the author",
+      "url": "https://www.gutenberg.org/files/7164/7164-h/7164-h.htm",
+      "rights": "Historical work or translation published before 1931; original wording public domain in the US and ordinary Swedish/EU term (author or translator deceased more than 70 years). Only the short historical excerpt, not modern editorial notes or Gutenberg branding. Original accompanying reflections by BabuniVibez / ChatGPT."
+    },
+    {
+      "id": "edition.montaignecotton",
+      "tradition": "French Renaissance philosophy",
+      "author": "Michel de Montaigne",
+      "title": "Essays",
+      "edition": "Charles Cotton translation, W. C. Hazlitt edition, 1877",
+      "url": "https://www.gutenberg.org/cache/epub/3586/pg3586.html",
+      "rights": "Historical work or translation published before 1931; original wording public domain in the US and ordinary Swedish/EU term (author or translator deceased more than 70 years). Only the short historical excerpt, not modern editorial notes or Gutenberg branding. Original accompanying reflections by BabuniVibez / ChatGPT."
+    },
+    {
+      "id": "edition.aristotlechase",
+      "tradition": "Ancient Greek philosophy",
+      "author": "Aristotle",
+      "title": "Nicomachean Ethics",
+      "edition": "D. P. Chase translation, first published 1847",
+      "url": "https://www.gutenberg.org/files/8438/8438-h/8438-h.htm",
+      "rights": "Historical work or translation published before 1931; original wording public domain in the US and ordinary Swedish/EU term (author or translator deceased more than 70 years). Only the short historical excerpt, not modern editorial notes or Gutenberg branding. Original accompanying reflections by BabuniVibez / ChatGPT."
+    },
+    {
+      "id": "edition.laozi33",
+      "tradition": "Taoism",
+      "author": "Laozi (traditional attribution)",
+      "title": "Tao Teh King",
+      "edition": "James Legge, 1891 translation",
+      "url": "https://www.gutenberg.org/cache/epub/216/pg216-images.html",
+      "rights": "Historical work or translation published before 1931; original wording public domain in the US and ordinary Swedish/EU term (author or translator deceased more than 70 years). Only the short historical excerpt, not modern editorial notes or Gutenberg branding. Original accompanying reflections by BabuniVibez / ChatGPT."
+    },
+    {
+      "id": "edition.okakura1906",
+      "tradition": "Japanese aesthetics and tea culture",
+      "author": "Kakuzo Okakura",
+      "title": "The Book of Tea",
+      "edition": "1906, original English text",
+      "url": "https://www.gutenberg.org/cache/epub/769/pg769-images.html",
+      "rights": "Historical work or translation published before 1931; original wording public domain in the US and ordinary Swedish/EU term (author or translator deceased more than 70 years). Only the short historical excerpt, not modern editorial notes or Gutenberg branding. Original accompanying reflections by BabuniVibez / ChatGPT."
+    }
+  ],
+  "entries": [
+    {
+      "id": "quote.bacon1625.1",
+      "source_id": "edition.bacon1625",
+      "kind": "quote",
+      "theme": "learning",
+      "locator": "Of Studies",
+      "text": "STUDIES serve for delight, for ornament, and for ability."
+    },
+    {
+      "id": "adaptation.bacon1625.1",
+      "source_id": "edition.bacon1625",
+      "kind": "adaptation",
+      "theme": "learning",
+      "locator": "Of Studies",
+      "text": "Knowledge need not always serve a practical goal; the pleasure of discovering something has value in itself."
+    },
+    {
+      "id": "adaptation.bacon1625.2",
+      "source_id": "edition.bacon1625",
+      "kind": "adaptation",
+      "theme": "learning",
+      "locator": "Of Studies",
+      "text": "Something you learn for enjoyment today may become useful in an unexpected way."
+    },
+    {
+      "id": "quote.emerson1841.1",
+      "source_id": "edition.emerson1841",
+      "kind": "quote",
+      "theme": "confidence",
+      "locator": "Self-Reliance (short excerpt; footnote omitted)",
+      "text": "Trust thyself:"
+    },
+    {
+      "id": "adaptation.emerson1841.1",
+      "source_id": "edition.emerson1841",
+      "kind": "adaptation",
+      "theme": "confidence",
+      "locator": "Self-Reliance (short excerpt; footnote omitted)",
+      "text": "Your own considered judgment deserves a place beside the advice you receive from others."
+    },
+    {
+      "id": "adaptation.emerson1841.2",
+      "source_id": "edition.emerson1841",
+      "kind": "adaptation",
+      "theme": "confidence",
+      "locator": "Self-Reliance (short excerpt; footnote omitted)",
+      "text": "Confidence can begin with listening carefully to what you already understand."
+    },
+    {
+      "id": "quote.thoreau1854.1",
+      "source_id": "edition.thoreau1854",
+      "kind": "quote",
+      "theme": "simplicity",
+      "locator": "Where I Lived, and What I Lived For",
+      "text": "Simplify, simplify."
+    },
+    {
+      "id": "adaptation.thoreau1854.1",
+      "source_id": "edition.thoreau1854",
+      "kind": "adaptation",
+      "theme": "simplicity",
+      "locator": "Where I Lived, and What I Lived For",
+      "text": "Leaving one unnecessary obligation aside may give a meaningful task more room."
+    },
+    {
+      "id": "adaptation.thoreau1854.2",
+      "source_id": "edition.thoreau1854",
+      "kind": "adaptation",
+      "theme": "simplicity",
+      "locator": "Where I Lived, and What I Lived For",
+      "text": "A less complicated choice can sometimes be the more thoughtful one."
+    },
+    {
+      "id": "quote.tagore1912.1",
+      "source_id": "edition.tagore1912",
+      "kind": "quote",
+      "theme": "connection",
+      "locator": "Poem 69",
+      "text": "The same stream of life that runs through my veins night and day runs through the world and dances in rhythmic measures."
+    },
+    {
+      "id": "adaptation.tagore1912.1",
+      "source_id": "edition.tagore1912",
+      "kind": "adaptation",
+      "theme": "connection",
+      "locator": "Poem 69",
+      "text": "A moment outdoors can remind you that your life belongs to a much larger living world."
+    },
+    {
+      "id": "adaptation.tagore1912.2",
+      "source_id": "edition.tagore1912",
+      "kind": "adaptation",
+      "theme": "connection",
+      "locator": "Poem 69",
+      "text": "Notice a rhythm of nature that exists alongside the rhythm of your own day."
+    },
+    {
+      "id": "quote.montaignecotton.1",
+      "source_id": "edition.montaignecotton",
+      "kind": "quote",
+      "theme": "self_respect",
+      "locator": "Of Solitude",
+      "text": "The greatest thing in the world is for a man to know that he is his own."
+    },
+    {
+      "id": "adaptation.montaignecotton.1",
+      "source_id": "edition.montaignecotton",
+      "kind": "adaptation",
+      "theme": "self_respect",
+      "locator": "Of Solitude",
+      "text": "Quiet time can help you hear your own preferences without needing anyone else's permission."
+    },
+    {
+      "id": "adaptation.montaignecotton.2",
+      "source_id": "edition.montaignecotton",
+      "kind": "adaptation",
+      "theme": "self_respect",
+      "locator": "Of Solitude",
+      "text": "Your company can be worth enjoying, even when nobody else is present."
+    },
+    {
+      "id": "quote.aristotlechase.1",
+      "source_id": "edition.aristotlechase",
+      "kind": "quote",
+      "theme": "growth",
+      "locator": "Book II (excerpt)",
+      "text": "the habits are produced from the acts of working like to them:"
+    },
+    {
+      "id": "adaptation.aristotlechase.1",
+      "source_id": "edition.aristotlechase",
+      "kind": "adaptation",
+      "theme": "growth",
+      "locator": "Book II (excerpt)",
+      "text": "A habit grows through the shape of the actions you repeat, not merely the intentions you hold."
+    },
+    {
+      "id": "adaptation.aristotlechase.2",
+      "source_id": "edition.aristotlechase",
+      "kind": "adaptation",
+      "theme": "growth",
+      "locator": "Book II (excerpt)",
+      "text": "Choose one small action that resembles the quality you wish to develop."
+    },
+    {
+      "id": "quote.laozi33.1",
+      "source_id": "edition.laozi33",
+      "kind": "quote",
+      "theme": "clarity",
+      "locator": "Chapter 33",
+      "text": "He who knows other men is discerning; he who knows himself is intelligent."
+    },
+    {
+      "id": "adaptation.laozi33.1",
+      "source_id": "edition.laozi33",
+      "kind": "adaptation",
+      "theme": "clarity",
+      "locator": "Chapter 33",
+      "text": "Understanding your own motives can make a conversation gentler and more honest."
+    },
+    {
+      "id": "adaptation.laozi33.2",
+      "source_id": "edition.laozi33",
+      "kind": "adaptation",
+      "theme": "clarity",
+      "locator": "Chapter 33",
+      "text": "Give one of your familiar reactions the same patient attention you would offer another person."
+    },
+    {
+      "id": "quote.okakura1906.1",
+      "source_id": "edition.okakura1906",
+      "kind": "quote",
+      "theme": "wonder",
+      "locator": "I. The Cup of Humanity",
+      "text": "Teaism is a cult founded on the adoration of the beautiful among the sordid facts of everyday existence."
+    },
+    {
+      "id": "adaptation.okakura1906.1",
+      "source_id": "edition.okakura1906",
+      "kind": "adaptation",
+      "theme": "wonder",
+      "locator": "I. The Cup of Humanity",
+      "text": "Beauty does not require perfect surroundings; a modest daily ritual can make it visible."
+    },
+    {
+      "id": "adaptation.okakura1906.2",
+      "source_id": "edition.okakura1906",
+      "kind": "adaptation",
+      "theme": "wonder",
+      "locator": "I. The Cup of Humanity",
+      "text": "A cup, a flower or a patch of afternoon light can be an occasion for attention."
+    },
+    {
+      "id": "w5.acceptance.observation.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "acceptance",
+      "role": "observation",
+      "text": "Some circumstances remain beyond the reach of a careful plan.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.acceptance.encouragement.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "acceptance",
+      "role": "encouragement",
+      "text": "Leave room for what is present before deciding what to change.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.balance.observation.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "balance",
+      "role": "observation",
+      "text": "A day can hold both useful effort and unhurried moments.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.balance.encouragement.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "balance",
+      "role": "encouragement",
+      "text": "Give one neglected part of your day a little space.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.belonging.observation.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "belonging",
+      "role": "observation",
+      "text": "Familiarity often grows through ordinary shared routines.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.belonging.encouragement.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "belonging",
+      "role": "encouragement",
+      "text": "Make room for a conversation in which you can be yourself.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.change.observation.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "change",
+      "role": "observation",
+      "text": "An altered routine can reveal details that familiarity once concealed.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.change.encouragement.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "change",
+      "role": "encouragement",
+      "text": "Notice one possibility in the change before you.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.clarity.observation.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "clarity",
+      "role": "observation",
+      "text": "A tangled question sometimes becomes simpler when written down.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.clarity.encouragement.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "clarity",
+      "role": "encouragement",
+      "text": "Give the most important part of a decision your attention.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.compassion.observation.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "compassion",
+      "role": "observation",
+      "text": "A person's difficult moment may be invisible to everyone nearby.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.compassion.encouragement.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "compassion",
+      "role": "encouragement",
+      "text": "Offer understanding without assuming you know the whole story.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.confidence.observation.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "confidence",
+      "role": "observation",
+      "text": "Competence often develops quietly before it becomes obvious.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.confidence.encouragement.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "confidence",
+      "role": "encouragement",
+      "text": "Remember a skill that once felt unfamiliar to you.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.connection.observation.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "connection",
+      "role": "observation",
+      "text": "Even a brief exchange can make a place feel less anonymous.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.connection.encouragement.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "connection",
+      "role": "encouragement",
+      "text": "Give a familiar person your undivided attention for a moment.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.courage.observation.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "courage",
+      "role": "observation",
+      "text": "A brave act can be as modest as saying something true.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.courage.encouragement.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "courage",
+      "role": "encouragement",
+      "text": "Choose a manageable act of courage rather than an impressive one.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.creativity.observation.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "creativity",
+      "role": "observation",
+      "text": "An unexpected combination can make familiar materials interesting again.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.creativity.encouragement.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "creativity",
+      "role": "encouragement",
+      "text": "Allow yourself one experiment whose result does not need to be perfect.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.curiosity.observation.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "curiosity",
+      "role": "observation",
+      "text": "The ordinary world contains details that hurried attention overlooks.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.curiosity.encouragement.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "curiosity",
+      "role": "encouragement",
+      "text": "Follow a small question simply because it interests you.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.flexibility.observation.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "flexibility",
+      "role": "observation",
+      "text": "A different route can reach a worthwhile destination.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.flexibility.encouragement.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "flexibility",
+      "role": "encouragement",
+      "text": "Consider one alternative before insisting on the original plan.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.forgiveness.observation.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "forgiveness",
+      "role": "observation",
+      "text": "Releasing a grievance and restoring trust are different choices.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.forgiveness.encouragement.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "forgiveness",
+      "role": "encouragement",
+      "text": "Allow yourself to move at a pace that respects your boundaries.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.freedom.observation.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "freedom",
+      "role": "observation",
+      "text": "A genuine choice may exist even within a limited set of options.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.freedom.encouragement.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "freedom",
+      "role": "encouragement",
+      "text": "Notice where you can act according to your own values.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.friendship.observation.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "friendship",
+      "role": "observation",
+      "text": "Shared laughter can give an ordinary afternoon a lasting place in memory.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.friendship.encouragement.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "friendship",
+      "role": "encouragement",
+      "text": "Make a small gesture that reminds a friend they are remembered.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.generosity.observation.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "generosity",
+      "role": "observation",
+      "text": "Time and careful attention can be gifts as real as objects.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.generosity.encouragement.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "generosity",
+      "role": "encouragement",
+      "text": "Share something freely within the limits of what you can afford to give.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.gratitude.observation.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "gratitude",
+      "role": "observation",
+      "text": "Many welcome things arrive without announcing their importance.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.gratitude.encouragement.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "gratitude",
+      "role": "encouragement",
+      "text": "Take a moment to appreciate one useful kindness.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.growth.observation.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "growth",
+      "role": "observation",
+      "text": "A small improvement can be difficult to see from one day to the next.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.growth.encouragement.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "growth",
+      "role": "encouragement",
+      "text": "Compare your understanding with where it began, not with someone else's.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.harmony.observation.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "harmony",
+      "role": "observation",
+      "text": "Differences need not disappear for people to cooperate well.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.harmony.encouragement.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "harmony",
+      "role": "encouragement",
+      "text": "Look for a point of agreement that leaves room for individuality.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.hope.observation.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "hope",
+      "role": "observation",
+      "text": "An unfinished story still contains possibilities that cannot yet be seen.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.hope.encouragement.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "hope",
+      "role": "encouragement",
+      "text": "Keep a little room in your plans for a welcome outcome.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.humility.observation.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "humility",
+      "role": "observation",
+      "text": "Every perspective leaves something outside its field of view.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.humility.encouragement.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "humility",
+      "role": "encouragement",
+      "text": "Let someone else's experience teach you something unexpected.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.integrity.observation.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "integrity",
+      "role": "observation",
+      "text": "Quiet decisions can express values more clearly than public declarations.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.integrity.encouragement.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "integrity",
+      "role": "encouragement",
+      "text": "Give one ordinary choice the care your principles deserve.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.joy.observation.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "joy",
+      "role": "observation",
+      "text": "A passing delight does not have to become a lasting possession.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.joy.encouragement.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "joy",
+      "role": "encouragement",
+      "text": "Enjoy something good without asking how long it will last.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.kindness.observation.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "kindness",
+      "role": "observation",
+      "text": "A gentle gesture can make an otherwise ordinary encounter memorable.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.kindness.encouragement.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "kindness",
+      "role": "encouragement",
+      "text": "Choose a considerate word when the opportunity arises.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.learning.observation.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "learning",
+      "role": "observation",
+      "text": "A useful lesson may begin with discovering an error.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.learning.encouragement.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "learning",
+      "role": "encouragement",
+      "text": "Give yourself time to practice something unfamiliar.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.moderation.observation.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "moderation",
+      "role": "observation",
+      "text": "Enough can be a satisfying measure even when more is available.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.moderation.encouragement.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "moderation",
+      "role": "encouragement",
+      "text": "Choose a pace that leaves energy for the rest of the day.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.optimism.observation.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "optimism",
+      "role": "observation",
+      "text": "A promising possibility can coexist with uncertainty.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.optimism.encouragement.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "optimism",
+      "role": "encouragement",
+      "text": "Notice what might work without dismissing what is difficult.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.patience.observation.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "patience",
+      "role": "observation",
+      "text": "Some progress happens on a timescale no amount of hurry can shorten.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.patience.encouragement.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "patience",
+      "role": "encouragement",
+      "text": "Let a worthwhile process unfold without forcing its result.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.peace.observation.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "peace",
+      "role": "observation",
+      "text": "A quiet place need not be far from the activities of daily life.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.peace.encouragement.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "peace",
+      "role": "encouragement",
+      "text": "Make a few minutes available for something calm.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.perseverance.observation.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "perseverance",
+      "role": "observation",
+      "text": "Repeated modest efforts can build something surprisingly substantial.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.perseverance.encouragement.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "perseverance",
+      "role": "encouragement",
+      "text": "Return to a useful task for one manageable interval.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.presence.observation.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "presence",
+      "role": "observation",
+      "text": "The texture of a moment can be lost when attention is elsewhere.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.presence.encouragement.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "presence",
+      "role": "encouragement",
+      "text": "Notice a sound, a color or a sensation that belongs to this moment.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.purpose.observation.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "purpose",
+      "role": "observation",
+      "text": "Meaning often appears in the care given to unremarkable work.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.purpose.encouragement.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "purpose",
+      "role": "encouragement",
+      "text": "Choose one action that reflects what matters to you.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.renewal.observation.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "renewal",
+      "role": "observation",
+      "text": "A familiar routine can feel different after a little distance.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.renewal.encouragement.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "renewal",
+      "role": "encouragement",
+      "text": "Give something you enjoy a fresh beginning.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.resilience.observation.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "resilience",
+      "role": "observation",
+      "text": "Recovering strength can include a period of doing less.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.resilience.encouragement.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "resilience",
+      "role": "encouragement",
+      "text": "Make a choice that supports your ability to continue.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.rest.observation.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "rest",
+      "role": "observation",
+      "text": "A quiet interval can have value without producing anything.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.rest.encouragement.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "rest",
+      "role": "encouragement",
+      "text": "Allow a little time to belong to rest alone.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.self_respect.observation.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "self_respect",
+      "role": "observation",
+      "text": "Personal limits can express care rather than indifference.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.self_respect.encouragement.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "self_respect",
+      "role": "encouragement",
+      "text": "Treat one of your own needs as worthy of consideration.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.simplicity.observation.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "simplicity",
+      "role": "observation",
+      "text": "A clear surface can make a single meaningful object more visible.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.simplicity.encouragement.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "simplicity",
+      "role": "encouragement",
+      "text": "Remove one unnecessary complication from a familiar task.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.trust.observation.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "trust",
+      "role": "observation",
+      "text": "Reliable actions over time can give a relationship a steadier foundation.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.trust.encouragement.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "trust",
+      "role": "encouragement",
+      "text": "Let trust grow through the choices that genuinely support it.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.understanding.observation.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "understanding",
+      "role": "observation",
+      "text": "A thoughtful question can reveal what an argument has overlooked.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.understanding.encouragement.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "understanding",
+      "role": "encouragement",
+      "text": "Listen for the experience behind another person's explanation.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.wonder.observation.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "wonder",
+      "role": "observation",
+      "text": "Even a well-known place changes with the light and weather.",
+      "locator": "W5 original project collection"
+    },
+    {
+      "id": "w5.wonder.encouragement.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "theme": "wonder",
+      "role": "encouragement",
+      "text": "Look at something familiar as though encountering it for the first time.",
+      "locator": "W5 original project collection"
+    }
+  ]
+}

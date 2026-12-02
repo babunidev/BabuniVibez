@@ -26,6 +26,7 @@ jobs:
           python-version: '3.13'
       - name: Check full committed library and HTTP responses
         run: |
+          python tools/test_web_content.py
           node tools/test_web_engine.mjs
           python tools/test_web_http.py
           python tools/test_web_release.py

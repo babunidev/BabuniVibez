@@ -53,3 +53,7 @@ The nginx example now points at the dedicated current symlink and retains a sepa
 ## WebKit verification preparation
 
 The same browser smoke test is configured for Playwright WebKit as an additional independent CI job. It covers the actual offline cache and profile lifecycle rather than just user-agent emulation. Linux WebKit is useful engine-level evidence but does not establish iOS Home Screen installation or Safari OS integration. Results pending.
+
+## Cross-engine CI evidence (2026-12-02)
+
+[Run 46897943577](https://github.com/babunidev/BabuniVibez/actions/runs/46897943577) passed both jobs on the v4 library: WebKit 27.2 (18 public-only requests), Chromium 159.0.8154.6 (17), actual offline reload, stable message, edit, erase, credits, headers, mobile viewport, six packaging/deployment tests and actual release staging with unchanged public bytes. Linux WebKit is not a physical iPhone/Safari installation. The v5 expansion requires its own CI result; no production deployment occurred.

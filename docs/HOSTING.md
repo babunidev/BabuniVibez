@@ -48,3 +48,5 @@ No production commands, SSH login, DNS change, certificate issuance, live nginx 
 ## Actual release staging in CI
 
 The release workflow now stages and activates its generated ZIP in an isolated temporary directory and compares the public bytes with the checked-in files before uploading the artifact. This tests the same installer intended for the VPS, without touching any server or requiring credentials. The actual workflow outcome remains to be inspected.
+
+CI run 46897943577 also passed actual v4 release staging and activation with byte-for-byte comparison. VPS still not configured.

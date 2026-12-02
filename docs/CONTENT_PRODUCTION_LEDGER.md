@@ -40,3 +40,7 @@ Incorporated in the new builder: existing 280 original text records, nine histor
 ### 2026-12-01 — Expansion batch 2
 
 13 additional historical-work references, 26 original inspired reflections, no additional verbatim quotes. Total expected 333 text records. References are bibliographic pointers, not independently verified editions. Direct builder includes the new collection without manual approvals.
+
+### 2026-12-02 — W5 batch 3 (content v5)
+
+Added `content/world_wisdom_w5.json`: eight historical quote entries from Bacon, Emerson, Thoreau, Tagore, Montaigne, Aristotle, Laozi and Okakura, sixteen original associated reflections and eighty original fragments (one observation and one encouragement per theme). Named source editions and locators in the collection; retrieved historical wording checked. Total web records: 437 = 120 full original + 240 fragments + 60 adaptations + 17 quotes. Source records: 32 (30 historical work/edition records plus original writing and calendar provenance). Not 30 distinct traditions. Rules version 3 unchanged. No individual review state; canonical exporter comparison configured in CI. Native asset deferred at v4. German/Swedish localization not yet added.

@@ -106,3 +106,8 @@ Source and documentation by ChatGPT (GPT-6.2).
 ### Cross-engine and release transfer checks (2026-12-02)
 - Extended the browser smoke test to Playwright WebKit and added a separate CI job.
 - Added actual generated-release staging, activation, checksum and source-byte comparison in the Chromium release job. No deployment. New CI results pending.
+
+### W5 — World wisdom expansion, content v5 (2026-12-02)
+- Added eight historical excerpts from specified editions, sixteen original accompanying reflections and eighty original observation/encouragement fragments across all forty themes.
+- Direct loader accepts fragment roles from the new collection; bundled web content updated to 437 records and 32 sources, with refreshed cache fingerprints. Rules unchanged at v3; deferred Flutter asset remains at v4.
+- Added canonical export comparison to web CI. Prior v4 Chromium and WebKit CI and actual release staging passed in run 46897943577. New content v5 runtime checks pending.
