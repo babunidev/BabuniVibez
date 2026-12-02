@@ -54,7 +54,7 @@ def build():
     db.executemany('INSERT INTO chinese_new_year VALUES (?,?,?)',
                    [(int(y),d,calendar['source']) for y,d in sorted(calendar['dates'].items())])
     db.executemany('INSERT INTO metadata VALUES (?,?)',
-                   [('schema_version','2'),('content_version','5'),('rules_version','3'),('locale','en')])
+                   [('schema_version','2'),('content_version','6'),('rules_version','3'),('locale','en')])
     db.commit()
     return db
 

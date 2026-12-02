@@ -1,12 +1,12 @@
 // Generated asset fingerprints use Git blob SHA-1 for version consistency, not authentication.
-const VERSION = "w5-1c8c24e3fc07";
+const VERSION = "w5-locale-f6fb47aaf551";
 const ASSETS = {
-  "index.html": "1559a245c295468ddd5499522404290d1c82fce9",
-  "style.css": "7add4eb415c0c3eabb73a23cc9fe51ab7c004be0",
-  "app.mjs": "842e7213ecb27c90cd0f738408d721904ff4dda7",
-  "engine.mjs": "f577d67b6248ce4746353d708b74e2ea75794e94",
-  "wisdom-data.mjs": "2b933ff21ca97c6830ee3108f6e7355474d869a5",
-  "install.mjs": "9a99ee4a81460bacf4d0840992c86620f3849061",
+  "index.html": "0316e3eb528a9a85f364fc01e5b62c79a3a5c9a1",
+  "style.css": "bfc1519b7eee071a588562a54172c9b310fd7f47",
+  "app.mjs": "365c8d39816867a64c5dcbe76c1027ed05ea0f7c",
+  "engine.mjs": "487fc086e938a8876693c908b5561b4aaee0de3b",
+  "wisdom-data.mjs": "f45a987658e61d37c3844f32631f1bbe4c7c619e",
+  "install.mjs": "e6195759c431392a06198e81eff08f36cd77a434",
   "manifest.webmanifest": "2d58ad304e9fb1957fffbef9063b28ad66f8da03",
   "icons/icon-180.png": "ec51e4a6d16706793a1b9cc9be13cf70144fb958",
   "icons/icon-192.png": "1d6010e66d1953590f64ab2be99ba93e3bc7ee38",

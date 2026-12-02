@@ -54,3 +54,7 @@ dialog::backdrop { background:#151b1499; }
 .install-area button { padding:.4rem .6rem; }
 footer { align-items:flex-end; }
 @media (max-width:380px) { footer { align-items:center; flex-wrap:wrap; } }
+
+.language-control { display:flex; align-items:center; gap:.4rem; color:var(--muted); font-size:.85rem; }
+.language-control select { font:inherit; color:var(--ink); background:var(--panel); border:1px solid var(--line); border-radius:.6rem; padding:.45rem; min-height:44px; }
+.top { flex-wrap:wrap; }

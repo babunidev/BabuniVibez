@@ -48,3 +48,7 @@ The existing browser smoke test now accepts `--engine webkit --bundled` in addit
 ## Cross-engine CI evidence (2026-12-02)
 
 [Run 46897943577](https://github.com/babunidev/BabuniVibez/actions/runs/46897943577) passed both jobs on the v4 library: WebKit 27.2 (18 public-only requests), Chromium 159.0.8154.6 (17), actual offline reload, stable message, edit, erase, credits, headers, mobile viewport, six packaging/deployment tests and actual release staging with unchanged public bytes. Linux WebKit is not a physical iPhone/Safari installation. The v5 expansion requires its own CI result; no production deployment occurred.
+
+## Content v5 and v6 verification
+
+Run 46903902830 passed WebKit but the web job failed at the canonical export symbolism comparison. Content v6 normalizes the canonical structure through JSON to account for tuple/list differences and includes multilingual selection tests. The new CI outcome remains to be verified; do not treat v5 as an uploaded successful release artifact.

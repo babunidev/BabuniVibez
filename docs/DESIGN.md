@@ -34,3 +34,7 @@ The web prototype implements one birthday input, one daily message, copy, option
 ## W2 installation experience
 
 The web prototype now has a provisional olive-and-sun app icon, install button, manual installation instructions and offline/update status. No timed reminder control or push service. See [PWA installation](PWA_INSTALLATION.md).
+
+## Multilingual preview
+
+English, Deutsch and Svenska are selectable before and after onboarding. The chosen language is stored locally. Translated interface and installation status are included; German/Swedish use eighty complete originals each until other categories are translated. A visible preview note explains this. Bibliographic metadata remains as recorded. See [localization](LOCALIZATION.md).

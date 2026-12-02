@@ -1,6 +1,6 @@
 """Verify the bundled web data against the direct library exporter."""
 import json
-from export_mobile import export
+from export_web import export_web_data
 from prototype import ROOT
 
 
@@ -19,7 +19,7 @@ def main():
     prefix = '// Generated from the canonical bundled library. Do not edit by hand.\nexport default '
     assert module.startswith(prefix)
     bundle = normalize(json.loads(module[len(prefix):].strip().removesuffix(';')))
-    canonical = normalize(export())
+    canonical = normalize(json.loads(json.dumps(export_web_data())))
     for key in canonical:
         assert canonical[key] == bundle[key], f'Web content differs from canonical export: {key}'
     print(f"PASS: canonical SQLite export matches bundled web data ({len(bundle['texts'])} texts)")

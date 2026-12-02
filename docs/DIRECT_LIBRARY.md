@@ -36,3 +36,7 @@ The [first mobile prototype](MOBILE_PROTOTYPE.md) includes `app/assets/wisdom.js
 ## W5 content v5
 
 The direct builder now preserves optional fragment roles from world_wisdom collections. The new W5 collection adds eight historical excerpts, sixteen inspired reflections and eighty original fragments. Web bundle totals 437, with 32 source records and the same 40 themes, 201 calendar dates and 10 templates. Cache and content version updated; native asset intentionally remains at v4. A semantic comparison of the canonical exporter and the web bundle is now a CI step; no claim of v5 execution until results arrive.
+
+## W5 content v6
+
+The direct English builder includes forty additional complete originals. Web export also includes content/web_translations.json (80 German and 80 Swedish messages). The canonical comparison normalizes JSON tuples/lists; prior v5 comparison failed at symbolism. Content v6, rules v3, 477 English records. Localized selection is implemented in the web engine; the Python reference remains English. See [localization](LOCALIZATION.md).

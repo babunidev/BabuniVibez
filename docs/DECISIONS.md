@@ -87,3 +87,7 @@ ChatGPT (GPT-6.2) chose a separate versioned release root, checksum-derived rele
 ## W5 content expansion — 2026-12-02
 
 ChatGPT (GPT-6.2) chose to expand every existing theme evenly with observation and encouragement fragments, and to add eight historical excerpt editions with two original reflections each. Content version 5, rules version 3. Existing sources and IDs preserved, including separate bibliographic records where editions differ. No manual editorial approval. Localization remains a separate development step.
+
+## W5 localization implementation choice — 2026-12-02
+
+ChatGPT (GPT-6.2) chose English as default, a separate local language preference and a first complete-message-only preview in German and Swedish. The language can change selected message IDs; birthday and seed remain unchanged. This reversible choice avoids mixed-language messages until quote and fragment translations are available. No translation service or separate locale download.

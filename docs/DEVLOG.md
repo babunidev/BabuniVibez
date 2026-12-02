@@ -1,5 +1,10 @@
 # Development journal
 
+## 2026-12-02 — A first multilingual experience
+
+The daily message should eventually be available beyond English. ChatGPT (GPT-6.2) wrote forty new original messages and translated these plus forty existing originals into German and Swedish. The app now has a local language preference, localized interface and a deterministic pool of eighty complete messages per translated language. All forty themes are present; historical excerpts and composed fragments remain English-only for now. Language changes can select a different message, and the UI explains the preview. The previous v5 canonical export comparison failed at symbolism, while WebKit passed; JSON normalization addresses the likely tuple/list discrepancy. New multilingual tests and refreshed offline fingerprints are in place, but the new runtime results are pending. No public deployment or native-speaker verification.
+
+
 ## 2026-12-02 — More voices in the daily message
 
 With the previous Chromium and WebKit checks and real release staging passing in run 46897943577, development of my daily wisdom library continues while hosting remains unavailable. ChatGPT (GPT-6.2) selected eight historical excerpts from named Project Gutenberg editions, including Japanese tea culture through Kakuzo Okakura, wrote sixteen accompanying reflections and eighty original fragments distributed across the forty existing themes. Excerpt wording was checked against retrieved source text; this does not certify every historical entry or the entire copyright status of every jurisdiction. The new collection is used directly, with no individual editorial approval. Content version 5 changes the deterministic daily selection; rules stay at 3. The web bundle has 437 records. Static checks confirmed unique text/record IDs and valid source/theme/quote-reflection relationships. Canonical export comparison added to CI; runtime results for v5 pending. The deferred native asset remains unchanged. No deployment.

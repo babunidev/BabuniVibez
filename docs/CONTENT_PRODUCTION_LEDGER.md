@@ -44,3 +44,7 @@ Incorporated in the new builder: existing 280 original text records, nine histor
 ### 2026-12-02 — W5 batch 3 (content v5)
 
 Added `content/world_wisdom_w5.json`: eight historical quote entries from Bacon, Emerson, Thoreau, Tagore, Montaigne, Aristotle, Laozi and Okakura, sixteen original associated reflections and eighty original fragments (one observation and one encouragement per theme). Named source editions and locators in the collection; retrieved historical wording checked. Total web records: 437 = 120 full original + 240 fragments + 60 adaptations + 17 quotes. Source records: 32 (30 historical work/edition records plus original writing and calendar provenance). Not 30 distinct traditions. Rules version 3 unchanged. No individual review state; canonical exporter comparison configured in CI. Native asset deferred at v4. German/Swedish localization not yet added.
+
+### 2026-12-02 — W5 multilingual batch (content v6)
+
+Forty new original messages, one per theme, and German/Swedish translations of these plus forty previous originals. English totals 477 records: 160 full originals, 240 fragments, 60 adaptations, 17 quotes. Translation map has 80 entries per language; not 160 new source records. Same 32 sources, 40 themes, rules v3. Localized complete-message selection and interface added. No quote or fragment translations yet. Static IDs and counts checked; CI pending. See [localization](LOCALIZATION.md).

@@ -111,3 +111,8 @@ Source and documentation by ChatGPT (GPT-6.2).
 - Added eight historical excerpts from specified editions, sixteen original accompanying reflections and eighty original observation/encouragement fragments across all forty themes.
 - Direct loader accepts fragment roles from the new collection; bundled web content updated to 437 records and 32 sources, with refreshed cache fingerprints. Rules unchanged at v3; deferred Flutter asset remains at v4.
 - Added canonical export comparison to web CI. Prior v4 Chromium and WebKit CI and actual release staging passed in run 46897943577. New content v5 runtime checks pending.
+
+### W5 — Multilingual preview, content v6 (2026-12-02)
+- Added forty complete original messages and eighty translations per language (German and Swedish), covering all forty themes.
+- Added local language selection, translated UI and offline status, deterministic translated complete-message pools; English retains full quote/composition modes.
+- Included translation map in canonical web exporter; normalized tuple/list comparison after the v5 symbolism mismatch. Updated cache fingerprints and multilingual Node/Chromium/WebKit checks; new CI results pending.

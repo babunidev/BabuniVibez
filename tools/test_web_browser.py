@@ -60,6 +60,21 @@ def run(executable, engine='chromium'):
                 expect(page.locator('#daily')).to_be_visible()
                 expect(page.locator('#message')).to_have_text(initial)
                 expect(page.locator('#offline-state')).to_have_text('Offline ready', timeout=10000)
+                # Language selection must work while disconnected and survive reload.
+                page.locator('#language').select_option('de')
+                expect(page.locator('#daily')).to_be_visible()
+                expect(page.locator('#offline-state')).to_have_text('Offline bereit')
+                assert page.locator('html').get_attribute('lang') == 'de'
+                german = page.locator('#message').inner_text()
+                page.reload(wait_until='load')
+                expect(page.locator('#message')).to_have_text(german)
+                expect(page.locator('#offline-state')).to_have_text('Offline bereit', timeout=10000)
+                page.locator('#language').select_option('sv')
+                expect(page.locator('#daily')).to_be_visible()
+                assert page.locator('html').get_attribute('lang') == 'sv'
+                expect(page.locator('#offline-state')).to_have_text('Redo offline')
+                page.locator('#language').select_option('en')
+                expect(page.locator('#message')).to_have_text(initial)
                 page.locator('#settings-button').click()
                 page.locator('#edit').click()
                 page.locator('#birthday').fill('2000-02-29')

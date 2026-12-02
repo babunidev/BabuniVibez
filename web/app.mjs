@@ -1,10 +1,32 @@
 import data from './wisdom-data.mjs';
-import {WisdomLibrary,civilDate,validProfile,newSeed} from './engine.mjs';
+import {WisdomLibrary,civilDate,validProfile,newSeed,translate} from './engine.mjs';
 
 const $ = id => document.getElementById(id);
 const key = 'babunivibez.profile.v1';
+const languageKey = 'babunivibez.language.v1';
+const supported = ['en','de','sv'];
+let locale='en';
+try{const saved=localStorage.getItem(languageKey);if(supported.includes(saved))locale=saved;}catch{}
+const labels=[...document.querySelectorAll('[data-i18n]')].map(node=>[node,node.textContent]);
+const t=text=>translate(text,locale);
+function applyLanguage(){
+  document.documentElement.lang=locale;
+  $('language').value=locale;
+  for(const [node,original] of labels){
+    if(node.id==='offline-state'||node.id==='status'||node.id==='details-title')continue;
+    node.textContent=t(original);
+  }
+  $('translation-note').hidden=locale==='en';
+  window.dispatchEvent(new Event('vibez-language'));
+}
+$('language').addEventListener('change',()=>{
+  locale=supported.includes($('language').value)?$('language').value:'en';
+  try{localStorage.setItem(languageKey,locale);}catch{}
+  applyLanguage();
+  if(profile&&!edit)renderDaily();else status('');
+});
 let library, profile = null, current = null, edit = false, renderedDay = '', revision = 0;
-const status = text => { $('status').textContent = text; $('status').hidden = !text; };
+const status = text => { $('status').textContent = t(text); $('status').hidden = !text; };
 function readProfile() {
   try {
     const saved=JSON.parse(localStorage.getItem(key));
@@ -37,10 +59,10 @@ async function renderDaily(note='') {
   $('welcome').hidden=true; $('daily').hidden=true; $('settings-button').hidden=false;
   status('Preparing your daily wisdom…');
   try {
-    const message=await library.daily(profile.birth,day,profile.seed);
+    const message=await library.daily(profile.birth,day,profile.seed,locale);
     if(token!==revision)return;
     current=message; renderedDay=day;
-    $('today').textContent=new Intl.DateTimeFormat(undefined,{dateStyle:'full'}).format(new Date());
+    $('today').textContent=new Intl.DateTimeFormat(locale,{dateStyle:'full'}).format(new Date());
     $('message').textContent=message.quote?'“'+message.quote+'”':message.text;
     showField('attribution',message.source?(message.quote?'':'Inspired by ')+message.source.author+' · '+message.source.title:'');
     showField('reflection',message.reflection);
@@ -51,7 +73,7 @@ async function renderDaily(note='') {
   }
 }
 function showDetails(title,sources,locator='') {
-  $('details-title').textContent=title;
+  $('details-title').textContent=t(title);
   $('details-body').replaceChildren();
   for(const s of sources){
     const article=document.createElement('article');
@@ -115,6 +137,7 @@ window.addEventListener('storage',e=>{
 try{
   if(!globalThis.crypto?.subtle)throw new Error('Secure context required');
   library=new WisdomLibrary(data);
+  applyLanguage();
   profile=readProfile();
   if(profile)renderDaily();else showWelcome();
   setInterval(refresh,60000);

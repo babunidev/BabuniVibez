@@ -21,3 +21,18 @@ assert.equal(library.profile('2026-02-17').chinese,'horse');
 assert.equal(validProfile({birth:'2027-01-01',seed:'0'.repeat(32)},'2026-12-02'),false);
 assert.match(newSeed(),/^[0-9a-f]{32}$/);
 console.log(JSON.stringify({runtime:process.version,records:data.texts.length,profiles:1000,distinct:texts.size,modes}));
+
+for(const locale of ['de','sv']){
+  const themes=new Set(), ids=new Set();
+  for(let i=0;i<1000;i++){
+    const seed=i.toString(16).padStart(32,'0');
+    const a=await library.daily('1990-03-15','2026-12-02',seed,locale);
+    assert.deepEqual(a,await library.daily('1990-03-15','2026-12-02',seed,locale));
+    assert.equal(a.text,data.translations[locale][a.ids[0]]);
+    assert.equal(a.mode,'complete');
+    themes.add(a.theme);ids.add(a.ids[0]);
+  }
+  assert.equal(themes.size,40);
+  assert.equal(Object.keys(data.translations[locale]).length,80);
+  console.log('PASS: '+locale+' localized complete messages across '+themes.size+' themes ('+ids.size+' distinct IDs)');
+}

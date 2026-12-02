@@ -1,6 +1,9 @@
+import {translate} from './engine.mjs';
 // Optional browser installation and versioned offline readiness.
 const $ = id=>document.getElementById(id);
-const state = text=>{ $('offline-state').textContent=text; };
+let lastState='Preparing offline access…';
+const state = text=>{ lastState=text; $('offline-state').textContent=translate(text,document.documentElement.lang); };
+window.addEventListener('vibez-language',()=>state(lastState));
 let promptEvent=null, registration=null, requestId=0;
 const installed=()=>matchMedia('(display-mode: standalone)').matches || navigator.standalone===true;
 function installVisibility(){

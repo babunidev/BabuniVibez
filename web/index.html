@@ -18,62 +18,64 @@
 <body>
   <header class="top">
     <span class="brand">BabuniVibez</span>
-    <button id="settings-button" class="quiet" type="button" hidden>Settings</button>
+    <label class="language-control"><span data-i18n>Language</span><select id="language"><option value="en">English</option><option value="de">Deutsch</option><option value="sv">Svenska</option></select></label>
+    <button id="settings-button" class="quiet" type="button" hidden data-i18n>Settings</button>
   </header>
   <main>
     <div class="sun" aria-hidden="true">✳</div>
-    <p id="status" role="status" aria-live="polite">Opening your wisdom library…</p>
+    <p id="status" role="status" aria-live="polite" data-i18n>Opening your wisdom library…</p>
     <section id="welcome" hidden aria-labelledby="welcome-title">
-      <h1 id="welcome-title">A little wisdom for every day.</h1>
-      <p class="intro">A personal daily thought, inspired by the wisdom of the world.</p>
+      <h1 id="welcome-title" data-i18n>A little wisdom for every day.</h1>
+      <p class="intro" data-i18n>A personal daily thought, inspired by the wisdom of the world.</p>
       <form id="birthday-form">
-        <label for="birthday">Your birthday</label>
+        <label for="birthday" data-i18n>Your birthday</label>
         <input id="birthday" type="date" min="1901-01-01" required>
-        <button type="submit" class="primary">Begin</button>
-        <button id="cancel-edit" class="quiet" type="button" hidden>Cancel</button>
+        <button type="submit" class="primary" data-i18n>Begin</button>
+        <button id="cancel-edit" class="quiet" type="button" hidden data-i18n>Cancel</button>
       </form>
-      <p class="fine">Your birthday and random personal seed stay in this browser. No account is needed.</p>
+      <p class="fine" data-i18n>Your birthday and random personal seed stay in this browser. No account is needed.</p>
     </section>
+    <p id="translation-note" class="fine" hidden data-i18n>Preview: 80 translated original messages. Historical quotations and composed messages are currently available in English.</p>
     <section id="daily" hidden aria-labelledby="daily-title">
       <p id="today" class="eyebrow"></p>
-      <h1 id="daily-title" class="visually-hidden">Today's wisdom</h1>
+      <h1 id="daily-title" class="visually-hidden" data-i18n>Today's wisdom</h1>
       <p id="message" class="wisdom"></p>
       <p id="attribution" class="attribution" hidden></p>
       <p id="reflection" class="reflection" hidden></p>
       <div class="actions">
-        <button id="copy" class="quiet" type="button">Copy</button>
-        <button id="source" class="quiet" type="button" hidden>Source</button>
+        <button id="copy" class="quiet" type="button" data-i18n>Copy</button>
+        <button id="source" class="quiet" type="button" hidden data-i18n>Source</button>
       </div>
     </section>
     <noscript>BabuniVibez needs local JavaScript to calculate your daily message.</noscript>
   </main>
   <footer>
-    <button id="credits" class="quiet fine" type="button">About &amp; sources</button>
+    <button id="credits" class="quiet fine" type="button" data-i18n>About &amp; sources</button>
     <div class="install-area">
-      <button id="install-button" type="button" class="quiet fine" hidden>Install app</button>
-      <p id="offline-state" class="fine" role="status">Preparing offline access…</p>
-      <button id="update-button" type="button" class="quiet fine" hidden>Update available</button>
-      <span class="fine">A Babuni project</span>
+      <button id="install-button" type="button" class="quiet fine" hidden data-i18n>Install app</button>
+      <p id="offline-state" class="fine" role="status" data-i18n>Preparing offline access…</p>
+      <button id="update-button" type="button" class="quiet fine" hidden data-i18n>Update available</button>
+      <span class="fine" data-i18n>A Babuni project</span>
     </div>
   </footer>
   <dialog id="install-help" aria-labelledby="install-title">
-    <h2 id="install-title">Install BabuniVibez</h2>
-    <p>Install directly from your browser. No app store or account is required.</p>
-    <p id="install-instructions">Open your browser menu and look for Install app or Add to Home Screen. On iPhone or iPad, use Safari's Share menu and choose Add to Home Screen.</p>
-    <p class="fine">After installing, open the app once while online and wait for “Offline ready”. Browser storage may be cleared or evicted. Daily messages do not need a connection after the complete package is cached.</p>
-    <button id="close-install" class="quiet" type="button">Close</button>
+    <h2 id="install-title" data-i18n>Install BabuniVibez</h2>
+    <p data-i18n>Install directly from your browser. No app store or account is required.</p>
+    <p id="install-instructions" data-i18n>Open your browser menu and look for Install app or Add to Home Screen. On iPhone or iPad, use Safari's Share menu and choose Add to Home Screen.</p>
+    <p class="fine" data-i18n>After installing, open the app once while online and wait for “Offline ready”. Browser storage may be cleared or evicted. Daily messages do not need a connection after the complete package is cached.</p>
+    <button id="close-install" class="quiet" type="button" data-i18n>Close</button>
   </dialog>
   <dialog id="settings" aria-labelledby="settings-title">
-    <h2 id="settings-title">Your settings</h2>
-    <p class="fine">This profile exists only in this browser. Clearing site data can remove it.</p>
-    <button id="edit" type="button">Change birthday</button>
-    <button id="erase" type="button">Erase local profile</button>
-    <button class="quiet close" type="button">Close</button>
+    <h2 id="settings-title" data-i18n>Your settings</h2>
+    <p class="fine" data-i18n>This profile exists only in this browser. Clearing site data can remove it.</p>
+    <button id="edit" type="button" data-i18n>Change birthday</button>
+    <button id="erase" type="button" data-i18n>Erase local profile</button>
+    <button class="quiet close" type="button" data-i18n>Close</button>
   </dialog>
   <dialog id="details" aria-labelledby="details-title">
-    <h2 id="details-title">Sources</h2>
+    <h2 id="details-title" data-i18n>Sources</h2>
     <div id="details-body"></div>
-    <button class="quiet close" type="button">Close</button>
+    <button class="quiet close" type="button" data-i18n>Close</button>
   </dialog>
 </body>
 </html>

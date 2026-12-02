@@ -45,3 +45,7 @@ The worker precaches only ten public assets and omits credentials/referrers in i
 ## W3 privacy preparation
 
 The nginx example disables access logging for the proposed app virtual host and limits public files. Page connections are prohibited by CSP; worker downloads remain same-origin. Error/upstream logs and actual host configuration remain unverified. Profile reset/edit now also clears previously rendered message/source content. Real-browser checks were blocked at navigation; see [web security](WEB_SECURITY.md).
+
+## Language preference
+
+The multilingual preview stores a language code in a separate localStorage record. No network request is introduced. Erasing the personal profile removes birthday and seed but retains the non-personal language preference. All translations are bundled locally.

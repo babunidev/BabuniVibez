@@ -1,0 +1,365 @@
+{
+  "sources": [],
+  "entries": [
+    {
+      "id": "w5.acceptance.message.2",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "theme": "acceptance",
+      "role": null,
+      "text": "Some things become easier to carry when you stop demanding an immediate answer.",
+      "locator": "W5 multilingual original collection"
+    },
+    {
+      "id": "w5.balance.message.2",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "theme": "balance",
+      "role": null,
+      "text": "The day does not have to be divided into success and failure; it can also contain quiet, ordinary living.",
+      "locator": "W5 multilingual original collection"
+    },
+    {
+      "id": "w5.belonging.message.2",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "theme": "belonging",
+      "role": null,
+      "text": "A place where you can speak naturally is worth cherishing.",
+      "locator": "W5 multilingual original collection"
+    },
+    {
+      "id": "w5.change.message.2",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "theme": "change",
+      "role": null,
+      "text": "An unfamiliar turn may give you a new view of things you already know.",
+      "locator": "W5 multilingual original collection"
+    },
+    {
+      "id": "w5.clarity.message.2",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "theme": "clarity",
+      "role": null,
+      "text": "A question becomes less tangled when you separate what you know from what you imagine.",
+      "locator": "W5 multilingual original collection"
+    },
+    {
+      "id": "w5.compassion.message.2",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "theme": "compassion",
+      "role": null,
+      "text": "A kind understanding of another person's situation can coexist with a clear understanding of your own limits.",
+      "locator": "W5 multilingual original collection"
+    },
+    {
+      "id": "w5.confidence.message.2",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "theme": "confidence",
+      "role": null,
+      "text": "A little confidence may come from remembering how much you have already learned.",
+      "locator": "W5 multilingual original collection"
+    },
+    {
+      "id": "w5.connection.message.2",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "theme": "connection",
+      "role": null,
+      "text": "A conversation need not be remarkable to leave a welcome warmth behind.",
+      "locator": "W5 multilingual original collection"
+    },
+    {
+      "id": "w5.courage.message.2",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "theme": "courage",
+      "role": null,
+      "text": "Courage can be found in a sincere question as much as in a bold declaration.",
+      "locator": "W5 multilingual original collection"
+    },
+    {
+      "id": "w5.creativity.message.2",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "theme": "creativity",
+      "role": null,
+      "text": "A familiar object may become the beginning of something entirely new when you look at it differently.",
+      "locator": "W5 multilingual original collection"
+    },
+    {
+      "id": "w5.curiosity.message.2",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "theme": "curiosity",
+      "role": null,
+      "text": "There is pleasure in finding out something that you did not know you wanted to learn.",
+      "locator": "W5 multilingual original collection"
+    },
+    {
+      "id": "w5.flexibility.message.2",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "theme": "flexibility",
+      "role": null,
+      "text": "Making room for a different approach does not diminish the care you put into your first idea.",
+      "locator": "W5 multilingual original collection"
+    },
+    {
+      "id": "w5.forgiveness.message.2",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "theme": "forgiveness",
+      "role": null,
+      "text": "An old mistake can remain a lesson without becoming a permanent judgment.",
+      "locator": "W5 multilingual original collection"
+    },
+    {
+      "id": "w5.freedom.message.2",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "theme": "freedom",
+      "role": null,
+      "text": "Even within a busy day, a choice made freely can have a quiet significance.",
+      "locator": "W5 multilingual original collection"
+    },
+    {
+      "id": "w5.friendship.message.2",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "theme": "friendship",
+      "role": null,
+      "text": "Friendship often lives in the ordinary things that need no special occasion.",
+      "locator": "W5 multilingual original collection"
+    },
+    {
+      "id": "w5.generosity.message.2",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "theme": "generosity",
+      "role": null,
+      "text": "The gift of being listened to can be more memorable than a carefully chosen object.",
+      "locator": "W5 multilingual original collection"
+    },
+    {
+      "id": "w5.gratitude.message.2",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "theme": "gratitude",
+      "role": null,
+      "text": "A good thing can be noticed for what it is, without asking it to make up for everything else.",
+      "locator": "W5 multilingual original collection"
+    },
+    {
+      "id": "w5.growth.message.2",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "theme": "growth",
+      "role": null,
+      "text": "A little understanding gained through experience may change the way you meet tomorrow.",
+      "locator": "W5 multilingual original collection"
+    },
+    {
+      "id": "w5.harmony.message.2",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "theme": "harmony",
+      "role": null,
+      "text": "Different voices can form a pleasant harmony without losing their individual sound.",
+      "locator": "W5 multilingual original collection"
+    },
+    {
+      "id": "w5.hope.message.2",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "theme": "hope",
+      "role": null,
+      "text": "The future can hold a welcome surprise even when you cannot picture its shape.",
+      "locator": "W5 multilingual original collection"
+    },
+    {
+      "id": "w5.humility.message.2",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "theme": "humility",
+      "role": null,
+      "text": "Knowing the limits of your understanding can make room for a genuinely interesting discovery.",
+      "locator": "W5 multilingual original collection"
+    },
+    {
+      "id": "w5.integrity.message.2",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "theme": "integrity",
+      "role": null,
+      "text": "What you choose when nobody is watching can be a faithful expression of what you value.",
+      "locator": "W5 multilingual original collection"
+    },
+    {
+      "id": "w5.joy.message.2",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "theme": "joy",
+      "role": null,
+      "text": "A delightful moment does not need a reason more important than the pleasure it brings.",
+      "locator": "W5 multilingual original collection"
+    },
+    {
+      "id": "w5.kindness.message.2",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "theme": "kindness",
+      "role": null,
+      "text": "A thoughtful gesture can be as simple as leaving someone enough time to finish a sentence.",
+      "locator": "W5 multilingual original collection"
+    },
+    {
+      "id": "w5.learning.message.2",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "theme": "learning",
+      "role": null,
+      "text": "The discovery that you were mistaken can be the beginning of a better understanding.",
+      "locator": "W5 multilingual original collection"
+    },
+    {
+      "id": "w5.moderation.message.2",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "theme": "moderation",
+      "role": null,
+      "text": "Leaving a little energy unused today may make tomorrow's efforts more enjoyable.",
+      "locator": "W5 multilingual original collection"
+    },
+    {
+      "id": "w5.optimism.message.2",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "theme": "optimism",
+      "role": null,
+      "text": "A realistic view of difficulty need not prevent you from noticing what is going well.",
+      "locator": "W5 multilingual original collection"
+    },
+    {
+      "id": "w5.patience.message.2",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "theme": "patience",
+      "role": null,
+      "text": "The value of a careful process does not disappear because its results take time.",
+      "locator": "W5 multilingual original collection"
+    },
+    {
+      "id": "w5.peace.message.2",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "theme": "peace",
+      "role": null,
+      "text": "A small interval of quiet may be enough to notice the world at a gentler pace.",
+      "locator": "W5 multilingual original collection"
+    },
+    {
+      "id": "w5.perseverance.message.2",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "theme": "perseverance",
+      "role": null,
+      "text": "The work of returning to something worthwhile can be valuable in itself.",
+      "locator": "W5 multilingual original collection"
+    },
+    {
+      "id": "w5.presence.message.2",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "theme": "presence",
+      "role": null,
+      "text": "The light on a familiar wall belongs to this moment alone.",
+      "locator": "W5 multilingual original collection"
+    },
+    {
+      "id": "w5.purpose.message.2",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "theme": "purpose",
+      "role": null,
+      "text": "A task becomes meaningful when the care behind it matters to you.",
+      "locator": "W5 multilingual original collection"
+    },
+    {
+      "id": "w5.renewal.message.2",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "theme": "renewal",
+      "role": null,
+      "text": "An ordinary morning can offer a fresh encounter with something familiar.",
+      "locator": "W5 multilingual original collection"
+    },
+    {
+      "id": "w5.resilience.message.2",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "theme": "resilience",
+      "role": null,
+      "text": "Taking time to gather strength can be part of finding your way onward.",
+      "locator": "W5 multilingual original collection"
+    },
+    {
+      "id": "w5.rest.message.2",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "theme": "rest",
+      "role": null,
+      "text": "A quiet evening need not prove its worth by preparing you for more work.",
+      "locator": "W5 multilingual original collection"
+    },
+    {
+      "id": "w5.self_respect.message.2",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "theme": "self_respect",
+      "role": null,
+      "text": "Your own needs deserve the same thoughtful consideration you give to those of others.",
+      "locator": "W5 multilingual original collection"
+    },
+    {
+      "id": "w5.simplicity.message.2",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "theme": "simplicity",
+      "role": null,
+      "text": "A day with fewer demands may reveal the value of what remains.",
+      "locator": "W5 multilingual original collection"
+    },
+    {
+      "id": "w5.trust.message.2",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "theme": "trust",
+      "role": null,
+      "text": "Confidence in a promise can grow from the quiet evidence of repeated care.",
+      "locator": "W5 multilingual original collection"
+    },
+    {
+      "id": "w5.understanding.message.2",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "theme": "understanding",
+      "role": null,
+      "text": "Seeing a situation from another angle can reveal a detail that changes its meaning.",
+      "locator": "W5 multilingual original collection"
+    },
+    {
+      "id": "w5.wonder.message.2",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "theme": "wonder",
+      "role": null,
+      "text": "A small observation can awaken the same curiosity as a distant journey.",
+      "locator": "W5 multilingual original collection"
+    }
+  ]
+}
