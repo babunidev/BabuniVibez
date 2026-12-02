@@ -107,3 +107,7 @@ After deploying an update, my installed app kept showing the old version: the up
 ## Content expansion — 2026-12-02
 
 My direction is to expand the entire wisdom library beyond the initial 477 entries while maintaining equal language coverage. ChatGPT (GPT-6.2) chose a batch of 178 additions: all forty themes receive four original records each, with more concrete everyday imagery, and six historical excerpts receive two accompanying reflections each. Every addition is translated immediately. The content version advances to 7; rules and the minimalist interface remain unchanged. This batch size and mix are implementation choices, not a final size limit.
+
+## Library expansion, content v8 — 2026-12-02
+
+My direction remains a substantially larger library. ChatGPT (GPT-6.2) chose 12 documented sayings/maxims and 24 associated reflections plus two original records for each of the 40 existing themes. All additions are available in the three languages; proverbs use the existing quotation mode. The proposed next milestone remains 1,000 records per language, not a final limit. The current D010 update feature, interface and rules are preserved.

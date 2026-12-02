@@ -154,3 +154,8 @@ Claude Code (Claude Opus 5.5): new worker test passed locally and fails against 
 - Full-screen **Update available** overlay with **Update now**, replacing the footer button hidden in the settings area. Translated into German and Swedish.
 - The tap activates the waiting service worker (`SKIP_WAITING`); all open windows reload on `controllerchange`. No activation without the tap; no overlay on first install.
 - Worker test covers user-initiated activation; browser smoke test asserts no overlay on a first visit. Manual two-version update test in desktop Chrome passed. Claude Code (Claude Opus 5.5).
+
+### Content v8 — traditional sayings and multilingual expansion
+- Added 12 sourced proverbs/maxims, 24 original accompanying reflections, 40 complete originals and 40 independent fragments, all in English, German and Swedish.
+- Increased the library from 655 to 771 records per language and source records from 36 to 45. Localized new source metadata.
+- Retained all previous entries, rules v3 and D010 update behavior; advanced content version to 8 and refreshed offline asset fingerprints. Static checks passed; CI and deployment pending.

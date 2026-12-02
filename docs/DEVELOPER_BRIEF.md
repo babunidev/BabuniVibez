@@ -143,3 +143,7 @@ Both browser CI jobs passed in [run 46934604261](https://github.com/babunidev/Ba
 ## Content v7 — next routine update
 
 The content expansion adds 178 records in each language (655 records per language, 1,965 text versions), 36 source records and the same 40 themes. No UI, infrastructure, profile format or selection-rule change. After successful CI on the content-v7 revision, deploy its inner ZIP using the existing authorized stage/activate procedure. Verify exact live bytes and language switching; update portfolio library counts after live verification. Content version 7 can change the daily selection on the update day, but does not erase the profile. No first-time DNS/TLS changes are necessary.
+
+## Content v8 — routine release
+
+Content v8 expands the library to 771 records per language (2,313 versions), 45 source records and the same 40 themes. It preserves D010: a ready update prompts for one-tap activation once the new worker is installed. Deploy only the successful v8 artifact using the existing authorized staging/activation procedure, verify served bytes, language switching and the update experience, and update the portfolio counts after live verification. Content version changes can change that day's selection without erasing the profile. No DNS/TLS changes are needed.

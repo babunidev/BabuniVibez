@@ -31,3 +31,7 @@ Static checks confirmed all 477 IDs in both maps, unchanged English and metadata
 ## Content v7 expansion
 
 All 178 new entries are written in English and translated into German and Swedish together. Coverage remains complete at 655 per language. New source descriptors and locators are localized. Selection remains independent of language and all three message modes are retained. The content version changes from 6 to 7, so the first update can change that day's message. Subsequent language switches preserve the same selected IDs. No external runtime translation. Independent native-speaker review remains outstanding.
+
+## Content v8
+
+All 116 new records have German and Swedish translations; the library is 771/771 in each language, including the new traditional sayings and their reflections. New source descriptors, locators and rights text are localized. Historical sayings are rendered from recorded English wording, not represented as independently authenticated original-language quotations. Full independent linguistic review remains outstanding.

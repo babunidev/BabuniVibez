@@ -1,0 +1,411 @@
+{
+  "sources": [
+    {
+      "id": "edition.appleton1903",
+      "tradition": "Traditional English proverbs",
+      "author": "Traditional saying (recorded by Honor C. Appleton)",
+      "title": "Dumpy Proverbs",
+      "edition": "1903 edition",
+      "url": "https://www.gutenberg.org/ebooks/24610",
+      "rights": "Historical public-domain proverb or excerpt as recorded in the named edition; no modern editorial material reproduced. German and Swedish are new project translations of the recorded English text; original accompanying reflections by BabuniVibez / ChatGPT."
+    },
+    {
+      "id": "edition.hulme1902",
+      "tradition": "Traditional English proverbs",
+      "author": "Traditional sayings (collected by F. Edward Hulme)",
+      "title": "Proverb Lore",
+      "edition": "Historical edition, 1902",
+      "url": "https://www.gutenberg.org/ebooks/34176",
+      "rights": "Historical public-domain proverb or excerpt as recorded in the named edition; no modern editorial material reproduced. German and Swedish are new project translations of the recorded English text; original accompanying reflections by BabuniVibez / ChatGPT."
+    },
+    {
+      "id": "edition.franklin1810",
+      "tradition": "American proverbial wisdom",
+      "author": "Benjamin Franklin (recorded maxims)",
+      "title": "Franklin's Way to Wealth; or, Poor Richard Improved",
+      "edition": "1810 edition",
+      "url": "https://www.gutenberg.org/ebooks/43855",
+      "rights": "Historical public-domain proverb or excerpt as recorded in the named edition; no modern editorial material reproduced. German and Swedish are new project translations of the recorded English text; original accompanying reflections by BabuniVibez / ChatGPT."
+    },
+    {
+      "id": "edition.kelly1859",
+      "tradition": "European proverbial wisdom",
+      "author": "Traditional saying (collected by Walter K. Kelly)",
+      "title": "Proverbs of All Nations",
+      "edition": "Historical nineteenth-century edition",
+      "url": "https://www.gutenberg.org/ebooks/63190",
+      "rights": "Historical public-domain proverb or excerpt as recorded in the named edition; no modern editorial material reproduced. German and Swedish are new project translations of the recorded English text; original accompanying reflections by BabuniVibez / ChatGPT."
+    },
+    {
+      "id": "edition.bohn1857",
+      "tradition": "European proverbial wisdom",
+      "author": "Traditional saying (collected by Henry G. Bohn)",
+      "title": "A Polyglot of Foreign Proverbs",
+      "edition": "1857 edition",
+      "url": "https://www.gutenberg.org/ebooks/51090",
+      "rights": "Historical public-domain proverb or excerpt as recorded in the named edition; no modern editorial material reproduced. German and Swedish are new project translations of the recorded English text; original accompanying reflections by BabuniVibez / ChatGPT."
+    },
+    {
+      "id": "edition.preston",
+      "tradition": "Traditional English proverbs",
+      "author": "Traditional saying (collected by Thomas Preston)",
+      "title": "A Dictionary of English Proverbs and Proverbial Phrases",
+      "edition": "Historical edition",
+      "url": "https://www.gutenberg.org/ebooks/39281",
+      "rights": "Historical public-domain proverb or excerpt as recorded in the named edition; no modern editorial material reproduced. German and Swedish are new project translations of the recorded English text; original accompanying reflections by BabuniVibez / ChatGPT."
+    },
+    {
+      "id": "edition.atlantic1863",
+      "tradition": "Traditional English proverbs",
+      "author": "Traditional sayings (recorded in The Atlantic Monthly)",
+      "title": "The Atlantic Monthly, Volume 11, No. 64",
+      "edition": "February 1863 issue",
+      "url": "https://www.gutenberg.org/ebooks/12785",
+      "rights": "Historical public-domain proverb or excerpt as recorded in the named edition; no modern editorial material reproduced. German and Swedish are new project translations of the recorded English text; original accompanying reflections by BabuniVibez / ChatGPT."
+    },
+    {
+      "id": "edition.dennys1876",
+      "tradition": "Chinese proverbial wisdom",
+      "author": "Chinese saying (recorded by N. B. Dennys)",
+      "title": "The Folk-Lore of China",
+      "edition": "1876 English-language edition",
+      "url": "https://www.gutenberg.org/ebooks/76198",
+      "rights": "Historical public-domain proverb or excerpt as recorded in the named edition; no modern editorial material reproduced. German and Swedish are new project translations of the recorded English text; original accompanying reflections by BabuniVibez / ChatGPT."
+    },
+    {
+      "id": "edition.wright1906",
+      "tradition": "Yoruba proverbial wisdom",
+      "author": "Yoruba saying (as reported by Thomas Wright)",
+      "title": "The Life of Sir Richard Burton",
+      "edition": "1906 English-language edition",
+      "url": "https://www.gutenberg.org/ebooks/4315",
+      "rights": "Historical public-domain proverb or excerpt as recorded in the named edition; no modern editorial material reproduced. German and Swedish are new project translations of the recorded English text; original accompanying reflections by BabuniVibez / ChatGPT."
+    }
+  ],
+  "entries": [
+    {
+      "id": "quote.w7.proverb.stitch.1",
+      "source_id": "edition.appleton1903",
+      "kind": "quote",
+      "theme": "perseverance",
+      "role": null,
+      "text": "A stitch in time saves nine.",
+      "locator": "Proverb heading"
+    },
+    {
+      "id": "adaptation.w7.proverb.stitch.1",
+      "source_id": "edition.appleton1903",
+      "kind": "adaptation",
+      "theme": "perseverance",
+      "role": null,
+      "text": "A little care given to a small problem can prevent a larger repair.",
+      "locator": "Proverb heading"
+    },
+    {
+      "id": "adaptation.w7.proverb.stitch.2",
+      "source_id": "edition.appleton1903",
+      "kind": "adaptation",
+      "theme": "perseverance",
+      "role": null,
+      "text": "A modest repair can be worth doing before its need becomes urgent.",
+      "locator": "Proverb heading"
+    },
+    {
+      "id": "quote.w7.proverb.hands.1",
+      "source_id": "edition.hulme1902",
+      "kind": "quote",
+      "theme": "connection",
+      "role": null,
+      "text": "Many hands make light work",
+      "locator": "Passage beginning “A proverb still in common use”"
+    },
+    {
+      "id": "adaptation.w7.proverb.hands.1",
+      "source_id": "edition.hulme1902",
+      "kind": "adaptation",
+      "theme": "connection",
+      "role": null,
+      "text": "Shared effort can make an ordinary task more manageable and companionable.",
+      "locator": "Passage beginning “A proverb still in common use”"
+    },
+    {
+      "id": "adaptation.w7.proverb.hands.2",
+      "source_id": "edition.hulme1902",
+      "kind": "adaptation",
+      "theme": "connection",
+      "role": null,
+      "text": "Receiving assistance can be part of a genuinely mutual undertaking.",
+      "locator": "Passage beginning “A proverb still in common use”"
+    },
+    {
+      "id": "quote.w7.proverb.mickle.1",
+      "source_id": "edition.hulme1902",
+      "kind": "quote",
+      "theme": "growth",
+      "role": null,
+      "text": "Many a little makes a mickle",
+      "locator": "Passage beginning “Very familiar examples are these”"
+    },
+    {
+      "id": "adaptation.w7.proverb.mickle.1",
+      "source_id": "edition.hulme1902",
+      "kind": "adaptation",
+      "theme": "growth",
+      "role": null,
+      "text": "A collection of small contributions can become more substantial than any one of them.",
+      "locator": "Passage beginning “Very familiar examples are these”"
+    },
+    {
+      "id": "adaptation.w7.proverb.mickle.2",
+      "source_id": "edition.hulme1902",
+      "kind": "adaptation",
+      "theme": "growth",
+      "role": null,
+      "text": "Notice the accumulated effect of ordinary acts that once seemed insignificant.",
+      "locator": "Passage beginning “Very familiar examples are these”"
+    },
+    {
+      "id": "quote.w7.proverb.oaks.1",
+      "source_id": "edition.franklin1810",
+      "kind": "quote",
+      "theme": "perseverance",
+      "role": null,
+      "text": "little strokes fell great oaks",
+      "locator": "Passage beginning “It is true, there is much to be done” (excerpt)"
+    },
+    {
+      "id": "adaptation.w7.proverb.oaks.1",
+      "source_id": "edition.franklin1810",
+      "kind": "adaptation",
+      "theme": "perseverance",
+      "role": null,
+      "text": "Steady effort can make a demanding undertaking approachable without making it easy.",
+      "locator": "Passage beginning “It is true, there is much to be done” (excerpt)"
+    },
+    {
+      "id": "adaptation.w7.proverb.oaks.2",
+      "source_id": "edition.franklin1810",
+      "kind": "adaptation",
+      "theme": "perseverance",
+      "role": null,
+      "text": "A small part of a larger undertaking can be a worthwhile achievement in its own right.",
+      "locator": "Passage beginning “It is true, there is much to be done” (excerpt)"
+    },
+    {
+      "id": "quote.w7.proverb.drops.1",
+      "source_id": "edition.franklin1810",
+      "kind": "quote",
+      "theme": "patience",
+      "role": null,
+      "text": "Constant dropping wears away stones",
+      "locator": "Passage beginning “It is true, there is much to be done” (excerpt)"
+    },
+    {
+      "id": "adaptation.w7.proverb.drops.1",
+      "source_id": "edition.franklin1810",
+      "kind": "adaptation",
+      "theme": "patience",
+      "role": null,
+      "text": "Some changes come from repetition over time rather than exceptional force.",
+      "locator": "Passage beginning “It is true, there is much to be done” (excerpt)"
+    },
+    {
+      "id": "adaptation.w7.proverb.drops.2",
+      "source_id": "edition.franklin1810",
+      "kind": "adaptation",
+      "theme": "patience",
+      "role": null,
+      "text": "A gentle practice repeated regularly can leave a meaningful trace.",
+      "locator": "Passage beginning “It is true, there is much to be done” (excerpt)"
+    },
+    {
+      "id": "quote.w7.proverb.beginning.1",
+      "source_id": "edition.kelly1859",
+      "kind": "quote",
+      "theme": "purpose",
+      "role": null,
+      "text": "A good beginning makes a good ending.",
+      "locator": "Beginning and End"
+    },
+    {
+      "id": "adaptation.w7.proverb.beginning.1",
+      "source_id": "edition.kelly1859",
+      "kind": "adaptation",
+      "theme": "purpose",
+      "role": null,
+      "text": "A carefully chosen beginning can make later decisions easier without guaranteeing their result.",
+      "locator": "Beginning and End"
+    },
+    {
+      "id": "adaptation.w7.proverb.beginning.2",
+      "source_id": "edition.kelly1859",
+      "kind": "adaptation",
+      "theme": "purpose",
+      "role": null,
+      "text": "Give the first manageable part of a task the attention it deserves.",
+      "locator": "Beginning and End"
+    },
+    {
+      "id": "quote.w7.proverb.late.1",
+      "source_id": "edition.bohn1857",
+      "kind": "quote",
+      "theme": "renewal",
+      "role": null,
+      "text": "Better late than never.",
+      "locator": "English translation entry: Better late than never"
+    },
+    {
+      "id": "adaptation.w7.proverb.late.1",
+      "source_id": "edition.bohn1857",
+      "kind": "adaptation",
+      "theme": "renewal",
+      "role": null,
+      "text": "An opportunity that arrives later than expected may still be worth taking.",
+      "locator": "English translation entry: Better late than never"
+    },
+    {
+      "id": "adaptation.w7.proverb.late.2",
+      "source_id": "edition.bohn1857",
+      "kind": "adaptation",
+      "theme": "renewal",
+      "role": null,
+      "text": "Beginning again need not require the ideal moment you once imagined.",
+      "locator": "English translation entry: Better late than never"
+    },
+    {
+      "id": "quote.w7.proverb.practice.1",
+      "source_id": "edition.preston",
+      "kind": "quote",
+      "theme": "learning",
+      "role": null,
+      "text": "Practice makes perfect.",
+      "locator": "Dictionary entry: Practice"
+    },
+    {
+      "id": "adaptation.w7.proverb.practice.1",
+      "source_id": "edition.preston",
+      "kind": "adaptation",
+      "theme": "learning",
+      "role": null,
+      "text": "Practice can improve your understanding without requiring perfection.",
+      "locator": "Dictionary entry: Practice"
+    },
+    {
+      "id": "adaptation.w7.proverb.practice.2",
+      "source_id": "edition.preston",
+      "kind": "adaptation",
+      "theme": "learning",
+      "role": null,
+      "text": "Each careful attempt can reveal a detail that helps you with the next.",
+      "locator": "Dictionary entry: Practice"
+    },
+    {
+      "id": "quote.w7.proverb.friend.1",
+      "source_id": "edition.atlantic1863",
+      "kind": "quote",
+      "theme": "friendship",
+      "role": null,
+      "text": "A friend in need is a friend indeed",
+      "locator": "Passage beginning “Notice a few examples of this sort”"
+    },
+    {
+      "id": "adaptation.w7.proverb.friend.1",
+      "source_id": "edition.atlantic1863",
+      "kind": "adaptation",
+      "theme": "friendship",
+      "role": null,
+      "text": "A person's care may become especially clear in the ordinary ways they stand beside you.",
+      "locator": "Passage beginning “Notice a few examples of this sort”"
+    },
+    {
+      "id": "adaptation.w7.proverb.friend.2",
+      "source_id": "edition.atlantic1863",
+      "kind": "adaptation",
+      "theme": "friendship",
+      "role": null,
+      "text": "A lasting friendship can include both easy days and difficult ones without becoming a debt.",
+      "locator": "Passage beginning “Notice a few examples of this sort”"
+    },
+    {
+      "id": "quote.w7.proverb.invention.1",
+      "source_id": "edition.atlantic1863",
+      "kind": "quote",
+      "theme": "creativity",
+      "role": null,
+      "text": "Necessity is the mother of invention",
+      "locator": "Passage beginning “Proverbs, then, are results of observation”"
+    },
+    {
+      "id": "adaptation.w7.proverb.invention.1",
+      "source_id": "edition.atlantic1863",
+      "kind": "adaptation",
+      "theme": "creativity",
+      "role": null,
+      "text": "A missing resource sometimes encourages an unexpected use for what is already available.",
+      "locator": "Passage beginning “Proverbs, then, are results of observation”"
+    },
+    {
+      "id": "adaptation.w7.proverb.invention.2",
+      "source_id": "edition.atlantic1863",
+      "kind": "adaptation",
+      "theme": "creativity",
+      "role": null,
+      "text": "A practical problem can give an imaginative solution a place to begin.",
+      "locator": "Passage beginning “Proverbs, then, are results of observation”"
+    },
+    {
+      "id": "quote.w7.proverb.nets.1",
+      "source_id": "edition.dennys1876",
+      "kind": "quote",
+      "theme": "balance",
+      "role": null,
+      "text": "There’s a time to fish and a time to dry nets.",
+      "locator": "Passage comparing “There’s a time for all things” with a Chinese business proverb"
+    },
+    {
+      "id": "adaptation.w7.proverb.nets.1",
+      "source_id": "edition.dennys1876",
+      "kind": "adaptation",
+      "theme": "balance",
+      "role": null,
+      "text": "Preparation and rest can belong to the same undertaking as active effort.",
+      "locator": "Passage comparing “There’s a time for all things” with a Chinese business proverb"
+    },
+    {
+      "id": "adaptation.w7.proverb.nets.2",
+      "source_id": "edition.dennys1876",
+      "kind": "adaptation",
+      "theme": "balance",
+      "role": null,
+      "text": "A well-kept tool reminds us that useful work includes caring for what makes it possible.",
+      "locator": "Passage comparing “There’s a time for all things” with a Chinese business proverb"
+    },
+    {
+      "id": "quote.w7.proverb.kola.1",
+      "source_id": "edition.wright1906",
+      "kind": "quote",
+      "theme": "kindness",
+      "role": null,
+      "text": "Anger draweth arrows from the quiver: good words draw kolas from the bag.",
+      "locator": "Passage on Burton's collection of West African proverbs; reported from Yoruba country"
+    },
+    {
+      "id": "adaptation.w7.proverb.kola.1",
+      "source_id": "edition.wright1906",
+      "kind": "adaptation",
+      "theme": "kindness",
+      "role": null,
+      "text": "Words can open very different possibilities in an encounter, even when the subject remains difficult.",
+      "locator": "Passage on Burton's collection of West African proverbs; reported from Yoruba country"
+    },
+    {
+      "id": "adaptation.w7.proverb.kola.2",
+      "source_id": "edition.wright1906",
+      "kind": "adaptation",
+      "theme": "kindness",
+      "role": null,
+      "text": "A considerate reply can leave room for goodwill without surrendering a necessary boundary.",
+      "locator": "Passage on Burton's collection of West African proverbs; reported from Yoruba country"
+    }
+  ]
+}

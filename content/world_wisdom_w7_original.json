@@ -1,0 +1,725 @@
+{
+  "sources": [],
+  "entries": [
+    {
+      "id": "w7.acceptance.message.1",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "role": null,
+      "theme": "acceptance",
+      "text": "A room can be welcoming without every object being in its proper place. There is room for you in an unfinished day.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.acceptance.reflection.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "role": "reflection",
+      "theme": "acceptance",
+      "text": "Let the weather of this day be what it is.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.balance.message.1",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "role": null,
+      "theme": "balance",
+      "text": "A melody needs its rests as much as its notes. The intervals in your day have a purpose of their own.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.balance.reflection.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "role": "reflection",
+      "theme": "balance",
+      "text": "Leave a little space between two commitments.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.belonging.message.1",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "role": null,
+      "theme": "belonging",
+      "text": "The best conversations sometimes happen when nobody is trying to impress anyone. Such ease is a lovely thing to share.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.belonging.reflection.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "role": "reflection",
+      "theme": "belonging",
+      "text": "Value a place where there is no need to perform.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.change.message.1",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "role": null,
+      "theme": "change",
+      "text": "An old road can lead somewhere new when you choose a different turning. You do not have to leave everything behind.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.change.reflection.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "role": "reflection",
+      "theme": "change",
+      "text": "A small alteration can preserve the best part of a familiar arrangement.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.clarity.message.1",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "role": null,
+      "theme": "clarity",
+      "text": "There is a difference between the noise of a busy station and the announcement you are waiting for. Give the important voice a little room.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.clarity.reflection.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "role": "reflection",
+      "theme": "clarity",
+      "text": "An orderly question can be a useful beginning even without an immediate answer.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.compassion.message.1",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "role": null,
+      "theme": "compassion",
+      "text": "Some people need a place to put their thoughts before they know how to arrange them. Listening can offer that space.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.compassion.reflection.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "role": "reflection",
+      "theme": "compassion",
+      "text": "An incomplete story can still deserve a thoughtful response.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.confidence.message.1",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "role": null,
+      "theme": "confidence",
+      "text": "There may be a task today that your younger self would have found impossible. Familiar skills are worth noticing, too.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.confidence.reflection.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "role": "reflection",
+      "theme": "confidence",
+      "text": "Your uncertainty and your experience can both belong in the same decision.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.connection.message.1",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "role": null,
+      "theme": "connection",
+      "text": "A little exchange with a stranger can become the warmest detail of an otherwise ordinary walk.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.connection.reflection.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "role": "reflection",
+      "theme": "connection",
+      "text": "A shared interest can be the beginning of a conversation rather than its entire subject.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.courage.message.1",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "role": null,
+      "theme": "courage",
+      "text": "The smallest honest request can change the shape of a conversation. There is courage in letting another person know what matters to you.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.courage.reflection.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "role": "reflection",
+      "theme": "courage",
+      "text": "A careful beginning is no less courageous for being small.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.creativity.message.1",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "role": null,
+      "theme": "creativity",
+      "text": "A child can find a whole landscape in the folds of a blanket. The imagination has never required expensive materials.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.creativity.reflection.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "role": "reflection",
+      "theme": "creativity",
+      "text": "Leave one experiment free from the need to be useful.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.curiosity.message.1",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "role": null,
+      "theme": "curiosity",
+      "text": "Every shop window, garden gate and handwritten sign belongs to a world of choices you cannot see at first glance. The ordinary street is full of little mysteries.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.curiosity.reflection.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "role": "reflection",
+      "theme": "curiosity",
+      "text": "Follow an interesting detail rather than rushing toward a familiar conclusion.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.flexibility.message.1",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "role": null,
+      "theme": "flexibility",
+      "text": "A conversation rarely follows the script you imagined beforehand. Its unexpected turns can be part of what makes it worth having.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.flexibility.reflection.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "role": "reflection",
+      "theme": "flexibility",
+      "text": "Consider a different route before discarding a worthwhile destination.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.forgiveness.message.1",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "role": null,
+      "theme": "forgiveness",
+      "text": "An old letter can be put away without being destroyed. You can decide how often a memory needs to be opened.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.forgiveness.reflection.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "role": "reflection",
+      "theme": "forgiveness",
+      "text": "Understanding an old mistake does not require making peace with every consequence.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.freedom.message.1",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "role": null,
+      "theme": "freedom",
+      "text": "There are many ways to spend a free afternoon. Choosing the quietest one can be as much an expression of freedom as choosing an adventure.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.freedom.reflection.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "role": "reflection",
+      "theme": "freedom",
+      "text": "Let a genuine preference count even when another option looks more impressive.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.friendship.message.1",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "role": null,
+      "theme": "friendship",
+      "text": "A friend may know your silence as well as your laughter. There is a quiet beauty in company that does not always need conversation.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.friendship.reflection.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "role": "reflection",
+      "theme": "friendship",
+      "text": "A friendship can grow through occasions that nobody would think to photograph.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.generosity.message.1",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "role": null,
+      "theme": "generosity",
+      "text": "Sometimes the most fitting gift is a useful thing you already have, offered to someone who can make better use of it.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.generosity.reflection.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "role": "reflection",
+      "theme": "generosity",
+      "text": "A gift can be thoughtful without being elaborate.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.gratitude.message.1",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "role": null,
+      "theme": "gratitude",
+      "text": "There are people whose work you meet every morning without knowing their names. A moment of appreciation can acknowledge that quiet connection.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.gratitude.reflection.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "role": "reflection",
+      "theme": "gratitude",
+      "text": "Notice a convenience that somebody took the trouble to make possible.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.growth.message.1",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "role": null,
+      "theme": "growth",
+      "text": "A much-loved book can mean something different each time you read it. Sometimes what changes is not the story but the reader.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.growth.reflection.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "role": "reflection",
+      "theme": "growth",
+      "text": "Look for the skills that have become ordinary through your experience.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.harmony.message.1",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "role": null,
+      "theme": "harmony",
+      "text": "A meal shared by people with different tastes can still be a good meal. What matters is finding space for each person's enjoyment.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.harmony.reflection.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "role": "reflection",
+      "theme": "harmony",
+      "text": "An agreement can be modest and still be useful.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.hope.message.1",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "role": null,
+      "theme": "hope",
+      "text": "An empty chair at a new table is not a promise of company, but it is a place where someone could sit. The unknown can contain openings as well as questions.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.hope.reflection.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "role": "reflection",
+      "theme": "hope",
+      "text": "Leave a little room for things you cannot yet anticipate.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.humility.message.1",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "role": null,
+      "theme": "humility",
+      "text": "A good conversation can end with both people understanding less certainly and more deeply. That is a worthwhile kind of discovery.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.humility.reflection.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "role": "reflection",
+      "theme": "humility",
+      "text": "A well-informed person can still ask a simple question.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.integrity.message.1",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "role": null,
+      "theme": "integrity",
+      "text": "A promise made quietly over a kitchen table can matter as much as one made before an audience. Its value lies in the care that follows it.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.integrity.reflection.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "role": "reflection",
+      "theme": "integrity",
+      "text": "Let your choice reflect the value you would wish to preserve.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.joy.message.1",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "role": null,
+      "theme": "joy",
+      "text": "A good laugh in the middle of doing the dishes can be the brightest part of an evening. Pleasure does not always arrive with ceremony.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.joy.reflection.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "role": "reflection",
+      "theme": "joy",
+      "text": "Enjoy the little surprise that a familiar activity offers.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.kindness.message.1",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "role": null,
+      "theme": "kindness",
+      "text": "A coat handed to someone before they have to ask for it can speak a simple language of care. Such small attentions are easy to remember.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.kindness.reflection.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "role": "reflection",
+      "theme": "kindness",
+      "text": "Make room for another person's pace when the occasion allows it.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.learning.message.1",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "role": null,
+      "theme": "learning",
+      "text": "A musical instrument can sound awkward in new hands. Those uncertain notes are part of the music that learning makes.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.learning.reflection.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "role": "reflection",
+      "theme": "learning",
+      "text": "Revisit a simple lesson with the understanding you have gained since then.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.moderation.message.1",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "role": null,
+      "theme": "moderation",
+      "text": "You do not need to taste every dish at a feast to enjoy the meal. A satisfying experience can have a natural ending.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.moderation.reflection.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "role": "reflection",
+      "theme": "moderation",
+      "text": "Allow enough to be enough when the moment feels complete.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.optimism.message.1",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "role": null,
+      "theme": "optimism",
+      "text": "A weathered door may hide a beautifully kept garden. First impressions leave room for both pleasant surprises and honest discoveries.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.optimism.reflection.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "role": "reflection",
+      "theme": "optimism",
+      "text": "Let a possibility receive attention without treating it as a certainty.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.patience.message.1",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "role": null,
+      "theme": "patience",
+      "text": "Paint dries at a pace of its own. Sometimes the most useful thing you can do for a piece of work is leave it alone for a while.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.patience.reflection.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "role": "reflection",
+      "theme": "patience",
+      "text": "Give a decision the time needed for its details to settle.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.peace.message.1",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "role": null,
+      "theme": "peace",
+      "text": "A familiar blanket and a quiet room can make a welcome end to a complicated day. Simple comforts need no grand explanation.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.peace.reflection.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "role": "reflection",
+      "theme": "peace",
+      "text": "Let an ordinary quiet moment remain undisturbed.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.perseverance.message.1",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "role": null,
+      "theme": "perseverance",
+      "text": "A long journey is made of many different kinds of days. Some are for walking, some for repairing your shoes, and some for finding the road again.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.perseverance.reflection.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "role": "reflection",
+      "theme": "perseverance",
+      "text": "A steady effort can include changing the tools you use.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.presence.message.1",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "role": null,
+      "theme": "presence",
+      "text": "Watch a ripple move across a puddle until it disappears. For those few seconds, the world has offered you a complete little event.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.presence.reflection.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "role": "reflection",
+      "theme": "presence",
+      "text": "Let a sound from the present moment interrupt an unhelpful train of thought.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.purpose.message.1",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "role": null,
+      "theme": "purpose",
+      "text": "A carefully prepared meal may disappear within an hour, yet the care behind it has not been wasted. Meaning need not leave a permanent object behind.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.purpose.reflection.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "role": "reflection",
+      "theme": "purpose",
+      "text": "A brief contribution can matter without lasting forever.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.renewal.message.1",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "role": null,
+      "theme": "renewal",
+      "text": "The first clean sheet in an old notebook is still a new page. There is no need to buy another notebook simply to begin again.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.renewal.reflection.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "role": "reflection",
+      "theme": "renewal",
+      "text": "Begin with something you already know how to handle.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.resilience.message.1",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "role": null,
+      "theme": "resilience",
+      "text": "A patch can strengthen the place where a garment was torn. What you have learned through repair can become part of what supports you.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.resilience.reflection.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "role": "reflection",
+      "theme": "resilience",
+      "text": "A useful adjustment can be a better response than repeating the same effort.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.rest.message.1",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "role": null,
+      "theme": "rest",
+      "text": "A library closes its doors for the night, and the books remain worth reading in the morning. Your unfinished interests can wait for you, too.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.rest.reflection.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "role": "reflection",
+      "theme": "rest",
+      "text": "A pause can be chosen simply because you need one.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.self_respect.message.1",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "role": null,
+      "theme": "self_respect",
+      "text": "A good host considers the comfort of every guest. You can extend that same consideration to yourself when you make room for others.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.self_respect.reflection.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "role": "reflection",
+      "theme": "self_respect",
+      "text": "Your preference does not need to be universal in order to be valid.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.simplicity.message.1",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "role": null,
+      "theme": "simplicity",
+      "text": "One good pencil can be more inviting than a box of unused supplies. Sometimes the simplest arrangement makes beginning feel natural.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.simplicity.reflection.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "role": "reflection",
+      "theme": "simplicity",
+      "text": "Remove a choice that adds complication without adding meaning.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.trust.message.1",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "role": null,
+      "theme": "trust",
+      "text": "A well-used path is recognizable because many feet have confirmed where it leads. Reliable experience is a quiet companion to trust.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.trust.reflection.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "role": "reflection",
+      "theme": "trust",
+      "text": "Give new trust the chance to grow through actual experience.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.understanding.message.1",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "role": null,
+      "theme": "understanding",
+      "text": "A photograph shows one moment from one position. Another person's account may reveal what was just outside the frame.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.understanding.reflection.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "role": "reflection",
+      "theme": "understanding",
+      "text": "Ask what a detail meant to another person before deciding what it meant for everyone.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.wonder.message.1",
+      "source_id": "original.babunivibez",
+      "kind": "original",
+      "role": null,
+      "theme": "wonder",
+      "text": "The moon can appear above a supermarket car park as readily as above a mountain. Beauty has no obligation to choose an impressive setting.",
+      "locator": "W7 original project collection"
+    },
+    {
+      "id": "w7.wonder.reflection.1",
+      "source_id": "original.babunivibez",
+      "kind": "fragment",
+      "role": "reflection",
+      "theme": "wonder",
+      "text": "Notice a color that belongs only to the light of this particular moment.",
+      "locator": "W7 original project collection"
+    }
+  ]
+}
