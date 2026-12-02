@@ -120,3 +120,10 @@ Source and documentation by ChatGPT (GPT-6.2).
 ### Developer handoff — 2026-12-02
 - Consolidated outstanding VPS/DNS/TLS setup, live security checks, real-device acceptance, portfolio synchronization and publication into docs/DEVELOPER_BRIEF.md.
 - Recorded successful content v6 CI and release artifact. No production changes.
+
+### W3 — Offline worker fixes (2026-12-02)
+- Service worker: navigations to the start page or index.html with a query string or fragment (e.g. shared links with `?utm_source=`) now open the cached app offline (#2).
+- Service worker: reinstalling a worker whose cache name already exists reuses fingerprint-matching entries and never deletes that cache on failure, so a failed update cannot remove the active version's offline files (#3). A failed install of a new cache still removes its partial cache.
+- Added `tools/test_web_worker.mjs` (in-memory CacheStorage lifecycle and navigation checks) to CI, and an offline query-string navigation step to the browser smoke test. Worker VERSION regenerated with `tools/refresh_web_cache.py`.
+
+Claude Code (Claude Opus 5.5): new worker test passed locally and fails against the previous worker; release, HTTP, content, engine and deployment tests passed under Python 3.13 / Node 24.18. The browser smoke test was not run locally (Playwright not installed); CI result pending.

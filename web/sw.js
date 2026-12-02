@@ -1,5 +1,5 @@
 // Generated asset fingerprints use Git blob SHA-1 for version consistency, not authentication.
-const VERSION = "w5-locale-f6fb47aaf551";
+const VERSION = "release-60669bf13d16db75";
 const ASSETS = {
   "index.html": "0316e3eb528a9a85f364fc01e5b62c79a3a5c9a1",
   "style.css": "bfc1519b7eee071a588562a54172c9b310fd7f47",
@@ -18,18 +18,28 @@ const scope = new URL(self.registration.scope);
 const urls = new Map(Object.entries(ASSETS).map(([path,sha])=>[new URL(path,scope).href,sha]));
 const index = new URL('index.html',scope).href;
 
-async function verified(url, sha) {
-  const request = new Request(url, {cache:'reload',credentials:'omit',redirect:'error',referrerPolicy:'no-referrer'});
-  const response = await fetch(request);
-  if (!response.ok || response.type==='opaque' || response.redirected) throw new Error('Public asset unavailable');
+async function fingerprint(response) {
   const bytes = new Uint8Array(await response.clone().arrayBuffer());
   const header = new TextEncoder().encode('blob '+bytes.length+'\0');
   const payload = new Uint8Array(header.length+bytes.length);
   payload.set(header);payload.set(bytes,header.length);
   const digest = new Uint8Array(await crypto.subtle.digest('SHA-1',payload));
-  const actual = [...digest].map(n=>n.toString(16).padStart(2,'0')).join('');
-  if(actual!==sha)throw new Error('Release asset mismatch');
+  return [...digest].map(n=>n.toString(16).padStart(2,'0')).join('');
+}
+async function verified(url, sha) {
+  const request = new Request(url, {cache:'reload',credentials:'omit',redirect:'error',referrerPolicy:'no-referrer'});
+  const response = await fetch(request);
+  if (!response.ok || response.type==='opaque' || response.redirected) throw new Error('Public asset unavailable');
+  if(await fingerprint(response)!==sha)throw new Error('Release asset mismatch');
   return response;
+}
+// Navigations to the app's start page open the cached index, with any query string or fragment ignored.
+function navigationTarget(request) {
+  if(request.mode!=='navigate')return request.url;
+  const url=new URL(request.url);
+  if(url.origin!==scope.origin)return request.url;
+  url.search='';url.hash='';
+  return url.href===scope.href||url.href===index?index:request.url;
 }
 async function complete() {
   const cache=await caches.open(CACHE);
@@ -38,12 +48,19 @@ async function complete() {
 }
 self.addEventListener('install',event=>{
   event.waitUntil((async()=>{
-    // Different version => different cache. A failed install must leave the previous version intact.
+    // A failed install must leave the previous version intact. If this cache name already
+    // exists (worker bytes changed without a new VERSION), it may be serving the active
+    // worker: keep entries that still match, add only missing ones, and never delete it.
+    const existed=await caches.has(CACHE);
     const cache=await caches.open(CACHE);
     try {
-      for(const [url,sha] of urls)await cache.put(url,await verified(url,sha));
+      for(const [url,sha] of urls){
+        const cached=existed?await cache.match(url):undefined;
+        if(cached&&await fingerprint(cached)===sha)continue;
+        await cache.put(url,await verified(url,sha));
+      }
       if(!await complete())throw new Error('Incomplete release');
-    }catch(error){await caches.delete(CACHE);throw error;}
+    }catch(error){if(!existed)await caches.delete(CACHE);throw error;}
     // No skipWaiting. Old controlled pages continue using their version until closed.
   })());
 });
@@ -64,8 +81,7 @@ self.addEventListener('message',event=>{
 self.addEventListener('fetch',event=>{
   const request=event.request;
   if(request.method!=='GET')return;
-  let url=request.url;
-  if(request.mode==='navigate'&&url===scope.href)url=index;
+  const url=navigationTarget(request);
   if(!urls.has(url))return;
   event.respondWith((async()=>{
     const cache=await caches.open(CACHE);

@@ -28,6 +28,7 @@ jobs:
         run: |
           python tools/test_web_content.py
           node tools/test_web_engine.mjs
+          node tools/test_web_worker.mjs
           python tools/test_web_http.py
           python tools/test_web_release.py
           python deploy/test_install_release.py

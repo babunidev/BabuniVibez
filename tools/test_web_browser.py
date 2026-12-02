@@ -60,6 +60,10 @@ def run(executable, engine='chromium'):
                 expect(page.locator('#daily')).to_be_visible()
                 expect(page.locator('#message')).to_have_text(initial)
                 expect(page.locator('#offline-state')).to_have_text('Offline ready', timeout=10000)
+                # Shared links often carry a query string; they must open the cached app offline too.
+                page.goto(origin + '/?utm_source=test', wait_until='load')
+                expect(page.locator('#daily')).to_be_visible()
+                expect(page.locator('#message')).to_have_text(initial)
                 # Language selection must work while disconnected and survive reload.
                 page.locator('#language').select_option('de')
                 expect(page.locator('#daily')).to_be_visible()

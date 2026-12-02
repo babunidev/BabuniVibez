@@ -1,5 +1,9 @@
 # Development journal
 
+## 2026-12-02 — Making offline access dependable before launch
+
+A code review by Claude Code (Claude Opus 5.5) found two offline gaps in the service worker. Shared links with a query string, such as `?utm_source=`, did not open the cached app offline. If the worker file changed without a new release identifier, a failed update could delete the cache that the running version was still using. Both are fixed. A new in-memory worker test reproduces both cases; it fails against the previous worker and passes now. The browser smoke test also opens a query-string link offline. Local Python and Node checks passed; the browser checks run in CI. The remaining review findings are tracked as GitHub issues #1 and #4–#7.
+
 ## 2026-12-02 — A first multilingual experience
 
 The daily message should eventually be available beyond English. ChatGPT (GPT-6.2) wrote forty new original messages and translated these plus forty existing originals into German and Swedish. The app now has a local language preference, localized interface and a deterministic pool of eighty complete messages per translated language. All forty themes are present; historical excerpts and composed fragments remain English-only for now. Language changes can select a different message, and the UI explains the preview. The previous v5 canonical export comparison failed at symbolism, while WebKit passed; JSON normalization addresses the likely tuple/list discrepancy. New multilingual tests and refreshed offline fingerprints are in place, but the new runtime results are pending. No public deployment or native-speaker verification.
