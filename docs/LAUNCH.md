@@ -35,3 +35,7 @@ The existing hosting documentation confirms an independent Nginx release-root mo
 ## External developer handoff
 
 The latest verified v6 release, administrator tasks, physical-device tests and portfolio integration requirements are consolidated in [DEVELOPER_BRIEF.md](DEVELOPER_BRIEF.md). Use that brief for the current release rather than the older historical artifact references. The portfolio main has advanced since the preparation branch; integrate against the current head. No production change.
+
+## Published — 2026-12-02
+
+The app is live at https://vibez.babuni.dev/ (see [hosting](HOSTING.md#live-deployment--2026-12-02)). Claude Code (Claude Opus 5.5) brought the prepared landing commit onto current portfolio main, added the `play` resources module with **Open / install BabuniVibez**, updated the overview, installation and privacy copy for the live beta and added a tile colour. Portfolio checks passed (content check, 242 grid tests, build of 335 pages) and babuni.dev commit eb7d16b was published by the Daily publish workflow (run 46932531205). https://www.babuni.dev/projects/babunivibez/ returns 200 and links to the app. Physical-device checks remain open.
