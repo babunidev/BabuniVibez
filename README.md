@@ -4,7 +4,7 @@ A little wisdom for every day, personally woven for you.
 
 With BabuniVibez, my aim is to bring the world's philosophical, cultural and symbolic traditions together in one quiet daily message. A birthday is enough to begin. My first release will be an installable web app distributed from babuni.dev, with the entire wisdom library and daily calculation available offline after initial installation. No account or personal-data upload is needed. Native apps are deferred until the project has funding.
 
-**Creative:** Babuni · **Status (2026-12-02):** offline PWA source and hosting example implemented; portfolio reader prepared on a separate branch. Browser verification and public deployment remain pending.
+**Creative:** Babuni · **Status (2026-12-02):** first release artifact built; full-library Chromium offline verification passed in CI. Portfolio reader prepared on a separate branch. Device verification and public deployment remain pending.
 
 ## Project documentation
 

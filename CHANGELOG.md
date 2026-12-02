@@ -94,3 +94,6 @@ Source and documentation by ChatGPT (GPT-6.2).
 - Added exact-asset ZIP builder with cache fingerprint validation, license and SHA-256 manifest; added isolated packaging tests.
 - Added GitHub Actions workflow for full committed library, HTTP, packaging and actual Chromium offline checks; uploads a release artifact only after successful checks. No deployment.
 - Added explicit Playwright bundled-browser option. CI outcome not yet verified by this change.
+
+### Verification — first web release build (2026-12-02)
+- CI run 46884809772 passed the complete 333-record Node/HTTP checks, three release packaging tests and actual Chromium offline reload/profile smoke test. Release artifact 15605695430 uploaded. No public deployment.

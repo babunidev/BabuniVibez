@@ -1,5 +1,10 @@
 # Development journal
 
+## 2026-12-02 — First verified web release build
+
+The previous browser limitation was overcome through GitHub Actions. ChatGPT (GPT-6.2) inspected the successful run 46884809772 for the full library and recorded the actual Chromium offline reload, profile edit and erase, HTTP and engine results. A checked release ZIP now exists as an Actions artifact. These are automated Chromium observations, not physical-device acceptance; no public host or portfolio page has been published. See [web release evidence](WEB_RELEASE.md).
+
+
 ## 2026-12-02 — Preparing a reproducible release
 
 For my first web publication, the small static app should be easy to transfer without bringing development files to the server. ChatGPT (GPT-6.2) wrote a deterministic ZIP packager, isolated packaging tests and a GitHub Actions workflow that runs the full-library, HTTP and Chromium offline checks without a production deployment credential. The browser test can select Playwright's bundled Chromium. The workflow retains a release artifact after successful checks. The workflow's actual run must still be inspected; this source change is not a successful browser test or a live deployment. See [web release](WEB_RELEASE.md).

@@ -24,3 +24,15 @@ Extract to a fresh directory, run `sha256sum -c SHA256SUMS` from its root, and u
 [Web checks workflow](../.github/workflows/web-checks.yml) is configured for main pushes, pull requests and manual runs. It uses read-only repository permission, no persisted checkout credential and no VPS secrets. Node executes the real Web Crypto selector with the full checked-in content. Python checks the public HTTP responses and release packaging. Playwright 1.65.3 (development only, https://pypi.org/project/playwright/1.65.3/) installs Chromium and exercises offline reload and local profile operations using the existing browser smoke test. The --bundled flag explicitly selects the browser downloaded by Playwright rather than a system Chromium. If all steps succeed, the public release ZIP is uploaded as a GitHub Actions artifact for fourteen days. Nothing is deployed or published by this workflow.
 
 CI source is implemented; its actual run outcome must be read from GitHub Actions. Chromium automation is not physical Android/iPhone acceptance or Safari verification. DNS, live TLS, log settings, installed-device behavior and portfolio publication remain outstanding.
+
+## Verified first CI run — 2026-12-02
+
+[GitHub Actions run 46884809772](https://github.com/babunidev/BabuniVibez/actions/runs/46884809772), commit 8a21b60ebf183f58fc250eb1c34a1ed24f8436b1, completed successfully. Job logs were read directly:
+
+- Node v24.22.3: 333 records, 1,000 deterministic synthetic profile/day pairs, 470 distinct texts; 592 compositions, 255 quote/reflection results and 153 complete messages.
+- HTTP contract: all eleven public files, exact bytes, security headers, GET/HEAD and denied nonpublic requests passed.
+- Three release packaging tests passed, including byte-identical repeated ZIP builds, manifest checksums, rejection of stale assets and exclusion of unlisted files. The locally reconstructed packager and test source also matched the committed Git blob hashes and all three tests passed under Python 3.13.5.
+- Chromium 159.0.8154.6: actual offline reload, stable message, edit, erase, credits, headers, public-only requests (17) and mobile viewport passed with the full committed library.
+- Release artifact babunivibez-web (ID 15605695430) uploaded successfully; 31,024 bytes (outer Actions artifact ZIP), expires 2026-12-16 12:48:56 UTC. Cache version w3-2c8757ba864e, content version 4, rules version 3, 333 texts, 40 themes, 24 sources, eleven public files. Artifact SHA-256: faa7a0f7d45709b0524bb3fca3526a1be9567b4d02e6eebaf0735b55e7c3ae1f.
+
+This is evidence for the tested application revision, not a physical-device installation, Safari/iOS test or production security audit. No DNS, HTTPS host, public app, or portfolio merge has been changed.

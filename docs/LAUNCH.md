@@ -23,3 +23,7 @@ No DNS changes, VPS access, certificate provisioning, CI publication, main merge
 ## Release artifact preparation
 
 The [web release tool and CI workflow](WEB_RELEASE.md) package the eleven exact public files after technical checks. The workflow does not use a production credential or deploy. Extract a successful artifact into a fresh release directory, verify SHA256SUMS, and use only its public/ directory as the site root. The CI result and physical-device verification remain to be established.
+
+## First verified artifact
+
+The release workflow completed successfully in [run 46884809772](https://github.com/babunidev/BabuniVibez/actions/runs/46884809772), including actual full-library Chromium offline reload. Artifact 15605695430 is available from the run until 2026-12-16. See [release evidence](WEB_RELEASE.md#verified-first-ci-run--2026-12-02). Physical-device/Safari checks and actual host provisioning remain outstanding; the portfolio branch is unchanged.
