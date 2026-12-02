@@ -18,7 +18,7 @@ id "$OWNER" >/dev/null
 
 status() { curl -s -o /dev/null -w '%{http_code}' --max-time 10 "$1" || true; }
 baseline() {
-  echo "  www.babuni.dev: $(status https://www.babuni.dev/)  arcanitebrothers.com: $(status https://arcanitebrothers.com/)  /health: $(status https://arcanitebrothers.com/health)"
+  echo "  www.babuni.dev: $(status https://www.babuni.dev/)  Morkahja: $(status https://www.babuni.dev/Morkahja/)  Morkahja API: $(status https://www.babuni.dev/Morkahja/api/health)"
 }
 
 echo "== Existing sites before changes"; baseline

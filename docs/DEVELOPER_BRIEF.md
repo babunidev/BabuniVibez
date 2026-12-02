@@ -51,7 +51,7 @@ Use Node 22+ and Python 3.13 as in the repository checks; use a fresh output pat
 
 **Owner:** VPS/DNS administrator. **Dependencies:** Task A; explicit authorization to modify this hostname and its new site only.
 
-Follow docs/HOSTING.md. Check existing configuration and baseline responses of www.babuni.dev, arcanitebrothers.com and its /health endpoint, plus any other services sharing the server. Confirm the trusted VPS address through existing administrator records. Do not guess its IP or reuse the portfolio deployment key.
+Follow docs/HOSTING.md. Check existing configuration and baseline responses of www.babuni.dev, www.babuni.dev/Morkahja/ and its /Morkahja/api/health endpoint, plus any other services sharing the server. Confirm the trusted VPS address through existing administrator records. Do not guess its IP or reuse the portfolio deployment key.
 
 - Configure only the vibez.babuni.dev A record. Add AAAA only for a verified reachable IPv6 listener; preserve all other records, including mail.
 - Create the dedicated root /var/www/babunivibez and ACME directory. Stage and activate the verified inner ZIP with deploy/install_release.py. A normal update uses the same stage/activate procedure; preserve previous releases.

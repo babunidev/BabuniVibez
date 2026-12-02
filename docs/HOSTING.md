@@ -6,7 +6,7 @@ The existing babuni.dev deployment uses Nginx, Certbot, separate release directo
 
 ## First setup
 
-Keep the portfolio, Arcanite Brothers, Morkahja and their services and certificates unchanged. Verify the VPS host identity through the existing trusted SSH setup. Create only the new site directory; use an appropriately scoped local owner for future deployments. Do not copy secrets into the repository. Set the DNS A record for vibez.babuni.dev to the verified existing VPS address. Add AAAA only if the corresponding IPv6 listener is configured and reachable. Do not change other DNS records.
+Keep the portfolio, the Morkahja game (www.babuni.dev/Morkahja/) and their services and certificates unchanged. Verify the VPS host identity through the existing trusted SSH setup. Create only the new site directory; use an appropriately scoped local owner for future deployments. Do not copy secrets into the repository. Set the DNS A record for vibez.babuni.dev to the verified existing VPS address. Add AAAA only if the corresponding IPv6 listener is configured and reachable. Do not change other DNS records.
 
 The commands assume the administrator has obtained the checked source and the inner babunivibez-web.zip from the successful [CI run](https://github.com/babunidev/BabuniVibez/actions/runs/46884809772). GitHub's Actions download is an outer archive containing that inner ZIP. Verify the actual host's nginx include paths, current site names, DNS and Certbot installation before running any administrator command.
 
@@ -37,7 +37,7 @@ curl -fsSI https://vibez.babuni.dev/
 curl -fsSI https://vibez.babuni.dev/sw.js
 ```
 
-Verify the exact served bytes against the release's SHA256SUMS, actual security headers, MIME types, HTTPS redirects, nonpublic 404s and the browser offline smoke experience. Recheck the existing portfolio and Arcanite Brothers after the reload. Only after the app works should the portfolio's installation module link to it. Later static releases use stage then activate; no normal nginx restart is necessary.
+Verify the exact served bytes against the release's SHA256SUMS, actual security headers, MIME types, HTTPS redirects, nonpublic 404s and the browser offline smoke experience. Recheck the existing portfolio and www.babuni.dev/Morkahja/ after the reload. Only after the app works should the portfolio's installation module link to it. Later static releases use stage then activate; no normal nginx restart is necessary.
 
 ## Verification
 
@@ -64,3 +64,5 @@ Claude Code then staged and activated the CI artifact from [run 46925241827](htt
 External checks after activation: all eleven served files byte-identical to the artifact; page and worker CSP, nosniff, frame denial, no-referrer, Permissions-Policy, HSTS and no-cache present; correct MIME types; `/.git/config`, `/README.md`, `/release.json` and `/SHA256SUMS` return 404; POST returns 403; HTTP redirects to HTTPS; no cookies. Desktop Chrome reported "Offline ready" on `/?utm_source=test`. www.babuni.dev returned 200 before and after. arcanitebrothers.com returned no response before and after the change: its domain has registrar status `clientHold` and does not resolve, while the VPS still serves it (200 via `--resolve`). That is unrelated to this deployment and needs attention at its registrar.
 
 Not yet done: physical Android/iPhone checks and the portfolio link.
+
+**Retired site (2026-12-02):** Babuni no longer operates arcanitebrothers.com. Its baseline checks were removed from the setup script and this guide; the Morkahja game under www.babuni.dev/Morkahja/, its API and database are separate and remain in use.
