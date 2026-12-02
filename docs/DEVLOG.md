@@ -1,5 +1,9 @@
 # Development journal
 
+## 2026-12-02 — BabuniVibez is online
+
+The app is now reachable at https://vibez.babuni.dev/. Claude Code (Claude Opus 5.5) added the DNS record, wrote a one-time setup script that I ran with my administrator password, and activated the CI-verified release through the restricted deployment account. External checks confirmed exact files, security headers and blocked private paths. Next I test installation and offline use on my own phone before the portfolio links to the app.
+
 ## 2026-12-02 — Making offline access dependable before launch
 
 A code review by Claude Code (Claude Opus 5.5) found two offline gaps in the service worker. Shared links with a query string, such as `?utm_source=`, did not open the cached app offline. If the worker file changed without a new release identifier, a failed update could delete the cache that the running version was still using. Both are fixed. A new in-memory worker test reproduces both cases; it fails against the previous worker and passes now. The browser smoke test also opens a query-string link offline. Local Python and Node checks passed; the browser checks run in CI. The remaining review findings are tracked as GitHub issues #1 and #4–#7.

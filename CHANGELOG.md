@@ -127,3 +127,7 @@ Source and documentation by ChatGPT (GPT-6.2).
 - Added `tools/test_web_worker.mjs` (in-memory CacheStorage lifecycle and navigation checks) to CI, and an offline query-string navigation step to the browser smoke test. Worker VERSION regenerated with `tools/refresh_web_cache.py`.
 
 Claude Code (Claude Opus 5.5): new worker test passed locally and fails against the previous worker; release, HTTP, content, engine and deployment tests passed under Python 3.13 / Node 24.18. The browser smoke test was not run locally (Playwright not installed); CI result pending.
+
+### W4 — First live deployment (2026-12-02)
+- Added `deploy/setup_vibez_site.sh`: one-time sudo setup of the dedicated directory, nginx site, certificate and renewal check, with baseline checks of other sites and rollback when `nginx -t` fails.
+- Deployed the CI-verified release (commit 769a68c, content v6) to https://vibez.babuni.dev/; live security headers, exact bytes and path restrictions verified. Details in docs/HOSTING.md.

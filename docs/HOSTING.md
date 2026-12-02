@@ -54,3 +54,13 @@ CI run 46897943577 also passed actual v4 release staging and activation with byt
 ## Current handoff
 
 For the newest verified v6 artifact and complete deployment acceptance checklist see [DEVELOPER_BRIEF.md](DEVELOPER_BRIEF.md). The earlier v4 artifact is historical. No server setup has been performed.
+
+## Live deployment — 2026-12-02
+
+Babuni authorized Claude Code (Claude Opus 5.5) to complete the setup. Claude Code added the A record `vibez.babuni.dev → 89.167.120.88` in the Porkbun DNS editor; no other record was changed and no AAAA record was added. Babuni ran the one-time administrator script [setup_vibez_site.sh](../deploy/setup_vibez_site.sh) with sudo. It created `/var/www/babunivibez` (releases owned by `babunideploy`), installed only the new `babunivibez` nginx site (bootstrap, then the final HTTPS template), obtained a Let's Encrypt certificate (expires 2027-03-02) and passed a renewal dry run with an nginx reload hook. `nginx -t` passed both times.
+
+Claude Code then staged and activated the CI artifact from [run 46925241827](https://github.com/babunidev/BabuniVibez/actions/runs/46925241827) (commit 769a68c, cache `release-60669bf13d16db75`, content v6, 477 texts) as `babunideploy`, without sudo. Release ID `a8c69b373ef3882e88f284e871dc9aeb02cc4e6af6e4f71cfd6e1c331c6405b0`; no previous release. Routine updates use the same stage/activate commands as `babunideploy`.
+
+External checks after activation: all eleven served files byte-identical to the artifact; page and worker CSP, nosniff, frame denial, no-referrer, Permissions-Policy, HSTS and no-cache present; correct MIME types; `/.git/config`, `/README.md`, `/release.json` and `/SHA256SUMS` return 404; POST returns 403; HTTP redirects to HTTPS; no cookies. Desktop Chrome reported "Offline ready" on `/?utm_source=test`. www.babuni.dev returned 200 before and after. arcanitebrothers.com returned no response before and after the change: its domain has registrar status `clientHold` and does not resolve, while the VPS still serves it (200 via `--resolve`). That is unrelated to this deployment and needs attention at its registrar.
+
+Not yet done: physical Android/iPhone checks and the portfolio link.
