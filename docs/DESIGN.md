@@ -42,3 +42,7 @@ English, Deutsch and Svenska are selectable before and after onboarding. The cho
 ## Complete three-language experience
 
 The former German/Swedish preview is superseded by equal content in all three languages, including composed and historical messages. Switching language preserves the selected IDs and source. Localized quotation provenance identifies new translations of the recorded English editions. Source details preserve original titles and wording where needed. All changes remain offline and no additional onboarding is introduced.
+
+## D009 — Quiet daily view (2026-12-02)
+
+The everyday screen shows the date above the existing star, the daily text (and reflection where applicable), copy and source icons, and a settings gear at bottom right. The gear toggles the settings area, top-left BabuniVibez branding, bottom-left About & sources and the installation/update/offline status and Babuni portfolio link. Language selection belongs only in settings, including before onboarding. The gear remains available on small scrolling screens; controls use 44px targets and localized accessible labels. The source icon is available for every message, including original material, and preserves attribution and edition details in the source dialog; copied historical text retains attribution. The source library scrolls separately below a persistent header with a close icon. The portfolio link opens www.babuni.dev only when explicitly selected, in a separate context with no referrer. No background network access. Existing color, type and star are preserved.

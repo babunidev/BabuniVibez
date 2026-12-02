@@ -139,3 +139,8 @@ Claude Code (Claude Opus 5.5): new worker test passed locally and fails against 
 
 ### Verification — full multilingual release
 - CI run 46933342565 passed canonical export, cross-language deterministic identity, Chromium/WebKit offline checks and release staging. Verified release artifact available; production deployment not confirmed.
+
+### D009 — Minimal daily interface
+- Moved date above the star, reduced copy/source actions to accessible icons, and moved settings to a bottom-right toggle.
+- Moved branding, language, credits, offline and installation information into the expanded settings state; linked the project credit to the portfolio.
+- Kept source dialog close control visible independently of its scrolling content; exposed original-message source records. Added browser regression assertions and recorded creative's installation feedback. New CI/deployment pending.

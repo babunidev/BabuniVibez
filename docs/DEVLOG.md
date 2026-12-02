@@ -142,3 +142,7 @@ The first beta is live thanks to the separate hosting work documented in HOSTING
 ## 2026-12-02 — Three-language release verified
 
 ChatGPT (GPT-6.2) inspected the successful multilingual CI run 46933342565. All three message modes preserve daily IDs across the complete library, and the Chromium and WebKit offline checks passed. The checked release artifact is ready for the existing administrator deployment process; no live update or physical-device acceptance was performed in this session.
+
+## 2026-12-02 — Installed-app feedback and a quieter interface
+
+During my own installation test, the website opened, installation succeeded, the app icon appeared, and the same daily message and date returned on reopening/refresh. Copying, source details, birthday change and local-profile erasure controls were available; the About & sources list and Offline ready label appeared. Closing the long source list required scrolling all the way down. This is my reported experience, not a separately reproduced test or a device/OS-specific offline acceptance report. ChatGPT (GPT-6.2) implemented the requested minimal daily view, bottom-right settings gear, settings-only information, project link, icon actions, and always-visible source-dialog close control. Automated tests were extended; new CI and deployment are pending. The tested device, OS, browser and live revision were not reported, and an airplane-mode test has not been reported.

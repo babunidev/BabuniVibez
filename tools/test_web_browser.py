@@ -37,6 +37,10 @@ def run(executable, engine='chromium'):
                 assert response.headers['x-content-type-options'] == 'nosniff'
                 expect(page.locator('#welcome')).to_be_visible()
                 expect(page.locator('#offline-state')).to_have_text('Offline ready', timeout=20000)
+                expect(page.locator('#settings-header')).to_be_hidden()
+                expect(page.locator('#language')).to_be_hidden()
+                expect(page.locator('#credits')).to_be_hidden()
+                expect(page.locator('#settings-button')).to_be_visible()
                 assert page.evaluate('!!navigator.serviceWorker.controller')
                 assert page.evaluate('''async () => {
                     const names = await caches.keys();
@@ -50,10 +54,30 @@ def run(executable, engine='chromium'):
                 assert initial.strip()
                 profile = json.loads(page.evaluate('(key) => localStorage.getItem(key)', KEY))
                 assert profile['birth'] == BIRTH and len(profile['seed']) == 32
-                page.locator('#credits').click()
+                expect(page.locator('#settings-info')).to_be_hidden()
+                assert page.locator('#today').bounding_box()['y'] < page.locator('#daily .sun').bounding_box()['y']
+                assert page.locator('#copy').get_attribute('aria-label') == 'Copy'
+                expect(page.locator('#source')).to_be_visible()
+                page.locator('#source').click()
                 expect(page.locator('#details')).to_be_visible()
                 assert page.locator('#details-body article').count() > 0
                 page.locator('#details .close').click()
+                page.locator('#settings-button').click()
+                expect(page.locator('#settings-header')).to_be_visible()
+                expect(page.locator('#language')).to_be_visible()
+                expect(page.locator('#project-link')).to_have_attribute('href', 'https://www.babuni.dev/')
+                page.locator('#credits').click()
+                expect(page.locator('#details')).to_be_visible()
+                assert page.locator('#details-body article').count() > 0
+                close = page.locator('#details .close')
+                before = close.bounding_box()
+                page.locator('#details-body').evaluate('(el) => el.scrollTop = el.scrollHeight')
+                assert page.locator('#details-body').evaluate('(el) => el.scrollTop') > 0
+                after = close.bounding_box()
+                assert abs(after['y'] - before['y']) < 1 and abs(after['x'] - before['x']) < 1
+                close.click()
+                page.locator('#settings-button').click()
+                expect(page.locator('#settings-info')).to_be_hidden()
                 # The normal reload must use the cached app and real Web Crypto.
                 context.set_offline(True)
                 page.reload(wait_until='load')
@@ -65,6 +89,7 @@ def run(executable, engine='chromium'):
                 expect(page.locator('#daily')).to_be_visible()
                 expect(page.locator('#message')).to_have_text(initial)
                 # Language selection must work while disconnected and survive reload.
+                page.locator('#settings-button').click()
                 page.locator('#language').select_option('de')
                 expect(page.locator('#daily')).to_be_visible()
                 expect(page.locator('#offline-state')).to_have_text('Offline bereit')
@@ -75,14 +100,17 @@ def run(executable, engine='chromium'):
                 page.reload(wait_until='load')
                 expect(page.locator('#message')).to_have_text(german)
                 expect(page.locator('#offline-state')).to_have_text('Offline bereit', timeout=10000)
+                expect(page.locator('#language')).to_be_hidden()
+                page.locator('#settings-button').click()
                 page.locator('#language').select_option('sv')
                 expect(page.locator('#daily')).to_be_visible()
                 assert page.locator('html').get_attribute('lang') == 'sv'
                 assert page.locator('#message').inner_text() != initial
+                assert page.locator('#copy').get_attribute('aria-label') == 'Kopiera'
                 expect(page.locator('#offline-state')).to_have_text('Redo offline')
                 page.locator('#language').select_option('en')
                 expect(page.locator('#message')).to_have_text(initial)
-                page.locator('#settings-button').click()
+                expect(page.locator('#settings')).to_be_visible()
                 page.locator('#edit').click()
                 page.locator('#birthday').fill('2000-02-29')
                 page.locator('#birthday-form button[type=submit]').click()
@@ -92,6 +120,7 @@ def run(executable, engine='chromium'):
                 page.locator('#settings-button').click()
                 page.locator('#erase').click()
                 expect(page.locator('#welcome')).to_be_visible()
+                expect(page.locator('#settings')).to_be_hidden()
                 assert page.evaluate('(key) => localStorage.getItem(key)', KEY) is None
                 page.reload(wait_until='load')
                 expect(page.locator('#welcome')).to_be_visible()

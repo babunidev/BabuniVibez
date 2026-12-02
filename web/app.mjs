@@ -9,12 +9,24 @@ let locale='en';
 try{const saved=localStorage.getItem(languageKey);if(supported.includes(saved))locale=saved;}catch{}
 const labels=[...document.querySelectorAll('[data-i18n]')].map(node=>[node,node.textContent]);
 const t=text=>translate(text,locale);
+let settingsOpen=false;
+function setSettings(open){
+  settingsOpen=open;
+  for(const id of ['settings','settings-header','settings-info'])$(id).hidden=!open;
+  $('settings-button').setAttribute('aria-expanded',String(open));
+  $('profile-controls').hidden=!profile||edit;
+  if(open)requestAnimationFrame(()=>{if(settingsOpen)$('settings').scrollIntoView({block:'nearest'});});
+}
+
 function applyLanguage(){
   document.documentElement.lang=locale;
   $('language').value=locale;
   for(const [node,original] of labels){
     if(node.id==='offline-state'||node.id==='status'||node.id==='details-title')continue;
     node.textContent=t(original);
+  }
+  for(const node of document.querySelectorAll('[data-i18n-label]')){
+    const label=t(node.dataset.i18nLabel);node.setAttribute('aria-label',label);node.title=label;
   }
   document.title=t('BabuniVibez — A little wisdom for every day');
   window.dispatchEvent(new Event('vibez-language'));
@@ -41,10 +53,10 @@ function showWelcome(isEdit=false) {
   ++revision;
   edit=isEdit; current=null; renderedDay='';
   $('today').textContent=''; $('message').textContent='';
-  showField('attribution',''); showField('reflection','');
-  $('source').hidden=true; $('details-body').replaceChildren();
+  showField('reflection','');
+  $('details-body').replaceChildren();
   if($('details').open)$('details').close();
-  $('welcome').hidden=false; $('daily').hidden=true; $('settings-button').hidden=true;
+  $('welcome').hidden=false; $('daily').hidden=true; setSettings(false);
   $('birthday').max=civilDate();
   $('birthday').value=isEdit?profile.birth:'';
   $('cancel-edit').hidden=!isEdit;
@@ -56,7 +68,7 @@ function showField(id,value) {
 async function renderDaily(note='') {
   if(!profile || edit) return;
   const token=++revision, day=civilDate();
-  $('welcome').hidden=true; $('daily').hidden=true; $('settings-button').hidden=false;
+  $('welcome').hidden=true; $('daily').hidden=true; $('profile-controls').hidden=false;
   status('Preparing your daily wisdom…');
   try {
     const message=await library.daily(profile.birth,day,profile.seed,locale);
@@ -64,9 +76,7 @@ async function renderDaily(note='') {
     current=message; renderedDay=day;
     $('today').textContent=new Intl.DateTimeFormat(locale,{dateStyle:'full'}).format(new Date());
     $('message').textContent=message.quote?formatQuote(message.quote,locale):message.text;
-    showField('attribution',message.source?(message.quote?'':t('Inspired by')+' ')+t(message.source.author)+' · '+t(message.source.title)+(message.translatedQuote?' · '+t('Translated from the recorded English edition by BabuniVibez / ChatGPT.'):''):'');
     showField('reflection',message.reflection);
-    $('source').hidden=!message.source;
     $('daily').hidden=false; status(note);
   } catch {
     if(token===revision) status('Your daily message could not be calculated. Check the date or local profile.');
@@ -80,17 +90,18 @@ function showDetails(title,sources,locator='') {
     const heading=document.createElement('h3');
     heading.textContent=t(s.title);
     article.append(heading);
-    for(const text of [t(s.author),t(s.tradition),t(s.edition),t(locator),t(s.rights),s.url, ...(t(s.title)!==s.title?[t('Original source title')+': '+s.title]:[])]){
+    for(const text of [t(s.author),t(s.tradition),t(s.edition),t(current?.source && s.id!==current.source.id?'':locator),t(s.rights),s.url, ...(t(s.title)!==s.title?[t('Original source title')+': '+s.title]:[])]){
       if(!text)continue;
       const p=document.createElement('p'); p.textContent=text; article.append(p);
     }
-    if(current?.translatedQuote && sources.length===1 && current.source?.id===s.id){
+    if(current?.translatedQuote && title==='Source' && current.source?.id===s.id){
       const p=document.createElement('p');p.textContent=t('Translated from the recorded English edition by BabuniVibez / ChatGPT.');article.append(p);
       const original=document.createElement('p');original.textContent=t('Recorded source wording')+': ';const wording=document.createElement('span');wording.lang='en';wording.textContent=data.texts.find(r=>r.id===current.ids[0]).text;original.append(wording);article.append(original);
     }
     $('details-body').append(article);
   }
   $('details').showModal();
+  $('details-body').scrollTop=0;
 }
 $('birthday-form').addEventListener('submit',async e=>{
   e.preventDefault();
@@ -100,21 +111,21 @@ $('birthday-form').addEventListener('submit',async e=>{
       status('Enter a valid birthday from 1901 to today.'); return;
     }
     const saved=persist(candidate);
-    profile=candidate; edit=false;
+    profile=candidate; edit=false; setSettings(false);
     await renderDaily(saved?'':'Browser storage is unavailable. This profile will last only for this session.');
   }catch{status('Secure local calculation is unavailable. Use HTTPS or localhost.');}
 });
-$('settings-button').addEventListener('click',()=>$('settings').showModal());
-$('edit').addEventListener('click',()=>{$('settings').close();showWelcome(true);$('birthday').focus();});
+$('settings-button').addEventListener('click',()=>setSettings(!settingsOpen));
+$('edit').addEventListener('click',()=>{setSettings(false);showWelcome(true);$('birthday').focus();});
 $('cancel-edit').addEventListener('click',()=>{edit=false;renderDaily();});
 $('erase').addEventListener('click',()=>{
   try{
     localStorage.removeItem(key);
     if(localStorage.getItem(key)!==null)throw new Error('Storage not cleared');
   }catch{
-    $('settings').close(); status('The saved profile could not be erased. Clear this site’s data in your browser.'); return;
+    setSettings(false); status('The saved profile could not be erased. Clear this site’s data in your browser.'); return;
   }
-  profile=null; $('settings').close(); showWelcome(); status('Local profile erased.');
+  profile=null; setSettings(false); showWelcome(); status('Local profile erased.');
 });
 $('copy').addEventListener('click',async()=>{
   if(!current)return;
@@ -122,9 +133,17 @@ $('copy').addEventListener('click',async()=>{
     const text=current.text+(current.source?(current.quote?'\n— ':'\n'+t('Inspired by')+' ')+t(current.source.author)+(current.translatedQuote?'\n'+t('Translated from the recorded English edition by BabuniVibez / ChatGPT.'):''):'');
     await navigator.clipboard.writeText(text);
     status('Copied.');
+    const copied=current;setTimeout(()=>{if(current===copied&&$('status').textContent===t('Copied.'))status('');},1800);
   }catch{status('Clipboard unavailable. You can select and copy the message.');}
 });
-$('source').addEventListener('click',()=>{if(current?.source)showDetails('Source',[current.source],current.locator);});
+$('source').addEventListener('click',()=>{
+  if(!current)return;
+  // Original messages and compositions have provenance too. Preserve every selected source.
+  const entries=current.ids.map(id=>data.texts.find(r=>r.id===id)).filter(Boolean);
+  const sources=[...new Set(entries.map(r=>r.source_id))].map(id=>data.sources.find(s=>s.id===id)).filter(Boolean);
+  if(current.source)showDetails('Source',[current.source,...sources.filter(s=>s.id!==current.source.id)],current.locator);
+  else showDetails('Source',sources,entries.length===1?entries[0].locator:'');
+});
 $('credits').addEventListener('click',()=>showDetails('About & sources',data.sources));
 document.querySelectorAll('dialog .close').forEach(button=>button.addEventListener('click',()=>button.closest('dialog').close()));
 function refresh(){
@@ -135,7 +154,7 @@ window.addEventListener('focus',refresh);
 window.addEventListener('storage',e=>{
   if(e.key!==key&&e.key!==null)return;
   profile=readProfile();edit=false;
-  if($('settings').open)$('settings').close();
+  setSettings(false);
   if(profile)renderDaily();else showWelcome();
 });
 try{

@@ -9,7 +9,7 @@ The first release is a single installable web app distributed through babuni.dev
 | W0 — Foundation and content reference | Existing: repository, Python reference, 477 bundled English records |
 | W1 — Web application core | Implemented; full-library Node and Chromium checks passed |
 | W2 — Installable offline PWA | Implemented; Chromium offline reload passed; installed-device checks pending |
-| W3 — Security and browser verification | Chromium and WebKit offline and multilingual CI passed; live HTTPS headers, exact bytes and path restrictions verified on vibez.babuni.dev; physical-device checks pending |
+| W3 — Security and browser verification | Chromium and WebKit offline and multilingual CI passed; live HTTPS headers, exact bytes and path restrictions verified on vibez.babuni.dev; creative's installation and core interaction test reported; device/OS details and airplane-mode acceptance pending |
 | W4 — babuni.dev landing page and first web publication | App live at https://vibez.babuni.dev/ (2026-12-02, see [hosting](HOSTING.md#live-deployment--2026-12-02)); linked from https://www.babuni.dev/projects/babunivibez/ (babuni.dev eb7d16b) |
 | W5 — World Wisdom Library and localization | Content v6: all 477 records in English, German and Swedish (1,431 text versions); all message modes localized; CI passed; independent language review and deployment pending |
 | N1 — Native Android and iOS | Deferred until funding exists |
@@ -119,3 +119,7 @@ Use [DIRECT_LIBRARY.md](DIRECT_LIBRARY.md) as the active M2 implementation. Cont
 Added 26 original inspired reflections associated with 13 additional historical-work references. The direct library now expects 333 text records. A mobile JSON export script is implemented but not yet executed. Next implement the mobile-side deterministic reader and minimal interface, and verify export/runtime behavior. Continue expanding actual world wisdom in parallel; no manual content approvals.
 
 M3 source foundation: [mobile prototype](MOBILE_PROTOTYPE.md). Bundled asset is present, and Dart/UI source is implemented. Generate native runners, verify dependency resolution and engine parity, implement offline scheduling and backup exclusions. No device build yet. Continue library growth without individual approvals.
+
+### D009 follow-up
+
+Minimal daily interface implemented in source after the creative's successful installed-app interaction test. New browser CI, routine release deployment and real-device checks of the updated layout remain to be verified.

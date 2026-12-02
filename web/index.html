@@ -16,15 +16,13 @@
   <script type="module" src="./install.mjs"></script>
 </head>
 <body>
-  <header class="top">
+  <header id="settings-header" class="top" hidden>
     <span class="brand">BabuniVibez</span>
-    <label class="language-control"><span data-i18n>Language</span><select id="language"><option value="en">English</option><option value="de">Deutsch</option><option value="sv">Svenska</option></select></label>
-    <button id="settings-button" class="quiet" type="button" hidden data-i18n>Settings</button>
   </header>
   <main>
-    <div class="sun" aria-hidden="true">✳</div>
     <p id="status" role="status" aria-live="polite" data-i18n>Opening your wisdom library…</p>
     <section id="welcome" hidden aria-labelledby="welcome-title">
+      <div class="sun" aria-hidden="true">✳</div>
       <h1 id="welcome-title" data-i18n>A little wisdom for every day.</h1>
       <p class="intro" data-i18n>A personal daily thought, inspired by the wisdom of the world.</p>
       <form id="birthday-form">
@@ -37,25 +35,37 @@
     </section>
     <section id="daily" hidden aria-labelledby="daily-title">
       <p id="today" class="eyebrow"></p>
+      <div class="sun" aria-hidden="true">✳</div>
       <h1 id="daily-title" class="visually-hidden" data-i18n>Today's wisdom</h1>
       <p id="message" class="wisdom"></p>
-      <p id="attribution" class="attribution" hidden></p>
       <p id="reflection" class="reflection" hidden></p>
       <div class="actions">
-        <button id="copy" class="quiet" type="button" data-i18n>Copy</button>
-        <button id="source" class="quiet" type="button" hidden data-i18n>Source</button>
+        <button id="copy" class="quiet icon-button" type="button" aria-label="Copy" title="Copy" data-i18n-label="Copy"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg></button>
+        <button id="source" class="quiet icon-button" type="button" aria-label="Source" title="Source" data-i18n-label="Source"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1v14"/></svg></button>
+      </div>
+    </section>
+    <section id="settings" class="settings-panel" aria-labelledby="settings-title" hidden>
+      <h2 id="settings-title" class="visually-hidden" data-i18n>Your settings</h2>
+      <label class="language-control"><span data-i18n>Language</span><select id="language"><option value="en">English</option><option value="de">Deutsch</option><option value="sv">Svenska</option></select></label>
+      <div id="profile-controls" hidden>
+        <p class="fine" data-i18n>This profile exists only in this browser. Clearing site data can remove it.</p>
+        <button id="edit" type="button" data-i18n>Change birthday</button>
+        <button id="erase" type="button" data-i18n>Erase local profile</button>
       </div>
     </section>
     <noscript><p lang="en">BabuniVibez needs local JavaScript to calculate your daily message.</p><p lang="de">BabuniVibez benötigt lokales JavaScript zur Berechnung deines Tagesgedankens.</p><p lang="sv">BabuniVibez behöver lokalt JavaScript för att beräkna dagens tanke.</p></noscript>
   </main>
   <footer>
-    <button id="credits" class="quiet fine" type="button" data-i18n>About &amp; sources</button>
-    <div class="install-area">
-      <button id="install-button" type="button" class="quiet fine" hidden data-i18n>Install app</button>
-      <p id="offline-state" class="fine" role="status" data-i18n>Preparing offline access…</p>
-      <button id="update-button" type="button" class="quiet fine" hidden data-i18n>Update available</button>
-      <span class="fine" data-i18n>A Babuni project</span>
+    <div id="settings-info" class="settings-info" hidden>
+      <button id="credits" class="quiet fine" type="button" data-i18n>About &amp; sources</button>
+      <div class="install-area">
+        <button id="install-button" type="button" class="quiet fine" hidden data-i18n>Install app</button>
+        <p id="offline-state" class="fine" role="status" data-i18n>Preparing offline access…</p>
+        <button id="update-button" type="button" class="quiet fine" hidden data-i18n>Update available</button>
+        <a id="project-link" class="fine" href="https://www.babuni.dev/" target="_blank" rel="noopener noreferrer" data-i18n>A Babuni project</a>
+      </div>
     </div>
+    <button id="settings-button" class="quiet icon-button" type="button" aria-label="Settings" title="Settings" data-i18n-label="Settings" aria-expanded="false" aria-controls="settings settings-header settings-info"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3h4l.7 2.8 2 .9 2.6-1.4 2 3.5-2 2v2.4l2 2-2 3.5-2.6-1.4-2 .9L14 21h-4l-.7-2.8-2-.9-2.6 1.4-2-3.5 2-2v-2.4l-2-2 2-3.5 2.6 1.4 2-.9z"/><circle cx="12" cy="12" r="3"/></svg></button>
   </footer>
   <dialog id="install-help" aria-labelledby="install-title">
     <h2 id="install-title" data-i18n>Install BabuniVibez</h2>
@@ -64,17 +74,12 @@
     <p class="fine" data-i18n>After installing, open the app once while online and wait for “Offline ready”. Browser storage may be cleared or evicted. Daily messages do not need a connection after the complete package is cached.</p>
     <button id="close-install" class="quiet" type="button" data-i18n>Close</button>
   </dialog>
-  <dialog id="settings" aria-labelledby="settings-title">
-    <h2 id="settings-title" data-i18n>Your settings</h2>
-    <p class="fine" data-i18n>This profile exists only in this browser. Clearing site data can remove it.</p>
-    <button id="edit" type="button" data-i18n>Change birthday</button>
-    <button id="erase" type="button" data-i18n>Erase local profile</button>
-    <button class="quiet close" type="button" data-i18n>Close</button>
-  </dialog>
   <dialog id="details" aria-labelledby="details-title">
-    <h2 id="details-title" data-i18n>Sources</h2>
-    <div id="details-body"></div>
-    <button class="quiet close" type="button" data-i18n>Close</button>
+    <div class="details-header">
+      <h2 id="details-title" data-i18n>Sources</h2>
+      <button class="quiet close icon-button" type="button" aria-label="Close" title="Close" data-i18n-label="Close"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div id="details-body" tabindex="0"></div>
   </dialog>
 </body>
 </html>

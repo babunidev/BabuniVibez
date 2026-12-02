@@ -95,3 +95,7 @@ ChatGPT (GPT-6.2) chose English as default, a separate local language preference
 ## D008 — Complete English, German and Swedish content — 2026-12-02
 
 My direction is to make all existing application content available in English, German and Swedish. The limited localization preview is superseded. ChatGPT (GPT-6.2) implemented equal translation coverage and a single language-independent daily selection, retaining English as the reference for deterministic selection and template length checks. The locale changes wording, not IDs, theme or source. New project translations of recorded English quotations retain their provenance. Developer documentation, native apps and publication of this new release are separate from this decision.
+
+## D009 — Minimal daily interface — 2026-12-02
+
+My installed-app test showed that the core experience works and that the ordinary screen should contain less application information. The date belongs above the star, followed by the message and small copy/source icons. Settings belongs at bottom right; only opening settings reveals the brand, language controls, source library, installation information and linked project credit. The source library must be closable without scrolling to its end. ChatGPT (GPT-6.2) implemented a toggled inline settings area, sticky bottom controls and a separate scrolling source-dialog body. Source attribution remains accessible through the source icon and copy text. This is a UI-only update; message selection, translations and stored profile remain unchanged.

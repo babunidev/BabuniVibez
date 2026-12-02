@@ -131,3 +131,7 @@ The subsequent full-localization source update supplies 477 texts in each of en/
 ## Multilingual release ready for administrator — 2026-12-02
 
 The full-language update passed [CI run 46933342565](https://github.com/babunidev/BabuniVibez/actions/runs/46933342565). Use the inner ZIP from artifact 15636725470 (revision 7070caa4a0fc3a3d65e1d85d1f3d66491231468a, expires 2026-12-16T17:27:39Z). Stage and activate as babunideploy using the existing site, verify live release bytes and all three languages, then refresh portfolio wording and publish. No first-time infrastructure setup needed. Physical-device checks remain open. See [release evidence](WEB_RELEASE.md).
+
+## D009 interface follow-up — 2026-12-02
+
+The creative reported successful installation, icon, repeat daily message, date, copy, source details, profile controls and Offline ready on the existing public app. Device/OS/browser and revision were not specified, and actual disconnected use was not reported. Do not mark the entire Android/iPhone acceptance matrix complete. The requested quiet interface is implemented: date above star, icon actions, bottom-right settings toggle, settings-only branding/language/credits/offline status, explicit portfolio link, and a persistent close control for source details. After CI passes on the new revision, deploy the latest release through the existing stage/activate procedure (includes full translations). Verify the updated view and source scrolling on installed phones, plus the outstanding actual offline tests. No infrastructure reconfiguration is needed.
