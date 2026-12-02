@@ -92,3 +92,13 @@ footer { justify-content:flex-end; align-items:flex-end; padding-bottom:max(1rem
 
 footer { position:sticky; bottom:0; background:var(--bg); z-index:1; }
 .settings-panel { scroll-margin-bottom:9rem; }
+/* Update available: full-screen overlay above everything else. */
+.update-dialog { width:100%; height:100%; max-width:none; max-height:none; margin:0; padding:0; border:0;
+  background:var(--bg,#f3f1e8); }
+.update-dialog[open] { display:grid; place-items:center; }
+.update-dialog::backdrop { background:var(--bg,#f3f1e8); }
+.update-card { width:min(calc(100% - 3rem),24rem); text-align:center; }
+.update-card .sun { margin:0 0 1.25rem; }
+.update-card h2 { margin:0 0 .75rem; }
+.update-card p { color:var(--muted); line-height:1.55; margin:0 0 1.75rem; }
+.update-card button { width:100%; padding:.9rem 1rem; font-size:1.05rem; }

@@ -36,6 +36,7 @@ def run(executable, engine='chromium'):
                 assert response.headers['content-security-policy'] == PAGE_CSP
                 assert response.headers['x-content-type-options'] == 'nosniff'
                 expect(page.locator('#welcome')).to_be_visible()
+                assert not page.evaluate("document.getElementById('update-dialog').open")  # no update on a first visit
                 expect(page.locator('#offline-state')).to_have_text('Offline ready', timeout=20000)
                 expect(page.locator('#settings-header')).to_be_hidden()
                 expect(page.locator('#language')).to_be_hidden()

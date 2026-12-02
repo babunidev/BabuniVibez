@@ -34,6 +34,7 @@ function worker({caches = new MemoryCaches(), fail = () => false} = {}) {
     self: {
       registration: {scope},
       clients: {claim: async () => {}},
+      skipWaiting: async () => { context.skipped = (context.skipped || 0) + 1; },
       addEventListener: (type, fn) => { listeners[type] = fn; },
     },
     caches, crypto, URL, Request, Response, TextEncoder, Uint8Array, Promise, Map, Object, Error,
@@ -50,7 +51,7 @@ function worker({caches = new MemoryCaches(), fail = () => false} = {}) {
     listeners[type](event);
     return done;
   };
-  return {caches, network, run, cacheName: () => [...caches.store.keys()].find(n => n.startsWith('babunivibez:'))};
+  return {caches, network, run, context, cacheName: () => [...caches.store.keys()].find(n => n.startsWith('babunivibez:'))};
 }
 
 // 1. A normal install caches every listed asset.
@@ -96,4 +97,11 @@ assert.equal(await offline.run('fetch', {request: {method: 'GET', mode: 'navigat
 assert.equal(await offline.run('fetch', {request: {method: 'GET', mode: 'no-cors', url: scope + 'style.css?x'}}), undefined);
 assert.equal(offline.network.length, 0, 'no network used offline');
 
-console.log('PASS: worker install, same-version reinstall keeps active cache, failed new install cleanup, offline navigation with query/fragment');
+// 6. "Update now" activates the waiting worker only on an explicit SKIP_WAITING message.
+const waiting = worker();
+await waiting.run('message', {data: {type: 'OFFLINE_STATUS'}, ports: []});
+assert.equal(waiting.context.skipped, undefined, 'no activation without the user');
+await waiting.run('message', {data: {type: 'SKIP_WAITING'}});
+assert.equal(waiting.context.skipped, 1, 'SKIP_WAITING activates the update');
+
+console.log('PASS: user-initiated update activation; worker install, same-version reinstall keeps active cache, failed new install cleanup, offline navigation with query/fragment');

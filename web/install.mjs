@@ -21,12 +21,31 @@ $('install-button').addEventListener('click',async()=>{
   $('install-help').showModal();
 });
 $('close-install').addEventListener('click',()=>$('install-help').close());
+// Update available: a full-screen overlay. Tapping it activates the waiting worker; every open
+// window then reloads on controllerchange, so no window keeps running the old release.
+const hadController=!!navigator.serviceWorker?.controller;
+let updating=false, reloading=false;
+const dialog=$('update-dialog');
+dialog.addEventListener('cancel',event=>event.preventDefault());
 function checkUpdate(){
-  $('update-button').hidden=!registration?.waiting;
+  if(!registration?.waiting||!registration.active||dialog.open)return;
+  for(const open of document.querySelectorAll('dialog[open]'))if(open!==dialog)open.close();
+  dialog.showModal();
+  $('update-now').focus();
 }
-$('update-button').addEventListener('click',()=>{
-  // Do not skipWaiting: an old open tab must not mix release assets with a new worker.
-  state('Close all BabuniVibez windows, then reopen to use the update.');
+function reloadOnce(){
+  if(reloading)return;
+  reloading=true; location.reload();
+}
+$('update-now').addEventListener('click',()=>{
+  updating=true;
+  const button=$('update-now');
+  button.disabled=true; button.textContent=translate('Updating…',document.documentElement.lang);
+  const waiting=registration?.waiting;
+  if(!waiting){reloadOnce();return;}
+  waiting.postMessage({type:'SKIP_WAITING'});
+  // Fallback if activation is not reported (for example a browser that drops the event).
+  setTimeout(reloadOnce,10000);
 });
 async function checkOffline(){
   const id=++requestId;
@@ -44,7 +63,10 @@ installVisibility();
 if(!('serviceWorker' in navigator)){
   state('Offline installation is unavailable in this browser.');
 }else{
-  navigator.serviceWorker.addEventListener('controllerchange',()=>{checkOffline();checkUpdate();});
+  navigator.serviceWorker.addEventListener('controllerchange',()=>{
+    if(hadController||updating){reloadOnce();return;}
+    checkOffline();checkUpdate();
+  });
   // Already-controlled offline pages can report readiness without an update check.
   if(navigator.serviceWorker.controller)checkOffline();
   navigator.serviceWorker.register('./sw.js',{scope:'./',updateViaCache:'none'}).then(reg=>{

@@ -1,5 +1,9 @@
 # Development journal
 
+## 2026-12-02 — Updates you cannot miss
+
+After the multilingual update went live, my installed app still looked the same. The update was waiting for every window to be fully closed, and its button was hidden in the settings area. I asked for a full-screen message in the middle of the screen instead. Claude Code (Claude Opus 5.5) built the overlay with a single **Update now** button that activates the new version and reloads every open window at once. A local test with two versions in Chrome showed the overlay, the reload and an unchanged profile.
+
 ## 2026-12-02 — BabuniVibez is online
 
 The app is now reachable at https://vibez.babuni.dev/. Claude Code (Claude Opus 5.5) added the DNS record, wrote a one-time setup script that I ran with my administrator password, and activated the CI-verified release through the restricted deployment account. External checks confirmed exact files, security headers and blocked private paths. Next I test installation and offline use on my own phone before the portfolio links to the app.

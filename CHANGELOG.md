@@ -149,3 +149,8 @@ Claude Code (Claude Opus 5.5): new worker test passed locally and fails against 
 - Added 40 complete originals, 120 fragments, six historical quotations and twelve associated original reflections, fully translated into German and Swedish.
 - Increased the library from 477 to 655 records per language, added four bibliographic source records and localized their metadata and new locators.
 - Advanced content version to 7, preserved rules version 3, previous content IDs, offline design and UI. Refreshed cache fingerprints. Static consistency checks passed; new CI and deployment pending.
+
+### D010 — Update prompt (2026-12-02)
+- Full-screen **Update available** overlay with **Update now**, replacing the footer button hidden in the settings area. Translated into German and Swedish.
+- The tap activates the waiting service worker (`SKIP_WAITING`); all open windows reload on `controllerchange`. No activation without the tap; no overlay on first install.
+- Worker test covers user-initiated activation; browser smoke test asserts no overlay on a first visit. Manual two-version update test in desktop Chrome passed. Claude Code (Claude Opus 5.5).

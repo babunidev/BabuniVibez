@@ -29,3 +29,7 @@ A real Chromium executable is present locally but the sandbox cannot resolve Git
 ## W3 follow-up
 
 Offline readiness reporting now checks an existing controller even if registration/update fails. Profile reset/edit clears stale rendered content. Asset fingerprints refreshed. See [web security](WEB_SECURITY.md) for actual test evidence; browser navigation was blocked before app load.
+
+## Update prompt (D010, 2026-12-02)
+
+When a new release has finished installing in the background, a full-screen overlay shows **Update available** with an **Update now** button (English, German and Swedish). The tap sends `SKIP_WAITING` to the waiting worker; it activates, claims all windows, and each window reloads on `controllerchange`. Updates are never activated without that tap, and a first installation shows no overlay. Verified by Claude Code (Claude Opus 5.5) in desktop Chrome against a local two-version test server: the overlay appeared after version B was published, the tap reloaded the app, only the version-B cache remained, and the synthetic profile and daily message were unchanged. `tools/test_web_worker.mjs` checks that only `SKIP_WAITING` activates the worker.

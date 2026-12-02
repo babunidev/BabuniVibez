@@ -1,12 +1,12 @@
 // Generated asset fingerprints use Git blob SHA-1 for version consistency, not authentication.
-const VERSION = "content-v7-02455f6ba230";
+const VERSION = "release-586ff19eb8d037c1";
 const ASSETS = {
-  "index.html": "74e5a6d783d1b8b8a51abcad753c60240bd2b0d4",
-  "style.css": "bd7e1ad57d287d9798ab628b692c349adbe58f6b",
+  "index.html": "21ae5b8baf7a6341391ea17affa5a15aa4f668cd",
+  "style.css": "f1ea828827e8bc0c6178d8e4f1034ac581ac931f",
   "app.mjs": "fa2f7aefbfcc26f93d888bf7e1a4ee9541e2d3e1",
-  "engine.mjs": "e8c9ec6656ae1cd3569690418f02aa160fb1db28",
+  "engine.mjs": "e85d3c0b66ee1268642ae2bbb953f93636751dea",
   "wisdom-data.mjs": "2b6bae45962f26220366ca10f1c372ffc7a1151b",
-  "install.mjs": "e6195759c431392a06198e81eff08f36cd77a434",
+  "install.mjs": "aad0a5eb0ace80dc9650a37346cf8fa5061fe779",
   "manifest.webmanifest": "2d58ad304e9fb1957fffbef9063b28ad66f8da03",
   "icons/icon-180.png": "ec51e4a6d16706793a1b9cc9be13cf70144fb958",
   "icons/icon-192.png": "1d6010e66d1953590f64ab2be99ba93e3bc7ee38",
@@ -61,7 +61,7 @@ self.addEventListener('install',event=>{
       }
       if(!await complete())throw new Error('Incomplete release');
     }catch(error){if(!existed)await caches.delete(CACHE);throw error;}
-    // No skipWaiting. Old controlled pages continue using their version until closed.
+    // No automatic skipWaiting: the update waits until the user taps "Update now" (see message handler).
   })());
 });
 self.addEventListener('activate',event=>{
@@ -71,6 +71,8 @@ self.addEventListener('activate',event=>{
   })());
 });
 self.addEventListener('message',event=>{
+  // Only after the user taps "Update now". All windows reload on controllerchange, so none mixes releases.
+  if(event.data?.type==='SKIP_WAITING'){event.waitUntil(self.skipWaiting());return;}
   if(event.data?.type!=='OFFLINE_STATUS'||!event.ports?.[0])return;
   event.waitUntil((async()=>{
     let ready=false;
