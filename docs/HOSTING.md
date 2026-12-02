@@ -66,3 +66,7 @@ External checks after activation: all eleven served files byte-identical to the 
 Not yet done: physical Android/iPhone checks and the portfolio link.
 
 **Retired site (2026-12-02):** Babuni no longer operates arcanitebrothers.com. Its baseline checks were removed from the setup script and this guide; the Morkahja game under www.babuni.dev/Morkahja/, its API and database are separate and remain in use.
+
+## Update deployment — 2026-12-02 (D009 minimal interface)
+
+Claude Code (Claude Opus 5.5) deployed the artifact from [run 46934604261](https://github.com/babunidev/BabuniVibez/actions/runs/46934604261) (commit 5fac6db, cache `minimal-ui-669faaecf4e3`, content v6, 477 texts each in en/de/sv) as `babunideploy` with the stage/activate commands. Checksums passed and the public files matched the source. Release ID `32c48df5bc4d3440e56bc3da2a9e51c8b60c68e073ff5c1150fd10173de70e8a`; rollback target `a8c69b373ef3882e88f284e871dc9aeb02cc4e6af6e4f71cfd6e1c331c6405b0`. After activation all eleven served files were byte-identical, security headers present, private paths 404, POST 403; www.babuni.dev, its Morkahja game and the BabuniVibez project page returned 200. In desktop Chrome a profile that had the previous version showed "Offline ready" and "Update available", as intended for an update that waits until open windows close.
