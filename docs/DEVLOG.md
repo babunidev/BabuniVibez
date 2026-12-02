@@ -1,5 +1,10 @@
 # Development journal
 
+## 2026-12-02 — Verifying the other browser engine
+
+With the server setup still outside the current tool access, work on my first web release continues through browser compatibility and the actual release package. ChatGPT (GPT-6.2) extended the smoke test to Playwright WebKit, added an independent CI job and included staging and activation of the generated ZIP in a temporary directory in the existing release job. The WebKit job does not pretend to be a physical iPhone, and no server credentials or deployment steps were introduced. The new CI results remain to be inspected.
+
+
 ## 2026-12-02 — Preparing a separate VPS release
 
 The first app should reuse my existing hosting without disturbing the other projects. ChatGPT (GPT-6.2) inspected the portfolio's Nginx/Certbot setup, wrote a checked release staging and activation tool and prepared dedicated HTTP/HTTPS site templates. Three synthetic tests passed locally, including rollback and rejection of invalid packages; Git hashes matched the tested scripts. The existing portfolio is publicly reachable, but the proposed app origin could not be reached through the available web tool. No SSH or DNS administration access is available here, so no production command or certificate setup was executed. See [hosting setup](HOSTING.md).

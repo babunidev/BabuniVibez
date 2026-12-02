@@ -44,3 +44,7 @@ Verify the exact served bytes against the release's SHA256SUMS, actual security 
 Three local synthetic deployment tests passed under Python 3.13: stage/activate/rollback and idempotent staging; rejection of a tampered package and an unexpected path; preservation of an unmanaged current directory. The tested script blobs match Git exactly. The new CI step runs these tests alongside existing web checks. The revised nginx templates are not yet syntax-tested on the target server. The 100 MiB staging cap and release ID derived from the checksum manifest are implementation choices; neither constrains the cultural content collection in development.
 
 No production commands, SSH login, DNS change, certificate issuance, live nginx reload or portfolio merge has been performed.
+
+## Actual release staging in CI
+
+The release workflow now stages and activates its generated ZIP in an isolated temporary directory and compares the public bytes with the checked-in files before uploading the artifact. This tests the same installer intended for the VPS, without touching any server or requiring credentials. The actual workflow outcome remains to be inspected.

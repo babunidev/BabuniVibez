@@ -102,3 +102,7 @@ Source and documentation by ChatGPT (GPT-6.2).
 - Added checked ZIP staging, atomic current-link activation and rollback; three isolated deployment tests passed locally.
 - Added HTTP ACME bootstrap template and updated the separate HTTPS site example to use current/ and preserve ACME renewals.
 - Added deployment tests to CI and documented VPS handoff. No live infrastructure changes.
+
+### Cross-engine and release transfer checks (2026-12-02)
+- Extended the browser smoke test to Playwright WebKit and added a separate CI job.
+- Added actual generated-release staging, activation, checksum and source-byte comparison in the Chromium release job. No deployment. New CI results pending.

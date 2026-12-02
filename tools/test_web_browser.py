@@ -1,4 +1,4 @@
-"""Local Chromium smoke test. Playwright is a development-only dependency."""
+"""Local Chromium/WebKit smoke test. Playwright is a development-only dependency."""
 import argparse
 import json
 import shutil
@@ -10,7 +10,7 @@ KEY = 'babunivibez.profile.v1'
 BIRTH = '1990-03-15'  # Synthetic test profile.
 
 
-def run(executable):
+def run(executable, engine='chromium'):
     from playwright.sync_api import sync_playwright, expect
     hits = []
 
@@ -25,7 +25,7 @@ def run(executable):
         origin = f'http://127.0.0.1:{server.server_port}'
         try:
             with sync_playwright() as p:
-                browser = p.chromium.launch(executable_path=executable, headless=True)
+                browser = getattr(p, engine).launch(executable_path=executable, headless=True)
                 context = browser.new_context(viewport={'width': 390, 'height': 844})
                 errors, external = [], []
                 context.on('request', lambda r: external.append(r.url)
@@ -81,7 +81,7 @@ def run(executable):
                 assert all(method in ('GET', 'HEAD') and path in allowed and not cookie
                            for method, path, cookie in hits), hits
                 assert all(BIRTH not in path and profile['seed'] not in path for _, path, _ in hits)
-                print(f'PASS: Chromium {browser.version}; offline reload, stable message, edit, erase, credits, headers, public-only requests ({len(hits)}), mobile viewport')
+                print(f'PASS: {engine} {browser.version}; offline reload, stable message, edit, erase, credits, headers, public-only requests ({len(hits)}), mobile viewport')
                 context.close()
                 browser.close()
         finally:
@@ -93,5 +93,6 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--chromium', default=shutil.which('chromium') or shutil.which('chromium-browser'))
     parser.add_argument('--bundled', action='store_true', help='Use Playwright-installed Chromium')
+    parser.add_argument('--engine', choices=['chromium', 'webkit'], default='chromium')
     args = parser.parse_args()
-    run(None if args.bundled else args.chromium)
+    run(None if args.bundled or args.engine == 'webkit' else args.chromium, args.engine)

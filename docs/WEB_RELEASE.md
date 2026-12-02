@@ -40,3 +40,7 @@ This is evidence for the tested application revision, not a physical-device inst
 ## Staging on the VPS
 
 The checked inner ZIP can now be staged and activated using [the dedicated installer](HOSTING.md). Three local synthetic staging/rollback tests passed. No server activation has occurred.
+
+## Cross-engine and release transfer checks
+
+The existing browser smoke test now accepts `--engine webkit --bundled` in addition to Chromium. A separate CI job exercises WebKit on Linux; this is not Safari on a physical iPhone. The Chromium release job now stages and activates the actual generated ZIP in a temporary directory, validates the extracted manifest and compares the public files with the checked-in source. No network transfer or production activation occurs. The two jobs are independent so the already supported Chromium release path remains available if a WebKit-specific issue needs investigation. Actual results will be recorded from CI, not inferred from the workflow definition.

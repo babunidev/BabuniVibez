@@ -40,9 +40,35 @@ jobs:
         run: |
           mkdir -p release
           python tools/build_web_release.py release/babunivibez-web.zip
+      - name: Stage and activate actual release in temporary directory
+        run: |
+          root=$(mktemp -d)
+          trap 'rm -rf "$root"' EXIT
+          id=$(python deploy/install_release.py --root "$root" stage release/babunivibez-web.zip)
+          python deploy/install_release.py --root "$root" activate "$id"
+          test "$(readlink "$root/current")" = "releases/$id/public"
+          (cd "$root/releases/$id" && sha256sum -c SHA256SUMS)
+          python -c "from pathlib import Path; import sys; a=Path('web'); b=Path(sys.argv[1]); assert all((a/p.relative_to(b)).read_bytes()==p.read_bytes() for p in b.rglob('*') if p.is_file()); print('PASS: actual release staged and activated, public bytes unchanged')" "$root/current"
       - uses: actions/upload-artifact@v6
         with:
           name: babunivibez-web
           path: release/babunivibez-web.zip
           if-no-files-found: error
           retention-days: 14
+
+  webkit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Install development-only WebKit
+        run: |
+          python -m pip install playwright==1.65.3
+          python -m playwright install --with-deps webkit
+      - name: Exercise WebKit offline and local profile
+        run: python tools/test_web_browser.py --engine webkit --bundled

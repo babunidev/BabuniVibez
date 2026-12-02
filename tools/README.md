@@ -35,3 +35,5 @@ Run `python3 tools/test_web_http.py` and `node tools/test_web_engine.mjs` (Node 
 ## Web release
 
 `python3 tools/test_web_release.py` checks isolated packaging fixtures. `python3 tools/build_web_release.py /tmp/babunivibez-web.zip` creates a fresh exact-asset ZIP; only its public/ directory is intended for hosting. `python3 tools/test_web_browser.py --bundled` selects Playwright's installed Chromium. See [release documentation](../docs/WEB_RELEASE.md).
+
+WebKit engine smoke test: `python -m playwright install --with-deps webkit` followed by `python tools/test_web_browser.py --engine webkit --bundled` in a development environment with the pinned Playwright version. The CI job is independent of the Chromium release job. Neither test represents a physical iPhone.
