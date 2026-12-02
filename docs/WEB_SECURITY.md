@@ -37,3 +37,7 @@ The Node check requires Node 22+ and native Web Crypto. The browser check requir
 ## Remaining
 
 Run the committed checks on a normal checkout, verify the full production bundle in Chromium and Safari/iOS, exercise installed offline reload and actual update behavior, inspect requests and storage, and verify response headers and TLS on the eventual host. No DNS, deployment, landing page or public hosting has been changed. W3 remains in progress; W4 is not deployed.
+
+## CI follow-up
+
+[Web release](WEB_RELEASE.md) describes the new GitHub Actions workflow for the committed full library and Playwright Chromium, addressing the previously blocked local browser environment. The workflow is not proof of a passing run; inspect its actual outcome. No VPS credential or deployment added.

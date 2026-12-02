@@ -18,6 +18,7 @@ With BabuniVibez, my aim is to bring the world's philosophical, cultural and sym
 | [Message prototype](docs/MESSAGE_PROTOTYPE.md) | Run the offline development demo |
 | [Algorithm](docs/ALGORITHM.md) | Deterministic symbolic personalization |
 | [Content](docs/CONTENT.md) | Wisdom library and production strategy |
+| [Web release](docs/WEB_RELEASE.md) | Reproducible release package and automated checks |
 | [Publication plan](docs/LAUNCH.md) | Portfolio integration and deployment sequence |
 | [Web security](docs/WEB_SECURITY.md) | Hosting configuration and actual test evidence |
 | [PWA installation](docs/PWA_INSTALLATION.md) | Manifest, icons, offline cache and updates |

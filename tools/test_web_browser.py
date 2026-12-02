@@ -92,5 +92,6 @@ def run(executable):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--chromium', default=shutil.which('chromium') or shutil.which('chromium-browser'))
+    parser.add_argument('--bundled', action='store_true', help='Use Playwright-installed Chromium')
     args = parser.parse_args()
-    run(args.chromium)
+    run(None if args.bundled else args.chromium)

@@ -19,3 +19,7 @@ The portfolio has a daily automatic publication workflow on main. Its main branc
 5. Run npm run content:check, npm run test:grid and npm run build on the portfolio branch. Merge only for authorized publication; the daily publication job otherwise remains unchanged. Verify the served project page and app link after the actual deployment.
 
 No DNS changes, VPS access, certificate provisioning, CI publication, main merge or public app hosting were performed. W3 browser checks remain open and W4 landing-page source preparation is complete, not publication.
+
+## Release artifact preparation
+
+The [web release tool and CI workflow](WEB_RELEASE.md) package the eleven exact public files after technical checks. The workflow does not use a production credential or deploy. Extract a successful artifact into a fresh release directory, verify SHA256SUMS, and use only its public/ directory as the site root. The CI result and physical-device verification remain to be established.

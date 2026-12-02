@@ -1,5 +1,10 @@
 # Development journal
 
+## 2026-12-02 — Preparing a reproducible release
+
+For my first web publication, the small static app should be easy to transfer without bringing development files to the server. ChatGPT (GPT-6.2) wrote a deterministic ZIP packager, isolated packaging tests and a GitHub Actions workflow that runs the full-library, HTTP and Chromium offline checks without a production deployment credential. The browser test can select Playwright's bundled Chromium. The workflow retains a release artifact after successful checks. The workflow's actual run must still be inspected; this source change is not a successful browser test or a live deployment. See [web release](WEB_RELEASE.md).
+
+
 ## 2026-12-02 — A landing page inside the portfolio
 
 The web app needs a small place where visitors can discover and install it, so the existing babuni.dev reader is a natural fit for my first release. ChatGPT (GPT-6.2) added the project identity and four curated modules on a separate portfolio branch (8936d36), with a provisional olive tint and no new grid behavior. The daily automatic publisher follows main, which remains unchanged. The large shared repository snapshot could not be uploaded through the connector; pinned public source links provide the interim content. Identity and JSON consistency checks passed, but the Astro build and live publication have not been performed. The app install link remains unavailable until HTTPS hosting works. See [publication plan](LAUNCH.md).

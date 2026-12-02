@@ -31,3 +31,7 @@ Run `python3 tools/refresh_web_cache.py` after public web asset or worker-body c
 ## Static web verification
 
 Run `python3 tools/test_web_http.py` and `node tools/test_web_engine.mjs` (Node 22+). Optional `python3 tools/test_web_browser.py` requires Playwright and Chromium as development-only tools. Local server: `python3 tools/serve_web.py --port 8080`. See [web security](../docs/WEB_SECURITY.md) for tested scope and limitations.
+
+## Web release
+
+`python3 tools/test_web_release.py` checks isolated packaging fixtures. `python3 tools/build_web_release.py /tmp/babunivibez-web.zip` creates a fresh exact-asset ZIP; only its public/ directory is intended for hosting. `python3 tools/test_web_browser.py --bundled` selects Playwright's installed Chromium. See [release documentation](../docs/WEB_RELEASE.md).

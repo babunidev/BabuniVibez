@@ -89,3 +89,8 @@ Source and documentation by ChatGPT (GPT-6.2).
 ### W4 — Portfolio landing-page preparation — 2026-12-02
 - Prepared project tile and four curated reader modules on babuni.dev branch babunivibez-landing, commit 8936d36.
 - Recorded proposed public addresses, deferred live install link, snapshot transfer limitation and publication sequence. Portfolio main and its existing snapshot unchanged; no deployment or Astro build.
+
+### W3/W4 — Reproducible web release
+- Added exact-asset ZIP builder with cache fingerprint validation, license and SHA-256 manifest; added isolated packaging tests.
+- Added GitHub Actions workflow for full committed library, HTTP, packaging and actual Chromium offline checks; uploads a release artifact only after successful checks. No deployment.
+- Added explicit Playwright bundled-browser option. CI outcome not yet verified by this change.
