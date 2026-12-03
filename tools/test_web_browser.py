@@ -78,6 +78,7 @@ def run(executable, engine='chromium'):
                 expect(page.locator('#details')).to_be_visible()
                 assert page.locator('#details-body article').count() > 0
                 close = page.locator('#details .close')
+                page.evaluate('Promise.all(document.getAnimations().map(a => a.finished)).then(() => true)')  # dialog fade-in done
                 before = close.bounding_box()
                 page.locator('#details-body').evaluate('(el) => el.scrollTop = el.scrollHeight')
                 assert page.locator('#details-body').evaluate('(el) => el.scrollTop') > 0
