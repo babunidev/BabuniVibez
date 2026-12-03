@@ -397,20 +397,35 @@ $('share').addEventListener('click',async()=>{
     status('Share unavailable. Message and link copied.');
   }catch{status('Clipboard unavailable. You can select and copy the message.');}
 });
-function showHelp(){
-  $('details-title').textContent=t('How BabuniVibez works');
-  const article=document.createElement('article');
-  for(const text of ['Every day, BabuniVibez chooses one message for you from its own library of 1,000 texts in 40 themes: original reflections, sayings and short passages from works of many cultures.',
+const HOW_IT_WORKS=['Every day, BabuniVibez chooses one message for you from its own library of 1,000 texts in 40 themes: original reflections, sayings and short passages from works of many cultures.',
     "Your birthday is read symbolically: weekday, month, Western zodiac sign, Chinese zodiac animal and element, and a numerology number. Each points to a few themes, such as patience or courage. Today's date is read the same way.",
     "Themes that match your birthday or today's date become more likely, but every theme stays possible.",
     "Then chance decides, but reproducibly: your birthday, today's date and a random number created once on this device always lead to the same message on the same day. Tomorrow brings a new one, and two people with the same birthday still get different messages.",
     'Sometimes the message is a quotation with a short reflection, sometimes a complete text, and sometimes it is woven from two or three short pieces.',
     'Everything is calculated on your device; your birthday never leaves it. Every language shows the same message.',
-    'The traditions are symbolic inspiration, not predictions or a personality test. You can find every source under “About & sources”.']){
-    const p=document.createElement('p');p.textContent=t(text);article.append(p);
-  }
-  $('details-body').replaceChildren(article);
+    'The traditions are symbolic inspiration, not predictions or a personality test. You can find every source under “About & sources”.'];
+function paragraphs(texts){
+  const article=document.createElement('article');
+  for(const text of texts){const p=document.createElement('p');p.textContent=t(text);article.append(p);}
+  return article;
+}
+function heading(text){const h=document.createElement('h3');h.textContent=t(text);return h;}
+function showHelp(){
+  $('details-title').textContent=t('How BabuniVibez works');
+  $('details-body').replaceChildren(paragraphs(HOW_IT_WORKS));
   openDialog($('details'));
+  $('details-body').scrollTop=0;
+}
+// About & sources: what the app is and how it chooses, then every source.
+function showAbout(){
+  showDetails('About & sources',data.sources);
+  const about=paragraphs(['BabuniVibez gives you one quiet, positive thought every day. It brings together wisdom from many cultures, from philosophy and poetry to sayings and calendar traditions, and chooses a message that fits your birthday and the day.',
+    'It is a Babuni project: an installable web app without an account, advertising or tracking, which works offline once installed.']);
+  about.prepend(heading('BabuniVibez'));
+  // Inside this dialog the pointer to “About & sources” is left out; the sources follow directly.
+  const how=paragraphs([...HOW_IT_WORKS.slice(0,-1),'The traditions are symbolic inspiration, not predictions or a personality test.']); how.prepend(heading('How it works'));
+  const sources=heading('Sources'); sources.className='section-heading';
+  $('details-body').prepend(about,how,sources);
   $('details-body').scrollTop=0;
 }
 $('help').addEventListener('click',showHelp);
@@ -422,7 +437,7 @@ $('source').addEventListener('click',()=>{
   if(current.source)showDetails('Source',[current.source,...sources.filter(s=>s.id!==current.source.id)],current.locator);
   else showDetails('Source',sources,entries.length===1?entries[0].locator:'');
 });
-$('credits').addEventListener('click',()=>showDetails('About & sources',data.sources));
+$('credits').addEventListener('click',showAbout);
 document.querySelectorAll('dialog .close').forEach(button=>button.addEventListener('click',()=>closeDialog(button.closest('dialog'))));
 $('details').addEventListener('cancel',event=>{event.preventDefault();closeDialog($('details'));});
 function refresh(){

@@ -1,5 +1,9 @@
 # Development journal
 
+## 2026-12-03 — About before sources
+
+The About & sources page used to start straight with the list of sources. Now it first says in two sentences what BabuniVibez is and then explains how it chooses each day's message, before the sources follow under their own heading. Claude Code (Claude Opus 5.5) built it from the same explanation as the question mark; the Chromium test passed locally.
+
 ## 2026-12-03 — The first reminder arrives
 
 On my own phone, the daily reminder arrived at the time I set, and sharing a card with the link worked as hoped. The notification appeared quietly as a small icon and in the notification list rather than as a banner at the top. I decided to keep it that way, because it feels less intrusive. A web app cannot request banners itself; the phone's notification settings for the app decide that, so anyone who wants a banner can turn it on there.

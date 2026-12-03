@@ -204,3 +204,6 @@ Claude Code (Claude Opus 5.5): new worker test passed locally and fails against 
 
 ### Changed — reminder shows quote and author only (2026-12-03)
 - For quotations, the daily notification now shows only the quoted words and their author; the accompanying reflection stays in the app. Other messages are unchanged. Devices refresh their stored notification texts the next time the app opens.
+
+### Changed — About & sources begins with the app (2026-12-03)
+- The About & sources dialog now opens with a short description of BabuniVibez and the "How it works" explanation, followed by a "Sources" heading and the full source list. New text is localized in six languages. Browser test checks the order and that every source is still listed.

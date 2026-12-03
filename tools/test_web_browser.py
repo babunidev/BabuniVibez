@@ -217,6 +217,11 @@ def run(executable, engine='chromium'):
                 page.locator('#credits').click()
                 expect(page.locator('#details')).to_be_visible()
                 assert page.locator('#details-body article').count() > 0
+                # About & sources starts with what the app is and how it works, then lists every source.
+                assert page.locator('#details-body > article h3').nth(0).inner_text() == 'BabuniVibez'
+                assert page.locator('#details-body > article h3').nth(1).inner_text() == 'How it works'
+                expect(page.locator('#details-body .section-heading')).to_have_text('Sources')
+                assert page.locator('#details-body > article').count() == 2 + page.evaluate("import('./wisdom-data.mjs').then(m => m.default.sources.length)")
                 close = page.locator('#details .close')
                 page.evaluate('Promise.all(document.getAnimations().map(a => a.finished.catch(() => null))).then(() => true)')  # dialog fade-in done
                 before = close.bounding_box()
