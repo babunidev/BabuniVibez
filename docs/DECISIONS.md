@@ -119,3 +119,7 @@ My direction is to reach the proposed 1,000-entry milestone in all three languag
 ## D011 — Complete French localization — 2026-12-03
 
 My direction is to add French to the existing English, German and Swedish experience. ChatGPT (GPT-6.2) chose to translate all 1,000 records and localize the interface and source metadata together, using the existing local language preference, informal singular address, French guillemets with narrow nonbreaking spaces, and project translations of recorded English quotations. Content version 9 and rules version 3 stay unchanged because the canonical library and selection are unchanged. French must work offline and preserve the same daily IDs. Native apps remain deferred.
+
+## D012 — Complete Lithuanian localization — 2026-12-03
+
+My direction is to add Lithuanian to the existing English, German, Swedish and French experience. ChatGPT (GPT-6.2) chose to translate all 1,000 records and localize the interface and source metadata together, using the existing local language preference, informal singular address and Lithuanian quotation marks. Historical quotations are project translations of the recorded English wording. Content version 9 and rules version 3 remain unchanged; the same daily IDs must be selected regardless of language. Native apps remain deferred.

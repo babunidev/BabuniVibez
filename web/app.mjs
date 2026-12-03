@@ -4,7 +4,7 @@ import {WisdomLibrary,civilDate,validProfile,newSeed,translate,formatQuote} from
 const $ = id => document.getElementById(id);
 const key = 'babunivibez.profile.v1';
 const languageKey = 'babunivibez.language.v1';
-const supported = ['en','de','sv','fr'];
+const supported = ['en','de','sv','fr','lt'];
 let locale='en';
 try{const saved=localStorage.getItem(languageKey);if(supported.includes(saved))locale=saved;}catch{}
 const labels=[...document.querySelectorAll('[data-i18n]')].map(node=>[node,node.textContent]);

@@ -68,3 +68,7 @@ Added 229 records: 80 complete originals, 120 fragments (one observation, reflec
 ### 2026-12-03 — Complete French localization
 
 Translated all 1,000 existing English records into French: 320 complete originals, 520 fragments, 120 adaptations and 40 quotation records. Total: 4,000 text versions across four languages, with 1,000 canonical IDs and 54 sources unchanged. ChatGPT (GPT-6.2) also localized the interface and source descriptors. No new historical source or English content was added. Static checks confirmed full nonempty French ID coverage and preservation of the prior translation maps. Independent linguistic review and runtime verification remain pending.
+
+### 2026-12-03 — Complete Lithuanian localization
+
+Translated all 1,000 existing English records into Lithuanian: 320 complete originals, 520 fragments, 120 adaptations and 40 quotation records. Total: 5,000 text versions across five languages, with 1,000 canonical IDs and 54 sources unchanged. ChatGPT (GPT-6.2) also localized the interface and source descriptors. No new historical source or English content was added. Static checks confirmed full nonempty Lithuanian ID coverage and preservation of the prior translation maps. Independent linguistic review and runtime verification remain pending.

@@ -1,11 +1,11 @@
 // Generated asset fingerprints use Git blob SHA-1 for version consistency, not authentication.
-const VERSION = "locale-fr-1d85d6bce596";
+const VERSION = "locale-lt-729ad34def4f";
 const ASSETS = {
-  "index.html": "9f9c80b441836568a41dc9035a91a27fe8bb5fbb",
+  "index.html": "a7ed6425720aace4f667788c9db3b933a2e7b4c4",
   "style.css": "f1ea828827e8bc0c6178d8e4f1034ac581ac931f",
-  "app.mjs": "5878867965245c8c532ad8dce1ee0c05fe209884",
-  "engine.mjs": "4f75f48e9f25c3e2435ff63cd582ef05fa0b5462",
-  "wisdom-data.mjs": "1d85d6bce59657775f82574a86d36f89234aec75",
+  "app.mjs": "48937d9a92cfed5504397120f6bceda0237865d0",
+  "engine.mjs": "2d5ba21e5ea72f6297ae1a42b49a4ecadb0acb4d",
+  "wisdom-data.mjs": "729ad34def4fc72e792bdf5ff2e17243e5fcde8a",
   "install.mjs": "aad0a5eb0ace80dc9650a37346cf8fa5061fe779",
   "manifest.webmanifest": "2d58ad304e9fb1957fffbef9063b28ad66f8da03",
   "icons/icon-180.png": "ec51e4a6d16706793a1b9cc9be13cf70144fb958",

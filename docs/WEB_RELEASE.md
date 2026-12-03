@@ -72,3 +72,7 @@ The next release has all 477 entries in English, German and Swedish. The release
 ## French localization release
 
 The four-language bundle contains 1,000 records per language. The cache identifier is `locale-fr-1d85d6bce596`; content/rules versions remain 9/3. The canonical export, deterministic engine, and Chromium/WebKit browser tests now include French. The prior v9 run [46956636096](https://github.com/babunidev/BabuniVibez/actions/runs/46956636096) and later run [46962771418](https://github.com/babunidev/BabuniVibez/actions/runs/46962771418) passed; French requires its own CI result. No production deployment is claimed.
+
+## Lithuanian localization release
+
+The five-language bundle contains 1,000 records per language. The cache identifier is `locale-lt-729ad34def4f`; content/rules versions remain 9/3. The canonical export, deterministic engine, and Chromium/WebKit browser tests now include Lithuanian. The preceding French run [47043068044](https://github.com/babunidev/BabuniVibez/actions/runs/47043068044) passed; Lithuanian requires its own CI result. No production deployment is claimed.
