@@ -96,3 +96,7 @@ Real-device check, 2026-12-03: Babuni confirmed on their own phone that the dail
 ## Update deployment — 2026-12-03 (notification: quote and author only)
 
 Claude Code (Claude Opus 5.5) deployed the artifact of CI run 47070999752 (commit 879c877, Chromium and WebKit passed; cache `release-007d5cf218ee5a33`) as `babunideploy`. Checksums passed and public files matched the source. Release ID `13d666ef4a9a0c8817809b7be7527a35fa6201331b32d5846d009fabe0bac616`; rollback target `5a5f32c388ffc3bbe9890d999bcdfb191a04c311a5aab0a0a2addb5a0f7a1f84`. After activation all eleven served files were byte-identical, security headers present, reminder API healthy, private paths 404, POST 403; www.babuni.dev and Morkahja returned 200.
+
+## Update deployment — 2026-12-03 (About & sources begins with the app)
+
+Claude Code (Claude Opus 5.5) deployed the artifact of CI run 47072310266 (commit f62f39e, Chromium and WebKit passed; cache `release-c728f0939ee93c09`) as `babunideploy`. Checksums passed and public files matched the source. Release ID `d992c9d9b20c0b067f0955d20c4826c99cdc1c2400606c13fc3db7d3dddba9cf`; rollback target `13d666ef4a9a0c8817809b7be7527a35fa6201331b32d5846d009fabe0bac616`. After activation all eleven served files were byte-identical, security headers present, reminder API healthy, private paths 404, POST 403; www.babuni.dev and Morkahja returned 200.
