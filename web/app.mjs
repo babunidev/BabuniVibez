@@ -174,7 +174,8 @@ function notes(write){
 }
 function notificationText(message){
   if(!message.quote)return message.text;
-  return formatQuote(message.quote,locale)+(message.source?' — '+t(message.source.author):'')+'\n'+message.reflection;
+  // Quotes: only the original words and their author; the reflection stays in the app.
+  return formatQuote(message.quote,locale)+(message.source?' — '+t(message.source.author):'');
 }
 async function stashNotes(){
   if(!profile||!pushSupported())return;

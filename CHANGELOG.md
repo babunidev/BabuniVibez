@@ -201,3 +201,6 @@ Claude Code (Claude Opus 5.5): new worker test passed locally and fails against 
 - Replaced the copy button with a share button: shares the message, its attribution and a link to https://vibez.babuni.dev/ through the system share sheet, with a locally drawn 1080×1350 PNG card in the app's look where images are accepted; copies message and link where sharing is unavailable.
 - Added a question-mark button next to the app name in the settings that explains how the daily message is chosen. All new text is localized in six languages.
 - Browser test covers the share data (text ending in the app link, PNG card) and the explanation dialog.
+
+### Changed — reminder shows quote and author only (2026-12-03)
+- For quotations, the daily notification now shows only the quoted words and their author; the accompanying reflection stays in the app. Other messages are unchanged. Devices refresh their stored notification texts the next time the app opens.

@@ -78,6 +78,7 @@ def run_reminder(browser, origin, expect, calls):
     assert all(BIRTH not in (b or '') and profile['seed'] not in (b or '') for _, _, b in calls), 'no profile data sent'
     notes = stored_notes(page)
     assert notes['lang'] == 'en' and len(notes['days']) == 60 and all(v.strip() for v in notes['days'].values())
+    assert all('\n' not in v for v in notes['days'].values()), 'quotes: words and author only'
     # Share: message, attribution and app link as text, plus a PNG card in the app's look.
     page.locator('#share').click()
     for _ in range(50):
