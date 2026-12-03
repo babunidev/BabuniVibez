@@ -56,3 +56,7 @@ The direct loader includes world_wisdom_w7_proverbs.json and world_wisdom_w7_ori
 ## Content version 9
 
 The direct loader includes `world_wisdom_w8_original.json` and `world_wisdom_w8_voices.json`. The English canonical collection contains 1,000 records: 320 complete originals, 520 fragments, 120 adaptations and 40 quotation records; 54 source records and the same 40 themes. Both translated maps cover all 1,000 IDs. Content/rules versions 9/3; the new cache fingerprints cover the bundled data and localized source dictionary. Selection on the update day may change because the content version changes. No change to the selection algorithm, interface or deferred native asset. Static structural verification passed; new CI and deployment pending.
+
+## French localization
+
+Content/rules versions remain 9/3. The canonical English library is unchanged (1,000 records, 54 sources, 40 themes). French adds a third complete translation map alongside German and Swedish, for 4,000 localized text versions including English. The same daily selection applies in every language; no external translation or runtime network dependency. Updated release fingerprints distinguish the French localization. Deferred native assets remain unchanged.

@@ -166,3 +166,9 @@ Claude Code (Claude Opus 5.5): new worker test passed locally and fails against 
 - Increased the library from 771 to 1,000 records per language (3,000 text versions); 54 source records.
 - Preserved existing IDs, English text and German/Swedish translations, rules v3, local profile and update behavior. Advanced content version to 9 and refreshed cache fingerprints.
 - Added automated milestone, source-reference and quotation/reflection assertions. Static consistency checks passed; new CI and deployment pending.
+
+### French localization — 2026-12-03
+- Added French translations for all 1,000 wisdom records, including 40 historical quotations translated from the recorded English editions, and localized interface, source descriptions, locators, rights text and quotation typography.
+- Added Français to local language selection; expanded bundle to four languages (4,000 text versions).
+- Preserved English, German and Swedish data, source records, content/rules versions 9/3 and existing deterministic daily IDs. Refreshed offline asset fingerprints.
+- Extended canonical export, cross-language selection and Chromium/WebKit offline switching, profile preservation and reload tests. Static coverage checked; new CI and deployment pending.

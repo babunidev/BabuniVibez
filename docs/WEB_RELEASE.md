@@ -68,3 +68,7 @@ The next release has all 477 entries in English, German and Swedish. The release
 ## Content v8 verification
 
 [Run 46950286124](https://github.com/babunidev/BabuniVibez/actions/runs/46950286124) passed the web and WebKit jobs on revision b594a2f78cc8f078f0effbeed80395b047af23b5, including full-library checks, HTTP responses, both browser offline/profile checks, release packaging and staging/activation in a temporary directory. Live deployment was not independently verified. Content v9 requires a new successful run.
+
+## French localization release
+
+The four-language bundle contains 1,000 records per language. The cache identifier is `locale-fr-1d85d6bce596`; content/rules versions remain 9/3. The canonical export, deterministic engine, and Chromium/WebKit browser tests now include French. The prior v9 run [46956636096](https://github.com/babunidev/BabuniVibez/actions/runs/46956636096) and later run [46962771418](https://github.com/babunidev/BabuniVibez/actions/runs/46962771418) passed; French requires its own CI result. No production deployment is claimed.

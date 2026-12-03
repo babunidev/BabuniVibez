@@ -115,3 +115,7 @@ My direction remains a substantially larger library. ChatGPT (GPT-6.2) chose 12 
 ## Library milestone, content v9 — 2026-12-02
 
 My direction is to reach the proposed 1,000-entry milestone in all three languages while maintaining cultural diversity. ChatGPT (GPT-6.2) chose two complete messages and three fragments for each of the existing forty themes, five historical excerpts and twenty-four original source-inspired reflections. Nine new bibliographic records include four inspiration-only sources, with no copied passages from those works. Content version advances to 9; rules version 3, local profile, minimal interface and D010 are unchanged. The batch mix is an implementation choice, not a final library limit.
+
+## D011 — Complete French localization — 2026-12-03
+
+My direction is to add French to the existing English, German and Swedish experience. ChatGPT (GPT-6.2) chose to translate all 1,000 records and localize the interface and source metadata together, using the existing local language preference, informal singular address, French guillemets with narrow nonbreaking spaces, and project translations of recorded English quotations. Content version 9 and rules version 3 stay unchanged because the canonical library and selection are unchanged. French must work offline and preserve the same daily IDs. Native apps remain deferred.

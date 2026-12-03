@@ -4,7 +4,7 @@ A little wisdom for every day, personally woven for you.
 
 With BabuniVibez, my aim is to bring the world's philosophical, cultural and symbolic traditions together in one quiet daily message. A birthday is enough to begin. My first release will be an installable web app distributed from babuni.dev, with the entire wisdom library and daily calculation available offline after initial installation. No account or personal-data upload is needed. Native apps are deferred until the project has funding.
 
-**Creative:** Babuni · **Status (2026-12-02):** first public beta deployed; content v9 reaches the 1,000-entry milestone in English, German and Swedish in source. CI and deployment of this expansion remain pending.
+**Creative:** Babuni · **Status (2026-12-03):** first public beta deployed; content v9 contains 1,000 entries per language in English, German, Swedish and French in source. French release verification and deployment remain pending.
 
 ## Project documentation
 

@@ -1,6 +1,6 @@
 // Node.js 22+ development smoke test with native Web Crypto and the current data module.
 import assert from 'node:assert/strict';
-import { WisdomLibrary, parseCivil, validProfile, newSeed, formatQuote } from '../web/engine.mjs';
+import { WisdomLibrary, parseCivil, validProfile, newSeed, formatQuote, translate } from '../web/engine.mjs';
 import data from '../web/wisdom-data.mjs';
 
 const library = new WisdomLibrary(data);
@@ -22,7 +22,11 @@ assert.equal(validProfile({birth:'2027-01-01',seed:'0'.repeat(32)},'2026-12-02')
 assert.match(newSeed(),/^[0-9a-f]{32}$/);
 console.log(JSON.stringify({runtime:process.version,records:data.texts.length,profiles:1000,distinct:texts.size,modes}));
 
-for(const locale of ['de','sv']){
+assert.equal(formatQuote('texte','fr'),'«\u202ftexte\u202f»');
+assert.equal(translate('Offline ready','fr'),'Prêt hors ligne');
+assert.equal(translate('Update available','fr'),'Mise à jour disponible');
+assert.equal(translate('Original source title','fr'),'Titre original de la source');
+for(const locale of ['de','sv','fr']){
   const themes=new Set(), modes=new Set(), used=new Set();
   assert.equal(Object.keys(data.translations[locale]).length,data.texts.length);
   assert.ok(data.texts.every(r=>data.translations[locale][r.id]?.trim()));
