@@ -196,3 +196,8 @@ Claude Code (Claude Opus 5.5): new worker test passed locally and fails against 
 - Added `server/push_service.py`: a loopback-only reminder service (Python standard library and python3-cryptography) storing only push endpoint and keys, time, time zone and last-sent date, sending encrypted content-free wake-ups (RFC 8291 aes128gcm, RFC 8292 VAPID) at the chosen local time, deleting gone subscriptions, without request logs. Added its systemd unit, `deploy/setup_vibez_push.sh` and the nginx `/api/push/` route with rate limiting; page CSP now allows `connect-src 'self'`.
 - Updated AGENTS.md boundaries, privacy, security, web core, PWA plan and installation documentation.
 - Tests: RFC 8291 test vector, VAPID signature, input validation, DST-aware schedule, cleanup and HTTP checks (`tools/test_push_service.py`, now in CI); worker push/notification-click tests; Chromium flow with simulated push service for onboarding, settings, time change, language change, turning off and erase. Real-device delivery not yet verified.
+
+### Share and how it works (D016) — 2026-12-03
+- Replaced the copy button with a share button: shares the message, its attribution and a link to https://vibez.babuni.dev/ through the system share sheet, with a locally drawn 1080×1350 PNG card in the app's look where images are accepted; copies message and link where sharing is unavailable.
+- Added a question-mark button next to the app name in the settings that explains how the daily message is chosen. All new text is localized in six languages.
+- Browser test covers the share data (text ending in the app link, PNG card) and the explanation dialog.

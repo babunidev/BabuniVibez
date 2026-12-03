@@ -1,5 +1,9 @@
 # Development journal
 
+## 2026-12-03 — Passing it on
+
+Copying the day's thought felt too small. Now there is a share button: whoever receives the message gets it as a card in the app's soft colours with the rosette, and underneath a link to make their own. A question mark in the settings explains in a few sentences how the app chooses: birthday and date read symbolically, matching themes becoming likelier, and a fixed chance that keeps each day's message the same. Claude Code (Claude Opus 5.5) built both; the Chromium test with a simulated share sheet passed locally.
+
 ## 2026-12-03 — A daily reminder that knows nothing
 
 What I want is to be reminded every day at a time I choose, see the whole thought right in the notification and open the app with one tap. Right after the birthday, the app now asks whether it should remind me; yes asks for the time, no simply moves on, and the settings can change either later. Reminders need the installed app. Claude Code (Claude Opus 5.5) built it so the server stays blind: it keeps only the push address, the time and the time zone and sends an empty, encrypted wake-up, while the phone itself has already calculated the coming weeks' messages. That changes my privacy promise from "nothing is stored" to "only the reminder settings you choose are stored". The service checks, including the official encryption test vector, and a Chromium run with a simulated push service passed locally; delivery on real phones is still to be tested.

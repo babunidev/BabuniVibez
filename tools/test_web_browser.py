@@ -36,6 +36,8 @@ FAKE_PUSH = """
       unsubscribe: async () => { subscription = null; return true; }}),
   };
   Object.defineProperty(ServiceWorkerRegistration.prototype, 'pushManager', {configurable: true, get: () => manager});
+  navigator.canShare = data => !!data;
+  navigator.share = async data => { window.__shared = {text: data.text, files: (data.files || []).map(f => [f.name, f.type, f.size])}; };
 })();
 """
 
@@ -76,7 +78,23 @@ def run_reminder(browser, origin, expect, calls):
     assert all(BIRTH not in (b or '') and profile['seed'] not in (b or '') for _, _, b in calls), 'no profile data sent'
     notes = stored_notes(page)
     assert notes['lang'] == 'en' and len(notes['days']) == 60 and all(v.strip() for v in notes['days'].values())
+    # Share: message, attribution and app link as text, plus a PNG card in the app's look.
+    page.locator('#share').click()
+    for _ in range(50):
+        shared = page.evaluate('window.__shared || null')
+        if shared:
+            break
+        page.wait_for_timeout(100)
+    assert shared['text'].startswith(page.evaluate('document.getElementById("message").textContent').split('\n')[0][:20]), shared
+    assert shared['text'].endswith('Your own daily thought: https://vibez.babuni.dev/'), shared['text']
+    assert shared['files'] and shared['files'][0][:2] == ['babunivibez.png', 'image/png'] and shared['files'][0][2] > 20000, shared
     page.locator('#settings-button').click()
+    # The question mark explains how the message is chosen.
+    page.locator('#help').click()
+    expect(page.locator('#details-title')).to_have_text('How BabuniVibez works')
+    assert page.locator('#details-body p').count() == 7
+    page.locator('#details .close').click()
+    expect(page.locator('#details')).to_be_hidden()
     expect(page.locator('#reminder-toggle')).to_be_checked()
     expect(page.locator('#reminder-time')).to_have_value('07:45')
     page.locator('#reminder-time').fill('21:10')
@@ -182,7 +200,7 @@ def run(executable, engine='chromium'):
                 expect(page.locator('#settings-info')).to_be_hidden()
                 page.evaluate('Promise.all(document.getAnimations().map(a => a.finished.catch(() => null))).then(() => true)')  # layout after the rise-in
                 assert page.locator('#today').bounding_box()['y'] < page.locator('#daily .sun').bounding_box()['y']
-                assert page.locator('#copy').get_attribute('aria-label') == 'Copy'
+                assert page.locator('#share').get_attribute('aria-label') == 'Share'
                 expect(page.locator('#source')).to_be_visible()
                 page.locator('#source').click()
                 expect(page.locator('#details')).to_be_visible()
@@ -236,14 +254,14 @@ def run(executable, engine='chromium'):
                 settled(page, expect)
                 assert page.locator('html').get_attribute('lang') == 'sv'
                 assert page.locator('#message').inner_text() != initial
-                assert page.locator('#copy').get_attribute('aria-label') == 'Kopiera'
+                assert page.locator('#share').get_attribute('aria-label') == 'Dela'
                 expect(page.locator('#offline-state')).to_have_text('Redo offline')
                 page.locator('#language').select_option('fr')
                 settled(page, expect)
                 assert page.locator('html').get_attribute('lang') == 'fr'
                 french = page.locator('#message').inner_text()
                 assert french.strip() and french != initial
-                assert page.locator('#copy').get_attribute('aria-label') == 'Copier'
+                assert page.locator('#share').get_attribute('aria-label') == 'Partager'
                 expect(page.locator('#offline-state')).to_have_text('Prêt hors ligne')
                 page.locator('#source').click()
                 expect(page.locator('#details-title')).to_have_text('Source')
@@ -260,7 +278,7 @@ def run(executable, engine='chromium'):
                 assert page.locator('html').get_attribute('lang') == 'lt'
                 lithuanian = page.locator('#message').inner_text()
                 assert lithuanian.strip() and lithuanian != initial
-                assert page.locator('#copy').get_attribute('aria-label') == 'Kopijuoti'
+                assert page.locator('#share').get_attribute('aria-label') == 'Dalintis'
                 expect(page.locator('#offline-state')).to_have_text('Paruošta naudoti be interneto')
                 page.locator('#source').click()
                 expect(page.locator('#details-title')).to_have_text('Šaltinis')
@@ -277,7 +295,7 @@ def run(executable, engine='chromium'):
                 assert page.locator('html').get_attribute('lang') == 'es'
                 spanish = page.locator('#message').inner_text()
                 assert spanish.strip() and spanish != initial
-                assert page.locator('#copy').get_attribute('aria-label') == 'Copiar'
+                assert page.locator('#share').get_attribute('aria-label') == 'Compartir'
                 expect(page.locator('#offline-state')).to_have_text('Listo sin conexión')
                 page.locator('#source').click()
                 expect(page.locator('#details-title')).to_have_text('Fuente')
@@ -330,7 +348,7 @@ def run(executable, engine='chromium'):
                            for method, path, cookie in hits), hits
                 assert all(BIRTH not in path and profile['seed'] not in path for _, path, _ in hits)
                 run_reminder(browser, origin, expect, calls)
-                print(f'PASS: {engine} {browser.version}; reminder onboarding/settings/off with simulated push, offline reload, stable message, language arrows, edit, erase, credits, headers, public-only requests ({len(hits)}), mobile viewport')
+                print(f'PASS: {engine} {browser.version}; reminder onboarding/settings/off with simulated push, share card and link, help, offline reload, stable message, language arrows, edit, erase, credits, headers, public-only requests ({len(hits)}), mobile viewport')
                 context.close()
                 browser.close()
         finally:

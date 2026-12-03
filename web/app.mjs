@@ -116,6 +116,7 @@ async function renderDaily(note='') {
     showField('reflection',message.reflection);
     box.hidden=false; box.classList.remove('fading'); box.removeAttribute('aria-busy'); status(note);
     if(reminder?.on)stashNotes();
+    prepareCard(message);
   } catch {
     if(token===revision){
       box.classList.remove('fading'); box.removeAttribute('aria-busy');
@@ -319,15 +320,99 @@ $('erase').addEventListener('click',()=>{
   profile=null; setSettings(false); showWelcome(); status('Local profile erased.');
   if(reminder){disableReminder(true).finally(()=>saveReminder(null));}
 });
-$('copy').addEventListener('click',async()=>{
+// Sharing (D016): the message, its attribution and a link so the recipient can get their own,
+// plus an image card in the app's look where the share target accepts images.
+const APP_URL='https://vibez.babuni.dev/';
+let card=null, cardToken=0;
+function attribution(message){
+  if(!message.source)return '';
+  return (message.quote?'\n— ':'\n'+t('Inspired by')+' ')+t(message.source.author)+
+    (message.translatedQuote?'\n'+t('Translated from the recorded English edition by BabuniVibez / ChatGPT.'):'');
+}
+const shareText=message=>message.text+attribution(message)+'\n\n'+t('Your own daily thought:')+' '+APP_URL;
+function wrapLines(ctx,text,width){
+  const lines=[];
+  for(const paragraph of text.split('\n')){
+    let line='';
+    for(const word of paragraph.split(/\s+/).filter(Boolean)){
+      const next=line?line+' '+word:word;
+      if(line&&ctx.measureText(next).width>width){lines.push(line);line=word;}else line=next;
+    }
+    lines.push(line);
+  }
+  return lines;
+}
+function drawCard(message){
+  const W=1080,H=1350,canvas=document.createElement('canvas');
+  canvas.width=W;canvas.height=H;
+  const ctx=canvas.getContext('2d'), serif='Georgia, "Times New Roman", serif', sans='system-ui, -apple-system, "Segoe UI", sans-serif';
+  ctx.fillStyle='#f3f1e8';ctx.fillRect(0,0,W,H);
+  ctx.strokeStyle='#c9cbbd';ctx.lineWidth=3;ctx.strokeRect(54,54,W-108,H-108);
+  ctx.textAlign='center';
+  ctx.fillStyle='#59614f';ctx.font=`32px ${sans}`;
+  ctx.fillText(new Intl.DateTimeFormat(locale,{dateStyle:'full'}).format(new Date()),W/2,170);
+  // The sun rosette, drawn as strokes so no emoji font can replace it.
+  ctx.save();ctx.translate(W/2,270);ctx.strokeStyle='#506246';ctx.lineWidth=9;ctx.lineCap='round';
+  for(let i=0;i<4;i++){ctx.rotate(Math.PI/4);ctx.beginPath();ctx.moveTo(-50,0);ctx.lineTo(50,0);ctx.stroke();}
+  ctx.restore();
+  const main=message.quote?formatQuote(message.quote,locale):message.text;
+  const byline=message.quote&&message.source?'— '+t(message.source.author):'';
+  const reflection=message.quote?message.reflection||'':'';
+  let size=66, layout;
+  for(;size>=30;size-=2){
+    ctx.font=`${size}px ${serif}`; const lines=wrapLines(ctx,main,860);
+    ctx.font=`${Math.round(size*.62)}px ${serif}`; const extra=reflection?wrapLines(ctx,reflection,820):[];
+    const height=lines.length*size*1.42+(byline?size*1.1:0)+(extra.length?size*.6+extra.length*size*.62*1.5:0);
+    layout={lines,extra,height};
+    if(height<=720)break;
+  }
+  let y=400+(720-layout.height)/2+size;
+  ctx.fillStyle='#30372b';ctx.font=`${size}px ${serif}`;
+  for(const line of layout.lines){ctx.fillText(line,W/2,y);y+=size*1.42;}
+  if(byline){ctx.fillStyle='#59614f';ctx.font=`${Math.round(size*.5)}px ${sans}`;ctx.fillText(byline,W/2,y-size*.3);y+=size*1.1;}
+  if(layout.extra.length){
+    y+=size*.6-size*.62*.5; ctx.fillStyle='#30372b';ctx.font=`${Math.round(size*.62)}px ${serif}`;
+    for(const line of layout.extra){ctx.fillText(line,W/2,y);y+=size*.62*1.5;}
+  }
+  ctx.fillStyle='#30372b';ctx.font=`600 36px ${sans}`;ctx.fillText('BabuniVibez',W/2,1190);
+  ctx.fillStyle='#59614f';ctx.font=`30px ${sans}`;ctx.fillText(t('Your own daily thought:')+' vibez.babuni.dev',W/2,1240);
+  return new Promise(resolve=>canvas.toBlob(blob=>resolve(blob?new File([blob],'babunivibez.png',{type:'image/png'}):null),'image/png'));
+}
+// Prepared ahead, because some browsers allow sharing only directly after the tap.
+async function prepareCard(message){
+  const token=++cardToken; card=null;
+  try{const file=await drawCard(message);if(token===cardToken)card=file;}catch{}
+}
+$('share').addEventListener('click',async()=>{
   if(!current)return;
-  try {
-    const text=current.text+(current.source?(current.quote?'\n— ':'\n'+t('Inspired by')+' ')+t(current.source.author)+(current.translatedQuote?'\n'+t('Translated from the recorded English edition by BabuniVibez / ChatGPT.'):''):'');
+  const text=shareText(current);
+  if(navigator.share){
+    const files=card&&navigator.canShare?.({files:[card],text})?[card]:null;
+    try{await navigator.share(files?{title:'BabuniVibez',text,files}:{title:'BabuniVibez',text});return;}
+    catch(error){if(error?.name==='AbortError')return;}
+  }
+  try{
     await navigator.clipboard.writeText(text);
-    status('Copied.');
-    const copied=current;setTimeout(()=>{if(current===copied&&$('status').textContent===t('Copied.'))status('');},1800);
+    status('Share unavailable. Message and link copied.');
   }catch{status('Clipboard unavailable. You can select and copy the message.');}
 });
+function showHelp(){
+  $('details-title').textContent=t('How BabuniVibez works');
+  const article=document.createElement('article');
+  for(const text of ['Every day, BabuniVibez chooses one message for you from its own library of 1,000 texts in 40 themes: original reflections, sayings and short passages from works of many cultures.',
+    "Your birthday is read symbolically: weekday, month, Western zodiac sign, Chinese zodiac animal and element, and a numerology number. Each points to a few themes, such as patience or courage. Today's date is read the same way.",
+    "Themes that match your birthday or today's date become more likely, but every theme stays possible.",
+    "Then chance decides, but reproducibly: your birthday, today's date and a random number created once on this device always lead to the same message on the same day. Tomorrow brings a new one, and two people with the same birthday still get different messages.",
+    'Sometimes the message is a quotation with a short reflection, sometimes a complete text, and sometimes it is woven from two or three short pieces.',
+    'Everything is calculated on your device; your birthday never leaves it. Every language shows the same message.',
+    'The traditions are symbolic inspiration, not predictions or a personality test. You can find every source under “About & sources”.']){
+    const p=document.createElement('p');p.textContent=t(text);article.append(p);
+  }
+  $('details-body').replaceChildren(article);
+  openDialog($('details'));
+  $('details-body').scrollTop=0;
+}
+$('help').addEventListener('click',showHelp);
 $('source').addEventListener('click',()=>{
   if(!current)return;
   // Original messages and compositions have provenance too. Preserve every selected source.
