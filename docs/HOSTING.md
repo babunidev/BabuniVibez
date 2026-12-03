@@ -90,3 +90,5 @@ Babuni ran `deploy/setup_vibez_push.sh` with sudo, from files Claude Code (Claud
 ## Update deployment — 2026-12-03 (daily reminder D015, share and explanation D016)
 
 Claude Code (Claude Opus 5.5) deployed the artifact of CI run 47060333550 (commit 30df3c0, Chromium and WebKit passed; cache `release-de24437244e566e2`) as `babunideploy`, after the reminder service was running. Checksums passed and public files matched the source. Release ID `5a5f32c388ffc3bbe9890d999bcdfb191a04c311a5aab0a0a2addb5a0f7a1f84`; rollback target `11bfe922e2eb73d2d7359731a2031a6967d0750715d945c65e6c09cb45674a1c`. After activation all eleven served files were byte-identical, security headers present, private paths 404, POST 403, the reminder API healthy; www.babuni.dev, its Morkahja game and the BabuniVibez project page returned 200. Delivery to a real phone is not yet verified.
+
+Real-device check, 2026-12-03: Babuni confirmed on their own phone that the daily reminder arrived at the chosen time (shown quietly in the notification list, not as a banner, which they chose to keep) and that sharing worked.

@@ -1,5 +1,9 @@
 # Development journal
 
+## 2026-12-03 — The first reminder arrives
+
+On my own phone, the daily reminder arrived at the time I set, and sharing a card with the link worked as hoped. The notification appeared quietly as a small icon and in the notification list rather than as a banner at the top. I decided to keep it that way, because it feels less intrusive. A web app cannot request banners itself; the phone's notification settings for the app decide that, so anyone who wants a banner can turn it on there.
+
 ## 2026-12-03 — Passing it on
 
 Copying the day's thought felt too small. Now there is a share button: whoever receives the message gets it as a card in the app's soft colours with the rosette, and underneath a link to make their own. A question mark in the settings explains in a few sentences how the app chooses: birthday and date read symbolically, matching themes becoming likelier, and a fixed chance that keeps each day's message the same. Claude Code (Claude Opus 5.5) built both; the Chromium test with a simulated share sheet passed locally.
