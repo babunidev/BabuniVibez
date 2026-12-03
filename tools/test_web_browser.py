@@ -62,7 +62,7 @@ def run(executable, engine='chromium'):
                 profile = json.loads(page.evaluate('(key) => localStorage.getItem(key)', KEY))
                 assert profile['birth'] == BIRTH and len(profile['seed']) == 32
                 expect(page.locator('#settings-info')).to_be_hidden()
-                page.evaluate('Promise.all(document.getAnimations().map(a => a.finished)).then(() => true)')  # layout after the rise-in
+                page.evaluate('Promise.all(document.getAnimations().map(a => a.finished.catch(() => null))).then(() => true)')  # layout after the rise-in
                 assert page.locator('#today').bounding_box()['y'] < page.locator('#daily .sun').bounding_box()['y']
                 assert page.locator('#copy').get_attribute('aria-label') == 'Copy'
                 expect(page.locator('#source')).to_be_visible()
@@ -78,7 +78,7 @@ def run(executable, engine='chromium'):
                 expect(page.locator('#details')).to_be_visible()
                 assert page.locator('#details-body article').count() > 0
                 close = page.locator('#details .close')
-                page.evaluate('Promise.all(document.getAnimations().map(a => a.finished)).then(() => true)')  # dialog fade-in done
+                page.evaluate('Promise.all(document.getAnimations().map(a => a.finished.catch(() => null))).then(() => true)')  # dialog fade-in done
                 before = close.bounding_box()
                 page.locator('#details-body').evaluate('(el) => el.scrollTop = el.scrollHeight')
                 assert page.locator('#details-body').evaluate('(el) => el.scrollTop') > 0
