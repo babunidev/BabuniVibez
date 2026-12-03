@@ -44,6 +44,7 @@ if ! nginx -t; then
 fi
 systemctl reload nginx
 rm -f "$backup"
+sleep 2   # let the reloaded nginx workers take over before checking
 
 echo "== Checks"
 echo "  https://$HOST/api/push/health: $(status https://$HOST/api/push/health)  (expect 200)"
