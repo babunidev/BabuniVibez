@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#e9e9df">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <title>BabuniVibez — A little wisdom for every day</title>
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="icon" type="image/png" href="./icons/icon-192.png">
@@ -33,6 +33,22 @@
       </form>
       <p class="fine" data-i18n>Your birthday and random personal seed stay in this browser. No account is needed.</p>
     </section>
+    <section id="reminder-step" hidden aria-labelledby="reminder-title">
+      <div class="sun" aria-hidden="true">✳</div>
+      <h1 id="reminder-title" data-i18n>Would you like a daily reminder?</h1>
+      <p class="intro" data-i18n>At a time you choose, your phone shows the day's message as a notification.</p>
+      <div id="reminder-choice" class="choice">
+        <button id="reminder-yes" class="primary" type="button" data-i18n>Yes, remind me</button>
+        <button id="reminder-no" class="quiet" type="button" data-i18n>No, thanks</button>
+      </div>
+      <form id="reminder-form" hidden>
+        <label for="reminder-start-time" data-i18n>Reminder time</label>
+        <input id="reminder-start-time" type="time" value="08:00" required>
+        <button type="submit" class="primary" data-i18n>Turn on reminder</button>
+        <button id="reminder-skip" class="quiet" type="button" data-i18n>No, thanks</button>
+      </form>
+      <p class="fine" data-i18n>For reminders, the server stores only an anonymous push address, the time and your time zone. Never your birthday or the message.</p>
+    </section>
     <section id="daily" hidden aria-labelledby="daily-title">
       <p id="today" class="eyebrow"></p>
       <div class="sun" aria-hidden="true">✳</div>
@@ -54,6 +70,13 @@
       <label class="language-control"><span data-i18n>Language</span><select id="language"><option value="en">English</option><option value="de">Deutsch</option><option value="sv">Svenska</option><option value="fr">Français</option><option value="lt">Lietuvių</option><option value="es">Español</option></select></label>
       <div id="profile-controls" hidden>
         <p class="fine" data-i18n>This profile exists only in this browser. Clearing site data can remove it.</p>
+        <div id="reminder-controls" class="reminder-controls">
+          <label class="language-control"><span data-i18n>Daily reminder</span><input id="reminder-toggle" type="checkbox" role="switch"></label>
+          <label id="reminder-time-row" class="language-control" hidden><span data-i18n>Reminder time</span><input id="reminder-time" type="time" value="08:00"></label>
+          <p id="reminder-install" class="fine" hidden data-i18n>Install the app to get a daily reminder.</p>
+          <p id="reminder-unsupported" class="fine" hidden data-i18n>Reminders are not supported on this device.</p>
+          <p class="fine" data-i18n>For reminders, the server stores only an anonymous push address, the time and your time zone. Never your birthday or the message.</p>
+        </div>
         <button id="edit" type="button" data-i18n>Change birthday</button>
         <button id="erase" type="button" data-i18n>Erase local profile</button>
       </div>

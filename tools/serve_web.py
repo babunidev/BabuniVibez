@@ -19,7 +19,7 @@ MIME = {
     'sw.js': 'text/javascript; charset=utf-8',
 }
 PAGE_CSP = ("default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; "
-            "font-src 'self'; connect-src 'none'; worker-src 'self'; manifest-src 'self'; "
+            "font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; "
             "object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'")
 WORKER_CSP = "default-src 'none'; script-src 'self'; connect-src 'self'; object-src 'none'"
 

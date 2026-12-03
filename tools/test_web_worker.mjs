@@ -27,17 +27,17 @@ async function publicFile(url) {
   return new Uint8Array(await readFile(new URL(path, root)));
 }
 
-function worker({caches = new MemoryCaches(), fail = () => false} = {}) {
+function worker({caches = new MemoryCaches(), fail = () => false, extra = {}, registration = {}} = {}) {
   const listeners = {};
   const network = [];
   const context = {
     self: {
-      registration: {scope},
+      registration: {scope, ...registration},
       clients: {claim: async () => {}},
       skipWaiting: async () => { context.skipped = (context.skipped || 0) + 1; },
       addEventListener: (type, fn) => { listeners[type] = fn; },
     },
-    caches, crypto, URL, Request, Response, TextEncoder, Uint8Array, Promise, Map, Object, Error,
+    caches, crypto, URL, Request, Response, TextEncoder, Uint8Array, Promise, Map, Object, Error, Date, String, ...extra,
     fetch: async request => {
       network.push(request.url);
       if (fail(request.url)) throw new TypeError('offline');
@@ -104,4 +104,42 @@ assert.equal(waiting.context.skipped, undefined, 'no activation without the user
 await waiting.run('message', {data: {type: 'SKIP_WAITING'}});
 assert.equal(waiting.context.skipped, 1, 'SKIP_WAITING activates the update');
 
-console.log('PASS: user-initiated update activation; worker install, same-version reinstall keeps active cache, failed new install cleanup, offline navigation with query/fragment');
+// 7. A push shows today's locally stored message; without stored texts, the fallback. No network.
+function fakeIndexedDB(value) {
+  return {open: () => {
+    const request = {};
+    setTimeout(() => {
+      request.result = {close() {}, transaction: () => ({objectStore: () => ({get: () => {
+        const get = {}; setTimeout(() => { get.result = value; get.onsuccess(); }); return get;
+      }})})};
+      request.onsuccess();
+    });
+    return request;
+  }};
+}
+const now = new Date();
+const today = [now.getFullYear(), now.getMonth() + 1, now.getDate()].map((n, i) => String(n).padStart(i ? 2 : 4, '0')).join('-');
+for (const [stored, expected] of [
+  [{title: 'BabuniVibez', fallback: 'Dein Gedanke wartet.', lang: 'de', days: {[today]: 'Heute ein ruhiger Gedanke.'}}, 'Heute ein ruhiger Gedanke.'],
+  [{title: 'BabuniVibez', fallback: 'Dein Gedanke wartet.', lang: 'de', days: {'1999-01-01': 'alt'}}, 'Dein Gedanke wartet.'],
+  [undefined, '✳']]) {
+  const shown = [];
+  const w = worker({extra: {indexedDB: fakeIndexedDB(stored)}, registration: {showNotification: async (title, options) => shown.push({title, options})}});
+  await w.run('push', {data: null});
+  assert.equal(shown.length, 1, 'a push always shows exactly one notification');
+  assert.equal(shown[0].title, 'BabuniVibez');
+  assert.equal(shown[0].options.body, expected);
+  assert.equal(shown[0].options.tag, 'babunivibez-daily');
+  assert.equal(w.network.length, 0, 'no network for a reminder');
+}
+// 8. Tapping the notification focuses an open app window or opens a new one.
+for (const open of [true, false]) {
+  const calls = [];
+  const w = worker();
+  w.context.self.clients.matchAll = async () => open ? [{url: scope + '?x', focus: async () => calls.push('focus')}] : [];
+  w.context.self.clients.openWindow = async url => calls.push('open ' + url);
+  await w.run('notificationclick', {notification: {close: () => calls.push('close')}});
+  assert.deepEqual(calls, open ? ['close', 'focus'] : ['close', 'open ' + scope]);
+}
+
+console.log('PASS: content-free push shows the locally stored daily text or fallback, notification tap opens the app; user-initiated update activation; worker install, same-version reinstall keeps active cache, failed new install cleanup, offline navigation with query/fragment');

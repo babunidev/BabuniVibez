@@ -1,0 +1,40 @@
+# BabuniVibez daily reminder service (D015). Installed by deploy/setup_vibez_push.sh.
+[Unit]
+Description=BabuniVibez daily reminder service (content-free web push)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+DynamicUser=yes
+StateDirectory=babunivibez-push
+StateDirectoryMode=0700
+WorkingDirectory=/var/lib/babunivibez-push
+Environment=VIBEZ_PUSH_DB=/var/lib/babunivibez-push/subscriptions.sqlite3
+Environment=VIBEZ_PUSH_KEY=/var/lib/babunivibez-push/vapid_private.pem
+Environment=VIBEZ_PUSH_PORT=8790
+ExecStart=/usr/bin/python3 -I /opt/babunivibez-push/push_service.py
+Restart=always
+RestartSec=5
+UMask=0077
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+ProtectClock=yes
+ProtectHostname=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+RestrictNamespaces=yes
+RestrictRealtime=yes
+LockPersonality=yes
+SystemCallArchitectures=native
+CapabilityBoundingSet=
+MemoryMax=128M
+
+[Install]
+WantedBy=multi-user.target

@@ -32,6 +32,10 @@ jobs:
           python tools/test_web_http.py
           python tools/test_web_release.py
           python deploy/test_install_release.py
+      - name: Check daily reminder service
+        run: |
+          python -m pip install cryptography==46.0.5
+          python tools/test_push_service.py
       - name: Install development-only browser
         run: |
           python -m pip install playwright==1.65.3

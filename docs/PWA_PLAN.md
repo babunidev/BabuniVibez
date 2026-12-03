@@ -69,3 +69,7 @@ The [installation layer](PWA_INSTALLATION.md) is implemented: manifest, icons, i
 ## W4 progress (2026-12-02)
 
 The existing portfolio reader is the proposed landing page. A separate branch contains the new project and four curated modules; main is unchanged because it is automatically published daily. The app URL is not live. See [publication plan](LAUNCH.md).
+
+## Update — daily reminder (D015), 2026-12-03
+
+The closed-app notification gap above is now covered by a content-free push: the server sends a wake-up at the chosen local time and the service worker shows the text the app calculated on the device in advance. Reminders are offered only in the installed app (iOS requires it; on Android it keeps the experience consistent).

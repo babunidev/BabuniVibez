@@ -1,5 +1,9 @@
 # Development journal
 
+## 2026-12-03 — A daily reminder that knows nothing
+
+What I want is to be reminded every day at a time I choose, see the whole thought right in the notification and open the app with one tap. Right after the birthday, the app now asks whether it should remind me; yes asks for the time, no simply moves on, and the settings can change either later. Reminders need the installed app. Claude Code (Claude Opus 5.5) built it so the server stays blind: it keeps only the push address, the time and the time zone and sends an empty, encrypted wake-up, while the phone itself has already calculated the coming weeks' messages. That changes my privacy promise from "nothing is stored" to "only the reminder settings you choose are stored". The service checks, including the official encryption test vector, and a Chromium run with a simulated push service passed locally; delivery on real phones is still to be tested.
+
 ## 2026-12-03 — Arrows to wander between languages
 
 With six languages in the app, flipping between them through the settings menu felt slow. Below Copy and Source there is now a small globe between two arrows, so each tap shows today's thought in the next language, without naming it. Starting the app, a new day's message, menus and dialogs now fade softly instead of popping up, and a language change crossfades. Claude Code (Claude Opus 5.5) built it; the Chromium browser test, which now also walks through the arrows, passed locally, and WebKit runs in CI.

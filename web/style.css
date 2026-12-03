@@ -135,3 +135,12 @@ button, .icon-button { transition:background-color .2s ease, border-color .2s ea
 }
 /* Touch screens keep :hover after a tap; quiet buttons should not stay ringed. */
 @media (hover: none) { button.quiet:hover { border-color:transparent; } }
+
+/* Daily reminder (D015): onboarding step and settings row. */
+.choice { display:grid; gap:.75rem; width:min(100%,21rem); margin:2rem auto; }
+#reminder-step:not([hidden]) { animation:vibez-rise .55s cubic-bezier(.2,.7,.2,1); }
+.reminder-controls { margin:1rem 0 .5rem; padding-top:.25rem; }
+.reminder-controls .language-control { margin-top:.6rem; }
+.reminder-controls .fine { margin:.5rem 0 0; }
+.reminder-controls input[type=time] { min-height:44px; padding:.45rem .6rem; border-radius:.6rem; }
+input[type=checkbox] { width:1.5rem; height:1.5rem; min-height:0; padding:0; margin:0; accent-color:var(--accent); cursor:pointer; }

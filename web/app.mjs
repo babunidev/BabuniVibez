@@ -36,6 +36,7 @@ function setSettings(open){
   for(const id of ['settings','settings-header','settings-info'])reveal($(id),open);
   $('settings-button').setAttribute('aria-expanded',String(open));
   $('profile-controls').hidden=!profile||edit;
+  if(open)showReminderControls();
   if(open)requestAnimationFrame(()=>{if(settingsOpen)$('settings').scrollIntoView({block:'nearest'});});
 }
 
@@ -87,7 +88,7 @@ function showWelcome(isEdit=false) {
   $('details-body').replaceChildren();
   if($('details').open)$('details').close();
   $('details').classList.remove('closing');
-  $('welcome').hidden=false; $('daily').hidden=true; setSettings(false);
+  $('welcome').hidden=false; $('daily').hidden=true; $('reminder-step').hidden=true; setSettings(false);
   $('birthday').max=civilDate();
   $('birthday').value=isEdit?profile.birth:'';
   $('cancel-edit').hidden=!isEdit;
@@ -102,7 +103,7 @@ async function renderDaily(note='') {
   if(!profile || edit) return;
   const token=++revision, day=civilDate(), box=$('daily'), shown=!box.hidden;
   box.setAttribute('aria-busy','true');
-  $('welcome').hidden=true; $('profile-controls').hidden=false;
+  $('welcome').hidden=true; $('reminder-step').hidden=true; $('profile-controls').hidden=false;
   const slow=setTimeout(()=>{if(token===revision)status('Preparing your daily wisdom…');},400);
   try {
     const message=await library.daily(profile.birth,day,profile.seed,locale);
@@ -114,6 +115,7 @@ async function renderDaily(note='') {
     $('message').textContent=message.quote?formatQuote(message.quote,locale):message.text;
     showField('reflection',message.reflection);
     box.hidden=false; box.classList.remove('fading'); box.removeAttribute('aria-busy'); status(note);
+    if(reminder?.on)stashNotes();
   } catch {
     if(token===revision){
       box.classList.remove('fading'); box.removeAttribute('aria-busy');
@@ -142,6 +144,155 @@ function showDetails(title,sources,locator='') {
   openDialog($('details'));
   $('details-body').scrollTop=0;
 }
+// Daily reminder (D015). The server stores only the push address, time and time zone and sends
+// a content-free wake-up. The text shown in the notification is calculated here, on the device,
+// for the next weeks and kept in local IndexedDB, where the service worker reads it.
+const reminderKey='babunivibez.reminder.v1';
+const STASH_DAYS=60;
+let reminder=null, stashToken=0, reminderBusy=false;
+try{const saved=JSON.parse(localStorage.getItem(reminderKey));if(saved&&typeof saved.on==='boolean')reminder={on:saved.on,time:/^\d\d:\d\d$/.test(saved.time)?saved.time:'08:00',zone:saved.zone||'',endpoint:saved.endpoint||''};}catch{}
+const pushSupported=()=>'serviceWorker' in navigator&&'PushManager' in window&&'Notification' in window&&'indexedDB' in window;
+const installedApp=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+const timeZone=()=>{try{return Intl.DateTimeFormat().resolvedOptions().timeZone||'UTC';}catch{return 'UTC';}};
+function saveReminder(value){
+  reminder=value;
+  try{value?localStorage.setItem(reminderKey,JSON.stringify(value)):localStorage.removeItem(reminderKey);}catch{}
+  showReminderControls();
+}
+function notes(write){
+  return new Promise((resolve,reject)=>{
+    const open=indexedDB.open('babunivibez',1);
+    open.onupgradeneeded=()=>open.result.createObjectStore('notes');
+    open.onerror=()=>reject(open.error);
+    open.onsuccess=()=>{
+      const db=open.result, tx=db.transaction('notes','readwrite'), store=tx.objectStore('notes');
+      write===null?store.delete('daily'):store.put(write,'daily');
+      tx.oncomplete=()=>{db.close();resolve();}; tx.onerror=()=>{db.close();reject(tx.error);};
+    };
+  });
+}
+function notificationText(message){
+  if(!message.quote)return message.text;
+  return formatQuote(message.quote,locale)+(message.source?' — '+t(message.source.author):'')+'\n'+message.reflection;
+}
+async function stashNotes(){
+  if(!profile||!pushSupported())return;
+  const token=++stashToken, days={}, start=new Date();
+  try{
+    for(let i=0;i<STASH_DAYS;i++){
+      const date=new Date(start.getFullYear(),start.getMonth(),start.getDate()+i,12);
+      const day=civilDate(date);
+      days[day]=notificationText(await library.daily(profile.birth,day,profile.seed,locale));
+      if(token!==stashToken)return;
+    }
+    await notes({title:'BabuniVibez',fallback:t('Your daily wisdom is waiting.'),lang:locale,days});
+  }catch{}
+}
+function fromBase64url(text){
+  const raw=atob(text.replace(/-/g,'+').replace(/_/g,'/')+'='.repeat((4-text.length%4)%4));
+  return Uint8Array.from(raw,c=>c.charCodeAt(0));
+}
+async function api(method,body){
+  const response=await fetch('./api/push/subscription',{method,body:JSON.stringify(body),
+    headers:{'Content-Type':'application/json'},credentials:'omit',cache:'no-store',referrerPolicy:'no-referrer'});
+  if(!response.ok)throw new Error('Reminder service '+response.status);
+}
+async function subscribe(time){
+  const registration=await navigator.serviceWorker.ready;
+  let subscription=await registration.pushManager.getSubscription();
+  if(!subscription){
+    const response=await fetch('./api/push/key',{credentials:'omit',cache:'no-store',referrerPolicy:'no-referrer'});
+    if(!response.ok)throw new Error('Reminder key unavailable');
+    const {key}=await response.json();
+    subscription=await registration.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:fromBase64url(key)});
+  }
+  const {endpoint,keys}=subscription.toJSON(), zone=timeZone();
+  await api('PUT',{endpoint,keys:{p256dh:keys.p256dh,auth:keys.auth},time,zone});
+  saveReminder({on:true,time,zone,endpoint});
+  await stashNotes();
+}
+// Must run directly from a tap: the permission prompt is the first awaited step.
+async function enableReminder(time){
+  if(reminderBusy)return '';
+  reminderBusy=true;
+  let note='Reminder saved.';
+  try{
+    if(Notification.permission!=='granted'&&await Notification.requestPermission()!=='granted'){
+      note='Notifications are blocked. Allow them for BabuniVibez in your device settings.';
+    }else{
+      status('Setting up reminder…');
+      await subscribe(time);
+    }
+  }catch{
+    note='The reminder could not be set up. Check your connection and try again.';
+  }
+  reminderBusy=false; showReminderControls(); status(note);
+  return note;
+}
+async function disableReminder(quiet=false){
+  reminderBusy=true;
+  try{
+    const subscription=pushSupported()?await (await navigator.serviceWorker.ready).pushManager.getSubscription():null;
+    // Unsubscribing locally is enough on its own: the push service then reports the address as
+    // gone and the server deletes it. The explicit delete just makes that immediate.
+    if(subscription){try{await api('DELETE',{endpoint:subscription.endpoint});}catch{} await subscription.unsubscribe();}
+  }catch{}
+  try{await notes(null);}catch{}
+  reminderBusy=false;
+  saveReminder(reminder?{...reminder,on:false}:{on:false,time:'08:00',zone:'',endpoint:''});
+  if(!quiet)status('Reminder turned off.');
+}
+// On every start: keep the server's time zone and address current and refresh the stored texts.
+async function syncReminder(){
+  if(!reminder?.on||!pushSupported())return;
+  if(Notification.permission==='denied'){disableReminder(true);return;}
+  if(Notification.permission!=='granted')return;
+  try{
+    const subscription=await (await navigator.serviceWorker.ready).pushManager.getSubscription();
+    if(!subscription||subscription.endpoint!==reminder.endpoint||reminder.zone!==timeZone())await subscribe(reminder.time);
+  }catch{}
+}
+function showReminderControls(){
+  const available=pushSupported(), installed=installedApp(), on=!!reminder?.on;
+  $('reminder-toggle').checked=on;
+  $('reminder-toggle').disabled=reminderBusy||!available||(!installed&&!on);
+  $('reminder-time').value=reminder?.time||'08:00';
+  $('reminder-time').disabled=reminderBusy;
+  $('reminder-time-row').hidden=!on;
+  $('reminder-install').hidden=!available||installed||on;
+  $('reminder-unsupported').hidden=available;
+}
+const offerReminder=()=>!reminder&&pushSupported()&&installedApp();
+function showReminderStep(){
+  ++revision;
+  $('welcome').hidden=true; $('daily').hidden=true;
+  $('reminder-choice').hidden=false; $('reminder-form').hidden=true;
+  $('reminder-step').hidden=false; status('');
+  $('reminder-yes').focus();
+}
+function skipReminder(){saveReminder({on:false,time:'08:00',zone:'',endpoint:''});renderDaily();}
+$('reminder-yes').addEventListener('click',()=>{
+  $('reminder-choice').hidden=true; $('reminder-form').hidden=false; $('reminder-start-time').focus();
+});
+$('reminder-no').addEventListener('click',skipReminder);
+$('reminder-skip').addEventListener('click',skipReminder);
+$('reminder-form').addEventListener('submit',async event=>{
+  event.preventDefault();
+  const time=$('reminder-start-time').value;
+  if(!/^\d\d:\d\d$/.test(time))return;
+  const note=await enableReminder(time);
+  if(!reminder)saveReminder({on:false,time,zone:'',endpoint:''});
+  await renderDaily(note);
+});
+$('reminder-toggle').addEventListener('change',()=>{
+  if($('reminder-toggle').checked)enableReminder($('reminder-time').value||'08:00');
+  else disableReminder();
+});
+$('reminder-time').addEventListener('change',()=>{
+  const time=$('reminder-time').value;
+  if(reminder?.on&&/^\d\d:\d\d$/.test(time)&&time!==reminder.time)enableReminder(time);
+});
+window.addEventListener('vibez-language',()=>{if(reminder?.on)stashNotes();});
 $('birthday-form').addEventListener('submit',async e=>{
   e.preventDefault();
   try{
@@ -151,6 +302,7 @@ $('birthday-form').addEventListener('submit',async e=>{
     }
     const saved=persist(candidate);
     profile=candidate; edit=false; setSettings(false);
+    if(saved&&offerReminder()){showReminderStep();return;}
     await renderDaily(saved?'':'Browser storage is unavailable. This profile will last only for this session.');
   }catch{status('Secure local calculation is unavailable. Use HTTPS or localhost.');}
 });
@@ -165,6 +317,7 @@ $('erase').addEventListener('click',()=>{
     setSettings(false); status('The saved profile could not be erased. Clear this site’s data in your browser.'); return;
   }
   profile=null; setSettings(false); showWelcome(); status('Local profile erased.');
+  if(reminder){disableReminder(true).finally(()=>saveReminder(null));}
 });
 $('copy').addEventListener('click',async()=>{
   if(!current)return;
@@ -202,6 +355,7 @@ try{
   library=new WisdomLibrary(data);
   applyLanguage();
   profile=readProfile();
-  if(profile)renderDaily();else showWelcome();
+  showReminderControls();
+  if(profile){renderDaily();syncReminder();}else showWelcome();
   setInterval(refresh,60000);
 }catch{status('The local wisdom library could not be opened. Use HTTPS or localhost.');}

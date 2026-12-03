@@ -32,7 +32,7 @@ The source uses one local SharedPreferencesAsync profile record, with removal on
 
 ## Active PWA privacy boundary
 
-Initial download and static updates use HTTPS. The app sends no personal inputs or messages to the host; ordinary hosting request metadata may exist. Browser storage may be cleared or evicted, and browser/OS backup behavior cannot be guaranteed by the application. No remote push. Dedicated origin, restrictive CSP, minimal logs and verified offline readiness are planned; no deployment or verification yet. See [PWA plan](PWA_PLAN.md).
+Initial download and static updates use HTTPS. The app sends no personal inputs or messages to the host; ordinary hosting request metadata may exist. Browser storage may be cleared or evicted, and browser/OS backup behavior cannot be guaranteed by the application. No remote push (superseded by the opt-in daily reminder, D015, below). Dedicated origin, restrictive CSP, minimal logs and verified offline readiness are planned; no deployment or verification yet. See [PWA plan](PWA_PLAN.md).
 
 ## W1 source implementation
 
@@ -49,3 +49,9 @@ The nginx example disables access logging for the proposed app virtual host and 
 ## Language preference
 
 The multilingual preview stores a language code in a separate localStorage record. No network request is introduced. Erasing the personal profile removes birthday and seed but retains the non-personal language preference. All translations are bundled locally.
+
+## Daily reminder (D015) — 2026-12-03
+
+The reminder is optional and only offered in the installed app. Without it, nothing changes: the app sends no personal data anywhere. If someone turns it on, the server at `vibez.babuni.dev` stores exactly what that setting needs: the push address the browser creates for this app (an endpoint at the phone maker's or browser's push service, with two public keys used to encrypt the wake-up), the chosen time, the time zone and the date the last reminder was sent. It never receives the birthday, seed, profile, language or message text. The wake-up it sends is encrypted and contains no text; the message in the notification was calculated on the phone in advance and is stored there.
+
+Residual limits: the push address is a pseudonymous identifier issued by Google, Apple, Mozilla or Microsoft, whose push services deliver the wake-up and see its timing. The reminder service writes no request logs and nginx keeps per-address rate-limit counters in memory only; the operating system may show notification text on the lock screen. Turning the reminder off or erasing the profile deletes the server record immediately when online; otherwise the device unsubscribes and the record is deleted at the next delivery attempt.

@@ -32,3 +32,7 @@ W1 source is implemented. W2 installation/offline caching and W3 browser/securit
 ## W2 follow-up
 
 The historical W1 limitations above are partly superseded: [manifest and offline cache](PWA_INSTALLATION.md) are now implemented in source. Real-browser installation, Web Crypto and offline reload remain unverified.
+
+## Daily reminder (D015)
+
+Since D015 the core makes same-origin requests only for the opt-in reminder: `GET /api/push/key`, then `PUT`/`DELETE /api/push/subscription` with the push subscription, time and time zone. The page CSP allows `connect-src 'self'`. Daily messages are still calculated locally; the next 60 days' notification texts are kept in IndexedDB for the service worker.

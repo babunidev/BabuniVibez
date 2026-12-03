@@ -16,6 +16,109 @@ def settled(page, expect):
     expect(page.locator('#daily')).not_to_have_attribute('aria-busy', 'true')
 
 
+# Simulates an installed app with a browser push service, so the reminder flow can run headless.
+FAKE_PUSH = """
+(() => {
+  const real = window.matchMedia.bind(window);
+  window.matchMedia = q => q.includes('display-mode: standalone')
+    ? {matches: true, media: q, addEventListener() {}, removeEventListener() {}, addListener() {}, removeListener() {}} : real(q);
+  let permission = 'default', subscription = null;
+  const N = window.Notification || function Notification() {};
+  Object.defineProperty(N, 'permission', {configurable: true, get: () => permission});
+  N.requestPermission = async () => (permission = 'granted');
+  window.Notification = N;
+  window.PushManager = window.PushManager || function PushManager() {};
+  const manager = {
+    getSubscription: async () => subscription,
+    subscribe: async () => (subscription = {
+      endpoint: 'https://fcm.googleapis.com/fcm/send/synthetic-device',
+      toJSON() { return {endpoint: this.endpoint, keys: {p256dh: 'BSyntheticKey', auth: 'SyntheticAuth'}}; },
+      unsubscribe: async () => { subscription = null; return true; }}),
+  };
+  Object.defineProperty(ServiceWorkerRegistration.prototype, 'pushManager', {configurable: true, get: () => manager});
+})();
+"""
+
+
+def stored_notes(page):
+    return page.evaluate("""() => new Promise(resolve => {
+        const open = indexedDB.open('babunivibez', 1);
+        open.onupgradeneeded = () => open.result.createObjectStore('notes');
+        open.onsuccess = () => {
+            const get = open.result.transaction('notes').objectStore('notes').get('daily');
+            get.onsuccess = () => { open.result.close(); resolve(get.result || null); };
+        };
+    })""")
+
+
+def run_reminder(browser, origin, expect):
+    context = browser.new_context(viewport={'width': 390, 'height': 844})
+    context.add_init_script(FAKE_PUSH)
+    calls = []
+
+    def api(route, request):
+        calls.append((request.method, request.url.split('/api/push/')[1], request.post_data))
+        if request.url.endswith('/key'):
+            route.fulfill(status=200, content_type='application/json', body='{"key":"BBBB"}')
+        else:
+            route.fulfill(status=204)
+    context.route('**/api/push/**', api)
+    page = context.new_page()
+    errors = []
+    page.on('pageerror', lambda e: errors.append(str(e)))
+    page.goto(origin + '/')
+    expect(page.locator('#offline-state')).to_have_text('Offline ready', timeout=20000)
+    page.locator('#birthday').fill(BIRTH)
+    page.locator('#birthday-form button[type=submit]').click()
+    expect(page.locator('#reminder-step')).to_be_visible()
+    expect(page.locator('#reminder-title')).to_have_text('Would you like a daily reminder?')
+    page.locator('#reminder-yes').click()
+    page.locator('#reminder-start-time').fill('07:45')
+    page.locator('#reminder-form button[type=submit]').click()
+    settled(page, expect)
+    expect(page.locator('#status')).to_have_text('Reminder saved.')
+    puts = [json.loads(body) for method, path, body in calls if method == 'PUT']
+    assert [c[:2] for c in calls] == [('GET', 'key'), ('PUT', 'subscription')], calls
+    assert set(puts[0]) == {'endpoint', 'keys', 'time', 'zone'} and puts[0]['time'] == '07:45', puts
+    profile = json.loads(page.evaluate('(key) => localStorage.getItem(key)', KEY))
+    assert all(BIRTH not in (b or '') and profile['seed'] not in (b or '') for _, _, b in calls), 'no profile data sent'
+    notes = stored_notes(page)
+    assert notes['lang'] == 'en' and len(notes['days']) == 60 and all(v.strip() for v in notes['days'].values())
+    page.locator('#settings-button').click()
+    expect(page.locator('#reminder-toggle')).to_be_checked()
+    expect(page.locator('#reminder-time')).to_have_value('07:45')
+    page.locator('#reminder-time').fill('21:10')
+    page.locator('#reminder-time').dispatch_event('change')
+    expect(page.locator('#status')).to_have_text('Reminder saved.')
+    assert json.loads(calls[-1][2])['time'] == '21:10' and calls[-1][:2] == ('PUT', 'subscription')
+    page.locator('#language-next').click()  # the stored texts follow the language
+    settled(page, expect)
+    expect(page.locator('#reminder-toggle')).to_be_checked()
+    for _ in range(50):
+        if (stored_notes(page) or {}).get('lang') == 'de':
+            break
+        page.wait_for_timeout(100)
+    assert stored_notes(page)['lang'] == 'de'
+    page.locator('#language-prev').click()
+    settled(page, expect)
+    page.locator('#reminder-toggle').uncheck()
+    expect(page.locator('#status')).to_have_text('Reminder turned off.')
+    assert calls[-1][:2] == ('DELETE', 'subscription') and json.loads(calls[-1][2]) == {'endpoint': puts[0]['endpoint']}
+    assert stored_notes(page) is None
+    expect(page.locator('#reminder-time-row')).to_be_hidden()
+    # After erasing the profile, onboarding asks again; "No, thanks" skips without any request.
+    page.locator('#erase').click()
+    expect(page.locator('#welcome')).to_be_visible()
+    count = len(calls)
+    page.locator('#birthday').fill(BIRTH)
+    page.locator('#birthday-form button[type=submit]').click()
+    page.locator('#reminder-no').click()
+    settled(page, expect)
+    assert len(calls) == count
+    assert not errors, errors
+    context.close()
+
+
 def run(executable, engine='chromium'):
     from playwright.sync_api import sync_playwright, expect
     hits = []
@@ -72,6 +175,9 @@ def run(executable, engine='chromium'):
                 page.locator('#details .close').click()
                 page.locator('#settings-button').click()
                 expect(page.locator('#settings-header')).to_be_visible()
+                # In a browser tab (not installed) the reminder asks for installation first.
+                expect(page.locator('#reminder-install')).to_be_visible()
+                expect(page.locator('#reminder-toggle')).to_be_disabled()
                 expect(page.locator('#language')).to_be_visible()
                 expect(page.locator('#project-link')).to_have_attribute('href', 'https://www.babuni.dev/')
                 page.locator('#credits').click()
@@ -208,7 +314,8 @@ def run(executable, engine='chromium'):
                 assert all(method in ('GET', 'HEAD') and path in allowed and not cookie
                            for method, path, cookie in hits), hits
                 assert all(BIRTH not in path and profile['seed'] not in path for _, path, _ in hits)
-                print(f'PASS: {engine} {browser.version}; offline reload, stable message, language arrows, edit, erase, credits, headers, public-only requests ({len(hits)}), mobile viewport')
+                run_reminder(browser, origin, expect)
+                print(f'PASS: {engine} {browser.version}; reminder onboarding/settings/off with simulated push, offline reload, stable message, language arrows, edit, erase, credits, headers, public-only requests ({len(hits)}), mobile viewport')
                 context.close()
                 browser.close()
         finally:

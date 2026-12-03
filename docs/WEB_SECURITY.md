@@ -57,3 +57,7 @@ The same browser smoke test is configured for Playwright WebKit as an additional
 ## Cross-engine CI evidence (2026-12-02)
 
 [Run 46897943577](https://github.com/babunidev/BabuniVibez/actions/runs/46897943577) passed both jobs on the v4 library: WebKit 27.2 (18 public-only requests), Chromium 159.0.8154.6 (17), actual offline reload, stable message, edit, erase, credits, headers, mobile viewport, six packaging/deployment tests and actual release staging with unchanged public bytes. Linux WebKit is not a physical iPhone/Safari installation. The v5 expansion requires its own CI result; no production deployment occurred.
+
+## Daily reminder service (D015) — 2026-12-03
+
+The page CSP changes from `connect-src 'none'` to `connect-src 'self'` so the installed app can reach `/api/push/` on its own origin. nginx proxies only that prefix (GET, PUT, DELETE; 4 KiB bodies; 20 requests per minute per address with a burst of 10) to a loopback-only service, which also requires the app's `Origin` and a JSON content type, accepts only the browsers' own push service hosts as endpoints and validates keys as P-256 points. The service runs under a systemd dynamic user with a read-only system, no home access and no capabilities; its VAPID private key and SQLite database live in its private state directory. See [privacy](PRIVACY.md) and `tools/test_push_service.py`.
