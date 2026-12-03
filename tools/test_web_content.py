@@ -32,8 +32,8 @@ def main():
                         for row in bundle['texts'] if row['kind'] == 'adaptation'}
     assert all((row['source_id'], row['theme']) in reflection_pools
                for row in bundle['texts'] if row['kind'] == 'quote')
-    assert set(bundle['translations']) == {'de', 'sv', 'fr', 'lt'}
-    for locale in ('de', 'sv', 'fr', 'lt'):
+    assert set(bundle['translations']) == {'de', 'sv', 'fr', 'lt', 'es'}
+    for locale in ('de', 'sv', 'fr', 'lt', 'es'):
         assert set(bundle['translations'][locale]) == ids
         assert all(isinstance(v, str) and v.strip() for v in bundle['translations'][locale].values())
     for key in canonical:

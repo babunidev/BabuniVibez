@@ -30,7 +30,11 @@ assert.equal(formatQuote('tekstas','lt'),'„tekstas“');
 assert.equal(translate('Offline ready','lt'),'Paruošta naudoti be interneto');
 assert.equal(translate('Update available','lt'),'Galimas atnaujinimas');
 assert.equal(translate('Original source title','lt'),'Originalus šaltinio pavadinimas');
-for(const locale of ['de','sv','fr','lt']){
+assert.equal(formatQuote('texto','es'),'«texto»');
+assert.equal(translate('Offline ready','es'),'Listo sin conexión');
+assert.equal(translate('Update available','es'),'Actualización disponible');
+assert.equal(translate('Original source title','es'),'Título original de la fuente');
+for(const locale of ['de','sv','fr','lt','es']){
   const themes=new Set(), modes=new Set(), used=new Set();
   assert.equal(Object.keys(data.translations[locale]).length,data.texts.length);
   assert.ok(data.texts.every(r=>data.translations[locale][r.id]?.trim()));

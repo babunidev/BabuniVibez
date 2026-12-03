@@ -76,3 +76,7 @@ The four-language bundle contains 1,000 records per language. The cache identifi
 ## Lithuanian localization release
 
 The five-language bundle contains 1,000 records per language. The cache identifier is `locale-lt-729ad34def4f`; content/rules versions remain 9/3. The canonical export, deterministic engine, and Chromium/WebKit browser tests now include Lithuanian. The preceding French run [47043068044](https://github.com/babunidev/BabuniVibez/actions/runs/47043068044) passed; Lithuanian requires its own CI result. No production deployment is claimed.
+
+## Spanish localization release
+
+The six-language bundle contains 1,000 records per language. The cache identifier is `locale-es-3da801e1a475`; content/rules versions remain 9/3. The canonical export, deterministic engine, and Chromium/WebKit browser tests now include Spanish. The preceding Lithuanian run [47045370488](https://github.com/babunidev/BabuniVibez/actions/runs/47045370488) passed; Spanish requires its own CI result. No production deployment is claimed.

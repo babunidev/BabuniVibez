@@ -123,3 +123,7 @@ My direction is to add French to the existing English, German and Swedish experi
 ## D012 — Complete Lithuanian localization — 2026-12-03
 
 My direction is to add Lithuanian to the existing English, German, Swedish and French experience. ChatGPT (GPT-6.2) chose to translate all 1,000 records and localize the interface and source metadata together, using the existing local language preference, informal singular address and Lithuanian quotation marks. Historical quotations are project translations of the recorded English wording. Content version 9 and rules version 3 remain unchanged; the same daily IDs must be selected regardless of language. Native apps remain deferred.
+
+## D013 — Complete Spanish localization — 2026-12-03
+
+Spanish joins the existing English, German, Swedish, French and Lithuanian experience at my direction. ChatGPT (GPT-6.2) chose to translate all 1,000 records and localize the interface and source metadata together, using the existing local language preference, broadly understandable Spanish, informal singular address and Spanish quotation marks. Historical quotations are project translations of the recorded English wording. Content version 9 and rules version 3 remain unchanged; the same daily IDs must be selected regardless of language. Native apps remain deferred.

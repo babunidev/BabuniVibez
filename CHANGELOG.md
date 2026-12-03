@@ -178,3 +178,9 @@ Claude Code (Claude Opus 5.5): new worker test passed locally and fails against 
 - Added Lietuvių to local language selection, Lithuanian date formatting and quotation marks. Expanded the bundle to five languages (5,000 text versions).
 - Preserved all existing content IDs, translations, source records, content/rules versions 9/3 and deterministic daily selection. Refreshed offline cache fingerprints.
 - Extended canonical export, deterministic selection and Chromium/WebKit offline switching, profile preservation and reload tests. Static coverage checked; new CI and deployment pending.
+
+### Spanish localization — 2026-12-03
+- Added Spanish translations of all 1,000 wisdom records, including 40 historical quotations translated from the recorded English editions, and 258 localized interface and source labels.
+- Added Español to local language selection, Spanish date formatting and quotation marks. Expanded the bundle to six languages (6,000 text versions).
+- Preserved all existing content IDs, translations, source records, content/rules versions 9/3 and deterministic daily selection. Refreshed offline cache fingerprints.
+- Extended canonical export, deterministic selection and Chromium/WebKit offline switching, profile preservation and reload tests. Static coverage checked; new CI and deployment pending.

@@ -64,3 +64,7 @@ Content/rules versions remain 9/3. The canonical English library is unchanged (1
 ## Lithuanian localization
 
 Content/rules versions remain 9/3. The canonical English library is unchanged (1,000 records, 54 sources, 40 themes). Lithuanian joins the German, Swedish and French translation maps, for 5,000 localized text versions including English. The same daily selection applies in every language; no external translation or runtime network dependency. Updated release fingerprints distinguish the Lithuanian localization. Deferred native assets remain unchanged.
+
+## Spanish localization
+
+Content/rules versions remain 9/3. The canonical English library is unchanged (1,000 records, 54 sources, 40 themes). Spanish joins the German, Swedish, French and Lithuanian translation maps, for 6,000 localized text versions including English. The same daily selection applies in every language; no external translation or runtime network dependency. Updated release fingerprints distinguish the Spanish localization. Deferred native assets remain unchanged.

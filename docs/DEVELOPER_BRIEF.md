@@ -159,3 +159,7 @@ French has full 1,000-record coverage alongside the existing three languages. Us
 ## Lithuanian localization — routine release
 
 Lithuanian has full 1,000-record coverage alongside the existing four languages. Use the new Lithuanian CI artifact only after successful verification; preserve the existing HTTPS origin and local profile. Verify Lithuanian language selection, source details, offline readiness, reload, one-tap update and unchanged daily IDs across languages. Update portfolio wording after production verification. Content/rules 9/3; no hosting or native build changes.
+
+## Spanish localization — routine release
+
+Spanish has full 1,000-record coverage alongside the existing five languages. Use the new Spanish CI artifact only after successful verification; preserve the existing HTTPS origin and local profile. Verify Spanish language selection, source details, offline readiness, reload, one-tap update and unchanged daily IDs across languages. Update portfolio wording after production verification. Content/rules 9/3; no hosting or native build changes.

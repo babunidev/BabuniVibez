@@ -143,6 +143,23 @@ def run(executable, engine='chromium'):
                 assert page.locator('html').get_attribute('lang') == 'lt'
                 assert json.loads(page.evaluate('(key) => localStorage.getItem(key)', KEY)) == profile
                 page.locator('#settings-button').click()
+                page.locator('#language').select_option('es')
+                expect(page.locator('#daily')).to_be_visible()
+                assert page.locator('html').get_attribute('lang') == 'es'
+                spanish = page.locator('#message').inner_text()
+                assert spanish.strip() and spanish != initial
+                assert page.locator('#copy').get_attribute('aria-label') == 'Copiar'
+                expect(page.locator('#offline-state')).to_have_text('Listo sin conexión')
+                page.locator('#source').click()
+                expect(page.locator('#details-title')).to_have_text('Fuente')
+                expect(page.locator('#details-body article').first).to_be_visible()
+                page.locator('#details .close').click()
+                page.reload(wait_until='load')
+                expect(page.locator('#message')).to_have_text(spanish)
+                expect(page.locator('#offline-state')).to_have_text('Listo sin conexión', timeout=10000)
+                assert page.locator('html').get_attribute('lang') == 'es'
+                assert json.loads(page.evaluate('(key) => localStorage.getItem(key)', KEY)) == profile
+                page.locator('#settings-button').click()
                 page.locator('#language').select_option('en')
                 expect(page.locator('#message')).to_have_text(initial)
                 expect(page.locator('#settings')).to_be_visible()

@@ -170,3 +170,7 @@ The previous 655-record release passed CI, and Claude Code (Claude Opus 5.5) add
 ## 2026-12-03 — A fifth language
 
 Lithuanian joins my existing four-language library. ChatGPT (GPT-6.2) translated all 1,000 canonical records and the interface and source descriptions into Lithuanian, including the 40 historical excerpts from the recorded English versions. The existing message selection, birthday and local seed remain unchanged. The new language uses informal singular address, Lithuanian date formatting and quotation marks. Static checks confirmed full matching translation IDs; independent linguistic review and runtime verification remain outstanding. The preceding French release passed automated checks in run 47043068044. No live deployment of the Lithuanian release is claimed.
+
+## 2026-12-03 — A sixth language
+
+Spanish joins the five-language library. ChatGPT (GPT-6.2) translated all 1,000 canonical records and the interface and source descriptions into Spanish, including the 40 historical excerpts from the recorded English versions. The existing message selection, birthday and local seed remain unchanged. The new language uses broadly understandable Spanish, informal singular address, Spanish date formatting and angular quotation marks without inner spacing. Static checks confirmed full matching translation IDs; independent linguistic review and runtime verification remain outstanding. The preceding Lithuanian release passed automated checks in run 47045370488. No live deployment of the Spanish release is claimed.
