@@ -51,18 +51,10 @@ def stored_notes(page):
     })""")
 
 
-def run_reminder(browser, origin, expect):
+def run_reminder(browser, origin, expect, calls):
+    """calls is filled by the test server's simulated reminder API, in arrival order."""
     context = browser.new_context(viewport={'width': 390, 'height': 844})
     context.add_init_script(FAKE_PUSH)
-    calls = []
-
-    def api(route, request):
-        calls.append((request.method, request.url.split('/api/push/')[1], request.post_data))
-        if request.url.endswith('/key'):
-            route.fulfill(status=200, content_type='application/json', body='{"key":"BBBB"}')
-        else:
-            route.fulfill(status=204)
-    context.route('**/api/push/**', api)
     page = context.new_page()
     errors = []
     page.on('pageerror', lambda e: errors.append(str(e)))
@@ -123,10 +115,33 @@ def run(executable, engine='chromium'):
     from playwright.sync_api import sync_playwright, expect
     hits = []
 
+    calls = []
+
     class TestHandler(Handler):
         def serve(self, head):
             hits.append((self.command, self.path, self.headers.get('Cookie')))
             super().serve(head)
+
+        # Simulated reminder API (the real one is server/push_service.py behind nginx).
+        def api(self):
+            length = int(self.headers.get('Content-Length') or 0)
+            body = self.rfile.read(length).decode() if length else None
+            calls.append((self.command, self.path.removeprefix('/api/push/'), body))
+            payload = b'{"key":"BBBB"}' if self.path == '/api/push/key' else b''
+            self.send_response(200 if payload else 204)
+            self.send_header('Content-Type', 'application/json')
+            self.send_header('Content-Length', str(len(payload)))
+            self.end_headers()
+            self.wfile.write(payload)
+
+        def do_GET(self):
+            self.api() if self.path.startswith('/api/push/') else super().do_GET()
+
+        def do_PUT(self):
+            self.api()
+
+        def do_DELETE(self):
+            self.api()
 
     with ThreadingHTTPServer(('127.0.0.1', 0), TestHandler) as server:
         thread = threading.Thread(target=server.serve_forever, daemon=True)
@@ -314,7 +329,7 @@ def run(executable, engine='chromium'):
                 assert all(method in ('GET', 'HEAD') and path in allowed and not cookie
                            for method, path, cookie in hits), hits
                 assert all(BIRTH not in path and profile['seed'] not in path for _, path, _ in hits)
-                run_reminder(browser, origin, expect)
+                run_reminder(browser, origin, expect, calls)
                 print(f'PASS: {engine} {browser.version}; reminder onboarding/settings/off with simulated push, offline reload, stable message, language arrows, edit, erase, credits, headers, public-only requests ({len(hits)}), mobile viewport')
                 context.close()
                 browser.close()
