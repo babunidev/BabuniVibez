@@ -10,6 +10,12 @@ KEY = 'babunivibez.profile.v1'
 BIRTH = '1990-03-15'  # Synthetic test profile.
 
 
+def settled(page, expect):
+    """Wait until the daily message has finished its crossfade."""
+    expect(page.locator('#daily')).to_be_visible()
+    expect(page.locator('#daily')).not_to_have_attribute('aria-busy', 'true')
+
+
 def run(executable, engine='chromium'):
     from playwright.sync_api import sync_playwright, expect
     hits = []
@@ -56,6 +62,7 @@ def run(executable, engine='chromium'):
                 profile = json.loads(page.evaluate('(key) => localStorage.getItem(key)', KEY))
                 assert profile['birth'] == BIRTH and len(profile['seed']) == 32
                 expect(page.locator('#settings-info')).to_be_hidden()
+                page.evaluate('Promise.all(document.getAnimations().map(a => a.finished)).then(() => true)')  # layout after the rise-in
                 assert page.locator('#today').bounding_box()['y'] < page.locator('#daily .sun').bounding_box()['y']
                 assert page.locator('#copy').get_attribute('aria-label') == 'Copy'
                 expect(page.locator('#source')).to_be_visible()
@@ -92,7 +99,7 @@ def run(executable, engine='chromium'):
                 # Language selection must work while disconnected and survive reload.
                 page.locator('#settings-button').click()
                 page.locator('#language').select_option('de')
-                expect(page.locator('#daily')).to_be_visible()
+                settled(page, expect)
                 expect(page.locator('#offline-state')).to_have_text('Offline bereit')
                 assert page.locator('html').get_attribute('lang') == 'de'
                 german = page.locator('#message').inner_text()
@@ -104,13 +111,13 @@ def run(executable, engine='chromium'):
                 expect(page.locator('#language')).to_be_hidden()
                 page.locator('#settings-button').click()
                 page.locator('#language').select_option('sv')
-                expect(page.locator('#daily')).to_be_visible()
+                settled(page, expect)
                 assert page.locator('html').get_attribute('lang') == 'sv'
                 assert page.locator('#message').inner_text() != initial
                 assert page.locator('#copy').get_attribute('aria-label') == 'Kopiera'
                 expect(page.locator('#offline-state')).to_have_text('Redo offline')
                 page.locator('#language').select_option('fr')
-                expect(page.locator('#daily')).to_be_visible()
+                settled(page, expect)
                 assert page.locator('html').get_attribute('lang') == 'fr'
                 french = page.locator('#message').inner_text()
                 assert french.strip() and french != initial
@@ -127,7 +134,7 @@ def run(executable, engine='chromium'):
                 assert json.loads(page.evaluate('(key) => localStorage.getItem(key)', KEY)) == profile
                 page.locator('#settings-button').click()
                 page.locator('#language').select_option('lt')
-                expect(page.locator('#daily')).to_be_visible()
+                settled(page, expect)
                 assert page.locator('html').get_attribute('lang') == 'lt'
                 lithuanian = page.locator('#message').inner_text()
                 assert lithuanian.strip() and lithuanian != initial
@@ -144,7 +151,7 @@ def run(executable, engine='chromium'):
                 assert json.loads(page.evaluate('(key) => localStorage.getItem(key)', KEY)) == profile
                 page.locator('#settings-button').click()
                 page.locator('#language').select_option('es')
-                expect(page.locator('#daily')).to_be_visible()
+                settled(page, expect)
                 assert page.locator('html').get_attribute('lang') == 'es'
                 spanish = page.locator('#message').inner_text()
                 assert spanish.strip() and spanish != initial
@@ -163,6 +170,22 @@ def run(executable, engine='chromium'):
                 page.locator('#language').select_option('en')
                 expect(page.locator('#message')).to_have_text(initial)
                 expect(page.locator('#settings')).to_be_visible()
+                # The arrows below the actions step through the languages in menu order and wrap around.
+                page.locator('#language-next').click()
+                settled(page, expect)
+                expect(page.locator('#message')).to_have_text(german)
+                assert page.locator('html').get_attribute('lang') == 'de'
+                assert page.locator('#language').input_value() == 'de'
+                assert page.locator('#language-next').get_attribute('aria-label') == 'Nächste Sprache'
+                page.locator('#language-prev').click()
+                page.locator('#language-prev').click()
+                settled(page, expect)
+                expect(page.locator('#message')).to_have_text(spanish)
+                assert page.locator('html').get_attribute('lang') == 'es'
+                page.locator('#language-next').click()
+                settled(page, expect)
+                expect(page.locator('#message')).to_have_text(initial)
+                assert page.locator('html').get_attribute('lang') == 'en'
                 page.locator('#edit').click()
                 page.locator('#birthday').fill('2000-02-29')
                 page.locator('#birthday-form button[type=submit]').click()
@@ -184,7 +207,7 @@ def run(executable, engine='chromium'):
                 assert all(method in ('GET', 'HEAD') and path in allowed and not cookie
                            for method, path, cookie in hits), hits
                 assert all(BIRTH not in path and profile['seed'] not in path for _, path, _ in hits)
-                print(f'PASS: {engine} {browser.version}; offline reload, stable message, edit, erase, credits, headers, public-only requests ({len(hits)}), mobile viewport')
+                print(f'PASS: {engine} {browser.version}; offline reload, stable message, language arrows, edit, erase, credits, headers, public-only requests ({len(hits)}), mobile viewport')
                 context.close()
                 browser.close()
         finally:

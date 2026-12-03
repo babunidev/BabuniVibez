@@ -102,3 +102,36 @@ footer { position:sticky; bottom:0; background:var(--bg); z-index:1; }
 .update-card h2 { margin:0 0 .75rem; }
 .update-card p { color:var(--muted); line-height:1.55; margin:0 0 1.75rem; }
 .update-card button { width:100%; padding:.9rem 1rem; font-size:1.05rem; }
+
+/* Language stepper below the actions: arrows around a quiet globe. */
+.language-cycle { display:flex; justify-content:center; align-items:center; gap:.35rem; margin-top:.4rem; }
+.language-cycle .globe { display:inline-grid; place-items:center; width:28px; height:28px; color:var(--muted); opacity:.75; }
+.language-cycle .globe svg { width:20px; height:20px; }
+.language-cycle .icon-button svg { width:19px; height:19px; }
+
+/* Soft motion. Views rise in when shown, panels fade out before hiding, text crossfades. */
+@keyframes vibez-rise { from { opacity:0; transform:translateY(.6rem); } to { opacity:1; transform:none; } }
+@keyframes vibez-fade-in { from { opacity:0; } to { opacity:1; } }
+@keyframes vibez-fade-out { from { opacity:1; } to { opacity:0; } }
+@keyframes vibez-dialog-in { from { opacity:0; transform:translateY(.5rem) scale(.98); } to { opacity:1; transform:none; } }
+@keyframes vibez-sun { from { opacity:0; transform:rotate(-40deg) scale(.85); } to { opacity:1; transform:none; } }
+#welcome:not([hidden]), #daily:not([hidden]) { animation:vibez-rise .55s cubic-bezier(.2,.7,.2,1); }
+#welcome:not([hidden]) .sun, #daily:not([hidden]) .sun { animation:vibez-sun .9s cubic-bezier(.2,.7,.2,1); }
+.settings-panel:not([hidden]) { animation:vibez-rise .3s ease-out; }
+#settings-header:not([hidden]), #settings-info:not([hidden]) { animation:vibez-fade-in .3s ease-out; }
+.leaving { animation:vibez-fade-out .2s ease-in forwards !important; pointer-events:none; }
+#status.boot { animation:vibez-fade-in .3s ease .6s backwards; }
+#today, #message, #reflection { transition:opacity .32s ease, filter .32s ease; }
+#daily.fading :is(#today, #message, #reflection) { opacity:0; filter:blur(2px); transition-duration:.2s; }
+dialog[open] { animation:vibez-dialog-in .25s cubic-bezier(.2,.7,.2,1); }
+dialog[open]::backdrop { animation:vibez-fade-in .25s ease-out; }
+dialog.closing { animation:vibez-fade-out .2s ease-in forwards; }
+dialog.closing::backdrop { animation:vibez-fade-out .2s ease-in forwards; }
+.update-dialog[open] { animation:vibez-fade-in .35s ease-out; }
+button, .icon-button { transition:background-color .2s ease, border-color .2s ease, color .2s ease, transform .15s ease; }
+.icon-button:active { transform:scale(.92); }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after, ::backdrop { animation:none !important; transition:none !important; }
+}
+/* Touch screens keep :hover after a tap; quiet buttons should not stay ringed. */
+@media (hover: none) { button.quiet:hover { border-color:transparent; } }

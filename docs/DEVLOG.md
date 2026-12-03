@@ -1,5 +1,9 @@
 # Development journal
 
+## 2026-12-03 — Arrows to wander between languages
+
+With six languages in the app, flipping between them through the settings menu felt slow. Below Copy and Source there is now a small globe between two arrows, so each tap shows today's thought in the next language, without naming it. Starting the app, a new day's message, menus and dialogs now fade softly instead of popping up, and a language change crossfades. Claude Code (Claude Opus 5.5) built it; the Chromium browser test, which now also walks through the arrows, passed locally, and WebKit runs in CI.
+
 ## 2026-12-03 — A fourth language
 
 French is now part of my direction for BabuniVibez. ChatGPT (GPT-6.2) translated all 1,000 existing wisdom records and the interface and source descriptions into French, with French quotation marks and the same daily selection shared across all four languages. The French historical quotations are new project translations of the recorded English wording, not newly authenticated original-language editions. The English reference, German and Swedish translations, sources, rules and content version remain unchanged, so installing the localization should not reroll today's selection. Static checks confirmed complete matching IDs and nonempty French entries; independent linguistic review, browser CI and live deployment remain outstanding. Prior v9 CI passed in run 46956636096; the subsequent main revision 760b7b3 passed in run 46962771418.

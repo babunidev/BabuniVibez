@@ -184,3 +184,8 @@ Claude Code (Claude Opus 5.5): new worker test passed locally and fails against 
 - Added Español to local language selection, Spanish date formatting and quotation marks. Expanded the bundle to six languages (6,000 text versions).
 - Preserved all existing content IDs, translations, source records, content/rules versions 9/3 and deterministic daily selection. Refreshed offline cache fingerprints.
 - Extended canonical export, deterministic selection and Chromium/WebKit offline switching, profile preservation and reload tests. Static coverage checked; new CI and deployment pending.
+
+### Language arrows and gentle motion (D014) — 2026-12-03
+- Added a language stepper below Copy and Source: previous/next arrows around a globe, cycling through all six languages and saving the choice like the settings menu. Arrow labels are localized in all languages.
+- Added soft transitions: the daily view rises in on start, message text crossfades on a language change or a new day, the settings panel and dialogs fade in and out, and the loading note appears only when loading is slow. Reduced-motion settings disable all animation. Touch screens no longer keep a hover ring after a tap.
+- Browser test waits for the crossfade and covers the arrows, including wrap-around. Refreshed offline cache fingerprints.

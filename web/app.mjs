@@ -9,10 +9,31 @@ let locale='en';
 try{const saved=localStorage.getItem(languageKey);if(supported.includes(saved))locale=saved;}catch{}
 const labels=[...document.querySelectorAll('[data-i18n]')].map(node=>[node,node.textContent]);
 const t=text=>translate(text,locale);
+// Gentle motion: fades instead of pop-ins, skipped entirely when the system asks for reduced motion.
+const FADE=200;
+const calm=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
+const wait=ms=>new Promise(resolve=>setTimeout(resolve,ms));
+const leaving=new WeakMap();
+function reveal(node,show){
+  clearTimeout(leaving.get(node)); node.classList.remove('leaving');
+  if(show||node.hidden||calm()){node.hidden=!show;return;}
+  node.classList.add('leaving');
+  leaving.set(node,setTimeout(()=>{node.classList.remove('leaving');node.hidden=true;},FADE));
+}
+function closeDialog(dialog){
+  if(!dialog.open||dialog.classList.contains('closing'))return;
+  if(calm()){dialog.close();return;}
+  dialog.classList.add('closing');
+  leaving.set(dialog,setTimeout(()=>{dialog.classList.remove('closing');if(dialog.open)dialog.close();},FADE));
+}
+function openDialog(dialog){
+  clearTimeout(leaving.get(dialog)); dialog.classList.remove('closing');
+  if(!dialog.open)dialog.showModal();
+}
 let settingsOpen=false;
 function setSettings(open){
   settingsOpen=open;
-  for(const id of ['settings','settings-header','settings-info'])$(id).hidden=!open;
+  for(const id of ['settings','settings-header','settings-info'])reveal($(id),open);
   $('settings-button').setAttribute('aria-expanded',String(open));
   $('profile-controls').hidden=!profile||edit;
   if(open)requestAnimationFrame(()=>{if(settingsOpen)$('settings').scrollIntoView({block:'nearest'});});
@@ -31,14 +52,22 @@ function applyLanguage(){
   document.title=t('BabuniVibez — A little wisdom for every day');
   window.dispatchEvent(new Event('vibez-language'));
 }
-$('language').addEventListener('change',()=>{
-  locale=supported.includes($('language').value)?$('language').value:'en';
+function setLocale(next){
+  locale=supported.includes(next)?next:'en';
+  $('language').value=locale;
   try{localStorage.setItem(languageKey,locale);}catch{}
-  applyLanguage();
-  if(profile&&!edit)renderDaily();else status('');
-});
+  // With a daily message on screen, the new language crossfades in together with the new text.
+  if(profile&&!edit)renderDaily();else{applyLanguage();status('');}
+}
+$('language').addEventListener('change',()=>setLocale($('language').value));
+function stepLocale(step){
+  const at=supported.indexOf(locale);
+  setLocale(supported[(at+step+supported.length)%supported.length]);
+}
+$('language-prev').addEventListener('click',()=>stepLocale(-1));
+$('language-next').addEventListener('click',()=>stepLocale(1));
 let library, profile = null, current = null, edit = false, renderedDay = '', revision = 0;
-const status = text => { $('status').textContent = t(text); $('status').hidden = !text; };
+const status = text => { $('status').classList.remove('boot'); $('status').textContent = t(text); $('status').hidden = !text; };
 function readProfile() {
   try {
     const saved=JSON.parse(localStorage.getItem(key));
@@ -52,10 +81,12 @@ function persist(p) {
 function showWelcome(isEdit=false) {
   ++revision;
   edit=isEdit; current=null; renderedDay='';
+  $('daily').classList.remove('fading'); $('daily').removeAttribute('aria-busy');
   $('today').textContent=''; $('message').textContent='';
   showField('reflection','');
   $('details-body').replaceChildren();
   if($('details').open)$('details').close();
+  $('details').classList.remove('closing');
   $('welcome').hidden=false; $('daily').hidden=true; setSettings(false);
   $('birthday').max=civilDate();
   $('birthday').value=isEdit?profile.birth:'';
@@ -65,22 +96,30 @@ function showWelcome(isEdit=false) {
 function showField(id,value) {
   $(id).textContent=value||''; $(id).hidden=!value;
 }
+// A message already on screen fades out, changes and fades back in (new language, new day).
+// A first render rises in. The busy status appears only if the calculation is noticeably slow.
 async function renderDaily(note='') {
   if(!profile || edit) return;
-  const token=++revision, day=civilDate();
-  $('welcome').hidden=true; $('daily').hidden=true; $('profile-controls').hidden=false;
-  status('Preparing your daily wisdom…');
+  const token=++revision, day=civilDate(), box=$('daily'), shown=!box.hidden;
+  box.setAttribute('aria-busy','true');
+  $('welcome').hidden=true; $('profile-controls').hidden=false;
+  const slow=setTimeout(()=>{if(token===revision)status('Preparing your daily wisdom…');},400);
   try {
     const message=await library.daily(profile.birth,day,profile.seed,locale);
     if(token!==revision)return;
+    if(shown&&!calm()){box.classList.add('fading');await wait(FADE);if(token!==revision)return;}
+    if(document.documentElement.lang!==locale)applyLanguage();
     current=message; renderedDay=day;
     $('today').textContent=new Intl.DateTimeFormat(locale,{dateStyle:'full'}).format(new Date());
     $('message').textContent=message.quote?formatQuote(message.quote,locale):message.text;
     showField('reflection',message.reflection);
-    $('daily').hidden=false; status(note);
+    box.hidden=false; box.classList.remove('fading'); box.removeAttribute('aria-busy'); status(note);
   } catch {
-    if(token===revision) status('Your daily message could not be calculated. Check the date or local profile.');
-  }
+    if(token===revision){
+      box.classList.remove('fading'); box.removeAttribute('aria-busy');
+      status('Your daily message could not be calculated. Check the date or local profile.');
+    }
+  } finally { clearTimeout(slow); }
 }
 function showDetails(title,sources,locator='') {
   $('details-title').textContent=t(title);
@@ -100,7 +139,7 @@ function showDetails(title,sources,locator='') {
     }
     $('details-body').append(article);
   }
-  $('details').showModal();
+  openDialog($('details'));
   $('details-body').scrollTop=0;
 }
 $('birthday-form').addEventListener('submit',async e=>{
@@ -145,7 +184,8 @@ $('source').addEventListener('click',()=>{
   else showDetails('Source',sources,entries.length===1?entries[0].locator:'');
 });
 $('credits').addEventListener('click',()=>showDetails('About & sources',data.sources));
-document.querySelectorAll('dialog .close').forEach(button=>button.addEventListener('click',()=>button.closest('dialog').close()));
+document.querySelectorAll('dialog .close').forEach(button=>button.addEventListener('click',()=>closeDialog(button.closest('dialog'))));
+$('details').addEventListener('cancel',event=>{event.preventDefault();closeDialog($('details'));});
 function refresh(){
   if(profile&&!edit&&renderedDay!==civilDate()&&!document.hidden)renderDaily();
 }
