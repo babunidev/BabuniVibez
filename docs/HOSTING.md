@@ -78,3 +78,7 @@ Claude Code (Claude Opus 5.5) deployed the artifact from [run 46956636096](https
 ## Update deployment — 2026-12-03 (French, Lithuanian, Spanish)
 
 Claude Code (Claude Opus 5.5) reviewed commits f436d1b, c1c1e94 and 287eb9e (complete fr/lt/es localization; all 47 interface strings and all 1,000 texts translated in every language; local tests and CI run 47047071353 passed in Chromium and WebKit) and deployed that run's artifact (cache `locale-es-3da801e1a475`) as `babunideploy`. Checksums passed and public files matched the source. Release ID `61630875942c0db752675085915be37898559415af4cae63dbb5e7b588504472`; rollback target `07694f44362f0d87b78ea619606e07ebb11c0fa13dcf02f8f23768b4282af1d7`. After activation all eleven served files were byte-identical, security headers present, private paths 404, POST 403; www.babuni.dev, its Morkahja game and the BabuniVibez project page returned 200.
+
+## Update deployment — 2026-12-03 (language arrows and gentle motion, D014)
+
+Claude Code (Claude Opus 5.5) deployed the artifact of CI run 47049127895 (commit a79c075, Chromium and WebKit passed; cache `release-ea7054a8d0f3ca71`) as `babunideploy`. Checksums passed and public files matched the source. Release ID `11bfe922e2eb73d2d7359731a2031a6967d0750715d945c65e6c09cb45674a1c`; rollback target `61630875942c0db752675085915be37898559415af4cae63dbb5e7b588504472`. After activation all eleven served files were byte-identical, security headers present, private paths 404, POST 403; www.babuni.dev, its Morkahja game and the BabuniVibez project page returned 200.
