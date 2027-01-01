@@ -130,7 +130,7 @@ The subsequent full-localization source update supplies 477 texts in each of en/
 
 ## Multilingual release ready for administrator — 2026-12-02
 
-The full-language update passed [CI run 46933342565](https://github.com/babunidev/BabuniVibez/actions/runs/46933342565). Use the inner ZIP from artifact 15636725470 (revision 7070caa4a0fc3a3d65e1d85d1f3d66491231468a, expires 2026-12-16T17:27:39Z). Stage and activate as babunideploy using the existing site, verify live release bytes and all three languages, then refresh portfolio wording and publish. No first-time infrastructure setup needed. Physical-device checks remain open. See [release evidence](WEB_RELEASE.md).
+The full-language update passed [CI run 46933342565](https://github.com/babunidev/BabuniVibez/actions/runs/46933342565). Use the inner ZIP from artifact 15636725470 (revision 7070caa4a0fc3a3d65e1d85d1f3d66491231468a, expires 2026-12-16T17:27:39Z). Stage and activate with the deployment account using the existing site, verify live release bytes and all three languages, then refresh portfolio wording and publish. No first-time infrastructure setup needed. Physical-device checks remain open. See [release evidence](WEB_RELEASE.md).
 
 ## D009 interface follow-up — 2026-12-02
 

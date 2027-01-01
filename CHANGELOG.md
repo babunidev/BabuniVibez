@@ -2,6 +2,9 @@
 
 ## Unreleased — 2026-12-01
 
+### Changed
+- 2027-01-01: at Babuni's request, rewrite passages that describe their own server setup as general descriptions. Dates, decisions, results and attribution are unchanged; the original details are kept in the git-ignored `docs/private/OPERATIONS.md`. Claude Code (Claude Opus 5.6).
+
 ### Added
 - Repository documentation, contributor rules, shared documentation standard and human–AI collaboration record.
 - Initial product concept, proposed architecture, design, algorithm, privacy requirements and content standard.
