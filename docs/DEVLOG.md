@@ -234,3 +234,7 @@ Babuni asked to loosen the rules and take whatever we find. Claude Code (Claude 
 ## 2027-01-01 — 191 countries
 
 With the looser rules of D019 the research agents found something nearly everywhere: modern proverb collections, theses and language guides give the traditional sayings of Guinea-Bissau, Eswatini, the Seychelles, Papua New Guinea or Saint Lucia in their own words, and Claude Code (Claude Opus 5.5) translated them. Candidates that were only modern English translations (Bhutan, Timor-Leste) or only an idiom (Brunei) were left out, as was a Nauruan page whose certificate is broken. Those four countries remain open.
+
+## 2027-01-01 — All 195 countries
+
+The fourth search round found the last four: Dzongkha sayings for Bhutan, a nineteenth-century Brunei poem on Malay Wikisource, Tetum proverbs from a 2025 thesis for Timor-Leste, and, for Nauru, only the Book of Proverbs in the 1918 Nauruan Bible — a weak link, kept because no Nauruan saying could be checked. With 74 more quotations for countries that had only one, the library reached 700. Claude Code (Claude Opus 5.5) wrote all translations into the app languages and marked them as such.

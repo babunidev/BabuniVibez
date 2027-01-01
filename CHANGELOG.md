@@ -265,6 +265,10 @@ Claude Code (Claude Opus 5.5): new worker test passed locally and fails against 
 - A quotation may now carry its verified original in a language the app does not show (`original_text`); its six versions are then marked AI translations of that original, and the source dialog shows the original wording.
 - 105 of 195 countries are covered. Content version 17.
 
+### Added — every country (D018, 2027-01-01)
+- 81 quotations, each checked word for word: the last four countries, Bhutan (Dzongkha sayings), Brunei (Pengiran Muhammad Salleh’s Syair Rakis), Timor-Leste (Tetum proverbs) and Nauru (Proverbs 16:32 in Delaporte’s 1918 Nauruan Bible), so all 195 countries now have quotations; and 74 more quotations for countries that had only one (among them the Gilgamesh epic, Rudaki, al-Maʿarri, the Quran in Pickthall’s English, Augustine, Callimachus, Hávamál, Bahuševič, Alecu Russo, Montalvo, Rodó, González Prada, Hamilton, and traditional sayings from Arabic, Korean and Kyrgyz Wikiquote). 700 quotations in all.
+- `tools/quotes.py verify` ignores the ":" that indents verse lines in Wikisource wikitext.
+
 ### Added — Africa and the last gaps (D019, 2027-01-01)
 - 58 quotations, each checked word for word, for 34 more countries: African proverbs from Irle (Herero), van der Burgt (Rundi), Classe (Rwanda), Grébert (Fang), Nekes (Ewondo), Reinisch (Saho), Schlenker (Temne), Arnaud (Zenaga), Gaden (Bagirmi), Schuchardt (Forro), Melland (Kaonde) and the Latuka chief Commoro (Baker); traditional sayings in their own languages (Baoulé, Mooré, Guinea-Bissau Kriol, Gbaya, Bubi, siSwati, Seychellois Creole, Shimaore, Sudanese, Kuwaiti, Bahraini and Omani Arabic, Maltese, Dhivehi, Tok Pisin, Bislama, Antiguan, Belizean, Grenadian, Vincentian and Guyanese Creole, Dominican and Saint Lucian Kwéyòl); Alberto Masferrer. All app languages of the traditional sayings are marked AI translations (Claude Opus 5.5). 191 of 195 countries.
 - `tools/quotes.py verify` reads PDF editions (with `pdftotext`, in layout and raw order) and Latin-1 web pages.

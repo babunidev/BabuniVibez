@@ -157,6 +157,7 @@ def fetch(url):
     raw = path.read_text(encoding='utf-8')
     if 'wikisource.org/' in url:  # wikitext and rendered pages keep <br>, <i> and similar markup
         raw = re.sub(r'(?s)<[^>]+>', ' ', raw)
+        raw = re.sub(r'(?m)^[ \t]*:+', '', raw)  # wikitext indents verse lines with ":"
     # Scans break words across lines ("predeces-\nsors"); the rejoined text is checked as well.
     joined = re.sub(r'(?<=[^\W\d_])-[ \t]*\r?\n\s*(?=[^\W\d_])', '', raw)
     return normalize(raw) + ('\n' + normalize(joined) if joined != raw else '')

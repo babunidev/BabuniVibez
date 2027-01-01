@@ -1,0 +1,569 @@
+{
+  "sources": [
+    {
+      "id": "last.bt.0",
+      "author": "anonymous traditional; quoted by Dorji Wangchuk",
+      "title": "Intents and views in Buddhism (dorji-wangchuk.com)",
+      "tradition": "Himalayan tradition",
+      "edition": "2022",
+      "language": "dz",
+      "url": "https://dorji-wangchuk.com/2022/10/23/9005/",
+      "text_url": "https://dorji-wangchuk.com/2022/10/23/9005/",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Himalaya-Überlieferung",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Himalayatradition",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Tradition himalayenne",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Himalajų tradicija",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Tradición del Himalaya",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "last.bt.1",
+      "author": "anonymous traditional; Mama Lisa's World (Lisa Yannucci)",
+      "title": "Mama Lisa's World: Gawa Rang Gi Zon Go Zo, Bhutan",
+      "tradition": "Himalayan tradition",
+      "edition": "online edition",
+      "language": "dz",
+      "url": "https://www.mamalisa.com/?t=es&p=4356",
+      "text_url": "https://www.mamalisa.com/?t=es&p=4356",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Himalaya-Überlieferung",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Himalayatradition",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Tradition himalayenne",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Himalajų tradicija",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Tradición del Himalaya",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "last.bn.3",
+      "author": "Pengiran Muhammad Salleh (Pengiran Indera Mahkota), d. 1858",
+      "title": "Syair Rakis (composed in Brunei, 1840s; Jawi manuscript, Rumi transcription on Malay Wikisource)",
+      "tradition": "Malay literature",
+      "edition": "composed c. 1846 (manuscript); Wikisource transcription of the Jawi text (Commons File:Syair_Rakis.pdf, tagged PD-old-70)",
+      "language": "ms",
+      "url": "https://ms.wikisource.org/wiki/Syair_Rakis",
+      "text_url": "https://ms.wikisource.org/w/index.php?title=Syair_Rakis&action=raw",
+      "rights": "Public domain (the poet died in 1858).",
+      "i18n": {
+        "de": {
+          "tradition": "Malaiische Literatur",
+          "rights": "Gemeinfrei (der Dichter starb 1858)."
+        },
+        "sv": {
+          "tradition": "Malajisk litteratur",
+          "rights": "Allmän egendom (skalden dog 1858)."
+        },
+        "fr": {
+          "tradition": "Littérature malaise",
+          "rights": "Domaine public (le poète est mort en 1858)."
+        },
+        "lt": {
+          "tradition": "Malajų literatūra",
+          "rights": "Viešasis domenas (poetas mirė 1858 m.)."
+        },
+        "es": {
+          "tradition": "Literatura malaya",
+          "rights": "Dominio público (el poeta murió en 1858)."
+        }
+      }
+    },
+    {
+      "id": "last.bn.5",
+      "author": "Pengiran Muhammad Salleh (Pengiran Indera Mahkota), d. 1858",
+      "title": "Syair Rakis (composed in Brunei, 1840s; Jawi manuscript, Rumi transcription on Malay Wikisource)",
+      "tradition": "Malay literature",
+      "edition": "composed c. 1846 (manuscript); Wikisource transcription of the Jawi text (Commons File:Syair_Rakis.pdf, tagged PD-old-70)",
+      "language": "ms",
+      "url": "https://ms.wikisource.org/wiki/Syair_Rakis",
+      "text_url": "https://ms.wikisource.org/w/index.php?title=Syair_Rakis&action=raw",
+      "rights": "Public domain (the poet died in 1858).",
+      "i18n": {
+        "de": {
+          "tradition": "Malaiische Literatur",
+          "rights": "Gemeinfrei (der Dichter starb 1858)."
+        },
+        "sv": {
+          "tradition": "Malajisk litteratur",
+          "rights": "Allmän egendom (skalden dog 1858)."
+        },
+        "fr": {
+          "tradition": "Littérature malaise",
+          "rights": "Domaine public (le poète est mort en 1858)."
+        },
+        "lt": {
+          "tradition": "Malajų literatūra",
+          "rights": "Viešasis domenas (poetas mirė 1858 m.)."
+        },
+        "es": {
+          "tradition": "Literatura malaya",
+          "rights": "Dominio público (el poeta murió en 1858)."
+        }
+      }
+    },
+    {
+      "id": "last.nr.6",
+      "author": "Philip Adam Delaporte (translator) with Timothy Detudamo, Jacob Aroi, Deireragea",
+      "title": "Bibel ñaran aen Gott (Nauruan Bible), American Bible Society, New York 1918",
+      "tradition": "Pacific proverbs",
+      "edition": "Philip Adam Delaporte, 1918",
+      "language": "na",
+      "url": "https://archive.org/details/nauruan-bible-1918",
+      "text_url": "https://archive.org/download/nauruan-bible-1918/Nauruan%20Bible%201918_djvu.txt",
+      "rights": "Public domain in the US (published 1918); in the EU the named translators died in 1929 and 1953.",
+      "i18n": {
+        "de": {
+          "tradition": "Sprichwörter des Pazifiks",
+          "rights": "Gemeinfrei in den USA (1918 veröffentlicht); in der EU starben die genannten Übersetzer 1929 und 1953."
+        },
+        "sv": {
+          "tradition": "Ordspråk från Stilla havet",
+          "rights": "Allmän egendom i USA (utgiven 1918); i EU dog de namngivna översättarna 1929 och 1953."
+        },
+        "fr": {
+          "tradition": "Proverbes du Pacifique",
+          "rights": "Domaine public aux États-Unis (publié en 1918) ; dans l’UE, les traducteurs nommés sont morts en 1929 et 1953."
+        },
+        "lt": {
+          "tradition": "Ramiojo vandenyno patarlės",
+          "rights": "Viešasis domenas JAV (išleista 1918 m.); ES įvardyti vertėjai mirė 1929 ir 1953 m."
+        },
+        "es": {
+          "tradition": "Proverbios del Pacífico",
+          "rights": "Dominio público en EE. UU. (publicado en 1918); en la UE, los traductores nombrados murieron en 1929 y 1953."
+        }
+      }
+    },
+    {
+      "id": "last.tl.8",
+      "author": "anonymous traditional; collected by Abrão Neto Freitas",
+      "title": "Abrão Neto Freitas, Provérbios Timorenses e Aprendizagem do Português Como Língua Não Materna (MA dissertation, Universidade do Minho, June 2025; CC BY 4.0)",
+      "tradition": "Southeast Asian proverbs",
+      "edition": "2025",
+      "language": "tet",
+      "url": "https://repositorium.uminho.pt/server/api/core/bitstreams/0eddcebe-0682-4f94-a38b-df29a70c49b9/content",
+      "text_url": "https://repositorium.uminho.pt/server/api/core/bitstreams/0eddcebe-0682-4f94-a38b-df29a70c49b9/content",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Sprichwörter Südostasiens",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Sydostasiatiska ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbes d’Asie du Sud-Est",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Pietryčių Azijos patarlės",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbios del Sudeste Asiático",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "last.tl.9",
+      "author": "anonymous traditional; collected by Abrão Neto Freitas",
+      "title": "Abrão Neto Freitas, Provérbios Timorenses e Aprendizagem do Português Como Língua Não Materna (MA dissertation, Universidade do Minho, June 2025; CC BY 4.0)",
+      "tradition": "Southeast Asian proverbs",
+      "edition": "2025",
+      "language": "tet",
+      "url": "https://repositorium.uminho.pt/server/api/core/bitstreams/0eddcebe-0682-4f94-a38b-df29a70c49b9/content",
+      "text_url": "https://repositorium.uminho.pt/server/api/core/bitstreams/0eddcebe-0682-4f94-a38b-df29a70c49b9/content",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Sprichwörter Südostasiens",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Sydostasiatiska ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbes d’Asie du Sud-Est",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Pietryčių Azijos patarlės",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbios del Sudeste Asiático",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "id": "last.bn.3",
+      "theme": "harmony",
+      "work": "last.bn.3",
+      "locator": "Rakis kedua (second rakis), stanza 'Itulah tanda orang muafakat'",
+      "original": "ms",
+      "origin": [
+        "BN"
+      ],
+      "original_text": {
+        "text": "Itulah tanda orang muafakat\nBarang bicara sama syarikat\nMeskipun dakwa berpangkat-pangkat\nRundingan lancar rundingan singkat",
+        "source": "last.bn.3"
+      },
+      "versions": {
+        "en": {
+          "text": "That is the mark of people in agreement:\nwhatever is discussed, they share together;\nthough the claims be many and weighty,\nthe talk runs smooth, the talk runs short.",
+          "ai": "Claude Opus 5.5",
+          "from": "ms"
+        },
+        "de": {
+          "text": "Das ist das Zeichen von Menschen, die sich einig sind:\nWas auch besprochen wird, sie teilen es gemeinsam;\nmögen die Ansprüche auch zahlreich und gewichtig sein,\ndas Gespräch läuft glatt, das Gespräch ist kurz.",
+          "ai": "Claude Opus 5.5",
+          "from": "ms"
+        },
+        "sv": {
+          "text": "Det är tecknet på människor som är överens:\nvad som än dryftas delar de tillsammans;\nhur många och tunga anspråken än är\ngår samtalet lätt, samtalet är kort.",
+          "ai": "Claude Opus 5.5",
+          "from": "ms"
+        },
+        "fr": {
+          "text": "Voilà la marque des gens qui s’accordent :\ntout ce dont on parle, ils le partagent ;\nles prétentions ont beau être nombreuses et lourdes,\nla discussion est aisée, la discussion est brève.",
+          "ai": "Claude Opus 5.5",
+          "from": "ms"
+        },
+        "lt": {
+          "text": "Tai ženklas žmonių, kurie sutaria:\nką beaptartų, jie dalijasi kartu;\nnors reikalavimai gausūs ir svarūs,\npokalbis sklandus, pokalbis trumpas.",
+          "ai": "Claude Opus 5.5",
+          "from": "ms"
+        },
+        "es": {
+          "text": "Esa es la señal de la gente que se pone de acuerdo:\nde lo que se hable, todo lo comparten;\naunque las demandas sean muchas y graves,\nla charla es fluida, la charla es breve.",
+          "ai": "Claude Opus 5.5",
+          "from": "ms"
+        }
+      }
+    },
+    {
+      "id": "last.bn.5",
+      "theme": "humility",
+      "work": "last.bn.5",
+      "locator": "Rakis keenam (sixth rakis), second stanza",
+      "original": "ms",
+      "origin": [
+        "BN"
+      ],
+      "original_text": {
+        "text": "Dagang berfikir siang malaman\nDi dalam hati tiada aman\nDunia ini benar pinjaman\nDiredai Tuhan tempat kediaman",
+        "source": "last.bn.5"
+      },
+      "versions": {
+        "en": {
+          "text": "The wanderer ponders day and night,\nno peace within his heart;\nthis world is truly only lent,\na dwelling granted by God’s favour.",
+          "ai": "Claude Opus 5.5",
+          "from": "ms"
+        },
+        "de": {
+          "text": "Der Fremde grübelt Tag und Nacht,\nin seinem Herzen ist kein Friede;\ndiese Welt ist wahrlich nur geliehen,\neine Wohnstatt durch Gottes Gnade.",
+          "ai": "Claude Opus 5.5",
+          "from": "ms"
+        },
+        "sv": {
+          "text": "Främlingen grubblar dag och natt,\ningen frid finns i hans hjärta;\ndenna värld är sannerligen blott ett lån,\nen boning skänkt av Guds nåd.",
+          "ai": "Claude Opus 5.5",
+          "from": "ms"
+        },
+        "fr": {
+          "text": "L’étranger médite jour et nuit,\nsans paix au fond du cœur ;\nce monde n’est vraiment qu’un prêt,\nune demeure accordée par la grâce de Dieu.",
+          "ai": "Claude Opus 5.5",
+          "from": "ms"
+        },
+        "lt": {
+          "text": "Klajūnas mąsto dieną naktį,\nnėra ramybės jo širdy;\nšis pasaulis tikrai tik paskolintas,\nbuveinė, Dievo malone duota.",
+          "ai": "Claude Opus 5.5",
+          "from": "ms"
+        },
+        "es": {
+          "text": "El viajero medita día y noche,\nsin paz en su corazón;\neste mundo es de verdad prestado,\nmorada concedida por el favor de Dios.",
+          "ai": "Claude Opus 5.5",
+          "from": "ms"
+        }
+      }
+    },
+    {
+      "id": "last.bt.0",
+      "theme": "integrity",
+      "work": "last.bt.0",
+      "locator": "blog post 'Intents and views in Buddhism', 23 Oct 2022, 2nd paragraph",
+      "original": "dz",
+      "origin": [
+        "BT"
+      ],
+      "original_text": {
+        "text": "sampa zang na, sa dang laam yang zang",
+        "source": "last.bt.0"
+      },
+      "versions": {
+        "en": {
+          "text": "If your intentions are good, the earth and the paths will be good as well.",
+          "ai": "Claude Opus 5.5",
+          "from": "dz"
+        },
+        "de": {
+          "text": "Sind deine Absichten gut, so werden auch die Erde und die Wege gut sein.",
+          "ai": "Claude Opus 5.5",
+          "from": "dz"
+        },
+        "sv": {
+          "text": "Är dina avsikter goda blir också jorden och vägarna goda.",
+          "ai": "Claude Opus 5.5",
+          "from": "dz"
+        },
+        "fr": {
+          "text": "Si tes intentions sont bonnes, la terre et les chemins le seront aussi.",
+          "ai": "Claude Opus 5.5",
+          "from": "dz"
+        },
+        "lt": {
+          "text": "Jei tavo ketinimai geri, gera bus ir žemė, ir keliai.",
+          "ai": "Claude Opus 5.5",
+          "from": "dz"
+        },
+        "es": {
+          "text": "Si tus intenciones son buenas, también lo serán la tierra y los caminos.",
+          "ai": "Claude Opus 5.5",
+          "from": "dz"
+        }
+      }
+    },
+    {
+      "id": "last.bt.1",
+      "theme": "joy",
+      "work": "last.bt.1",
+      "locator": "'Gawa Rang Gi Zon Go Zo' (Proverb about Joy and Misery), Bhutan page",
+      "original": "dz",
+      "origin": [
+        "BT"
+      ],
+      "original_text": {
+        "text": "Gawa rang gi zon go zo,\nChoem rang gi choen go choel.",
+        "source": "last.bt.1"
+      },
+      "versions": {
+        "en": {
+          "text": "Joy you bring about yourself;\nmisery you find yourself.",
+          "ai": "Claude Opus 5.5",
+          "from": "dz"
+        },
+        "de": {
+          "text": "Die Freude bewirkst du selbst;\ndas Elend findest du selbst.",
+          "ai": "Claude Opus 5.5",
+          "from": "dz"
+        },
+        "sv": {
+          "text": "Glädjen skapar du själv;\neländet finner du själv.",
+          "ai": "Claude Opus 5.5",
+          "from": "dz"
+        },
+        "fr": {
+          "text": "La joie, c’est toi qui la fais naître ;\nle malheur, c’est toi qui le trouves.",
+          "ai": "Claude Opus 5.5",
+          "from": "dz"
+        },
+        "lt": {
+          "text": "Džiaugsmą susikuri pats;\nvargą atrandi pats.",
+          "ai": "Claude Opus 5.5",
+          "from": "dz"
+        },
+        "es": {
+          "text": "La alegría la produces tú mismo;\nla desdicha la encuentras tú mismo.",
+          "ai": "Claude Opus 5.5",
+          "from": "dz"
+        }
+      }
+    },
+    {
+      "id": "last.nr.6",
+      "theme": "patience",
+      "work": "last.nr.6",
+      "locator": "Eñõgen Man (Proverbs) 16:32, leaf n684 (page headed '16: 24  EÑÕGEN MAN')",
+      "original": "na",
+      "origin": [
+        "NR"
+      ],
+      "original_text": {
+        "text": "Ñea eõ akake, omo eken ea amen oaio: me ñea omoniba ea anin, ea ñea õgõg tekawa ion.",
+        "source": "last.nr.6"
+      },
+      "versions": {
+        "en": {
+          "text": "Whoever is slow to anger is better than the mighty, and whoever rules his own spirit than one who takes a city.",
+          "ai": "Claude Opus 5.5",
+          "from": "na"
+        },
+        "de": {
+          "text": "Wer langsam zum Zorn ist, ist besser als ein Starker, und wer seinen Geist beherrscht, besser als einer, der eine Stadt einnimmt.",
+          "ai": "Claude Opus 5.5",
+          "from": "na"
+        },
+        "sv": {
+          "text": "Den som är sen till vrede är bättre än en stark, och den som behärskar sitt sinne bättre än den som intar en stad.",
+          "ai": "Claude Opus 5.5",
+          "from": "na"
+        },
+        "fr": {
+          "text": "Celui qui est lent à la colère vaut mieux qu’un héros, et celui qui maîtrise son esprit, mieux que celui qui prend une ville.",
+          "ai": "Claude Opus 5.5",
+          "from": "na"
+        },
+        "lt": {
+          "text": "Kas lėtas pykti, geresnis už galiūną, o kas valdo savo dvasią – už užkariaujantį miestą.",
+          "ai": "Claude Opus 5.5",
+          "from": "na"
+        },
+        "es": {
+          "text": "Mejor es el lento para la ira que el poderoso, y el que domina su espíritu que el que conquista una ciudad.",
+          "ai": "Claude Opus 5.5",
+          "from": "na"
+        }
+      },
+      "corrections": [
+        {
+          "printed": "Nea",
+          "reads": "Ñea"
+        },
+        {
+          "printed": "eó",
+          "reads": "eõ"
+        }
+      ]
+    },
+    {
+      "id": "last.tl.8",
+      "theme": "belonging",
+      "work": "last.tl.8",
+      "locator": "Tabela 1 - Provérbios indicados originalmente em Tétum, no. 38 (p. 21-24); Anexo list",
+      "original": "tet",
+      "origin": [
+        "TL"
+      ],
+      "original_text": {
+        "text": "Hun ida, abut ida, ita mesak ida de’it",
+        "source": "last.tl.8"
+      },
+      "versions": {
+        "en": {
+          "text": "One trunk, one root: we are all just one.",
+          "ai": "Claude Opus 5.5",
+          "from": "tet"
+        },
+        "de": {
+          "text": "Ein Stamm, eine Wurzel: Wir alle sind nur eins.",
+          "ai": "Claude Opus 5.5",
+          "from": "tet"
+        },
+        "sv": {
+          "text": "En stam, en rot: vi är alla bara ett.",
+          "ai": "Claude Opus 5.5",
+          "from": "tet"
+        },
+        "fr": {
+          "text": "Un tronc, une racine : nous ne sommes tous qu’un.",
+          "ai": "Claude Opus 5.5",
+          "from": "tet"
+        },
+        "lt": {
+          "text": "Vienas kamienas, viena šaknis: mes visi tik viena.",
+          "ai": "Claude Opus 5.5",
+          "from": "tet"
+        },
+        "es": {
+          "text": "Un tronco, una raíz: todos somos uno solo.",
+          "ai": "Claude Opus 5.5",
+          "from": "tet"
+        }
+      }
+    },
+    {
+      "id": "last.tl.9",
+      "theme": "hope",
+      "work": "last.tl.9",
+      "locator": "Tabela 1 - Provérbios indicados originalmente em Tétum, no. 1 (p. 21-24); Anexo list",
+      "original": "tet",
+      "origin": [
+        "TL"
+      ],
+      "original_text": {
+        "text": "Kuda ho Matan-been, ku’u ho hamnasa",
+        "source": "last.tl.9"
+      },
+      "versions": {
+        "en": {
+          "text": "Plant with tears, harvest with a smile.",
+          "ai": "Claude Opus 5.5",
+          "from": "tet"
+        },
+        "de": {
+          "text": "Pflanze mit Tränen, ernte mit einem Lächeln.",
+          "ai": "Claude Opus 5.5",
+          "from": "tet"
+        },
+        "sv": {
+          "text": "Plantera med tårar, skörda med ett leende.",
+          "ai": "Claude Opus 5.5",
+          "from": "tet"
+        },
+        "fr": {
+          "text": "Plante avec des larmes, récolte avec un sourire.",
+          "ai": "Claude Opus 5.5",
+          "from": "tet"
+        },
+        "lt": {
+          "text": "Sodink su ašaromis, rink derlių su šypsena.",
+          "ai": "Claude Opus 5.5",
+          "from": "tet"
+        },
+        "es": {
+          "text": "Siembra con lágrimas, cosecha con una sonrisa.",
+          "ai": "Claude Opus 5.5",
+          "from": "tet"
+        }
+      }
+    }
+  ]
+}
