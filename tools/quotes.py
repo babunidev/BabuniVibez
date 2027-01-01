@@ -20,6 +20,7 @@ import hashlib
 import html
 import json
 import re
+import subprocess
 import sys
 import time
 import unicodedata
@@ -141,7 +142,14 @@ def fetch(url):
                 if error.code < 500 or attempt == 3:
                     raise
                 time.sleep(10 * (attempt + 1))
-        text = raw.decode('utf-8', errors='replace')
+        if raw.startswith(b'%PDF'):  # modern editions (D019) are often PDFs; needs poppler's pdftotext
+            # Both the layout order and the raw order: tables otherwise interleave their columns.
+            raw = b'\n'.join(subprocess.run(['pdftotext', *mode, '-enc', 'UTF-8', '-', '-'], input=raw, capture_output=True,
+                                             check=True).stdout for mode in ([], ['-raw']))
+        try:
+            text = raw.decode('utf-8')
+        except UnicodeDecodeError:  # older web pages in Latin-1
+            text = raw.decode('cp1252', errors='replace')
         if '<html' in text[:2000].lower():
             text = re.sub(r'(?is)<(script|style)\b.*?</\1>', ' ', text)
             text = re.sub(r'(?s)<[^>]+>', ' ', text)

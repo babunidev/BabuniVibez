@@ -230,3 +230,7 @@ Claude Code (Claude Opus 5.5) sent research agents back to the countries without
 ## 2027-01-01 — Looser rules, same honesty
 
 Babuni asked to loosen the rules and take whatever we find. Claude Code (Claude Opus 5.5) explained that fair use does not cover showing whole quotations as content and that the EU has no fair use, and proposed limits that stay lawful (D019): anonymous traditional sayings from any source in their own language, openly recorded corrections of scan errors, a birth-year rule for unknown death dates, and weaker finds. The first corrections brought Oman and San Marino into the library.
+
+## 2027-01-01 — 191 countries
+
+With the looser rules of D019 the research agents found something nearly everywhere: modern proverb collections, theses and language guides give the traditional sayings of Guinea-Bissau, Eswatini, the Seychelles, Papua New Guinea or Saint Lucia in their own words, and Claude Code (Claude Opus 5.5) translated them. Candidates that were only modern English translations (Bhutan, Timor-Leste) or only an idiom (Brunei) were left out, as was a Nauruan page whose certificate is broken. Those four countries remain open.

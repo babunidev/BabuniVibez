@@ -1,0 +1,1784 @@
+{
+  "sources": [
+    {
+      "id": "wikiquote.maltese",
+      "author": "Maltese proverb",
+      "title": "Maltese proverbs",
+      "tradition": "European tradition",
+      "edition": "English Wikiquote",
+      "language": "mt",
+      "url": "https://en.wikiquote.org/wiki/Maltese_proverbs",
+      "text_url": "https://en.wikiquote.org/w/index.php?title=Maltese_proverbs&action=raw",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Europäische Überlieferung",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Europeisk tradition",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Tradition européenne",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Europos tradicija",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Tradición europea",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "nq.malta.1852",
+      "author": "Maltese proverb (sent to Notes and Queries by “W. W., Malta”)",
+      "title": "Notes and Queries, volume 6",
+      "tradition": "European tradition",
+      "edition": "13 November 1852",
+      "language": "en",
+      "url": "https://archive.org/details/sim_notes-and-queries_1852-11-13_6_159",
+      "text_url": "https://archive.org/download/sim_notes-and-queries_1852-11-13_6_159/sim_notes-and-queries_1852-11-13_6_159_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Europäische Überlieferung",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Europeisk tradition",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Tradition européenne",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Europos tradicija",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Tradición europea",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "aghani.bahrain",
+      "author": "Bahraini proverb",
+      "title": "امثال بحرينية (Bahraini proverbs)",
+      "tradition": "Arabian tradition",
+      "edition": "aghanilyrics.com, 2023",
+      "language": "afb",
+      "url": "https://aghanilyrics.com/topic/امثال-بحرينية/",
+      "text_url": "https://aghanilyrics.com/topic/%D8%A7%D9%85%D8%AB%D8%A7%D9%84-%D8%A8%D8%AD%D8%B1%D9%8A%D9%86%D9%8A%D8%A9/",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Arabische Überlieferung",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Arabisk tradition",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Tradition arabe",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Arabų tradicija",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Tradición árabe",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "wikiquote.ar.kuwait",
+      "author": "Kuwaiti proverb",
+      "title": "أمثال كويتية (Kuwaiti proverbs)",
+      "tradition": "Arabian tradition",
+      "edition": "Arabic Wikiquote",
+      "language": "afb",
+      "url": "https://ar.wikiquote.org/wiki/أمثال_كويتية",
+      "text_url": "https://ar.wikiquote.org/w/index.php?title=%D8%A3%D9%85%D8%AB%D8%A7%D9%84_%D9%83%D9%88%D9%8A%D8%AA%D9%8A%D8%A9&action=raw",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Arabische Überlieferung",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Arabisk tradition",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Tradition arabe",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Arabų tradicija",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Tradición árabe",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "wikiquote.ar.oman",
+      "author": "Omani proverb",
+      "title": "أمثال عُمانية (Omani proverbs)",
+      "tradition": "Arabian tradition",
+      "edition": "Arabic Wikiquote",
+      "language": "acx",
+      "url": "https://ar.wikiquote.org/wiki/أمثال_عُمانية",
+      "text_url": "https://ar.wikiquote.org/w/index.php?title=%D8%A3%D9%85%D8%AB%D8%A7%D9%84_%D8%B9%D9%8F%D9%85%D8%A7%D9%86%D9%8A%D8%A9&action=raw",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Arabische Überlieferung",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Arabisk tradition",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Tradition arabe",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Arabų tradicija",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Tradición árabe",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "mawdoo3.oman",
+      "author": "Omani proverb",
+      "title": "حكم وأمثال عُمانية (Omani sayings and proverbs)",
+      "tradition": "Arabian tradition",
+      "edition": "mawdoo3.com, 2023",
+      "language": "acx",
+      "url": "https://mawdoo3.com/حكم_وأمثال_عُمانية",
+      "text_url": "https://mawdoo3.com/%D8%AD%D9%83%D9%85_%D9%88%D8%A3%D9%85%D8%AB%D8%A7%D9%84_%D8%B9%D9%8F%D9%85%D8%A7%D9%86%D9%8A%D8%A9",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Arabische Überlieferung",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Arabisk tradition",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Tradition arabe",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Arabų tradicija",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Tradición árabe",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "edition.mv.harubas",
+      "author": "Maldivian saying (harubas)",
+      "title": "Explaining harubas: Maldivian proverbs",
+      "tradition": "South Asian proverbs",
+      "edition": "edition.mv, 2025",
+      "language": "dv",
+      "url": "https://edition.mv/dr_ismail_shafeeu_education_minister/38907",
+      "text_url": "https://edition.mv/dr_ismail_shafeeu_education_minister/38907",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Südasiatische Sprichwörter",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Sydasiatiska ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbes d’Asie du Sud",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Pietų Azijos patarlės",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbios del sur de Asia",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "mpp.tokpisin.2026",
+      "author": "Tok Pisin proverb",
+      "title": "Papua New Guinea Tok Pisin Language Week guide",
+      "tradition": "Pacific proverbs",
+      "edition": "New Zealand Ministry for Pacific Peoples, 2026",
+      "language": "tpi",
+      "url": "https://www.mpp.govt.nz/",
+      "text_url": "https://www.mpp.govt.nz/assets/2026-pacific-language-week-assets/Papua-New-Guinea-Pidgin-Language-Week/2026-MPP-Pacific-Language-Guide-PNG-Tok-Pisin.pdf",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Sprichwörter des Pazifiks",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Ordspråk från Stilla havet",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbes du Pacifique",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Ramiojo vandenyno patarlės",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbios del Pacífico",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "mpp.bislama.2026",
+      "author": "Bislama proverb",
+      "title": "Vanuatu Bislama Language Week guide",
+      "tradition": "Pacific proverbs",
+      "edition": "New Zealand Ministry for Pacific Peoples, 2026",
+      "language": "bi",
+      "url": "https://www.mpp.govt.nz/",
+      "text_url": "https://www.mpp.govt.nz/assets/2026-pacific-language-week-assets/Vanuatu-Bislama-Language-Week-2026/2026-MPP-Pacific-Language-Guide-Vanuatu-Bislama.pdf",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Sprichwörter des Pazifiks",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Ordspråk från Stilla havet",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbes du Pacifique",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Ramiojo vandenyno patarlės",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbios del Pacífico",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "jaf.antigua.1921",
+      "author": "Antiguan proverb",
+      "title": "Folk-Lore from Antigua, British West Indies",
+      "tradition": "Caribbean proverbs",
+      "edition": "Journal of American Folklore 34, 1921",
+      "language": "aig",
+      "url": "https://archive.org/details/sim_journal-of-american-folklore_january-march-1921_34_131",
+      "text_url": "https://archive.org/download/sim_journal-of-american-folklore_january-march-1921_34_131/sim_journal-of-american-folklore_january-march-1921_34_131_djvu.txt",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Karibische Sprichwörter",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Karibiska ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbes des Caraïbes",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Karibų patarlės",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbios del Caribe",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "adsl.belize.2001",
+      "author": "Belizean Creole proverb",
+      "title": "Creole Proverbs of Belize (quoted on the ADS-L list)",
+      "tradition": "Caribbean proverbs",
+      "edition": "ADS-L, March 2001",
+      "language": "bzj",
+      "url": "https://listserv.linguistlist.org/pipermail/ads-l/2001-March/013712.html",
+      "text_url": "https://listserv.linguistlist.org/pipermail/ads-l/2001-March/013712.html",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Karibische Sprichwörter",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Karibiska ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbes des Caraïbes",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Karibų patarlės",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbios del Caribe",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "domnitjen.sea",
+      "author": "Dominican Kwéyòl proverb",
+      "title": "Lison Kwéyòl: The Sea",
+      "tradition": "Caribbean proverbs",
+      "edition": "Domnitjen Magazine",
+      "language": "acf",
+      "url": "https://domnitjen.com/articles/leisure/lison-kweyol/the-sea.html",
+      "text_url": "https://domnitjen.com/articles/leisure/lison-kweyol/the-sea.html",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Karibische Sprichwörter",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Karibiska ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbes des Caraïbes",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Karibų patarlės",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbios del Caribe",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "unesco.grenada.2023",
+      "author": "Grenadian proverb",
+      "title": "Intangible cultural heritage resource guide: Grenada",
+      "tradition": "Caribbean proverbs",
+      "edition": "UNESCO, 2023",
+      "language": "gcl",
+      "url": "https://ich.unesco.org/doc/src/67021-EN.pdf",
+      "text_url": "https://ich.unesco.org/doc/src/67021-EN.pdf",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Karibische Sprichwörter",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Karibiska ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbes des Caraïbes",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Karibų patarlės",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbios del Caribe",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "frank.stlucia.2004",
+      "author": "Saint Lucian Kwéyòl proverb (listed by David Frank)",
+      "title": "Proverbs and their cross-cultural equivalents ([Lexicog] list)",
+      "tradition": "Caribbean proverbs",
+      "edition": "September 2004",
+      "language": "acf",
+      "url": "https://listserv.linguistlist.org/pipermail/lexicography/2004-September/001569.html",
+      "text_url": "https://listserv.linguistlist.org/pipermail/lexicography/2004-September/001569.html",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Karibische Sprichwörter",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Karibiska ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbes des Caraïbes",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Karibų patarlės",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbios del Caribe",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "onenews.vincy.2021",
+      "author": "Vincentian proverb",
+      "title": "21 Vincy proverbs and their meanings",
+      "tradition": "Caribbean proverbs",
+      "edition": "One News St Vincent, 2021",
+      "language": "svc",
+      "url": "https://onenewsstvincent.com/2021/05/07/21-vincy-proverbs-and-their-meanings/",
+      "text_url": "https://onenewsstvincent.com/2021/05/07/21-vincy-proverbs-and-their-meanings/",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Karibische Sprichwörter",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Karibiska ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbes des Caraïbes",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Karibų patarlės",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbios del Caribe",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "browngirl.guyana.2016",
+      "author": "Guyanese Creole proverb",
+      "title": "35 Guyanese Proverbs You Need to Start Using Now",
+      "tradition": "Caribbean proverbs",
+      "edition": "Brown Girl Magazine, 2016",
+      "language": "gyn",
+      "url": "https://browngirlmagazine.com/guyanese-proverbs-you-need-to-start-using-now/",
+      "text_url": "https://browngirlmagazine.com/guyanese-proverbs-you-need-to-start-using-now/",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Karibische Sprichwörter",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Karibiska ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbes des Caraïbes",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Karibų patarlės",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbios del Caribe",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "masferrer.silencio",
+      "author": "Alberto Masferrer",
+      "title": "El elogio del silencio",
+      "tradition": "Latin American literature",
+      "edition": "Wikisource transcription",
+      "language": "es",
+      "url": "https://es.wikisource.org/wiki/El_elogio_del_silencio",
+      "text_url": "https://es.wikisource.org/w/index.php?title=El_elogio_del_silencio&action=raw",
+      "rights": "Public domain in the EU and in El Salvador (the author died in 1932, more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Lateinamerikanische Literatur",
+          "rights": "Gemeinfrei in der EU und in El Salvador (der Autor starb 1932, vor über 70 Jahren)."
+        },
+        "sv": {
+          "tradition": "Latinamerikansk litteratur",
+          "rights": "Allmän egendom i EU och i El Salvador (författaren dog 1932, för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature latino-américaine",
+          "rights": "Domaine public dans l’UE et au Salvador (l’auteur est mort en 1932, il y a plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Lotynų Amerikos literatūra",
+          "rights": "Viešasis domenas ES ir Salvadore (autorius mirė 1932 m., daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura latinoamericana",
+          "rights": "Dominio público en la UE y en El Salvador (el autor murió en 1932, hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "masferrer.cristal",
+      "author": "Alberto Masferrer",
+      "title": "Hazte un cristal",
+      "tradition": "Latin American literature",
+      "edition": "Wikisource transcription",
+      "language": "es",
+      "url": "https://es.wikisource.org/wiki/Hazte_un_cristal",
+      "text_url": "https://es.wikisource.org/w/index.php?title=Hazte_un_cristal&action=raw",
+      "rights": "Public domain in the EU and in El Salvador (the author died in 1932, more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Lateinamerikanische Literatur",
+          "rights": "Gemeinfrei in der EU und in El Salvador (der Autor starb 1932, vor über 70 Jahren)."
+        },
+        "sv": {
+          "tradition": "Latinamerikansk litteratur",
+          "rights": "Allmän egendom i EU och i El Salvador (författaren dog 1932, för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature latino-américaine",
+          "rights": "Domaine public dans l’UE et au Salvador (l’auteur est mort en 1932, il y a plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Lotynų Amerikos literatūra",
+          "rights": "Viešasis domenas ES ir Salvadore (autorius mirė 1932 m., daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura latinoamericana",
+          "rights": "Dominio público en la UE y en El Salvador (el autor murió en 1932, hace más de 70 años)."
+        }
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "id": "antigua.stone",
+      "theme": "humility",
+      "work": "jaf.antigua.1921",
+      "locator": "Proverbs",
+      "original": "aig",
+      "origin": [
+        "AG"
+      ],
+      "original_text": {
+        "text": "Stone onder water, you don’ know when der sun hot.",
+        "source": "jaf.antigua.1921"
+      },
+      "versions": {
+        "en": {
+          "text": "A stone under water does not know when the sun is hot.",
+          "ai": "Claude Opus 5.5",
+          "from": "aig"
+        },
+        "de": {
+          "text": "Ein Stein unter Wasser weiß nicht, wann die Sonne heiß ist.",
+          "ai": "Claude Opus 5.5",
+          "from": "aig"
+        },
+        "sv": {
+          "text": "En sten under vattnet vet inte när solen är het.",
+          "ai": "Claude Opus 5.5",
+          "from": "aig"
+        },
+        "fr": {
+          "text": "La pierre sous l’eau ne sait pas quand le soleil est chaud.",
+          "ai": "Claude Opus 5.5",
+          "from": "aig"
+        },
+        "lt": {
+          "text": "Akmuo po vandeniu nežino, kada saulė kaitri.",
+          "ai": "Claude Opus 5.5",
+          "from": "aig"
+        },
+        "es": {
+          "text": "La piedra bajo el agua no sabe cuándo el sol quema.",
+          "ai": "Claude Opus 5.5",
+          "from": "aig"
+        }
+      }
+    },
+    {
+      "id": "bahrain.time",
+      "theme": "acceptance",
+      "work": "aghani.bahrain",
+      "locator": "Bahraini proverbs",
+      "original": "afb",
+      "origin": [
+        "BH"
+      ],
+      "original_text": {
+        "text": "اذا ما طاعك الزمان طيعه",
+        "source": "aghani.bahrain"
+      },
+      "versions": {
+        "en": {
+          "text": "If time does not obey you, obey it.",
+          "ai": "Claude Opus 5.5",
+          "from": "afb"
+        },
+        "de": {
+          "text": "Wenn die Zeit dir nicht gehorcht, gehorche du ihr.",
+          "ai": "Claude Opus 5.5",
+          "from": "afb"
+        },
+        "sv": {
+          "text": "Om tiden inte lyder dig, lyd du den.",
+          "ai": "Claude Opus 5.5",
+          "from": "afb"
+        },
+        "fr": {
+          "text": "Si le temps ne t’obéit pas, obéis-lui.",
+          "ai": "Claude Opus 5.5",
+          "from": "afb"
+        },
+        "lt": {
+          "text": "Jei laikas tau nepaklūsta, paklusk jam.",
+          "ai": "Claude Opus 5.5",
+          "from": "afb"
+        },
+        "es": {
+          "text": "Si el tiempo no te obedece, obedécelo tú.",
+          "ai": "Claude Opus 5.5",
+          "from": "afb"
+        }
+      }
+    },
+    {
+      "id": "belize.axe",
+      "theme": "perseverance",
+      "work": "adsl.belize.2001",
+      "locator": "Creole Proverbs of Belize",
+      "original": "bzj",
+      "origin": [
+        "BZ",
+        "LC"
+      ],
+      "original_text": {
+        "text": "Small axe fall big tree.",
+        "source": "adsl.belize.2001"
+      },
+      "versions": {
+        "en": {
+          "text": "A small axe fells a big tree.",
+          "ai": "Claude Opus 5.5",
+          "from": "bzj"
+        },
+        "de": {
+          "text": "Eine kleine Axt fällt einen großen Baum.",
+          "ai": "Claude Opus 5.5",
+          "from": "bzj"
+        },
+        "sv": {
+          "text": "En liten yxa fäller ett stort träd.",
+          "ai": "Claude Opus 5.5",
+          "from": "bzj"
+        },
+        "fr": {
+          "text": "Une petite hache abat un grand arbre.",
+          "ai": "Claude Opus 5.5",
+          "from": "bzj"
+        },
+        "lt": {
+          "text": "Mažas kirvis nukerta didelį medį.",
+          "ai": "Claude Opus 5.5",
+          "from": "bzj"
+        },
+        "es": {
+          "text": "Un hacha pequeña derriba un árbol grande.",
+          "ai": "Claude Opus 5.5",
+          "from": "bzj"
+        }
+      }
+    },
+    {
+      "id": "belize.cursing",
+      "theme": "peace",
+      "work": "adsl.belize.2001",
+      "locator": "Creole Proverbs of Belize",
+      "original": "bzj",
+      "origin": [
+        "BZ"
+      ],
+      "original_text": {
+        "text": "Cuss-cuss neba bore hole.",
+        "source": "adsl.belize.2001"
+      },
+      "versions": {
+        "en": {
+          "text": "Cursing never bores a hole.",
+          "ai": "Claude Opus 5.5",
+          "from": "bzj"
+        },
+        "de": {
+          "text": "Fluchen bohrt nie ein Loch.",
+          "ai": "Claude Opus 5.5",
+          "from": "bzj"
+        },
+        "sv": {
+          "text": "Svordomar borrar aldrig något hål.",
+          "ai": "Claude Opus 5.5",
+          "from": "bzj"
+        },
+        "fr": {
+          "text": "Les jurons n’ont jamais percé de trou.",
+          "ai": "Claude Opus 5.5",
+          "from": "bzj"
+        },
+        "lt": {
+          "text": "Keiksmai niekada nepragręžia skylės.",
+          "ai": "Claude Opus 5.5",
+          "from": "bzj"
+        },
+        "es": {
+          "text": "Las maldiciones nunca abren un agujero.",
+          "ai": "Claude Opus 5.5",
+          "from": "bzj"
+        }
+      }
+    },
+    {
+      "id": "bislama.fire",
+      "theme": "connection",
+      "work": "mpp.bislama.2026",
+      "locator": "Proverbs",
+      "original": "bi",
+      "origin": [
+        "VU"
+      ],
+      "original_text": {
+        "text": "Wan stik faea i no save mekem sospen i hot.",
+        "source": "mpp.bislama.2026"
+      },
+      "versions": {
+        "en": {
+          "text": "One stick of firewood cannot make the pot hot.",
+          "ai": "Claude Opus 5.5",
+          "from": "bi"
+        },
+        "de": {
+          "text": "Ein einziges Stück Brennholz macht den Topf nicht heiß.",
+          "ai": "Claude Opus 5.5",
+          "from": "bi"
+        },
+        "sv": {
+          "text": "En enda vedpinne kan inte göra grytan varm.",
+          "ai": "Claude Opus 5.5",
+          "from": "bi"
+        },
+        "fr": {
+          "text": "Un seul bâton de bois ne peut pas faire chauffer la marmite.",
+          "ai": "Claude Opus 5.5",
+          "from": "bi"
+        },
+        "lt": {
+          "text": "Viena malkos šakelė puodo neįkaitins.",
+          "ai": "Claude Opus 5.5",
+          "from": "bi"
+        },
+        "es": {
+          "text": "Un solo palo de leña no puede calentar la olla.",
+          "ai": "Claude Opus 5.5",
+          "from": "bi"
+        }
+      }
+    },
+    {
+      "id": "dominica.boat",
+      "theme": "resilience",
+      "work": "domnitjen.sea",
+      "locator": "Lison Kwéyòl",
+      "original": "acf",
+      "origin": [
+        "DM"
+      ],
+      "original_text": {
+        "text": "Yon bato koulé pa ka anpéché yon lòt navidjé",
+        "source": "domnitjen.sea"
+      },
+      "versions": {
+        "en": {
+          "text": "One sunken boat does not stop another from sailing.",
+          "ai": "Claude Opus 5.5",
+          "from": "acf"
+        },
+        "de": {
+          "text": "Ein gesunkenes Boot hindert kein anderes am Segeln.",
+          "ai": "Claude Opus 5.5",
+          "from": "acf"
+        },
+        "sv": {
+          "text": "En sjunken båt hindrar inte en annan från att segla.",
+          "ai": "Claude Opus 5.5",
+          "from": "acf"
+        },
+        "fr": {
+          "text": "Un bateau coulé n’empêche pas un autre de naviguer.",
+          "ai": "Claude Opus 5.5",
+          "from": "acf"
+        },
+        "lt": {
+          "text": "Nuskendęs laivas netrukdo kitam plaukti.",
+          "ai": "Claude Opus 5.5",
+          "from": "acf"
+        },
+        "es": {
+          "text": "Un barco hundido no impide que otro navegue.",
+          "ai": "Claude Opus 5.5",
+          "from": "acf"
+        }
+      }
+    },
+    {
+      "id": "grenada.neighbour",
+      "theme": "understanding",
+      "work": "unesco.grenada.2023",
+      "locator": "Proverbs",
+      "original": "gcl",
+      "origin": [
+        "GD"
+      ],
+      "original_text": {
+        "text": "When you see your neighbor house burning, take water and wet yours.",
+        "source": "unesco.grenada.2023"
+      },
+      "versions": {
+        "en": {
+          "text": "When you see your neighbour’s house burning, take water and wet yours.",
+          "ai": "Claude Opus 5.5",
+          "from": "gcl"
+        },
+        "de": {
+          "text": "Wenn du das Haus deines Nachbarn brennen siehst, nimm Wasser und mach deines nass.",
+          "ai": "Claude Opus 5.5",
+          "from": "gcl"
+        },
+        "sv": {
+          "text": "När du ser din grannes hus brinna, ta vatten och blöt ditt eget.",
+          "ai": "Claude Opus 5.5",
+          "from": "gcl"
+        },
+        "fr": {
+          "text": "Quand tu vois brûler la maison de ton voisin, prends de l’eau et mouille la tienne.",
+          "ai": "Claude Opus 5.5",
+          "from": "gcl"
+        },
+        "lt": {
+          "text": "Pamatęs degant kaimyno namą, imk vandens ir apliek savąjį.",
+          "ai": "Claude Opus 5.5",
+          "from": "gcl"
+        },
+        "es": {
+          "text": "Cuando veas arder la casa de tu vecino, toma agua y moja la tuya.",
+          "ai": "Claude Opus 5.5",
+          "from": "gcl"
+        }
+      }
+    },
+    {
+      "id": "grenada.oneday",
+      "theme": "patience",
+      "work": "unesco.grenada.2023",
+      "locator": "Proverbs",
+      "original": "gcl",
+      "origin": [
+        "GD",
+        "TT"
+      ],
+      "original_text": {
+        "text": "One day, one day congotay.",
+        "source": "unesco.grenada.2023"
+      },
+      "versions": {
+        "en": {
+          "text": "One day, one day, congotay.",
+          "ai": "Claude Opus 5.5",
+          "from": "gcl"
+        },
+        "de": {
+          "text": "Eines Tages, eines Tages, congotay.",
+          "ai": "Claude Opus 5.5",
+          "from": "gcl"
+        },
+        "sv": {
+          "text": "En dag, en dag, congotay.",
+          "ai": "Claude Opus 5.5",
+          "from": "gcl"
+        },
+        "fr": {
+          "text": "Un jour, un jour, congotay.",
+          "ai": "Claude Opus 5.5",
+          "from": "gcl"
+        },
+        "lt": {
+          "text": "Vieną dieną, vieną dieną – congotay.",
+          "ai": "Claude Opus 5.5",
+          "from": "gcl"
+        },
+        "es": {
+          "text": "Un día, un día, congotay.",
+          "ai": "Claude Opus 5.5",
+          "from": "gcl"
+        }
+      }
+    },
+    {
+      "id": "guyana.bird",
+      "theme": "presence",
+      "work": "browngirl.guyana.2016",
+      "locator": "Guyanese proverbs",
+      "original": "gyn",
+      "origin": [
+        "GY"
+      ],
+      "original_text": {
+        "text": "When bird fly too fast, he pass he nest.",
+        "source": "browngirl.guyana.2016"
+      },
+      "versions": {
+        "en": {
+          "text": "When a bird flies too fast, it passes its nest.",
+          "ai": "Claude Opus 5.5",
+          "from": "gyn"
+        },
+        "de": {
+          "text": "Wenn ein Vogel zu schnell fliegt, fliegt er an seinem Nest vorbei.",
+          "ai": "Claude Opus 5.5",
+          "from": "gyn"
+        },
+        "sv": {
+          "text": "När en fågel flyger för fort flyger den förbi sitt bo.",
+          "ai": "Claude Opus 5.5",
+          "from": "gyn"
+        },
+        "fr": {
+          "text": "Quand l’oiseau vole trop vite, il dépasse son nid.",
+          "ai": "Claude Opus 5.5",
+          "from": "gyn"
+        },
+        "lt": {
+          "text": "Kai paukštis skrenda per greitai, praskrenda savo lizdą.",
+          "ai": "Claude Opus 5.5",
+          "from": "gyn"
+        },
+        "es": {
+          "text": "Cuando el pájaro vuela demasiado rápido, se pasa de su nido.",
+          "ai": "Claude Opus 5.5",
+          "from": "gyn"
+        }
+      }
+    },
+    {
+      "id": "guyana.dirt",
+      "theme": "perseverance",
+      "work": "browngirl.guyana.2016",
+      "locator": "Guyanese proverbs",
+      "original": "gyn",
+      "origin": [
+        "GY"
+      ],
+      "original_text": {
+        "text": "One one dutty does mek dam.",
+        "source": "browngirl.guyana.2016"
+      },
+      "versions": {
+        "en": {
+          "text": "One by one, handfuls of dirt make a dam.",
+          "ai": "Claude Opus 5.5",
+          "from": "gyn"
+        },
+        "de": {
+          "text": "Handvoll um Handvoll Erde entsteht ein Damm.",
+          "ai": "Claude Opus 5.5",
+          "from": "gyn"
+        },
+        "sv": {
+          "text": "Näve för näve jord blir en damm.",
+          "ai": "Claude Opus 5.5",
+          "from": "gyn"
+        },
+        "fr": {
+          "text": "Poignée après poignée de terre, on fait une digue.",
+          "ai": "Claude Opus 5.5",
+          "from": "gyn"
+        },
+        "lt": {
+          "text": "Sauja po saujos žemių – ir užtvanka.",
+          "ai": "Claude Opus 5.5",
+          "from": "gyn"
+        },
+        "es": {
+          "text": "Puñado a puñado de tierra se hace un dique.",
+          "ai": "Claude Opus 5.5",
+          "from": "gyn"
+        }
+      }
+    },
+    {
+      "id": "harubas.land",
+      "theme": "clarity",
+      "work": "edition.mv.harubas",
+      "locator": "Harubas",
+      "original": "dv",
+      "origin": [
+        "MV"
+      ],
+      "original_text": {
+        "text": "Isheennaane galeh nubalaa udhussai nugannaasheve",
+        "source": "edition.mv.harubas"
+      },
+      "versions": {
+        "en": {
+          "text": "Don’t fly off before you have found a place to land.",
+          "ai": "Claude Opus 5.5",
+          "from": "dv"
+        },
+        "de": {
+          "text": "Flieg nicht los, bevor du einen Platz zum Landen gefunden hast.",
+          "ai": "Claude Opus 5.5",
+          "from": "dv"
+        },
+        "sv": {
+          "text": "Flyg inte iväg innan du har hittat en plats att landa på.",
+          "ai": "Claude Opus 5.5",
+          "from": "dv"
+        },
+        "fr": {
+          "text": "Ne t’envole pas avant d’avoir trouvé où te poser.",
+          "ai": "Claude Opus 5.5",
+          "from": "dv"
+        },
+        "lt": {
+          "text": "Neišskrisk, kol neradai vietos nusileisti.",
+          "ai": "Claude Opus 5.5",
+          "from": "dv"
+        },
+        "es": {
+          "text": "No eches a volar antes de haber encontrado dónde posarte.",
+          "ai": "Claude Opus 5.5",
+          "from": "dv"
+        }
+      }
+    },
+    {
+      "id": "harubas.name",
+      "theme": "integrity",
+      "work": "edition.mv.harubas",
+      "locator": "Harubas",
+      "original": "dv",
+      "origin": [
+        "MV"
+      ],
+      "original_text": {
+        "text": "Kanve nan nuviyas, kan nuve nan nuvaasheve",
+        "source": "edition.mv.harubas"
+      },
+      "versions": {
+        "en": {
+          "text": "Don’t claim the name without doing the deed.",
+          "ai": "Claude Opus 5.5",
+          "from": "dv"
+        },
+        "de": {
+          "text": "Beanspruche nicht den Namen, ohne die Tat zu tun.",
+          "ai": "Claude Opus 5.5",
+          "from": "dv"
+        },
+        "sv": {
+          "text": "Gör inte anspråk på namnet utan att utföra dådet.",
+          "ai": "Claude Opus 5.5",
+          "from": "dv"
+        },
+        "fr": {
+          "text": "Ne revendique pas le nom sans avoir accompli l’acte.",
+          "ai": "Claude Opus 5.5",
+          "from": "dv"
+        },
+        "lt": {
+          "text": "Nesisavink vardo, neatlikęs darbo.",
+          "ai": "Claude Opus 5.5",
+          "from": "dv"
+        },
+        "es": {
+          "text": "No reclames el nombre sin haber hecho la obra.",
+          "ai": "Claude Opus 5.5",
+          "from": "dv"
+        }
+      }
+    },
+    {
+      "id": "kuwait.hand",
+      "theme": "connection",
+      "work": "wikiquote.ar.kuwait",
+      "locator": "Kuwaiti proverbs",
+      "original": "afb",
+      "origin": [
+        "KW"
+      ],
+      "original_text": {
+        "text": "إيد وحده ماتصفق .",
+        "source": "wikiquote.ar.kuwait"
+      },
+      "versions": {
+        "en": {
+          "text": "One hand does not clap.",
+          "ai": "Claude Opus 5.5",
+          "from": "afb"
+        },
+        "de": {
+          "text": "Eine Hand allein klatscht nicht.",
+          "ai": "Claude Opus 5.5",
+          "from": "afb"
+        },
+        "sv": {
+          "text": "En hand ensam kan inte klappa.",
+          "ai": "Claude Opus 5.5",
+          "from": "afb"
+        },
+        "fr": {
+          "text": "Une seule main n’applaudit pas.",
+          "ai": "Claude Opus 5.5",
+          "from": "afb"
+        },
+        "lt": {
+          "text": "Viena ranka neploja.",
+          "ai": "Claude Opus 5.5",
+          "from": "afb"
+        },
+        "es": {
+          "text": "Una sola mano no aplaude.",
+          "ai": "Claude Opus 5.5",
+          "from": "afb"
+        }
+      }
+    },
+    {
+      "id": "kuwait.wronged",
+      "theme": "integrity",
+      "work": "wikiquote.ar.kuwait",
+      "locator": "Kuwaiti proverbs",
+      "original": "afb",
+      "origin": [
+        "KW",
+        "BH"
+      ],
+      "original_text": {
+        "text": "نام مظلوم ولا تنام ظالم.",
+        "source": "wikiquote.ar.kuwait"
+      },
+      "versions": {
+        "en": {
+          "text": "Sleep wronged rather than sleep as a wrongdoer.",
+          "ai": "Claude Opus 5.5",
+          "from": "afb"
+        },
+        "de": {
+          "text": "Schlafe lieber als einer, dem Unrecht geschah, als einer, der Unrecht tat.",
+          "ai": "Claude Opus 5.5",
+          "from": "afb"
+        },
+        "sv": {
+          "text": "Sov hellre som den förorättade än som den som gjort orätt.",
+          "ai": "Claude Opus 5.5",
+          "from": "afb"
+        },
+        "fr": {
+          "text": "Dors lésé plutôt que de dormir injuste.",
+          "ai": "Claude Opus 5.5",
+          "from": "afb"
+        },
+        "lt": {
+          "text": "Geriau miegok nuskriaustas, nei skriaudėjas.",
+          "ai": "Claude Opus 5.5",
+          "from": "afb"
+        },
+        "es": {
+          "text": "Duerme agraviado antes que dormir como agraviador.",
+          "ai": "Claude Opus 5.5",
+          "from": "afb"
+        }
+      }
+    },
+    {
+      "id": "malta.soft.words",
+      "theme": "kindness",
+      "work": "nq.malta.1852",
+      "locator": "Notes and Queries, 13 November 1852",
+      "original": "mt",
+      "origin": [
+        "MT"
+      ],
+      "versions": {
+        "en": {
+          "text": "It is by soft words and kind actions you will win your point.",
+          "source": "nq.malta.1852"
+        },
+        "de": {
+          "text": "Mit sanften Worten und freundlichen Taten wirst du dein Ziel erreichen.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Det är med milda ord och vänliga handlingar som du når ditt mål.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "C’est par des paroles douces et des actes aimables que tu obtiendras gain de cause.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Švelniais žodžiais ir geranoriškais darbais pasieksi savo.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Es con palabras suaves y acciones amables como lograrás tu propósito.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "maltese.start",
+      "theme": "courage",
+      "work": "wikiquote.maltese",
+      "locator": "Maltese proverbs",
+      "original": "mt",
+      "origin": [
+        "MT"
+      ],
+      "original_text": {
+        "text": "Bidu tajjeb, nofs ix-xogħol.",
+        "source": "wikiquote.maltese"
+      },
+      "versions": {
+        "en": {
+          "text": "A good beginning is half the work.",
+          "ai": "Claude Opus 5.5",
+          "from": "mt"
+        },
+        "de": {
+          "text": "Ein guter Anfang ist die halbe Arbeit.",
+          "ai": "Claude Opus 5.5",
+          "from": "mt"
+        },
+        "sv": {
+          "text": "En god början är halva arbetet.",
+          "ai": "Claude Opus 5.5",
+          "from": "mt"
+        },
+        "fr": {
+          "text": "Un bon début, c’est la moitié du travail.",
+          "ai": "Claude Opus 5.5",
+          "from": "mt"
+        },
+        "lt": {
+          "text": "Gera pradžia – pusė darbo.",
+          "ai": "Claude Opus 5.5",
+          "from": "mt"
+        },
+        "es": {
+          "text": "Un buen comienzo es la mitad del trabajo.",
+          "ai": "Claude Opus 5.5",
+          "from": "mt"
+        }
+      }
+    },
+    {
+      "id": "masferrer.crystal",
+      "theme": "clarity",
+      "work": "masferrer.cristal",
+      "locator": "Hazte un cristal",
+      "original": "es",
+      "origin": [
+        "SV"
+      ],
+      "versions": {
+        "en": {
+          "text": "Your mission is to make yourself a crystal.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "de": {
+          "text": "Deine Aufgabe ist es, dich zu einem Kristall zu machen.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Din uppgift är att göra dig till en kristall.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Ta mission est de te faire cristal.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Tavo misija – tapti krištolu.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "Tu misión es hacerte un cristal.",
+          "source": "masferrer.cristal"
+        }
+      }
+    },
+    {
+      "id": "masferrer.silence",
+      "theme": "compassion",
+      "work": "masferrer.silencio",
+      "locator": "El elogio del silencio",
+      "original": "es",
+      "origin": [
+        "SV"
+      ],
+      "versions": {
+        "en": {
+          "text": "Silence is not complaining, so as not to add to the sorrows of others.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "de": {
+          "text": "Schweigen heißt, nicht zu klagen, um den Kummer der anderen nicht zu vermehren.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Tystnad är att inte klaga, för att inte öka andras sorger.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Le silence, c’est ne pas se plaindre, pour ne pas accroître les peines des autres.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Tyla – tai nesiskųsti, kad nedidintum kitų sielvarto.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "Silencio es no quejarse, para no aumentar las penas de los otros.",
+          "source": "masferrer.silencio"
+        }
+      }
+    },
+    {
+      "id": "oman.patient",
+      "theme": "patience",
+      "work": "wikiquote.ar.oman",
+      "locator": "Omani proverbs",
+      "original": "acx",
+      "origin": [
+        "OM"
+      ],
+      "original_text": {
+        "text": "يا صابر زمان اصبر ثمان.",
+        "source": "wikiquote.ar.oman"
+      },
+      "versions": {
+        "en": {
+          "text": "You who have been patient for an age, be patient for eight more.",
+          "ai": "Claude Opus 5.5",
+          "from": "acx"
+        },
+        "de": {
+          "text": "Der du ein Zeitalter lang geduldig warst, sei noch acht mehr geduldig.",
+          "ai": "Claude Opus 5.5",
+          "from": "acx"
+        },
+        "sv": {
+          "text": "Du som har varit tålig en tidsålder, var tålig åtta till.",
+          "ai": "Claude Opus 5.5",
+          "from": "acx"
+        },
+        "fr": {
+          "text": "Toi qui as été patient une époque, sois-le encore huit.",
+          "ai": "Claude Opus 5.5",
+          "from": "acx"
+        },
+        "lt": {
+          "text": "Tu, kantriai laukęs ištisą amžių, pakentėk dar aštuonis.",
+          "ai": "Claude Opus 5.5",
+          "from": "acx"
+        },
+        "es": {
+          "text": "Tú que has tenido paciencia una época, tenla ocho más.",
+          "ai": "Claude Opus 5.5",
+          "from": "acx"
+        }
+      }
+    },
+    {
+      "id": "oman.self",
+      "theme": "self_respect",
+      "work": "mawdoo3.oman",
+      "locator": "Omani sayings",
+      "original": "acx",
+      "origin": [
+        "OM"
+      ],
+      "original_text": {
+        "text": "اللي ما يصبر على روحه ما تصبر عليه الناس.",
+        "source": "mawdoo3.oman"
+      },
+      "versions": {
+        "en": {
+          "text": "Whoever has no patience with himself, people will have no patience with him.",
+          "ai": "Claude Opus 5.5",
+          "from": "acx"
+        },
+        "de": {
+          "text": "Wer mit sich selbst keine Geduld hat, mit dem haben auch die Leute keine Geduld.",
+          "ai": "Claude Opus 5.5",
+          "from": "acx"
+        },
+        "sv": {
+          "text": "Den som inte har tålamod med sig själv har folk inte heller tålamod med.",
+          "ai": "Claude Opus 5.5",
+          "from": "acx"
+        },
+        "fr": {
+          "text": "Celui qui n’a pas de patience envers lui-même, les gens n’en auront pas envers lui.",
+          "ai": "Claude Opus 5.5",
+          "from": "acx"
+        },
+        "lt": {
+          "text": "Kas nekantrus sau pačiam, su tuo ir žmonės nebus kantrūs.",
+          "ai": "Claude Opus 5.5",
+          "from": "acx"
+        },
+        "es": {
+          "text": "Quien no tiene paciencia consigo mismo, la gente no la tendrá con él.",
+          "ai": "Claude Opus 5.5",
+          "from": "acx"
+        }
+      }
+    },
+    {
+      "id": "stlucia.broom",
+      "theme": "humility",
+      "work": "frank.stlucia.2004",
+      "locator": "Lexicography list, 2004",
+      "original": "acf",
+      "origin": [
+        "LC"
+      ],
+      "original_text": {
+        "text": "Balyé nèf ka balyé nèt, mé vyé balyé konnèt tout kwen.",
+        "source": "frank.stlucia.2004"
+      },
+      "versions": {
+        "en": {
+          "text": "A new broom sweeps clean, but an old broom knows all the corners.",
+          "ai": "Claude Opus 5.5",
+          "from": "acf"
+        },
+        "de": {
+          "text": "Ein neuer Besen kehrt gut, aber ein alter Besen kennt alle Ecken.",
+          "ai": "Claude Opus 5.5",
+          "from": "acf"
+        },
+        "sv": {
+          "text": "En ny kvast sopar rent, men en gammal kvast känner alla hörn.",
+          "ai": "Claude Opus 5.5",
+          "from": "acf"
+        },
+        "fr": {
+          "text": "Balai neuf balaie net, mais vieux balai connaît tous les coins.",
+          "ai": "Claude Opus 5.5",
+          "from": "acf"
+        },
+        "lt": {
+          "text": "Nauja šluota gerai šluoja, bet sena šluota žino visus kampus.",
+          "ai": "Claude Opus 5.5",
+          "from": "acf"
+        },
+        "es": {
+          "text": "Escoba nueva barre bien, pero la escoba vieja conoce todos los rincones.",
+          "ai": "Claude Opus 5.5",
+          "from": "acf"
+        }
+      }
+    },
+    {
+      "id": "stlucia.butter",
+      "theme": "clarity",
+      "work": "frank.stlucia.2004",
+      "locator": "Lexicography list, 2004",
+      "original": "acf",
+      "origin": [
+        "LC"
+      ],
+      "original_text": {
+        "text": "Ou wè i jòn, ou kwè i bè.",
+        "source": "frank.stlucia.2004"
+      },
+      "versions": {
+        "en": {
+          "text": "You see it is yellow, you think it is butter.",
+          "ai": "Claude Opus 5.5",
+          "from": "acf"
+        },
+        "de": {
+          "text": "Du siehst, dass es gelb ist, und hältst es für Butter.",
+          "ai": "Claude Opus 5.5",
+          "from": "acf"
+        },
+        "sv": {
+          "text": "Du ser att det är gult och tror att det är smör.",
+          "ai": "Claude Opus 5.5",
+          "from": "acf"
+        },
+        "fr": {
+          "text": "Tu vois que c’est jaune, tu crois que c’est du beurre.",
+          "ai": "Claude Opus 5.5",
+          "from": "acf"
+        },
+        "lt": {
+          "text": "Matai, kad geltona, ir manai, kad sviestas.",
+          "ai": "Claude Opus 5.5",
+          "from": "acf"
+        },
+        "es": {
+          "text": "Ves que es amarillo y crees que es mantequilla.",
+          "ai": "Claude Opus 5.5",
+          "from": "acf"
+        }
+      }
+    },
+    {
+      "id": "tokpisin.canoe",
+      "theme": "humility",
+      "work": "mpp.tokpisin.2026",
+      "locator": "Proverbs",
+      "original": "tpi",
+      "origin": [
+        "PG"
+      ],
+      "original_text": {
+        "text": "Wanpela lakatoi i no save karim olgeta man.",
+        "source": "mpp.tokpisin.2026"
+      },
+      "versions": {
+        "en": {
+          "text": "One canoe cannot carry everyone.",
+          "ai": "Claude Opus 5.5",
+          "from": "tpi"
+        },
+        "de": {
+          "text": "Ein Kanu kann nicht alle tragen.",
+          "ai": "Claude Opus 5.5",
+          "from": "tpi"
+        },
+        "sv": {
+          "text": "En kanot kan inte bära alla.",
+          "ai": "Claude Opus 5.5",
+          "from": "tpi"
+        },
+        "fr": {
+          "text": "Une seule pirogue ne peut pas porter tout le monde.",
+          "ai": "Claude Opus 5.5",
+          "from": "tpi"
+        },
+        "lt": {
+          "text": "Viena valtis negali nešti visų.",
+          "ai": "Claude Opus 5.5",
+          "from": "tpi"
+        },
+        "es": {
+          "text": "Una sola canoa no puede llevar a todos.",
+          "ai": "Claude Opus 5.5",
+          "from": "tpi"
+        }
+      }
+    },
+    {
+      "id": "tokpisin.tree",
+      "theme": "patience",
+      "work": "mpp.tokpisin.2026",
+      "locator": "Proverbs",
+      "original": "tpi",
+      "origin": [
+        "PG"
+      ],
+      "original_text": {
+        "text": "Taim yu planim diwai, bihain bai yu kaikai kaikai bilong en.",
+        "source": "mpp.tokpisin.2026"
+      },
+      "versions": {
+        "en": {
+          "text": "When you plant a tree, later you will eat its fruit.",
+          "ai": "Claude Opus 5.5",
+          "from": "tpi"
+        },
+        "de": {
+          "text": "Wenn du einen Baum pflanzt, wirst du später seine Früchte essen.",
+          "ai": "Claude Opus 5.5",
+          "from": "tpi"
+        },
+        "sv": {
+          "text": "När du planterar ett träd kommer du senare att äta dess frukt.",
+          "ai": "Claude Opus 5.5",
+          "from": "tpi"
+        },
+        "fr": {
+          "text": "Quand tu plantes un arbre, tu en mangeras plus tard les fruits.",
+          "ai": "Claude Opus 5.5",
+          "from": "tpi"
+        },
+        "lt": {
+          "text": "Kai pasodini medį, vėliau valgysi jo vaisius.",
+          "ai": "Claude Opus 5.5",
+          "from": "tpi"
+        },
+        "es": {
+          "text": "Cuando plantas un árbol, después comerás su fruto.",
+          "ai": "Claude Opus 5.5",
+          "from": "tpi"
+        }
+      }
+    },
+    {
+      "id": "vincy.conquer",
+      "theme": "hope",
+      "work": "onenews.vincy.2021",
+      "locator": "Vincy proverbs",
+      "original": "svc",
+      "origin": [
+        "VC"
+      ],
+      "original_text": {
+        "text": "One day go be conquer day",
+        "source": "onenews.vincy.2021"
+      },
+      "versions": {
+        "en": {
+          "text": "One day will be conquering day.",
+          "ai": "Claude Opus 5.5",
+          "from": "svc"
+        },
+        "de": {
+          "text": "Ein Tag wird der Tag des Sieges sein.",
+          "ai": "Claude Opus 5.5",
+          "from": "svc"
+        },
+        "sv": {
+          "text": "En dag blir segerns dag.",
+          "ai": "Claude Opus 5.5",
+          "from": "svc"
+        },
+        "fr": {
+          "text": "Un jour sera le jour de la victoire.",
+          "ai": "Claude Opus 5.5",
+          "from": "svc"
+        },
+        "lt": {
+          "text": "Viena diena bus pergalės diena.",
+          "ai": "Claude Opus 5.5",
+          "from": "svc"
+        },
+        "es": {
+          "text": "Un día será el día de la victoria.",
+          "ai": "Claude Opus 5.5",
+          "from": "svc"
+        }
+      }
+    },
+    {
+      "id": "vincy.horse",
+      "theme": "confidence",
+      "work": "onenews.vincy.2021",
+      "locator": "Vincy proverbs",
+      "original": "svc",
+      "origin": [
+        "VC"
+      ],
+      "original_text": {
+        "text": "Where horse reach, donkey go reach",
+        "source": "onenews.vincy.2021"
+      },
+      "versions": {
+        "en": {
+          "text": "Where the horse gets to, the donkey will get to.",
+          "ai": "Claude Opus 5.5",
+          "from": "svc"
+        },
+        "de": {
+          "text": "Wohin das Pferd gelangt, dahin wird auch der Esel gelangen.",
+          "ai": "Claude Opus 5.5",
+          "from": "svc"
+        },
+        "sv": {
+          "text": "Dit hästen når, dit når också åsnan.",
+          "ai": "Claude Opus 5.5",
+          "from": "svc"
+        },
+        "fr": {
+          "text": "Là où le cheval arrive, l’âne arrivera.",
+          "ai": "Claude Opus 5.5",
+          "from": "svc"
+        },
+        "lt": {
+          "text": "Kur nueina arklys, ten nueis ir asilas.",
+          "ai": "Claude Opus 5.5",
+          "from": "svc"
+        },
+        "es": {
+          "text": "Adonde llega el caballo, llegará el burro.",
+          "ai": "Claude Opus 5.5",
+          "from": "svc"
+        }
+      }
+    }
+  ]
+}

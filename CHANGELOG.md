@@ -265,6 +265,10 @@ Claude Code (Claude Opus 5.5): new worker test passed locally and fails against 
 - A quotation may now carry its verified original in a language the app does not show (`original_text`); its six versions are then marked AI translations of that original, and the source dialog shows the original wording.
 - 105 of 195 countries are covered. Content version 17.
 
+### Added — Africa and the last gaps (D019, 2027-01-01)
+- 58 quotations, each checked word for word, for 34 more countries: African proverbs from Irle (Herero), van der Burgt (Rundi), Classe (Rwanda), Grébert (Fang), Nekes (Ewondo), Reinisch (Saho), Schlenker (Temne), Arnaud (Zenaga), Gaden (Bagirmi), Schuchardt (Forro), Melland (Kaonde) and the Latuka chief Commoro (Baker); traditional sayings in their own languages (Baoulé, Mooré, Guinea-Bissau Kriol, Gbaya, Bubi, siSwati, Seychellois Creole, Shimaore, Sudanese, Kuwaiti, Bahraini and Omani Arabic, Maltese, Dhivehi, Tok Pisin, Bislama, Antiguan, Belizean, Grenadian, Vincentian and Guyanese Creole, Dominican and Saint Lucian Kwéyòl); Alberto Masferrer. All app languages of the traditional sayings are marked AI translations (Claude Opus 5.5). 191 of 195 countries.
+- `tools/quotes.py verify` reads PDF editions (with `pdftotext`, in layout and raw order) and Latin-1 web pages.
+
 ### Changed — looser source rules (D019, 2027-01-01)
 - Babuni loosened the source rules for full world coverage: traditional sayings may come from any edition in their original language, obvious scan errors may be corrected openly (`corrections`), people born before 1860 or published before 1880 count as having died before 1956, and weaker finds are acceptable where a country has nothing better.
 - Restored with corrections: Imam Ahmad bin Said (Oman), Saint Marinus (San Marino), a Vietnamese song (Dumoutier); 157 of 195 countries.
