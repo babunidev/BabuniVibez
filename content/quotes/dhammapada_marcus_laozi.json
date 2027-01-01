@@ -8,7 +8,8 @@
       "locator": "Verse 2",
       "original": "pi",
       "origin": [
-        "IN"
+        "IN",
+        "NP"
       ],
       "versions": {
         "en": {
@@ -49,7 +50,8 @@
       "locator": "Verse 14",
       "original": "pi",
       "origin": [
-        "IN"
+        "IN",
+        "NP"
       ],
       "versions": {
         "en": {
@@ -90,7 +92,8 @@
       "locator": "Verse 25",
       "original": "pi",
       "origin": [
-        "IN"
+        "IN",
+        "NP"
       ],
       "versions": {
         "en": {
@@ -131,7 +134,8 @@
       "locator": "Verse 33",
       "original": "pi",
       "origin": [
-        "IN"
+        "IN",
+        "NP"
       ],
       "versions": {
         "en": {
@@ -172,7 +176,8 @@
       "locator": "Verse 35",
       "original": "pi",
       "origin": [
-        "IN"
+        "IN",
+        "NP"
       ],
       "versions": {
         "en": {
@@ -213,7 +218,8 @@
       "locator": "Verse 49",
       "original": "pi",
       "origin": [
-        "IN"
+        "IN",
+        "NP"
       ],
       "versions": {
         "en": {
@@ -254,7 +260,8 @@
       "locator": "Verse 52",
       "original": "pi",
       "origin": [
-        "IN"
+        "IN",
+        "NP"
       ],
       "versions": {
         "en": {
@@ -295,7 +302,8 @@
       "locator": "Verse 53",
       "original": "pi",
       "origin": [
-        "IN"
+        "IN",
+        "NP"
       ],
       "versions": {
         "en": {
@@ -336,7 +344,8 @@
       "locator": "Verse 54",
       "original": "pi",
       "origin": [
-        "IN"
+        "IN",
+        "NP"
       ],
       "versions": {
         "en": {
@@ -377,7 +386,8 @@
       "locator": "Verse 63",
       "original": "pi",
       "origin": [
-        "IN"
+        "IN",
+        "NP"
       ],
       "versions": {
         "en": {
@@ -418,7 +428,8 @@
       "locator": "Verse 80",
       "original": "pi",
       "origin": [
-        "IN"
+        "IN",
+        "NP"
       ],
       "versions": {
         "en": {
@@ -459,7 +470,8 @@
       "locator": "Verse 81",
       "original": "pi",
       "origin": [
-        "IN"
+        "IN",
+        "NP"
       ],
       "versions": {
         "en": {
@@ -500,7 +512,8 @@
       "locator": "Verse 82",
       "original": "pi",
       "origin": [
-        "IN"
+        "IN",
+        "NP"
       ],
       "versions": {
         "en": {
@@ -541,7 +554,8 @@
       "locator": "Verse 103",
       "original": "pi",
       "origin": [
-        "IN"
+        "IN",
+        "NP"
       ],
       "versions": {
         "en": {
@@ -582,7 +596,8 @@
       "locator": "Verse 118",
       "original": "pi",
       "origin": [
-        "IN"
+        "IN",
+        "NP"
       ],
       "versions": {
         "en": {
@@ -623,7 +638,8 @@
       "locator": "Verse 120",
       "original": "pi",
       "origin": [
-        "IN"
+        "IN",
+        "NP"
       ],
       "versions": {
         "en": {
@@ -664,7 +680,8 @@
       "locator": "Verse 122",
       "original": "pi",
       "origin": [
-        "IN"
+        "IN",
+        "NP"
       ],
       "versions": {
         "en": {
@@ -705,7 +722,8 @@
       "locator": "Verse 172",
       "original": "pi",
       "origin": [
-        "IN"
+        "IN",
+        "NP"
       ],
       "versions": {
         "en": {
@@ -746,7 +764,8 @@
       "locator": "Verse 183",
       "original": "pi",
       "origin": [
-        "IN"
+        "IN",
+        "NP"
       ],
       "versions": {
         "en": {
@@ -787,7 +806,8 @@
       "locator": "Verse 197",
       "original": "pi",
       "origin": [
-        "IN"
+        "IN",
+        "NP"
       ],
       "versions": {
         "en": {
@@ -828,7 +848,8 @@
       "locator": "Verse 200",
       "original": "pi",
       "origin": [
-        "IN"
+        "IN",
+        "NP"
       ],
       "versions": {
         "en": {
@@ -869,7 +890,8 @@
       "locator": "Verse 204",
       "original": "pi",
       "origin": [
-        "IN"
+        "IN",
+        "NP"
       ],
       "versions": {
         "en": {
@@ -910,7 +932,8 @@
       "locator": "Verse 223",
       "original": "pi",
       "origin": [
-        "IN"
+        "IN",
+        "NP"
       ],
       "versions": {
         "en": {
@@ -951,7 +974,8 @@
       "locator": "Verse 239",
       "original": "pi",
       "origin": [
-        "IN"
+        "IN",
+        "NP"
       ],
       "versions": {
         "en": {
@@ -992,7 +1016,8 @@
       "locator": "Verse 258",
       "original": "pi",
       "origin": [
-        "IN"
+        "IN",
+        "NP"
       ],
       "versions": {
         "en": {
@@ -1033,7 +1058,8 @@
       "locator": "Verse 304",
       "original": "pi",
       "origin": [
-        "IN"
+        "IN",
+        "NP"
       ],
       "versions": {
         "en": {
@@ -1074,7 +1100,8 @@
       "locator": "Verse 314",
       "original": "pi",
       "origin": [
-        "IN"
+        "IN",
+        "NP"
       ],
       "versions": {
         "en": {
@@ -1115,7 +1142,8 @@
       "locator": "Verse 322",
       "original": "pi",
       "origin": [
-        "IN"
+        "IN",
+        "NP"
       ],
       "versions": {
         "en": {
@@ -1156,7 +1184,8 @@
       "locator": "Verse 331",
       "original": "pi",
       "origin": [
-        "IN"
+        "IN",
+        "NP"
       ],
       "versions": {
         "en": {
@@ -1197,7 +1226,8 @@
       "locator": "Verse 379",
       "original": "pi",
       "origin": [
-        "IN"
+        "IN",
+        "NP"
       ],
       "versions": {
         "en": {
@@ -1238,7 +1268,8 @@
       "locator": "Verse 406",
       "original": "pi",
       "origin": [
-        "IN"
+        "IN",
+        "NP"
       ],
       "versions": {
         "en": {

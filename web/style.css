@@ -29,7 +29,7 @@ h2 { font-weight:550; }
 .intro { font-size:1.1rem; line-height:1.65; }
 .byline { margin-top:.2rem; font-size:1.05rem; color:var(--muted, #59614f); }
 .ai-note { margin-top:-.4rem; font-size:.85rem; color:var(--muted, #59614f); }
-.wisdom { font-family:Georgia,serif; font-size:clamp(1.65rem,5.4vw,2.65rem);
+.wisdom { white-space:pre-line; font-family:Georgia,serif; font-size:clamp(1.65rem,5.4vw,2.65rem);
   line-height:1.45; overflow-wrap:anywhere; margin:1.4rem 0; }
 .eyebrow,.fine,.attribution,#status { color:var(--muted); font-size:.88rem; line-height:1.55; }
 .eyebrow { letter-spacing:.06em; }

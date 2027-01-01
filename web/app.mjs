@@ -181,8 +181,9 @@ function notes(write){
     };
   });
 }
+// A notification is one line: verse line breaks become " / ".
 function notificationText(message){
-  return message.text+' '+byline(message);
+  return message.text.replace(/\s*\n\s*/g,' / ')+' '+byline(message);
 }
 async function stashNotes(){
   if(!profile||!pushSupported())return;

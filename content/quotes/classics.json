@@ -1255,7 +1255,8 @@
       "locator": "Verse 5",
       "original": "pi",
       "origin": [
-        "IN"
+        "IN",
+        "NP"
       ],
       "versions": {
         "en": {

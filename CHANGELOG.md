@@ -241,3 +241,11 @@ Claude Code (Claude Opus 5.5): new worker test passed locally and fails against 
 
 ### Added — country of origin and coverage (D018, 2027-01-01)
 - Every quotation now records its `origin` (ISO country codes from the new `content/countries.json`, 195 countries); `tools/quotes.py check` requires it and `tools/quotes.py coverage` lists covered and missing countries. 16 of 195 countries are covered so far. The app and its data bundle are unchanged.
+
+### Added — quotations from Asia and the Pacific (D018, 2027-01-01)
+- 34 quotations from 28 countries of Asia and the Pacific, each from a public-domain edition checked word for word: among them Rumi (Redhouse), Omar Khayyam (FitzGerald, first edition), Rustaveli (Wardrop), Abu'l-Ala al-Ma'arri (Rihani), Zeno of Citium, Rudaki, Babur, Rizal (the Spanish of 1891 and Derbyshire's English), Adam Lindsay Gordon, and proverbs recorded in Afghanistan, Pakistan, Palestine, Bengal, Sri Lanka, Korea, Burma, Siam, Malaya, Java, New Zealand, Fiji, Samoa and Yap. The other languages are marked AI translations (Claude Opus 5.5).
+- The Dhammapada's origin now also lists Nepal, where the Buddha was born.
+- 44 of 195 countries are covered. Content version 15.
+
+### Fixed — verse lines (2027-01-01)
+- Quotations in verse keep their line breaks on screen; in the reminder notification the lines are joined with " / ".

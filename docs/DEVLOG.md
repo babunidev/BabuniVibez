@@ -1,5 +1,9 @@
 # Development journal
 
+## 2027-01-01 — The first world batch
+
+Babuni asked for at least one quotation from every country. I gave every quotation a country of origin, wrote a coverage report and sent research agents region by region through public-domain editions; every wording they brought back was found again word for word by `tools/quotes.py verify` before it went in. The first batch covers Asia and the Pacific: 34 quotations, 28 new countries, 44 of 195 in total. I left out a Tongan king's remark about foreigners and money, and a Turkoman saying that was only a fragment. Verse now keeps its line breaks. Babuni's answer to the first gaps was "search more, search again, search better": a second, wider round now also searches German, French and Spanish ethnographies, Gallica and the full texts of old journals. Claude Code (Claude Opus 5.5) selected, translated and checked the entries.
+
 ## 2027-01-01 — La Rochefoucauld in his own French
 
 French readers now get La Rochefoucauld's own words from 1678, and English readers the Victorian translation, both found word for word in their editions. I left out most of his sharper maxims about self-love: they are clever, but the daily quotation should leave room to think, not only to smile wryly. Tagore's *Stray Birds* gave another 41 aphorisms. Next, the library is to reach across the whole world, with at least a few sayings from every country where a lawful source exists. Claude Code (Claude Opus 5.5) selected, translated and checked the entries.
