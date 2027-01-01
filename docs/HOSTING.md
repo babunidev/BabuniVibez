@@ -132,3 +132,7 @@ Claude Code (Claude Opus 5.5) deployed the artifact of CI run 53192468609 (commi
 ## Update deployment — 2027-01-01 (world batches: Europe and the Americas)
 
 Claude Code (Claude Opus 5.5) deployed the artifact of CI run 53194353131 (commit 42e5528, which includes the Europe batch of 9c466d8; Chromium and WebKit passed; cache `release-e0b9e8023fcd22f7`; content version 18, 525 quotations, 126 of 195 countries) as `babunideploy`. Checksums passed and public files matched the commit; after activation all eleven served files were byte-identical, security headers present, reminder API healthy, private paths 404, POST 403; www.babuni.dev and Morkahja returned 200. Release ID `5f6bedbfc45f8651bd285167c80d231d190bb7411c53b39d5f07484e0cea1092`; rollback target `625e8364c503f7558d792c93bcfe5263349ca1e2751350916f22b34f21c755b6`.
+
+## Update deployment — 2027-01-01 (gap batches, 155 countries)
+
+Claude Code (Claude Opus 5.5) deployed the artifact of CI run 53196730835 (commit b5af2a2; content version 19, 558 quotations, 155 of 195 countries; cache `release-3437c56dda78462a`) as `babunideploy`. Checksums passed and public files matched the commit; after activation all eleven served files were byte-identical, security headers present, reminder API healthy, private paths 404, POST 403; www.babuni.dev and Morkahja returned 200. Release ID `298a39fe51a5f4049fdf877a5f6dffcb9fab311ba0c0de63797258d628e45a8c`; rollback target `5f6bedbfc45f8651bd285167c80d231d190bb7411c53b39d5f07484e0cea1092`.
