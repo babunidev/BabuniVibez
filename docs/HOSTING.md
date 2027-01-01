@@ -108,3 +108,7 @@ Claude Code (Claude Opus 5.5) deployed the artifact of CI run 53160279946 (commi
 ## Update deployment — 2027-01-01 (Aristotle as a whole sentence)
 
 Claude Code (Claude Opus 5.5) deployed the artifact of CI run 53170870494 (commit c9f11ae, Chromium and WebKit passed; cache `release-e20ab69390dc44d1`; content version 11, 168 quotations) as `babunideploy`. Checksums passed and public files matched the source. Release ID `dffdf2f6cb9ced2be97a0eaddac057c92652867b8ea75262f09fc92320d766c2`; rollback target `b1a990a7eb9d76137f62282d9c6b1ddc1f2a843a504c7d2b6c4f18a8e9f7ece7`. After activation all eleven served files were byte-identical, security headers present, reminder API healthy, private paths 404, POST 403; www.babuni.dev and Morkahja returned 200.
+
+## Update deployment — 2027-01-01 (Dhammapada, Marcus Aurelius, Laozi)
+
+Claude Code (Claude Opus 5.5) deployed the artifact of CI run 53179656479 (commit 7100257, Chromium and WebKit passed; cache `release-bac1015775615d06`; content version 12, 239 quotations) as `babunideploy`. Checksums passed and public files matched the source. Release ID `98ea21a90a18fb54791c3337070e0ea6eba9f97d9bf6f5860e51be8c2f0e2ec9`; rollback target `dffdf2f6cb9ced2be97a0eaddac057c92652867b8ea75262f09fc92320d766c2`. After activation all eleven served files were byte-identical, security headers present, reminder API healthy, private paths 404, POST 403; www.babuni.dev and Morkahja returned 200.
