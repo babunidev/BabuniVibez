@@ -1,0 +1,2168 @@
+{
+  "sources": [
+    {
+      "id": "hearn.gombo.1885.haiti",
+      "author": "Haitian Creole proverb (collected by Lafcadio Hearn)",
+      "title": "“Gombo Zhèbes”: Little Dictionary of Creole Proverbs",
+      "tradition": "Creole proverbs",
+      "edition": "Lafcadio Hearn, 1885",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/44866",
+      "text_url": "https://www.gutenberg.org/cache/epub/44866/pg44866.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Kreolische Sprichwörter",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Kreolska ordspråk",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Proverbes créoles",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Kreolų patarlės",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Proverbios criollos",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "hearn.gombo.1885.trinidad",
+      "author": "Trinidad Creole proverb (collected by Lafcadio Hearn)",
+      "title": "“Gombo Zhèbes”: Little Dictionary of Creole Proverbs",
+      "tradition": "Creole proverbs",
+      "edition": "Lafcadio Hearn, 1885",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/44866",
+      "text_url": "https://www.gutenberg.org/cache/epub/44866/pg44866.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Kreolische Sprichwörter",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Kreolska ordspråk",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Proverbes créoles",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Kreolų patarlės",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Proverbios criollos",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "hernandez.vuelta.1879",
+      "author": "José Hernández",
+      "title": "La vuelta de Martín Fierro",
+      "tradition": "Latin American literature",
+      "edition": "1879",
+      "language": "es",
+      "url": "https://www.gutenberg.org/ebooks/15066",
+      "text_url": "https://www.gutenberg.org/cache/epub/15066/pg15066.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Lateinamerikanische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Latinamerikansk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature latino-américaine",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Lotynų Amerikos literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura latinoamericana",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "marti.edad.1889",
+      "author": "José Martí",
+      "title": "La Edad de Oro",
+      "tradition": "Latin American literature",
+      "edition": "1889",
+      "language": "es",
+      "url": "https://www.gutenberg.org/ebooks/19898",
+      "text_url": "https://www.gutenberg.org/cache/epub/19898/pg19898.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Lateinamerikanische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Latinamerikansk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature latino-américaine",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Lotynų Amerikos literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura latinoamericana",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "dario.cantos.1905",
+      "author": "Rubén Darío",
+      "title": "Cantos de vida y esperanza",
+      "tradition": "Latin American literature",
+      "edition": "1905",
+      "language": "es",
+      "url": "https://www.gutenberg.org/ebooks/50341",
+      "text_url": "https://www.gutenberg.org/cache/epub/50341/pg50341.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Lateinamerikanische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Latinamerikansk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature latino-américaine",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Lotynų Amerikos literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura latinoamericana",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "rodo.ariel.1900",
+      "author": "José Enrique Rodó",
+      "title": "Ariel",
+      "tradition": "Latin American literature",
+      "edition": "1900",
+      "language": "es",
+      "url": "https://www.gutenberg.org/ebooks/22899",
+      "text_url": "https://www.gutenberg.org/cache/epub/22899/pg22899.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Lateinamerikanische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Latinamerikansk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature latino-américaine",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Lotynų Amerikos literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura latinoamericana",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "montgomery.anne.1908",
+      "author": "L. M. Montgomery",
+      "title": "Anne of Green Gables",
+      "tradition": "Canadian literature",
+      "edition": "1908",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/45",
+      "text_url": "https://www.gutenberg.org/cache/epub/45/pg45.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Kanadische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Kanadensisk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature canadienne",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Kanados literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura canadiense",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "machado.goldberg.1921",
+      "author": "Joaquim Maria Machado de Assis",
+      "title": "Brazilian Tales",
+      "tradition": "Brazilian literature",
+      "edition": "Translated by Isaac Goldberg, 1921",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/21040",
+      "text_url": "https://www.gutenberg.org/cache/epub/21040/pg21040.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Brasilianische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Brasiliansk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature brésilienne",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Brazilijos literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura brasileña",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "bolivar.angostura.1819",
+      "author": "Simón Bolívar",
+      "title": "Discurso ante el Congreso de Angostura",
+      "tradition": "Latin American literature",
+      "edition": "15 February 1819; Wikisource transcription",
+      "language": "es",
+      "url": "https://es.wikisource.org/wiki/Discurso_de_Simón_Bolívar_ante_el_Congreso_de_Angostura",
+      "text_url": "https://es.wikisource.org/w/index.php?action=raw&title=Discurso_de_Sim%C3%B3n_Bol%C3%ADvar_ante_el_Congreso_de_Angostura",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Lateinamerikanische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Latinamerikansk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature latino-américaine",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Lotynų Amerikos literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura latinoamericana",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "nervo.enpaz",
+      "author": "Amado Nervo",
+      "title": "En paz",
+      "tradition": "Latin American literature",
+      "edition": "Elevación, 1917; Wikisource transcription",
+      "language": "es",
+      "url": "https://es.wikisource.org/wiki/En_paz",
+      "text_url": "https://es.wikisource.org/w/index.php?action=raw&title=En_paz",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Lateinamerikanische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Latinamerikansk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature latino-américaine",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Lotynų Amerikos literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura latinoamericana",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "nervo.espina",
+      "author": "Amado Nervo",
+      "title": "Si una espina me hiere",
+      "tradition": "Latin American literature",
+      "edition": "Wikisource transcription (Nervo died in 1919)",
+      "language": "es",
+      "url": "https://es.wikisource.org/wiki/Si_una_espina_me_hiere",
+      "text_url": "https://es.wikisource.org/w/index.php?action=raw&title=Si_una_espina_me_hiere",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Lateinamerikanische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Latinamerikansk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature latino-américaine",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Lotynų Amerikos literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura latinoamericana",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "barrett.valor.1905",
+      "author": "Rafael Barrett",
+      "title": "El valor",
+      "tradition": "Latin American literature",
+      "edition": "La Tarde, 1905; Wikisource transcription",
+      "language": "es",
+      "url": "https://es.wikisource.org/wiki/El_valor_(Barrett)",
+      "text_url": "https://es.wikisource.org/w/index.php?action=raw&title=El_valor_(Barrett)",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Lateinamerikanische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Latinamerikansk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature latino-américaine",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Lotynų Amerikos literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura latinoamericana",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "miro.patria.1909",
+      "author": "Ricardo Miró",
+      "title": "Patria",
+      "tradition": "Latin American literature",
+      "edition": "1909; Wikisource transcription",
+      "language": "es",
+      "url": "https://es.wikisource.org/wiki/Patria_(Poema_de_Ricardo_Miró)",
+      "text_url": "https://es.wikisource.org/w/index.php?action=raw&title=Patria_(Poema_de_Ricardo_Mir%C3%B3)",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Lateinamerikanische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Latinamerikansk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature latino-américaine",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Lotynų Amerikos literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura latinoamericana",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "gonzalezprada.ateneo",
+      "author": "Manuel González Prada",
+      "title": "Conferencia en el Ateneo de Lima",
+      "tradition": "Latin American literature",
+      "edition": "1886, printed in Páginas libres, 1894; Wikisource transcription",
+      "language": "es",
+      "url": "https://es.wikisource.org/wiki/Conferencia_en_el_Ateneo_de_Lima",
+      "text_url": "https://es.wikisource.org/w/index.php?action=raw&title=Conferencia_en_el_Ateneo_de_Lima",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Lateinamerikanische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Latinamerikansk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature latino-américaine",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Lotynų Amerikos literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura latinoamericana",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "bello.universidad.1843",
+      "author": "Andrés Bello",
+      "title": "Discurso en la inauguración de la Universidad de Chile",
+      "tradition": "Latin American literature",
+      "edition": "17 September 1843; Wikisource transcription",
+      "language": "es",
+      "url": "https://es.wikisource.org/wiki/Discurso_en_la_inauguración_de_la_Universidad_de_Chile",
+      "text_url": "https://es.wikisource.org/w/index.php?action=raw&title=Discurso_en_la_inauguraci%C3%B3n_de_la_Universidad_de_Chile",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Lateinamerikanische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Latinamerikansk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature latino-américaine",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Lotynų Amerikos literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura latinoamericana",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "molina.excelsior",
+      "author": "Juan Ramón Molina",
+      "title": "Excelsior",
+      "tradition": "Latin American literature",
+      "edition": "Wikisource transcription (Molina died in 1908)",
+      "language": "es",
+      "url": "https://es.wikisource.org/wiki/Excelsior_(Molina)",
+      "text_url": "https://es.wikisource.org/w/index.php?action=raw&title=Excelsior_(Molina)",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Lateinamerikanische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Latinamerikansk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature latino-américaine",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Lotynų Amerikos literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura latinoamericana",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "silva.filosofias",
+      "author": "José Asunción Silva",
+      "title": "Filosofías (Gotas amargas)",
+      "tradition": "Latin American literature",
+      "edition": "Wikisource transcription (Silva died in 1896)",
+      "language": "es",
+      "url": "https://es.wikisource.org/wiki/Filosofías_(Silva)",
+      "text_url": "https://es.wikisource.org/w/index.php?action=raw&title=Filosof%C3%ADas_(Silva)",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Lateinamerikanische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Latinamerikansk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature latino-américaine",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Lotynų Amerikos literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura latinoamericana",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "mera.fortuna",
+      "author": "Juan León Mera",
+      "title": "Mi fortuna",
+      "tradition": "Latin American literature",
+      "edition": "Wikisource transcription (Mera died in 1894)",
+      "language": "es",
+      "url": "https://es.wikisource.org/wiki/Mi_fortuna",
+      "text_url": "https://es.wikisource.org/w/index.php?action=raw&title=Mi_fortuna",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Lateinamerikanische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Latinamerikansk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature latino-américaine",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Lotynų Amerikos literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura latinoamericana",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "chavarria.guarias.1913",
+      "author": "Lisímaco Chavarría",
+      "title": "La paz del campo",
+      "tradition": "Latin American literature",
+      "edition": "Manojo de guarias, San José, 1913; Wikisource transcription",
+      "language": "es",
+      "url": "https://es.wikisource.org/wiki/La_paz_del_campo",
+      "text_url": "https://es.wikisource.org/w/index.php?action=render&title=La_paz_del_campo",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Lateinamerikanische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Latinamerikansk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature latino-américaine",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Lotynų Amerikos literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura latinoamericana",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "andrade.dominican.1930",
+      "author": "Dominican proverb (collected by Manuel J. Andrade)",
+      "title": "Folk-Lore from the Dominican Republic",
+      "tradition": "Caribbean proverbs",
+      "edition": "Manuel J. Andrade, 1930",
+      "language": "es",
+      "url": "https://archive.org/details/andrade-dominican",
+      "text_url": "https://archive.org/download/andrade-dominican/Andrade%20Dominican_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Karibische Sprichwörter",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Karibiska ordspråk",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Proverbes des Caraïbes",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Karibų patarlės",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Proverbios del Caribe",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "anderson.jamaica.1910",
+      "author": "Jamaican proverb (collected by Izett Anderson and Frank Cundall)",
+      "title": "Jamaica Negro Proverbs and Sayings",
+      "tradition": "Caribbean proverbs",
+      "edition": "Izett Anderson and Frank Cundall, 1910",
+      "language": "en",
+      "url": "https://archive.org/details/jamaica-negro-proverbs",
+      "text_url": "https://archive.org/download/jamaica-negro-proverbs/Jamaica%20Negro%20Proverbs_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Karibische Sprichwörter",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Karibiska ordspråk",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Proverbes des Caraïbes",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Karibų patarlės",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Proverbios del Caribe",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "parsons.bahamas.1919",
+      "author": "Bahamian proverb (collected by Elsie Clews Parsons)",
+      "title": "Riddles and Proverbs from the Bahama Islands",
+      "tradition": "Caribbean proverbs",
+      "edition": "Journal of American Folk-Lore 32, 1919",
+      "language": "en",
+      "url": "https://archive.org/details/jstor-535080",
+      "text_url": "https://archive.org/download/jstor-535080/535080_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Karibische Sprichwörter",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Karibiska ordspråk",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Proverbes des Caraïbes",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Karibų patarlės",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Proverbios del Caribe",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "id": "anderson.jamaica.axe",
+      "theme": "confidence",
+      "work": "anderson.jamaica.1910",
+      "locator": "Axe, 10",
+      "original": "jam",
+      "origin": [
+        "JM"
+      ],
+      "versions": {
+        "en": {
+          "text": "Lilly axe can cut down big tree.",
+          "source": "anderson.jamaica.1910"
+        },
+        "de": {
+          "text": "Eine kleine Axt kann einen großen Baum fällen.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "En liten yxa kan fälla ett stort träd.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Une petite hache peut abattre un grand arbre.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Mažas kirvukas gali nukirsti didelį medį.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Un hacha pequeña puede derribar un árbol grande.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "anderson.jamaica.friend",
+      "theme": "friendship",
+      "work": "anderson.jamaica.1910",
+      "locator": "Friend",
+      "original": "jam",
+      "origin": [
+        "JM"
+      ],
+      "versions": {
+        "en": {
+          "text": "Good fren' better dan money in a pocket.",
+          "source": "anderson.jamaica.1910"
+        },
+        "de": {
+          "text": "Ein guter Freund ist besser als Geld in der Tasche.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "En god vän är bättre än pengar i fickan.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Un bon ami vaut mieux que de l’argent en poche.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Geras draugas geriau už pinigus kišenėje.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Un buen amigo vale más que dinero en el bolsillo.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "andrade.coconuts",
+      "theme": "understanding",
+      "work": "andrade.dominican.1930",
+      "locator": "Proverbs and sayings, p. 402",
+      "original": "es",
+      "origin": [
+        "DO"
+      ],
+      "versions": {
+        "en": {
+          "text": "Not all coconuts give sweet water.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "de": {
+          "text": "Nicht alle Kokosnüsse geben süßes Wasser.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Alla kokosnötter ger inte sött vatten.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Toutes les noix de coco ne donnent pas de l’eau douce.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Ne visi kokosai duoda saldaus vandens.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "Todos los cocos no dan agua dulce.",
+          "source": "andrade.dominican.1930"
+        }
+      }
+    },
+    {
+      "id": "andrade.justincase",
+      "theme": "clarity",
+      "work": "andrade.dominican.1930",
+      "locator": "Proverbs and sayings, p. 403",
+      "original": "es",
+      "origin": [
+        "DO"
+      ],
+      "versions": {
+        "en": {
+          "text": "A “just in case” is worth more than an “I thought.”",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "de": {
+          "text": "Ein „für alle Fälle“ ist mehr wert als ein „ich dachte“.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Ett ”för säkerhets skull” är mer värt än ett ”jag trodde”.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Mieux vaut un « au cas où » qu’un « je pensais ».",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Geriau „dėl viso pikto“ nei „aš maniau“.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "Más vale un \"por si acaso\" que no un \"yo pensé.\"",
+          "source": "andrade.dominican.1930"
+        }
+      }
+    },
+    {
+      "id": "andrade.yam",
+      "theme": "understanding",
+      "work": "andrade.dominican.1930",
+      "locator": "Proverbs and sayings, p. 402",
+      "original": "es",
+      "origin": [
+        "DO"
+      ],
+      "versions": {
+        "en": {
+          "text": "Only the knife knows the heart of the yam.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "de": {
+          "text": "Das Herz der Jamswurzel kennt nur das Messer.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Jamsrotens hjärta känner bara kniven.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Le cœur de l’igname, seul le couteau le connaît.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Jamso širdį žino tik peilis.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "El corazón del ñame sólo lo sabe el cuchillo.",
+          "source": "andrade.dominican.1930"
+        }
+      }
+    },
+    {
+      "id": "barrett.arc",
+      "theme": "courage",
+      "work": "barrett.valor.1905",
+      "locator": "“El valor”, closing sentence",
+      "original": "es",
+      "origin": [
+        "PY"
+      ],
+      "versions": {
+        "en": {
+          "text": "Ideas, sublime arrows, are forged in repose, but it is the will that draws the bow.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "de": {
+          "text": "Die Ideen, erhabene Pfeile, werden in der Ruhe geschmiedet, doch der Wille ist es, der den Bogen spannt.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Idéerna, sublima pilar, smids i vilan, men det är viljan som spänner bågen.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Les idées, flèches sublimes, se forgent dans le repos, mais c’est la volonté qui tend l’arc.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Idėjos, didingos strėlės, kalamos ramybėje, bet lanką įtempia valia.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "Las ideas, flechas sublimes, se forjan en el reposo, pero es la voluntad la que tiende el arco.",
+          "source": "barrett.valor.1905"
+        }
+      }
+    },
+    {
+      "id": "barrett.character",
+      "theme": "integrity",
+      "work": "barrett.valor.1905",
+      "locator": "“El valor”",
+      "original": "es",
+      "origin": [
+        "PY"
+      ],
+      "versions": {
+        "en": {
+          "text": "Genius is nothing without character.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "de": {
+          "text": "Genie ist nichts ohne Charakter.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Geniet är ingenting utan karaktär.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Le génie n’est rien sans le caractère.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Genijus be charakterio – niekas.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "El genio no es nada sin el carácter.",
+          "source": "barrett.valor.1905"
+        }
+      }
+    },
+    {
+      "id": "bello.truths",
+      "theme": "understanding",
+      "work": "bello.universidad.1843",
+      "locator": "Address at the opening of the University of Chile",
+      "original": "es",
+      "origin": [
+        "CL",
+        "VE"
+      ],
+      "versions": {
+        "en": {
+          "text": "I have said that all truths touch one another, and still I do not think I have said enough.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "de": {
+          "text": "Ich habe gesagt, dass alle Wahrheiten einander berühren, und doch glaube ich nicht, genug gesagt zu haben.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Jag har sagt att alla sanningar berör varandra, och ändå tror jag inte att jag har sagt nog.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "J’ai dit que toutes les vérités se touchent, et je ne crois pas encore en avoir assez dit.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Sakiau, kad visos tiesos susiliečia, ir vis dar nemanau, kad pasakiau pakankamai.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "He dicho que todas las verdades se tocan, y aún no creo haber dicho bastante.",
+          "source": "bello.universidad.1843"
+        }
+      }
+    },
+    {
+      "id": "bolivar.moral",
+      "theme": "integrity",
+      "work": "bolivar.angostura.1819",
+      "locator": "Angostura address",
+      "original": "es",
+      "origin": [
+        "VE"
+      ],
+      "versions": {
+        "en": {
+          "text": "Morality and enlightenment are the poles of a Republic; morality and enlightenment are our first needs.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "de": {
+          "text": "Moral und Aufklärung sind die Pole einer Republik, Moral und Aufklärung sind unsere ersten Bedürfnisse.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Moral och upplysning är en republiks poler, moral och upplysning är våra första behov.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Morale et lumières sont les pôles d’une République, morale et lumières sont nos premiers besoins.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Dora ir šviesa – respublikos poliai, dora ir šviesa – mūsų pirmieji poreikiai.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "Moral y luces son los polos de una República, moral y luces son nuestras primeras necesidades.",
+          "source": "bolivar.angostura.1819"
+        }
+      }
+    },
+    {
+      "id": "chavarria.paz",
+      "theme": "gratitude",
+      "work": "chavarria.guarias.1913",
+      "locator": "“La paz del campo”",
+      "original": "es",
+      "origin": [
+        "CR"
+      ],
+      "versions": {
+        "en": {
+          "text": "Blessed peace of the countryside! My village home\ngives new life to my scant strength;\ninto a very clean gourd my good mother milks\nher favourite cow to offer me a glass.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "de": {
+          "text": "Gesegneter ländlicher Friede! Mein Dorfhaus\ngibt meiner geringen Kraft neues Leben;\nin eine ganz saubere Schale melkt meine gute Mutter\nihre liebste Kuh, um mir ein Glas zu reichen.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Välsignade lantliga frid! Mitt hem på landet\nger ny kraft åt min ringa styrka;\ni en mycket ren skål mjölkar min goda mor\nsin käraste ko för att bjuda mig ett glas.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Bénie soit la paix des champs ! Ma maison de village\nredonne vie à ma faible vigueur ;\ndans une calebasse bien propre ma bonne mère trait\nsa vache préférée pour m’offrir un verre.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Palaiminta kaimo ramybe! Mano kaimo namai\nįkvepia naujos gyvybės mano menkoms jėgoms;\nį labai švarų indą mano geroji motina melžia\nsavo mylimiausią karvę, kad man pasiūlytų stiklinę.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "¡Bendita paz campestre! Mi casa lugareña le infunde nueva vida a mi vigor escaso; en un guacal muy limpio mi buena madre ordeña su vaca preferida para ofrecerme un vaso.",
+          "source": "chavarria.guarias.1913"
+        }
+      }
+    },
+    {
+      "id": "dario.juventud",
+      "theme": "acceptance",
+      "work": "dario.cantos.1905",
+      "locator": "“Canción de otoño en primavera”",
+      "original": "es",
+      "origin": [
+        "NI"
+      ],
+      "versions": {
+        "en": {
+          "text": "Youth, divine treasure,\nyou are leaving, never to return!\nWhen I want to cry, I do not cry...\nand sometimes I cry without wanting to...",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "de": {
+          "text": "Jugend, göttlicher Schatz,\nschon gehst du, um nie wiederzukehren!\nWenn ich weinen will, weine ich nicht...\nund manchmal weine ich, ohne es zu wollen...",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Ungdom, gudomliga skatt,\nnu går du för att aldrig komma åter!\nNär jag vill gråta, gråter jag inte...\noch ibland gråter jag utan att vilja...",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Jeunesse, divin trésor,\ntu t’en vas pour ne plus revenir !\nQuand je veux pleurer, je ne pleure pas...\net parfois je pleure sans le vouloir...",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Jaunyste, dieviškas lobi,\njau išeini, kad nebesugrįžtum!\nKai noriu verkti, neverkiu...\no kartais verkiu nenorėdamas...",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "Juventud, divino tesoro, ya te vas para no volver! Cuando quiero llorar, no lloro... Y a veces lloro sin querer...",
+          "source": "dario.cantos.1905"
+        }
+      }
+    },
+    {
+      "id": "dario.rosales",
+      "theme": "hope",
+      "work": "dario.cantos.1905",
+      "locator": "“Canción de otoño en primavera”",
+      "original": "es",
+      "origin": [
+        "NI"
+      ],
+      "versions": {
+        "en": {
+          "text": "Yet despite stubborn time,\nmy thirst for love has no end;\nwith grey hair, I draw near\nto the rose bushes of the garden....",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "de": {
+          "text": "Doch trotz der starrsinnigen Zeit\nhat mein Durst nach Liebe kein Ende;\nmit grauem Haar nähere ich mich\nden Rosensträuchern des Gartens....",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Men trots den envisa tiden\nhar min törst efter kärlek inget slut;\nmed grått hår närmar jag mig\nträdgårdens rosenbuskar....",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Mais malgré le temps obstiné,\nma soif d’amour n’a pas de fin ;\naux cheveux gris, je m’approche\ndes rosiers du jardin....",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Bet nepaisant užsispyrusio laiko\nmano meilės troškulys neturi galo;\nžilais plaukais artinuosi\nprie sodo rožynų....",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "Mas a pesar del tiempo terco, mi sed de amor no tiene fin; con el cabello gris, me acerco a los rosales del jardín....",
+          "source": "dario.cantos.1905"
+        }
+      }
+    },
+    {
+      "id": "gonzalezprada.tomorrow",
+      "theme": "purpose",
+      "work": "gonzalezprada.ateneo",
+      "locator": "Lecture at the Ateneo de Lima, 1886",
+      "original": "es",
+      "origin": [
+        "PE"
+      ],
+      "versions": {
+        "en": {
+          "text": "If the people of yesterday worked for us, we of today are bound to work for those of tomorrow.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "de": {
+          "text": "Wenn die Menschen von gestern für uns gearbeitet haben, sind wir von heute verpflichtet, für die von morgen zu arbeiten.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Om människorna i går arbetade för oss, är vi i dag skyldiga att arbeta för dem i morgon.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Si les hommes d’hier ont travaillé pour nous, nous, ceux d’aujourd’hui, sommes tenus de travailler pour ceux de demain.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Jei vakarykščiai žmonės dirbo mums, mes, šiandieniniai, privalome dirbti rytdienos žmonėms.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "Si los hombres de ayer trabajaron por nosotros, los de hoy estamos obligados a trabajar por los de mañana.",
+          "source": "gonzalezprada.ateneo"
+        }
+      }
+    },
+    {
+      "id": "hearn.haiti.breakfast",
+      "theme": "generosity",
+      "work": "hearn.gombo.1885.haiti",
+      "locator": "Proverb 239 (Haiti)",
+      "original": "ht",
+      "origin": [
+        "HT"
+      ],
+      "versions": {
+        "en": {
+          "text": "Poor folks give breakfast with their hearts.",
+          "source": "hearn.gombo.1885.haiti"
+        },
+        "de": {
+          "text": "Arme Leute geben das Frühstück mit dem Herzen.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Fattigt folk bjuder på frukost med hjärtat.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Les pauvres gens offrent le déjeuner avec leur cœur.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Vargšai vaišina pusryčiais iš širdies.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Los pobres dan el desayuno con el corazón.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "hearn.haiti.calalou",
+      "theme": "harmony",
+      "work": "hearn.gombo.1885.haiti",
+      "locator": "Proverb 220 (Haiti)",
+      "original": "ht",
+      "origin": [
+        "HT"
+      ],
+      "versions": {
+        "en": {
+          "text": "You can't eat calalou with one finger.",
+          "source": "hearn.gombo.1885.haiti"
+        },
+        "de": {
+          "text": "Mit einem Finger kann man kein Calalou essen.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Man kan inte äta calalou med ett finger.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "On ne peut pas manger le calalou avec un seul doigt.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Vienu pirštu kalalu nepavalgysi.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "No se puede comer calalú con un solo dedo.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "hearn.haiti.road",
+      "theme": "flexibility",
+      "work": "hearn.gombo.1885.haiti",
+      "locator": "Proverb 225 (Haiti)",
+      "original": "ht",
+      "origin": [
+        "HT"
+      ],
+      "versions": {
+        "en": {
+          "text": "If you get angry with the high road, what way will you go?",
+          "source": "hearn.gombo.1885.haiti"
+        },
+        "de": {
+          "text": "Wenn du mit der Landstraße zürnst, welchen Weg willst du dann gehen?",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Om du blir arg på landsvägen, vilken väg ska du då gå?",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Si tu te fâches avec la grand-route, quel chemin prendras-tu ?",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Jei supyksi ant vieškelio, kokiu keliu tada eisi?",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Si te enojas con el camino real, ¿por dónde vas a ir?",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "hearn.trinidad.ears",
+      "theme": "connection",
+      "work": "hearn.gombo.1885.trinidad",
+      "locator": "Proverb 74 (Trinidad)",
+      "original": "acf",
+      "origin": [
+        "TT"
+      ],
+      "versions": {
+        "en": {
+          "text": "Conversation is the food of the ears.",
+          "source": "hearn.gombo.1885.trinidad"
+        },
+        "de": {
+          "text": "Das Gespräch ist die Speise der Ohren.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Samtalet är öronens föda.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "La conversation est la nourriture des oreilles.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Pokalbis – ausų maistas.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "La conversación es el alimento de los oídos.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "hearn.trinidad.hearts",
+      "theme": "understanding",
+      "work": "hearn.gombo.1885.trinidad",
+      "locator": "Proverb 193 (Trinidad)",
+      "original": "acf",
+      "origin": [
+        "TT"
+      ],
+      "versions": {
+        "en": {
+          "text": "Mothers make children; but not children's hearts.",
+          "source": "hearn.gombo.1885.trinidad"
+        },
+        "de": {
+          "text": "Mütter machen Kinder, aber nicht die Herzen der Kinder.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Mödrar gör barn, men inte barnens hjärtan.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Les mères font les enfants, mais pas le cœur des enfants.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Motinos pagimdo vaikus, bet ne vaikų širdis.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Las madres hacen a los hijos, pero no el corazón de los hijos.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "hernandez.fierro.1146",
+      "theme": "learning",
+      "work": "hernandez.vuelta.1879",
+      "locator": "Canto XXXII, stanza 1146",
+      "original": "es",
+      "origin": [
+        "AR"
+      ],
+      "versions": {
+        "en": {
+          "text": "There are men whose heads are full of their knowledge; there are wise men of every sort, but I say, without being very clever: better than learning much is learning good things.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "de": {
+          "text": "Es gibt Männer, deren Kopf voll ist von ihrem Wissen; es gibt Weise aller Art, doch ich sage, ohne sehr gewitzt zu sein: Besser als viel zu lernen ist es, Gutes zu lernen.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Det finns män vars huvud är fullt av deras kunskap; det finns visa av alla slag, men jag säger, utan att vara särskilt slug: bättre än att lära sig mycket är att lära sig goda ting.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Il y a des hommes qui ont la tête pleine de leur science ; il y a des sages de toutes sortes, mais je dis, sans être bien habile : mieux que d’apprendre beaucoup, c’est d’apprendre de bonnes choses.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Yra žmonių, kurių galva pilna jų mokslo; yra visokių išminčių, bet aš sakau, nebūdamas labai gudrus: geriau nei daug išmokti – išmokti gerų dalykų.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "Hay hombres que de su cencia tienen la cabeza llena; hay sabios de todas menas, mas digo, sin ser muy ducho: es mejor que aprender mucho el aprender cosas gúenas.",
+          "source": "hernandez.vuelta.1879"
+        }
+      }
+    },
+    {
+      "id": "hernandez.fierro.1149",
+      "theme": "forgiveness",
+      "work": "hernandez.vuelta.1879",
+      "locator": "Canto XXXII, stanza 1149",
+      "original": "es",
+      "origin": [
+        "AR"
+      ],
+      "versions": {
+        "en": {
+          "text": "Faults have no limits, as lands have; they are found in the very best, and it is right that I warn you: whoever has defects, let him overlook those of others.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "de": {
+          "text": "Die Fehler haben keine Grenzen, wie die Ländereien sie haben; man findet sie bei den Besten, und es ist recht, dass ich euch warne: Wer Mängel hat, der sehe über die der anderen hinweg.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Felen har inga gränser såsom markerna har; de finns hos de allra bästa, och det är rätt att jag varnar er: den som har brister må se genom fingrarna med andras.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Les fautes n’ont pas de limites comme en ont les terres ; on les trouve chez les meilleurs, et il est juste que je vous prévienne : que celui qui a des défauts ferme les yeux sur ceux d’autrui.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Klaidos neturi ribų, kaip turi žemės; jų randama ir pas geriausius, ir teisinga, kad jus įspėčiau: kas turi trūkumų, tepridengia kitų.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "Las faltas no tiene límites como tienen los terrenos; se encuentran en los mas güenos, y es justo que les prevenga: aquel que defetos tenga, disimule los ajenos.",
+          "source": "hernandez.vuelta.1879"
+        }
+      }
+    },
+    {
+      "id": "hernandez.fierro.1150",
+      "theme": "friendship",
+      "work": "hernandez.vuelta.1879",
+      "locator": "Canto XXXII, stanza 1150",
+      "original": "es",
+      "origin": [
+        "AR"
+      ],
+      "versions": {
+        "en": {
+          "text": "Never leave a friend in the lurch, but ask nothing of him, nor expect everything from him: the most faithful friend is always an honest conduct.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "de": {
+          "text": "Den Freund lasst niemals im Stich, doch verlangt nichts von ihm und erwartet nicht alles von ihm: Der treueste Freund ist immer ein ehrbarer Wandel.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Den som är en vän ska ni aldrig lämna i sticket, men begär ingenting av honom och vänta er inte allt av honom: den trognaste vännen är alltid ett hederligt leverne.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Celui qui est ami, ne le laissez jamais dans l’embarras, mais ne lui demandez rien et n’attendez pas tout de lui : l’ami le plus fidèle est toujours une conduite honnête.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "To, kuris draugas, niekada nepalikite bėdoje, bet nieko iš jo neprašykite ir visko iš jo nelaukite: ištikimiausias draugas visada yra dora elgsena.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "Al que es amigo, jamás lo dejen en la estacada, pero no le pidan nada ni lo aguarden todo de el: siempre el amigo más fiel es una conducta honrada.",
+          "source": "hernandez.vuelta.1879"
+        }
+      }
+    },
+    {
+      "id": "machado.life",
+      "theme": "presence",
+      "work": "machado.goldberg.1921",
+      "locator": "“Life” (Viver!)",
+      "original": "pt",
+      "origin": [
+        "BR"
+      ],
+      "versions": {
+        "en": {
+          "text": "The description of life is not worth the sensation of life; you shall experience it deeply.",
+          "source": "machado.goldberg.1921"
+        },
+        "de": {
+          "text": "Die Beschreibung des Lebens wiegt das Empfinden des Lebens nicht auf; du wirst es tief erfahren.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Beskrivningen av livet är inte värd känslan av livet; du ska erfara det djupt.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "La description de la vie ne vaut pas la sensation de la vie ; tu l’éprouveras profondément.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Gyvenimo aprašymas neatstoja gyvenimo pojūčio; tu jį patirsi giliai.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "La descripción de la vida no vale lo que la sensación de la vida; la experimentarás hondamente.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "marti.bueno",
+      "theme": "kindness",
+      "work": "marti.edad.1889",
+      "locator": "“Músicos, poetas y pintores”",
+      "original": "es",
+      "origin": [
+        "CU"
+      ],
+      "versions": {
+        "en": {
+          "text": "Being good gives joy, and makes one strong and happy.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "de": {
+          "text": "Gut zu sein macht Freude und macht einen stark und glücklich.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Att vara god ger glädje och gör en stark och lycklig.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Être bon fait plaisir, et vous rend fort et heureux.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Būti geram – malonu, tai padaro žmogų stiprų ir laimingą.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "El ser bueno da gusto, y lo hace a uno fuerte y feliz.",
+          "source": "marti.edad.1889"
+        }
+      }
+    },
+    {
+      "id": "marti.libertad",
+      "theme": "freedom",
+      "work": "marti.edad.1889",
+      "locator": "“Tres héroes”",
+      "original": "es",
+      "origin": [
+        "CU"
+      ],
+      "versions": {
+        "en": {
+          "text": "Liberty is the right every man has to be honest, and to think and speak without hypocrisy.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "de": {
+          "text": "Freiheit ist das Recht jedes Menschen, ehrlich zu sein und ohne Heuchelei zu denken und zu sprechen.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Frihet är den rätt varje människa har att vara hederlig och att tänka och tala utan hyckleri.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "La liberté est le droit qu’a tout homme d’être honnête, et de penser et de parler sans hypocrisie.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Laisvė – tai kiekvieno žmogaus teisė būti doram ir mąstyti bei kalbėti be veidmainystės.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "Libertad es el derecho que todo hombre tiene a ser honrado, y a pensar y a hablar sin hipocresía.",
+          "source": "marti.edad.1889"
+        }
+      }
+    },
+    {
+      "id": "mera.fortuna",
+      "theme": "gratitude",
+      "work": "mera.fortuna",
+      "locator": "Sonnet “Mi fortuna”, first tercet",
+      "original": "es",
+      "origin": [
+        "EC"
+      ],
+      "versions": {
+        "en": {
+          "text": "With another, divine gift I am content,\nnot comparable to material treasure:\nmy noble heart and my talent.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "de": {
+          "text": "Mit einer anderen, göttlichen Gabe bin ich zufrieden,\nnicht vergleichbar mit stofflichem Schatz:\nmein edles Herz und meine Begabung.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Med en annan, gudomlig gåva är jag nöjd,\ninte jämförbar med materiell skatt:\nmitt ädla hjärta och min begåvning.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "D’un autre don, divin, je suis content,\nsans comparaison avec un trésor matériel :\nmon noble cœur et mon talent.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Kita, dieviška dovana esu patenkintas,\nneprilygstama materialiam lobiui:\nmano kilnia širdimi ir talentu.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "Con otro don divino estoy contento, no comparable a material tesoro: mi noble corazón y mi talento.",
+          "source": "mera.fortuna"
+        }
+      }
+    },
+    {
+      "id": "miro.patria",
+      "theme": "belonging",
+      "work": "miro.patria.1909",
+      "locator": "“Patria”, last stanza",
+      "original": "es",
+      "origin": [
+        "PA"
+      ],
+      "versions": {
+        "en": {
+          "text": "O homeland so small that you fit whole\nbeneath the shadow of our flag:\nperhaps you were so small so that I could\ncarry you whole within my heart!",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "de": {
+          "text": "O Heimat, so klein, dass du ganz\nunter den Schatten unserer Fahne passt:\nvielleicht warst du so klein, damit ich\ndich ganz in meinem Herzen tragen kann!",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "O fosterland så litet att du ryms helt\nunder skuggan av vår flagga:\nkanske var du så liten för att jag skulle kunna\nbära dig helt i mitt hjärta!",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Ô patrie si petite que tu tiens tout entière\nsous l’ombre de notre drapeau :\npeut-être fus-tu si petite pour que je puisse\nte porter tout entière dans mon cœur !",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "O tėvyne, tokia maža, kad visa telpi\npo mūsų vėliavos šešėliu:\ngal buvai tokia maža, kad galėčiau\ntave visą nešiotis širdyje!",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "¡Oh patria tan pequeña que cabes toda entera debajo de la sombra de nuestro pabellón: quizás fuiste tan chica para que yo pudiera llevarte toda entera dentro del corazón!",
+          "source": "miro.patria.1909"
+        }
+      }
+    },
+    {
+      "id": "molina.excelsior",
+      "theme": "integrity",
+      "work": "molina.excelsior",
+      "locator": "“Excelsior”, first paragraph",
+      "original": "es",
+      "origin": [
+        "HN"
+      ],
+      "versions": {
+        "en": {
+          "text": "Be generous. Be noble. Be loyal.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "de": {
+          "text": "Sei großherzig. Sei edel. Sei treu.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Var generös. Var ädel. Var trofast.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Sois généreux. Sois noble. Sois loyal.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Būk dosnus. Būk kilnus. Būk ištikimas.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "Sé generoso. Sé noble. Sé leal.",
+          "source": "molina.excelsior"
+        }
+      }
+    },
+    {
+      "id": "montgomery.best",
+      "theme": "optimism",
+      "work": "montgomery.anne.1908",
+      "locator": "Chapter XXXVIII",
+      "original": "en",
+      "origin": [
+        "CA"
+      ],
+      "versions": {
+        "en": {
+          "text": "I shall give life here my best, and I believe it will give its best to me in return.",
+          "source": "montgomery.anne.1908"
+        },
+        "de": {
+          "text": "Ich werde dem Leben hier mein Bestes geben, und ich glaube, es wird mir dafür sein Bestes geben.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Jag ska ge livet här mitt bästa, och jag tror att det ska ge mig sitt bästa i gengäld.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Je donnerai à la vie ici ce que j’ai de meilleur, et je crois qu’elle me donnera le meilleur d’elle-même en retour.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Atiduosiu gyvenimui čia viską, ką turiu geriausio, ir tikiu, kad jis atsilygins man savo geriausiu.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Le daré a la vida aquí lo mejor de mí, y creo que ella me dará lo mejor de sí a cambio.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "montgomery.newday",
+      "theme": "renewal",
+      "work": "montgomery.anne.1908",
+      "locator": "Chapter XXI",
+      "original": "en",
+      "origin": [
+        "CA"
+      ],
+      "versions": {
+        "en": {
+          "text": "Marilla, isn't it nice to think that tomorrow is a new day with no mistakes in it yet?",
+          "source": "montgomery.anne.1908"
+        },
+        "de": {
+          "text": "Marilla, ist es nicht schön zu denken, dass morgen ein neuer Tag ist, in dem noch keine Fehler stecken?",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Marilla, är det inte härligt att tänka att i morgon är en ny dag utan några misstag i den än?",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Marilla, n’est-ce pas bon de penser que demain est un jour nouveau, encore sans aucune erreur ?",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Marila, argi ne puiku pagalvoti, kad rytoj nauja diena, kurioje dar nėra jokių klaidų?",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Marilla, ¿no es bonito pensar que mañana es un día nuevo, todavía sin errores?",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "nervo.enpaz",
+      "theme": "gratitude",
+      "work": "nervo.enpaz",
+      "locator": "“En paz”, closing lines",
+      "original": "es",
+      "origin": [
+        "MX"
+      ],
+      "versions": {
+        "en": {
+          "text": "I loved, I was loved, the sun caressed my face.\nLife, you owe me nothing! Life, we are at peace!",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "de": {
+          "text": "Ich liebte, ich wurde geliebt, die Sonne streichelte mein Gesicht.\nLeben, du schuldest mir nichts! Leben, wir sind im Frieden!",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Jag älskade, jag blev älskad, solen smekte mitt ansikte.\nLiv, du är mig ingenting skyldig! Liv, vi är kvitt!",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "J’ai aimé, j’ai été aimé, le soleil a caressé mon visage.\nVie, tu ne me dois rien ! Vie, nous sommes en paix !",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Mylėjau, buvau mylimas, saulė glostė mano veidą.\nGyvenime, tu man nieko neskolingas! Gyvenime, mes taikoje!",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "Amé, fui amado, el sol acarició mi faz. ¡Vida, nada me debes! ¡Vida, estamos en paz!",
+          "source": "nervo.enpaz"
+        }
+      }
+    },
+    {
+      "id": "nervo.rencores",
+      "theme": "forgiveness",
+      "work": "nervo.espina",
+      "locator": "“Si una espina me hiere”, second stanza",
+      "original": "es",
+      "origin": [
+        "MX"
+      ],
+      "versions": {
+        "en": {
+          "text": "Grudges? What use are they! What do grudges achieve?\nThey neither staunch wounds nor set wrong right.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "de": {
+          "text": "Groll? Wozu ist er gut! Was erreicht der Groll?\nEr stillt keine Wunden und bessert kein Übel.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Agg? Vad tjänar det till! Vad uppnår agget?\nDet stillar inga sår och rättar inget ont.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Des rancunes ? À quoi bon ! Qu’obtiennent les rancunes ?\nElles n’étanchent pas les blessures, ni ne corrigent le mal.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Pagiežos? Kam jos! Ką pasiekia pagiežos?\nNei žaizdų neužgydo, nei blogio nepataiso.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "¿Rencores? ¡De qué sirven! ¿Qué logran los rencores? Ni restañan heridas, ni corrigen el mal.",
+          "source": "nervo.espina"
+        }
+      }
+    },
+    {
+      "id": "parsons.bahamas.door",
+      "theme": "humility",
+      "work": "parsons.bahamas.1919",
+      "locator": "Proverbs",
+      "original": "bah",
+      "origin": [
+        "BS"
+      ],
+      "versions": {
+        "en": {
+          "text": "Clean you door mouth first, then tell you neighbor 'bout dem own.",
+          "source": "parsons.bahamas.1919"
+        },
+        "de": {
+          "text": "Fege zuerst vor deiner eigenen Tür, dann erzähl deinem Nachbarn von seiner.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Sopa först framför din egen dörr, sedan kan du tala om för grannen om hans.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Nettoie d’abord le seuil de ta porte, puis parle à ton voisin du sien.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Pirma nušluok savo slenkstį, tada pasakok kaimynui apie jo.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Limpia primero la entrada de tu puerta y luego háblale a tu vecino de la suya.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "parsons.bahamas.fool",
+      "theme": "simplicity",
+      "work": "parsons.bahamas.1919",
+      "locator": "Proverbs, 6",
+      "original": "bah",
+      "origin": [
+        "BS"
+      ],
+      "versions": {
+        "en": {
+          "text": "Fool talk much, wise men talk less.",
+          "source": "parsons.bahamas.1919"
+        },
+        "de": {
+          "text": "Der Narr redet viel, der Weise redet weniger.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Dåren pratar mycket, den vise pratar mindre.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Le fou parle beaucoup, le sage parle moins.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Kvailys daug kalba, išmintingas – mažiau.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "El necio habla mucho; el sabio habla menos.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "rodo.ariel.joy",
+      "theme": "joy",
+      "work": "rodo.ariel.1900",
+      "locator": "Prospero’s address",
+      "original": "es",
+      "origin": [
+        "UY"
+      ],
+      "versions": {
+        "en": {
+          "text": "Greece did great things because it had, from youth, joy, which is the atmosphere of action, and enthusiasm, which is the almighty lever.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "de": {
+          "text": "Griechenland hat Großes vollbracht, weil es von der Jugend die Freude hatte, die die Luft des Handelns ist, und die Begeisterung, die der allmächtige Hebel ist.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Grekland gjorde stora ting därför att det av ungdomen hade glädjen, som är handlingens atmosfär, och entusiasmen, som är den allsmäktiga hävstången.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "La Grèce fit de grandes choses parce qu’elle eut, de la jeunesse, la joie, qui est l’atmosphère de l’action, et l’enthousiasme, qui est le levier tout-puissant.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Graikija nuveikė didelių dalykų, nes iš jaunystės turėjo džiaugsmą, kuris yra veiklos atmosfera, ir entuziazmą, kuris yra visagalis svertas.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "Grecia hizo grandes cosas porque tuvo, de la juventud, la alegría, que es el ambiente de la acción, y el entusiasmo, que es la palanca omnipotente.",
+          "source": "rodo.ariel.1900"
+        }
+      }
+    },
+    {
+      "id": "silva.filosofias",
+      "theme": "presence",
+      "work": "silva.filosofias",
+      "locator": "“Filosofías”",
+      "original": "es",
+      "origin": [
+        "CO"
+      ],
+      "versions": {
+        "en": {
+          "text": "Do not think of the unknown peace.\nLook! in the end, the best thing\nin the immense tumult of life\nis the inner face.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "de": {
+          "text": "Denk nicht an den unbekannten Frieden.\nSieh! Am Ende ist das Beste\nim unermesslichen Getümmel des Lebens\ndas innere Antlitz.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Tänk inte på den okända friden.\nSe! Till sist är det bästa\ni livets omätliga tumult\ndet inre ansiktet.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Ne pense pas à la paix inconnue.\nVois ! au bout du compte, le meilleur\ndans le tumulte immense de la vie\nc’est le visage intérieur.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Negalvok apie nežinomą ramybę.\nŽiūrėk! Galų gale geriausia\nbegaliniame gyvenimo šurmulyje\nyra vidinis veidas.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "No pienses en la paz desconocida. ¡Mira! al fin, lo mejor en el tumulto inmenso de la vida es la faz interior.",
+          "source": "silva.filosofias"
+        }
+      }
+    }
+  ]
+}
