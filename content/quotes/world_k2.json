@@ -1,0 +1,4852 @@
+{
+  "sources": [
+    {
+      "id": "k2.johann-wolfgang-von-goet.goethe-wj2",
+      "author": "Johann Wolfgang von Goethe",
+      "title": "Wilhelm Meisters Wanderjahre, Band 2 (Betrachtungen im Sinne der Wanderer)",
+      "tradition": "German literature",
+      "edition": "Project Gutenberg text of the 1829 work",
+      "language": "de",
+      "url": "https://www.gutenberg.org/ebooks/2410",
+      "text_url": "https://www.gutenberg.org/cache/epub/2410/pg2410.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Deutsche Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Tysk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature allemande",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Vokiečių literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura alemana",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k2.johann-wolfgang-von-goet.goethe-wj3",
+      "author": "Johann Wolfgang von Goethe",
+      "title": "Wilhelm Meisters Wanderjahre, Band 3 (Aus Makariens Archiv)",
+      "tradition": "German literature",
+      "edition": "Project Gutenberg text of the 1829 work",
+      "language": "de",
+      "url": "https://www.gutenberg.org/ebooks/2411",
+      "text_url": "https://www.gutenberg.org/cache/epub/2411/pg2411.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Deutsche Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Tysk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature allemande",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Vokiečių literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura alemana",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k2.johann-wolfgang-von-goet.goethe-saunders",
+      "author": "Johann Wolfgang von Goethe",
+      "title": "The Maxims and Reflections of Goethe",
+      "tradition": "German literature",
+      "edition": "translated by T. Bailey Saunders, Macmillan, 1893",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/33670",
+      "text_url": "https://www.gutenberg.org/cache/epub/33670/pg33670.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Deutsche Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Tysk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature allemande",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Vokiečių literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura alemana",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k2.jean-de-la-bruyere.labruyere-fr",
+      "author": "Jean de La Bruyère",
+      "title": "Les Caractères",
+      "tradition": "French literature",
+      "edition": "Project Gutenberg text of the 1688-1696 work",
+      "language": "fr",
+      "url": "https://www.gutenberg.org/ebooks/17980",
+      "text_url": "https://www.gutenberg.org/cache/epub/17980/pg17980.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Französische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Fransk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature française",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Prancūzų literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura francesa",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k2.jean-de-la-bruyere.labruyere-vanlaun",
+      "author": "Jean de La Bruyère",
+      "title": "The \"Characters\" of Jean de La Bruyère",
+      "tradition": "French literature",
+      "edition": "translated by Henri van Laun, 1885",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/46633",
+      "text_url": "https://www.gutenberg.org/cache/epub/46633/pg46633.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Französische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Fransk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature française",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Prancūzų literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura francesa",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k2.nicolas-de-chamfort.chamfort-fr",
+      "author": "Nicolas de Chamfort",
+      "title": "Œuvres complètes de Chamfort, Tome 1 (Maximes et pensées)",
+      "tradition": "French literature",
+      "edition": "ed. Pierre-René Auguis, 1824",
+      "language": "fr",
+      "url": "https://www.gutenberg.org/ebooks/42377",
+      "text_url": "https://www.gutenberg.org/cache/epub/42377/pg42377.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Französische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Fransk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature française",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Prancūzų literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura francesa",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k2.blaise-pascal.pascal-kegan",
+      "author": "Blaise Pascal",
+      "title": "The Thoughts of Blaise Pascal",
+      "tradition": "French literature",
+      "edition": "translated by C. Kegan Paul, 1885",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/46921",
+      "text_url": "https://www.gutenberg.org/cache/epub/46921/pg46921.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Französische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Fransk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature française",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Prancūzų literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura francesa",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k2.blaise-pascal.pascal-fr-01",
+      "author": "Blaise Pascal",
+      "title": "Pensées, article 1",
+      "tradition": "French literature",
+      "edition": "Œuvres complètes de Blaise Pascal, Hachette, 1871, vol. 1",
+      "language": "fr",
+      "url": "https://fr.wikisource.org/wiki/%C5%92uvres_compl%C3%A8tes_de_Blaise_Pascal_Hachette_1871%2C_vol1/Pens%C3%A9es/Article_01",
+      "text_url": "https://fr.wikisource.org/wiki/%C5%92uvres_compl%C3%A8tes_de_Blaise_Pascal_Hachette_1871%2C_vol1/Pens%C3%A9es/Article_01",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Französische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Fransk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature française",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Prancūzų literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura francesa",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k2.blaise-pascal.pascal-fr-03",
+      "author": "Blaise Pascal",
+      "title": "Pensées, article 3",
+      "tradition": "French literature",
+      "edition": "Œuvres complètes de Blaise Pascal, Hachette, 1871, vol. 1",
+      "language": "fr",
+      "url": "https://fr.wikisource.org/wiki/%C5%92uvres_compl%C3%A8tes_de_Blaise_Pascal_Hachette_1871%2C_vol1/Pens%C3%A9es/Article_03",
+      "text_url": "https://fr.wikisource.org/wiki/%C5%92uvres_compl%C3%A8tes_de_Blaise_Pascal_Hachette_1871%2C_vol1/Pens%C3%A9es/Article_03",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Französische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Fransk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature française",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Prancūzų literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura francesa",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k2.blaise-pascal.pascal-fr-04",
+      "author": "Blaise Pascal",
+      "title": "Pensées, article 4",
+      "tradition": "French literature",
+      "edition": "Œuvres complètes de Blaise Pascal, Hachette, 1871, vol. 1",
+      "language": "fr",
+      "url": "https://fr.wikisource.org/wiki/%C5%92uvres_compl%C3%A8tes_de_Blaise_Pascal_Hachette_1871%2C_vol1/Pens%C3%A9es/Article_04",
+      "text_url": "https://fr.wikisource.org/wiki/%C5%92uvres_compl%C3%A8tes_de_Blaise_Pascal_Hachette_1871%2C_vol1/Pens%C3%A9es/Article_04",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Französische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Fransk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature française",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Prancūzų literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura francesa",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k2.blaise-pascal.pascal-fr-24",
+      "author": "Blaise Pascal",
+      "title": "Pensées, article 24",
+      "tradition": "French literature",
+      "edition": "Œuvres complètes de Blaise Pascal, Hachette, 1871, vol. 1",
+      "language": "fr",
+      "url": "https://fr.wikisource.org/wiki/%C5%92uvres_compl%C3%A8tes_de_Blaise_Pascal_Hachette_1871%2C_vol1/Pens%C3%A9es/Article_24",
+      "text_url": "https://fr.wikisource.org/wiki/%C5%92uvres_compl%C3%A8tes_de_Blaise_Pascal_Hachette_1871%2C_vol1/Pens%C3%A9es/Article_24",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Französische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Fransk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature française",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Prancūzų literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura francesa",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k2.friedrich-nietzsche.nietzsche-ma",
+      "author": "Friedrich Nietzsche",
+      "title": "Menschliches, Allzumenschliches",
+      "tradition": "German literature",
+      "edition": "Project Gutenberg text of the 1878 work",
+      "language": "de",
+      "url": "https://www.gutenberg.org/ebooks/7207",
+      "text_url": "https://www.gutenberg.org/cache/epub/7207/pg7207.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Deutsche Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Tysk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature allemande",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Vokiečių literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura alemana",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k2.friedrich-nietzsche.nietzsche-zimmern",
+      "author": "Friedrich Nietzsche",
+      "title": "Human, All-Too-Human, Part 1",
+      "tradition": "German literature",
+      "edition": "translated by Helen Zimmern, 1909",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/51935",
+      "text_url": "https://www.gutenberg.org/cache/epub/51935/pg51935.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Deutsche Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Tysk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature allemande",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Vokiečių literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura alemana",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k2.friedrich-nietzsche.nietzsche-gd",
+      "author": "Friedrich Nietzsche",
+      "title": "Götzen-Dämmerung",
+      "tradition": "German literature",
+      "edition": "Project Gutenberg text of the 1889 work",
+      "language": "de",
+      "url": "https://www.gutenberg.org/ebooks/7203",
+      "text_url": "https://www.gutenberg.org/cache/epub/7203/pg7203.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Deutsche Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Tysk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature allemande",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Vokiečių literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura alemana",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k2.baltasar-gracian.gracian-55",
+      "author": "Baltasar Gracián",
+      "title": "Oráculo manual y arte de prudencia, aforismos 51-75",
+      "tradition": "Spanish literature",
+      "edition": "Wikisource transcription of the 1647 work",
+      "language": "es",
+      "url": "https://es.wikisource.org/wiki/Or%C3%A1culo_manual_y_arte_de_prudencia/Aforismos_%2851-75%29",
+      "text_url": "https://es.wikisource.org/w/index.php?title=Or%C3%A1culo_manual_y_arte_de_prudencia/Aforismos_%2851-75%29&action=raw",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Spanische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Spansk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature espagnole",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Ispanų literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura española",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k2.baltasar-gracian.gracian-105",
+      "author": "Baltasar Gracián",
+      "title": "Oráculo manual y arte de prudencia, aforismos 101-125",
+      "tradition": "Spanish literature",
+      "edition": "Wikisource transcription of the 1647 work",
+      "language": "es",
+      "url": "https://es.wikisource.org/wiki/Or%C3%A1culo_manual_y_arte_de_prudencia/Aforismos_%28101-125%29",
+      "text_url": "https://es.wikisource.org/w/index.php?title=Or%C3%A1culo_manual_y_arte_de_prudencia/Aforismos_%28101-125%29&action=raw",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Spanische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Spansk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature espagnole",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Ispanų literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura española",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k2.baltasar-gracian.gracian-111",
+      "author": "Baltasar Gracián",
+      "title": "Oráculo manual y arte de prudencia, aforismos 101-125",
+      "tradition": "Spanish literature",
+      "edition": "Wikisource transcription of the 1647 work",
+      "language": "es",
+      "url": "https://es.wikisource.org/wiki/Or%C3%A1culo_manual_y_arte_de_prudencia/Aforismos_%28101-125%29",
+      "text_url": "https://es.wikisource.org/w/index.php?title=Or%C3%A1culo_manual_y_arte_de_prudencia/Aforismos_%28101-125%29&action=raw",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Spanische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Spansk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature espagnole",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Ispanų literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura española",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k2.baltasar-gracian.gracian-140",
+      "author": "Baltasar Gracián",
+      "title": "Oráculo manual y arte de prudencia, aforismos 126-150",
+      "tradition": "Spanish literature",
+      "edition": "Wikisource transcription of the 1647 work",
+      "language": "es",
+      "url": "https://es.wikisource.org/wiki/Or%C3%A1culo_manual_y_arte_de_prudencia/Aforismos_%28126-150%29",
+      "text_url": "https://es.wikisource.org/w/index.php?title=Or%C3%A1culo_manual_y_arte_de_prudencia/Aforismos_%28126-150%29&action=raw",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Spanische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Spansk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature espagnole",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Ispanų literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura española",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k2.baltasar-gracian.gracian-174",
+      "author": "Baltasar Gracián",
+      "title": "Oráculo manual y arte de prudencia, aforismos 151-175",
+      "tradition": "Spanish literature",
+      "edition": "Wikisource transcription of the 1647 work",
+      "language": "es",
+      "url": "https://es.wikisource.org/wiki/Or%C3%A1culo_manual_y_arte_de_prudencia/Aforismos_%28151-175%29",
+      "text_url": "https://es.wikisource.org/w/index.php?title=Or%C3%A1culo_manual_y_arte_de_prudencia/Aforismos_%28151-175%29&action=raw",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Spanische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Spansk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature espagnole",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Ispanų literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura española",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k2.baltasar-gracian.gracian-192",
+      "author": "Baltasar Gracián",
+      "title": "Oráculo manual y arte de prudencia, aforismos 176-200",
+      "tradition": "Spanish literature",
+      "edition": "Wikisource transcription of the 1647 work",
+      "language": "es",
+      "url": "https://es.wikisource.org/wiki/Or%C3%A1culo_manual_y_arte_de_prudencia/Aforismos_%28176-200%29",
+      "text_url": "https://es.wikisource.org/w/index.php?title=Or%C3%A1culo_manual_y_arte_de_prudencia/Aforismos_%28176-200%29&action=raw",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Spanische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Spansk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature espagnole",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Ispanų literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura española",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k2.baltasar-gracian.gracian-jacobs",
+      "author": "Baltasar Gracián",
+      "title": "The Art of Worldly Wisdom",
+      "tradition": "Spanish literature",
+      "edition": "translated by Joseph Jacobs, Macmillan, 1904 (first ed. 1892)",
+      "language": "en",
+      "url": "https://archive.org/details/artofworldlywisd00gracuoft",
+      "text_url": "https://archive.org/download/artofworldlywisd00gracuoft/artofworldlywisd00gracuoft_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Spanische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Spansk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature espagnole",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Ispanų literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura española",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k2.miguel-de-cervantes.cervantes-es",
+      "author": "Miguel de Cervantes",
+      "title": "Don Quijote de la Mancha",
+      "tradition": "Spanish literature",
+      "edition": "Project Gutenberg text of the 1605/1615 work",
+      "language": "es",
+      "url": "https://www.gutenberg.org/ebooks/2000",
+      "text_url": "https://www.gutenberg.org/cache/epub/2000/pg2000.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Spanische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Spansk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature espagnole",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Ispanų literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura española",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k2.miguel-de-cervantes.cervantes-ormsby",
+      "author": "Miguel de Cervantes",
+      "title": "The History of Don Quixote of la Mancha",
+      "tradition": "Spanish literature",
+      "edition": "translated by John Ormsby, 1885",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/996",
+      "text_url": "https://www.gutenberg.org/cache/epub/996/pg996.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Spanische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Spansk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature espagnole",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Ispanų literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura española",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k2.antonio-machado.machado-pyc",
+      "author": "Antonio Machado",
+      "title": "Proverbios y cantares (Campos de Castilla)",
+      "tradition": "Spanish literature",
+      "edition": "Wikisource transcription; Campos de Castilla, 1912",
+      "language": "es",
+      "url": "https://es.wikisource.org/wiki/Proverbios_y_cantares_%28Campos_de_Castilla%29",
+      "text_url": "https://es.wikisource.org/w/index.php?title=Proverbios_y_cantares_%28Campos_de_Castilla%29&action=raw",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Spanische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Spansk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature espagnole",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Ispanų literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura española",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k2.concepcion-arenal.arenal-obrero",
+      "author": "Concepción Arenal",
+      "title": "La instrucción del obrero",
+      "tradition": "Spanish literature",
+      "edition": "Wikisource transcription of the 1880s essay",
+      "language": "es",
+      "url": "https://es.wikisource.org/wiki/La_instrucci%C3%B3n_del_obrero",
+      "text_url": "https://es.wikisource.org/w/index.php?title=La_instrucci%C3%B3n_del_obrero&action=raw",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Spanische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Spansk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature espagnole",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Ispanų literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura española",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k2.concepcion-arenal.arenal-mujer1",
+      "author": "Concepción Arenal",
+      "title": "La educación de la mujer, 1",
+      "tradition": "Spanish literature",
+      "edition": "Wikisource transcription of the 1892 essay",
+      "language": "es",
+      "url": "https://es.wikisource.org/wiki/La_educaci%C3%B3n_de_la_mujer/1",
+      "text_url": "https://es.wikisource.org/w/index.php?title=La_educaci%C3%B3n_de_la_mujer/1&action=raw",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Spanische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Spansk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature espagnole",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Ispanų literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura española",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k2.gustavo-adolfo-becquer.becquer-iv",
+      "author": "Gustavo Adolfo Bécquer",
+      "title": "Rimas, IV",
+      "tradition": "Spanish literature",
+      "edition": "Obras de Gustavo A. Bécquer, Fernando Fe, 1885, vol. 3",
+      "language": "es",
+      "url": "https://es.wikisource.org/wiki/Rimas_(B%C3%A9cquer,_1885)/Rima_IV",
+      "text_url": "https://es.wikisource.org/wiki/Rimas_(B%C3%A9cquer,_1885)/Rima_IV",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Spanische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Spansk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature espagnole",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Ispanų literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura española",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k2.esaias-tegner.tegner-epilog",
+      "author": "Esaias Tegnér",
+      "title": "Epilog vid magisterpromotionen i Lund 1820",
+      "tradition": "Swedish literature",
+      "edition": "Wikisource transcription of the 1820 poem",
+      "language": "sv",
+      "url": "https://sv.wikisource.org/wiki/Epilog_vid_magisterpromotionen_i_Lund_1820",
+      "text_url": "https://sv.wikisource.org/w/index.php?title=Epilog_vid_magisterpromotionen_i_Lund_1820&action=raw",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Schwedische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Svensk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature suédoise",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Švedų literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura sueca",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k2.swedish-proverb.sv-ordsprak",
+      "author": "Swedish proverb",
+      "title": "Svenska ordspråk (Wikiquote; entries cited to Ordspråksboken, 1865)",
+      "tradition": "Swedish proverbs",
+      "edition": "Swedish Wikiquote",
+      "language": "sv",
+      "url": "https://sv.wikiquote.org/wiki/Svenska_ordspr%C3%A5k",
+      "text_url": "https://sv.wikiquote.org/w/index.php?title=Svenska_ordspr%C3%A5k&action=raw",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Schwedische Sprichwörter",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Svenska ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbes suédois",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Švedų patarlės",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbios suecos",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "k2.lithuanian-proverb.lt-patarles",
+      "author": "Lithuanian proverb",
+      "title": "Lietuvių patarlės ir priežodžiai",
+      "tradition": "Lithuanian proverbs",
+      "edition": "Lithuanian Wikiquote",
+      "language": "lt",
+      "url": "https://lt.wikiquote.org/wiki/Lietuvi%C5%B3_patarl%C4%97s_ir_prie%C5%BEod%C5%BEiai",
+      "text_url": "https://lt.wikiquote.org/wiki/Lietuvi%C5%B3_patarl%C4%97s_ir_prie%C5%BEod%C5%BEiai",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Litauische Sprichwörter",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Litauiska ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbes lituaniens",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Lietuvių patarlės",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbios lituanos",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "k2.maironis-jonas-maciulis.maironis-upe",
+      "author": "Maironis (Jonas Mačiulis)",
+      "title": "Nebeužtvenksi upės (Pavasario balsai)",
+      "tradition": "Lithuanian literature",
+      "edition": "Wikisource transcription; first published in Pavasario balsai, 1895",
+      "language": "lt",
+      "url": "https://lt.wikisource.org/wiki/Nebeu%C5%BEtvenksi_up%C4%97s",
+      "text_url": "https://lt.wikisource.org/w/index.php?title=Nebeu%C5%BEtvenksi_up%C4%97s&action=raw",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Litauische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Litauisk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature lituanienne",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Lietuvių literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura lituana",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k2.maironis-jonas-maciulis.maironis-salin",
+      "author": "Maironis (Jonas Mačiulis)",
+      "title": "Šalin dūsavimai (Pavasario balsai)",
+      "tradition": "Lithuanian literature",
+      "edition": "Wikisource transcription; first published in Pavasario balsai, 1895",
+      "language": "lt",
+      "url": "https://lt.wikisource.org/wiki/%C5%A0alin_d%C5%ABsavimai",
+      "text_url": "https://lt.wikisource.org/w/index.php?title=%C5%A0alin_d%C5%ABsavimai&action=raw",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Litauische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Litauisk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature lituanienne",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Lietuvių literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura lituana",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k2.maironis-jonas-maciulis.maironis-pasitikejimas",
+      "author": "Maironis (Jonas Mačiulis)",
+      "title": "Pasitikėjimas savimi (Pavasario balsai)",
+      "tradition": "Lithuanian literature",
+      "edition": "Wikisource transcription; first published in Pavasario balsai, 1895",
+      "language": "lt",
+      "url": "https://lt.wikisource.org/wiki/Pasitik%C4%97jimas_savimi",
+      "text_url": "https://lt.wikisource.org/w/index.php?title=Pasitik%C4%97jimas_savimi&action=raw",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Litauische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Litauisk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature lituanienne",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Lietuvių literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura lituana",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k2.samuel-johnson.johnson-rasselas",
+      "author": "Samuel Johnson",
+      "title": "The History of Rasselas, Prince of Abyssinia",
+      "tradition": "English literature",
+      "edition": "Project Gutenberg text of the 1759 work",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/652",
+      "text_url": "https://www.gutenberg.org/cache/epub/652/pg652.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Englische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Engelsk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature anglaise",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Anglų literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura inglesa",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k2.joseph-joubert.joubert-fr",
+      "author": "Joseph Joubert",
+      "title": "Pensées, essais et maximes",
+      "tradition": "French literature",
+      "edition": "ed. Paul de Raynal, Paris, 1850 (Wikisource transcription)",
+      "language": "fr",
+      "url": "https://fr.wikisource.org/wiki/Pens%C3%A9es%2C_essais_et_maximes_%28Joubert%29/Texte_entier",
+      "text_url": "https://fr.wikisource.org/wiki/Pens%C3%A9es%2C_essais_et_maximes_%28Joubert%29/Texte_entier",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Französische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Fransk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature française",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Prancūzų literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura francesa",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k2.joseph-joubert.joubert-attwell",
+      "author": "Joseph Joubert",
+      "title": "Pensées of Joubert",
+      "tradition": "French literature",
+      "edition": "selected and translated by Henry Attwell, Macmillan, 1896 (first ed. 1877)",
+      "language": "en",
+      "url": "https://archive.org/details/pensesjoubert01joubgoog",
+      "text_url": "https://archive.org/download/pensesjoubert01joubgoog/pensesjoubert01joubgoog_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Französische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Fransk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature française",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Prancūzų literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura francesa",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k2.luc-de-clapiers-marquis-.vauvenargues-fr",
+      "author": "Luc de Clapiers, marquis de Vauvenargues",
+      "title": "Réflexions et maximes, 1-330",
+      "tradition": "French literature",
+      "edition": "Œuvres de Vauvenargues, ed. D.-L. Gilbert, 1857 (Wikisource transcription)",
+      "language": "fr",
+      "url": "https://fr.wikisource.org/wiki/R%C3%A9flexions_et_Maximes_%28Vauvenargues%29/1-330",
+      "text_url": "https://fr.wikisource.org/wiki/R%C3%A9flexions_et_Maximes_%28Vauvenargues%29/1-330",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Französische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Fransk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature française",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Prancūzų literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura francesa",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k2.marie-von-ebner-eschenba.ebner-aphorismen",
+      "author": "Marie von Ebner-Eschenbach",
+      "title": "Aphorismen",
+      "tradition": "Austrian literature",
+      "edition": "Gesammelte Schriften, erster Band, 1893",
+      "language": "de",
+      "url": "https://www.gutenberg.org/ebooks/77889",
+      "text_url": "https://www.gutenberg.org/cache/epub/77889/pg77889.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Österreichische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Österrikisk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature autrichienne",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Austrų literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura austriaca",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k2.victor-hugo.hugo-mis1",
+      "author": "Victor Hugo",
+      "title": "Les Misérables, Tome I: Fantine",
+      "tradition": "French literature",
+      "edition": "Project Gutenberg text of the 1862 work",
+      "language": "fr",
+      "url": "https://www.gutenberg.org/ebooks/17489",
+      "text_url": "https://www.gutenberg.org/cache/epub/17489/pg17489.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Französische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Fransk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature française",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Prancūzų literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura francesa",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k2.victor-hugo.hugo-mis5",
+      "author": "Victor Hugo",
+      "title": "Les Misérables, Tome V: Jean Valjean",
+      "tradition": "French literature",
+      "edition": "Project Gutenberg text of the 1862 work",
+      "language": "fr",
+      "url": "https://www.gutenberg.org/ebooks/17519",
+      "text_url": "https://www.gutenberg.org/cache/epub/17519/pg17519.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Französische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Fransk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature française",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Prancūzų literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura francesa",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k2.victor-hugo.hugo-hapgood",
+      "author": "Victor Hugo",
+      "title": "Les Misérables",
+      "tradition": "French literature",
+      "edition": "translated by Isabel F. Hapgood, 1887",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/135",
+      "text_url": "https://www.gutenberg.org/cache/epub/135/pg135.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Französische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Fransk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature française",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Prancūzų literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura francesa",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k2.blaise-pascal.pascal-fr-07",
+      "author": "Blaise Pascal",
+      "title": "Pensées, article 7",
+      "tradition": "French literature",
+      "edition": "Œuvres complètes de Blaise Pascal, Hachette, 1871, vol. 1",
+      "language": "fr",
+      "url": "https://fr.wikisource.org/wiki/%C5%92uvres_compl%C3%A8tes_de_Blaise_Pascal_Hachette_1871%2C_vol1/Pens%C3%A9es/Article_07",
+      "text_url": "https://fr.wikisource.org/wiki/%C5%92uvres_compl%C3%A8tes_de_Blaise_Pascal_Hachette_1871%2C_vol1/Pens%C3%A9es/Article_07",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Französische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Fransk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature française",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Prancūzų literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura francesa",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "id": "k2.antonio-machado.36",
+      "theme": "perseverance",
+      "work": "k2.antonio-machado.machado-pyc",
+      "locator": "Proverbios y cantares, XXIX",
+      "original": "es",
+      "origin": [
+        "ES"
+      ],
+      "versions": {
+        "en": {
+          "text": "Wanderer, your footprints are\nthe road, and nothing more;\nwanderer, there is no road:\nthe road is made by walking.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "de": {
+          "text": "Wanderer, deine Spuren sind\nder Weg, und nichts weiter;\nWanderer, es gibt keinen Weg:\nder Weg entsteht im Gehen.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Vandrare, dina fotspår är\nvägen, och ingenting mer;\nvandrare, det finns ingen väg:\nvägen blir till när man går.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Voyageur, ce sont tes traces\nqui sont le chemin, rien de plus ;\nvoyageur, il n’y a pas de chemin :\nle chemin se fait en marchant.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Keleivi, tavo pėdos –\ntai kelias, ir nieko daugiau;\nkeleivi, nėra kelio:\nkelias atsiranda einant.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "Caminante, son tus huellas\nel camino, y nada más;\ncaminante, no hay camino:\nse hace camino al andar.",
+          "source": "k2.antonio-machado.machado-pyc"
+        }
+      }
+    },
+    {
+      "id": "k2.antonio-machado.37",
+      "theme": "balance",
+      "work": "k2.antonio-machado.machado-pyc",
+      "locator": "Proverbios y cantares, XIII",
+      "original": "es",
+      "origin": [
+        "ES"
+      ],
+      "versions": {
+        "en": {
+          "text": "The best of the good is he\nwho knows that in this life\neverything is a matter of measure:\na little more, a little less...",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "de": {
+          "text": "Der Beste unter den Guten ist,\nwer weiß, dass in diesem Leben\nalles eine Frage des Maßes ist:\nein wenig mehr, etwas weniger ...",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Den bäste bland de goda är\nden som vet att i detta liv\när allt en fråga om mått:\nlite mer, något mindre ...",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Le meilleur des bons est celui\nqui sait qu’en cette vie\ntout est question de mesure :\nun peu plus, un peu moins...",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Geriausias iš gerųjų tas,\nkas žino, kad šiame gyvenime\nviskas yra saikas:\ntruputį daugiau, truputį mažiau...",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "Es el mejor de los buenos\nquien sabe que en esta vida\ntodo es cuestión de medida:\nun poco más, algo menos...",
+          "source": "k2.antonio-machado.machado-pyc"
+        }
+      }
+    },
+    {
+      "id": "k2.antonio-machado.38",
+      "theme": "creativity",
+      "work": "k2.antonio-machado.machado-pyc",
+      "locator": "Proverbios y cantares, XXXVII",
+      "original": "es",
+      "origin": [
+        "ES"
+      ],
+      "versions": {
+        "en": {
+          "text": "You say that nothing is created?\nNever mind; with the clay\nof the earth, make a cup\nso that your brother may drink.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "de": {
+          "text": "Du sagst, nichts werde erschaffen?\nMach dir nichts daraus; aus dem Lehm\nder Erde forme einen Becher,\ndamit dein Bruder trinken kann.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Säger du att ingenting skapas?\nBry dig inte om det; av jordens\nlera, gör en bägare\nså att din broder kan dricka.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Tu dis que rien ne se crée ?\nPeu importe ; avec l’argile\nde la terre, fais une coupe\npour que ton frère y boive.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Sakai, kad niekas nesukuriama?\nNesvarbu; iš žemės\nmolio nulipdyk taurę,\nkad tavo brolis atsigertų.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "¿Dices que nada se crea?\nNo te importe; con el barro\nde la tierra, haz una copa\npara que beba tu hermano.",
+          "source": "k2.antonio-machado.machado-pyc"
+        }
+      }
+    },
+    {
+      "id": "k2.antonio-machado.39",
+      "theme": "change",
+      "work": "k2.antonio-machado.machado-pyc",
+      "locator": "Proverbios y cantares, XLIV",
+      "original": "es",
+      "origin": [
+        "ES"
+      ],
+      "versions": {
+        "en": {
+          "text": "Everything passes and everything remains;\nbut ours is to pass,\nto pass making roads,\nroads over the sea.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "de": {
+          "text": "Alles vergeht und alles bleibt;\ndoch unser ist das Vorübergehen,\nvorübergehen und Wege bahnen,\nWege über das Meer.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Allt går förbi och allt består;\nmen vårt är att gå förbi,\ngå förbi och bana vägar,\nvägar över havet.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Tout passe et tout demeure ;\nmais le nôtre est de passer,\npasser en traçant des chemins,\ndes chemins sur la mer.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Viskas praeina ir viskas lieka;\nbet mūsų dalia – praeiti,\npraeiti tiesiant kelius,\nkelius per jūrą.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "Todo pasa y todo queda;\npero lo nuestro es pasar,\npasar haciendo caminos,\ncaminos sobre la mar.",
+          "source": "k2.antonio-machado.machado-pyc"
+        }
+      }
+    },
+    {
+      "id": "k2.antonio-machado.40",
+      "theme": "learning",
+      "work": "k2.antonio-machado.machado-pyc",
+      "locator": "Proverbios y cantares, IV",
+      "original": "es",
+      "origin": [
+        "ES"
+      ],
+      "versions": {
+        "en": {
+          "text": "Our hours are minutes\nwhen we hope to know,\nand centuries when we know\nwhat can be learned.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "de": {
+          "text": "Unsere Stunden sind Minuten,\nwenn wir auf Wissen hoffen,\nund Jahrhunderte, wenn wir wissen,\nwas sich lernen lässt.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Våra timmar är minuter\nnär vi hoppas få veta,\noch sekler när vi vet\nvad som går att lära.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Nos heures sont des minutes\nquand nous espérons savoir,\net des siècles quand nous savons\nce que l’on peut apprendre.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Mūsų valandos – minutės,\nkai tikimės sužinoti,\nir amžiai, kai žinome,\nko galima išmokti.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "Nuestras horas son minutos\ncuando esperamos saber,\ny siglos cuando sabemos\nlo que se puede aprender.",
+          "source": "k2.antonio-machado.machado-pyc"
+        }
+      }
+    },
+    {
+      "id": "k2.baltasar-gracian.26",
+      "theme": "patience",
+      "work": "k2.baltasar-gracian.gracian-55",
+      "locator": "Oráculo manual, 55 (Hombre de espera)",
+      "original": "es",
+      "origin": [
+        "ES"
+      ],
+      "versions": {
+        "en": {
+          "text": "It's a sign of a noble heart dowered with patience, never to be in a hurry, never to be in a passion. First be master over yourself if you would be master over others.",
+          "source": "k2.baltasar-gracian.gracian-jacobs"
+        },
+        "de": {
+          "text": "Es zeugt von einem großen Herzen mit weitem Raum für Geduld: sich nie zu übereilen und nie zu ereifern. Sei zuerst Herr über dich selbst, dann wirst du es auch über andere sein.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Det vittnar om ett stort hjärta med gott om tålamod: att aldrig skynda sig och aldrig bli upphetsad. Var först herre över dig själv, så blir du sedan herre över andra.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "C’est la marque d’un grand cœur, riche de patience : ne jamais se hâter ni s’emporter. Qu’on soit d’abord maître de soi, et l’on le sera ensuite des autres.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Tai didelės širdies, turinčios daug kantrybės, ženklas: niekada neskubėti ir nesikarščiuoti. Pirma būk savo paties šeimininkas, tada būsi ir kitų.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "Arguye gran corazón, con ensanches de sufrimiento. Nunca apresurarse ni apasionarse. Sea uno primero señor de sí, y lo será después de los otros.",
+          "source": "k2.baltasar-gracian.gracian-55"
+        }
+      }
+    },
+    {
+      "id": "k2.baltasar-gracian.27",
+      "theme": "simplicity",
+      "work": "k2.baltasar-gracian.gracian-105",
+      "locator": "Oráculo manual, 105 (No cansar)",
+      "original": "es",
+      "origin": [
+        "ES"
+      ],
+      "versions": {
+        "en": {
+          "text": "Good things, when short, are twice as good.",
+          "source": "k2.baltasar-gracian.gracian-jacobs"
+        },
+        "de": {
+          "text": "Das Gute, wenn kurz, ist doppelt gut; und selbst das Schlechte, wenn wenig, ist nicht so schlecht.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Det goda, om det är kort, är dubbelt gott; och även det dåliga, om det är litet, är inte så dåligt.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Ce qui est bon, s’il est bref, est deux fois bon ; et même ce qui est mauvais, s’il est court, n’est pas si mauvais.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Kas gera, jei trumpa, – dvigubai gera; ir net bloga, jei jo nedaug, – ne taip bloga.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "Lo bueno, si breve, dos veces bueno; y aun lo malo, si poco, no tan malo.",
+          "source": "k2.baltasar-gracian.gracian-105"
+        }
+      }
+    },
+    {
+      "id": "k2.baltasar-gracian.28",
+      "theme": "friendship",
+      "work": "k2.baltasar-gracian.gracian-111",
+      "locator": "Oráculo manual, 111 (Tener amigos)",
+      "original": "es",
+      "origin": [
+        "ES"
+      ],
+      "versions": {
+        "en": {
+          "text": "There is no magic like a good turn, and the way to gain friendly feelings is to do friendly acts.",
+          "source": "k2.baltasar-gracian.gracian-jacobs"
+        },
+        "de": {
+          "text": "Es gibt keinen Zauber wie einen guten Dienst, und um Freundschaften zu gewinnen, ist das beste Mittel, sie zu stiften.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Det finns ingen trollkraft som en god tjänst, och för att vinna vänner är det bästa sättet att skapa vänskap.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Il n’est pas de charme tel qu’un bon service, et pour gagner des amitiés, le meilleur moyen est d’en faire.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Nėra tokių kerų kaip geras patarnavimas, o norint įgyti draugų, geriausia priemonė – patiems būti draugiškiems.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "No hay hechizo como el buen servicio, y para ganar amistades, el mejor medio es hacerlas.",
+          "source": "k2.baltasar-gracian.gracian-111"
+        }
+      }
+    },
+    {
+      "id": "k2.baltasar-gracian.29",
+      "theme": "optimism",
+      "work": "k2.baltasar-gracian.gracian-140",
+      "locator": "Oráculo manual, 140 (Topar luego con lo bueno en cada cosa)",
+      "original": "es",
+      "origin": [
+        "ES"
+      ],
+      "versions": {
+        "en": {
+          "text": "There is nothing that has no good in it, especially in books, as giving food for thought.",
+          "source": "k2.baltasar-gracian.gracian-jacobs"
+        },
+        "de": {
+          "text": "Es gibt nichts, was nicht etwas Gutes hätte, zumal wenn es ein Buch ist, um des Gedachten willen.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Det finns ingenting som inte har något gott i sig, särskilt om det är en bok, för det tänkta skull.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Il n’est rien qui n’ait quelque chose de bon, surtout si c’est un livre, pour ce qu’il donne à penser.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Nėra nieko, kas neturėtų ko nors gero, juo labiau jei tai knyga, – dėl to, kas joje apmąstyta.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "No hay cosa que no tenga algo bueno, y más si es libro, por lo pensado.",
+          "source": "k2.baltasar-gracian.gracian-140"
+        }
+      }
+    },
+    {
+      "id": "k2.baltasar-gracian.30",
+      "theme": "rest",
+      "work": "k2.baltasar-gracian.gracian-174",
+      "locator": "Oráculo manual, 174 (No vivir a prisa)",
+      "original": "es",
+      "origin": [
+        "ES"
+      ],
+      "versions": {
+        "en": {
+          "text": "To know how to separate things is to know how to enjoy them.",
+          "source": "k2.baltasar-gracian.gracian-jacobs"
+        },
+        "de": {
+          "text": "Die Dinge einteilen zu können heißt, sie genießen zu können.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Att kunna fördela tingen är att kunna njuta av dem.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Savoir répartir les choses, c’est savoir en jouir.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Mokėti paskirstyti dalykus – tai mokėti jais džiaugtis.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "El saber repartir las cosas es saberlas gozar.",
+          "source": "k2.baltasar-gracian.gracian-174"
+        }
+      }
+    },
+    {
+      "id": "k2.baltasar-gracian.31",
+      "theme": "peace",
+      "work": "k2.baltasar-gracian.gracian-192",
+      "locator": "Oráculo manual, 192 (Hombre de gran paz, hombre de mucha vida)",
+      "original": "es",
+      "origin": [
+        "ES"
+      ],
+      "versions": {
+        "en": {
+          "text": "To live, let live. Peacemakers not only live: they rule life.",
+          "source": "k2.baltasar-gracian.gracian-jacobs"
+        },
+        "de": {
+          "text": "Um zu leben, leben lassen. Die Friedfertigen leben nicht nur, sie herrschen.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "För att leva: låt leva. De fridsamma lever inte bara, de råder.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Pour vivre, laisser vivre. Les pacifiques ne vivent pas seulement : ils règnent.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Kad gyventum, leisk gyventi. Taikūs žmonės ne tik gyvena – jie viešpatauja.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "Para vivir, dejar vivir. No sólo viven los pacíficos, sino que reinan.",
+          "source": "k2.baltasar-gracian.gracian-192"
+        }
+      }
+    },
+    {
+      "id": "k2.blaise-pascal.16",
+      "theme": "understanding",
+      "work": "k2.blaise-pascal.pascal-fr-24",
+      "locator": "Pensées, article 24, 5",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "The heart has its reasons, which reason knows not, as we feel in a thousand instances.",
+          "source": "k2.blaise-pascal.pascal-kegan"
+        },
+        "de": {
+          "text": "Das Herz hat seine Gründe, die der Verstand nicht kennt; man merkt es an tausend Dingen.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Hjärtat har sina skäl som förnuftet inte känner; det vet man av tusen ting.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Le cœur a ses raisons, que la raison ne connoît point; on le sait en mille choses.",
+          "source": "k2.blaise-pascal.pascal-fr-24"
+        },
+        "lt": {
+          "text": "Širdis turi savo priežasčių, kurių protas nepažįsta; tai matome tūkstantyje dalykų.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "El corazón tiene sus razones, que la razón no conoce; se sabe en mil cosas.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "k2.blaise-pascal.17",
+      "theme": "wonder",
+      "work": "k2.blaise-pascal.pascal-fr-01",
+      "locator": "Pensées, article 1, 6",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "Man is but a reed, weakest in nature, but a reed which thinks.",
+          "source": "k2.blaise-pascal.pascal-kegan"
+        },
+        "de": {
+          "text": "Der Mensch ist nur ein Schilfrohr, das schwächste der Natur, aber ein denkendes Schilfrohr.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Människan är bara ett strå, det svagaste i naturen, men ett tänkande strå.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "L'homme n'est qu'un roseau, le plus foible de la nature, mais c'est un roseau pensant.",
+          "source": "k2.blaise-pascal.pascal-fr-01"
+        },
+        "lt": {
+          "text": "Žmogus tėra nendrė, silpniausia gamtoje, bet tai mąstanti nendrė.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "El hombre no es más que una caña, la más débil de la naturaleza, pero es una caña pensante.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "k2.blaise-pascal.18",
+      "theme": "rest",
+      "work": "k2.blaise-pascal.pascal-fr-04",
+      "locator": "Pensées, article 4",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "all the misfortunes of men arise from one thing only, that they are unable to stay quietly in their own chamber.",
+          "source": "k2.blaise-pascal.pascal-kegan"
+        },
+        "de": {
+          "text": "alles Unglück der Menschen kommt von einer einzigen Sache: dass sie nicht in Ruhe in einem Zimmer bleiben können.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "all människornas olycka kommer av en enda sak: att de inte kan stanna i stillhet i ett rum.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "tout le malheur des hommes vient d'une seule chose, qui est de ne savoir pas demeurer en repos dans une chambre.",
+          "source": "k2.blaise-pascal.pascal-fr-04"
+        },
+        "lt": {
+          "text": "visa žmonių nelaimė kyla iš vieno dalyko – kad jie nemoka ramiai pasilikti kambaryje.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "toda la desdicha de los hombres viene de una sola cosa: no saber quedarse en reposo en una habitación.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "k2.blaise-pascal.19",
+      "theme": "presence",
+      "work": "k2.blaise-pascal.pascal-fr-03",
+      "locator": "Pensées, article 3, 5",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "Thus we never live, but hope to live, and while we always lay ourselves out to be happy, it is inevitable that we can never be so.",
+          "source": "k2.blaise-pascal.pascal-kegan"
+        },
+        "de": {
+          "text": "So leben wir nie, sondern hoffen zu leben; und da wir uns immer darauf vorbereiten, glücklich zu sein, ist es unvermeidlich, dass wir es nie sind.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Så lever vi aldrig, utan hoppas att leva; och eftersom vi ständigt förbereder oss för att bli lyckliga, är det oundvikligt att vi aldrig blir det.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Ainsi nous ne vivons jamais, mais nous espérons de vivre; et, nous disposant toujours à être heureux, il est inévitable que nous ne le soyons jamais.",
+          "source": "k2.blaise-pascal.pascal-fr-03"
+        },
+        "lt": {
+          "text": "Taigi mes niekada negyvename, o tik tikimės gyventi; ir nuolat ruošdamiesi būti laimingi, neišvengiamai niekada tokie nebūname.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Así, nunca vivimos, sino que esperamos vivir; y, disponiéndonos siempre a ser felices, es inevitable que nunca lo seamos.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "k2.blaise-pascal.83",
+      "theme": "creativity",
+      "work": "k2.blaise-pascal.pascal-fr-07",
+      "locator": "Pensées, article 7, 29",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "The last thing we decide on in writing a book is what shall be the first we put in it.",
+          "source": "k2.blaise-pascal.pascal-kegan"
+        },
+        "de": {
+          "text": "Das Letzte, was man bei der Arbeit an einem Werk findet, ist, was man an den Anfang stellen muss.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Det sista man kommer fram till när man skapar ett verk är vad som ska stå först.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "La dernière chose qu'on trouve en faisant un ouvrage est de savoir celle qu'il faut mettre la première.",
+          "source": "k2.blaise-pascal.pascal-fr-07"
+        },
+        "lt": {
+          "text": "Paskutinis dalykas, kurį atrandi kurdamas kūrinį, yra tai, ką reikia dėti pirmiausia.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Lo último que se descubre al hacer una obra es saber qué hay que poner primero.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "k2.concepcion-arenal.41",
+      "theme": "clarity",
+      "work": "k2.concepcion-arenal.arenal-obrero",
+      "locator": "La instrucción del obrero",
+      "original": "es",
+      "origin": [
+        "ES"
+      ],
+      "versions": {
+        "en": {
+          "text": "Obstacles are not removed by ignoring them, but the ignorant usually take for removed the ones they do not know about.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "de": {
+          "text": "Hindernisse verschwinden nicht, indem man sie nicht kennt; aber der Unwissende hält gewöhnlich die für beseitigt, die er nicht kennt.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Hinder försvinner inte genom att man inte känner till dem, men den okunnige brukar anse att de hinder han inte känner till är borta.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Les obstacles ne disparaissent pas parce qu’on les ignore, mais l’ignorant tient d’ordinaire pour supprimés ceux qu’il ignore.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Kliūtys neišnyksta, jei apie jas nežinai, bet neišmanėlis paprastai laiko išnykusiomis tas, apie kurias nežino.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "Los obstáculos no se suprimen por ignorarlos, pero el ignorante suele dar por suprimidos los que ignora.",
+          "source": "k2.concepcion-arenal.arenal-obrero"
+        }
+      }
+    },
+    {
+      "id": "k2.concepcion-arenal.42",
+      "theme": "learning",
+      "work": "k2.concepcion-arenal.arenal-mujer1",
+      "locator": "La educación de la mujer, 1",
+      "original": "es",
+      "origin": [
+        "ES"
+      ],
+      "versions": {
+        "en": {
+          "text": "A person can be highly instructed and very badly brought up, and very well brought up without being highly instructed.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "de": {
+          "text": "Ein Mensch kann sehr gebildet und sehr schlecht erzogen sein, und sehr gut erzogen, ohne sehr gebildet zu sein.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "En människa kan vara mycket lärd och mycket illa uppfostrad, och mycket väl uppfostrad utan att vara särskilt lärd.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Un homme peut être très instruit et très mal élevé, et très bien élevé sans être très instruit.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Žmogus gali būti labai išsilavinęs ir labai blogai išauklėtas, ir labai gerai išauklėtas, nors ir nelabai išsilavinęs.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "Un hombre puede ser muy instruido y estar muy mal educado, y estar muy bien educado y no ser muy instruido.",
+          "source": "k2.concepcion-arenal.arenal-mujer1"
+        }
+      }
+    },
+    {
+      "id": "k2.esaias-tegner.44",
+      "theme": "clarity",
+      "work": "k2.esaias-tegner.tegner-epilog",
+      "locator": "Epilog, lines 160-162",
+      "original": "sv",
+      "origin": [
+        "SE"
+      ],
+      "versions": {
+        "en": {
+          "text": "What you cannot say clearly, you do not know;\nwith the thought the word is born on the lips:\nwhat is darkly said is darkly thought.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        },
+        "de": {
+          "text": "Was du nicht klar sagen kannst, das weißt du nicht;\nmit dem Gedanken wird das Wort auf den Lippen geboren:\ndas dunkel Gesagte ist das dunkel Gedachte.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        },
+        "sv": {
+          "text": "Vad du ej klart kan säga, vet du ej;\nmed tanken ordet föds på mannens läppar:\ndet dunkelt sagda är det dunkelt tänkta.",
+          "source": "k2.esaias-tegner.tegner-epilog"
+        },
+        "fr": {
+          "text": "Ce que tu ne peux dire clairement, tu ne le sais pas ;\navec la pensée le mot naît sur les lèvres :\nce qui est obscurément dit est obscurément pensé.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        },
+        "lt": {
+          "text": "Ko negali aiškiai pasakyti, to nežinai;\nsu mintimi žodis gimsta lūpose:\ntai, kas miglotai pasakyta, miglotai ir apmąstyta.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        },
+        "es": {
+          "text": "Lo que no puedes decir con claridad, no lo sabes;\ncon el pensamiento nace la palabra en los labios:\nlo oscuramente dicho es lo oscuramente pensado.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        }
+      }
+    },
+    {
+      "id": "k2.esaias-tegner.45",
+      "theme": "confidence",
+      "work": "k2.esaias-tegner.tegner-epilog",
+      "locator": "Epilog",
+      "original": "sv",
+      "origin": [
+        "SE"
+      ],
+      "versions": {
+        "en": {
+          "text": "Do not believe what listlessness whispers to you,\nthat the struggle is too high for your powers,\nand that it will be fought out well enough without you.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        },
+        "de": {
+          "text": "Glaubt nicht, was euch die Mutlosigkeit zuflüstert:\ndass der Kampf zu hoch für eure Kräfte sei\nund dass er auch ohne euch ausgefochten werde.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        },
+        "sv": {
+          "text": "Tron ej vad håglösheten viskar till er\natt striden är för hög för er förmåga,\noch att den kämpas ut väl er förutan.",
+          "source": "k2.esaias-tegner.tegner-epilog"
+        },
+        "fr": {
+          "text": "Ne croyez pas ce que l’apathie vous murmure :\nque la lutte est trop haute pour vos forces,\net qu’elle se livrera bien sans vous.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        },
+        "lt": {
+          "text": "Netikėkit tuo, ką jums šnabžda abejingumas:\nkad kova per aukšta jūsų jėgoms\nir kad ji bus iškovota ir be jūsų.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        },
+        "es": {
+          "text": "No creáis lo que os susurra la desgana:\nque la lucha es demasiado alta para vuestras fuerzas\ny que se librará muy bien sin vosotros.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        }
+      }
+    },
+    {
+      "id": "k2.esaias-tegner.46",
+      "theme": "curiosity",
+      "work": "k2.esaias-tegner.tegner-epilog",
+      "locator": "Epilog",
+      "original": "sv",
+      "origin": [
+        "SE"
+      ],
+      "versions": {
+        "en": {
+          "text": "Surely in the quiet ocean of thought\nmany unknown islands still lie,\nand many a star is mirrored there perhaps\nnot yet discovered by the searcher’s eye.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        },
+        "de": {
+          "text": "Gewiss liegen im stillen Weltmeer des Denkens\nnoch viele unbekannte Inseln,\nund mancher Stern spiegelt sich dort vielleicht,\nden des Forschers Auge noch nicht entdeckt hat.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        },
+        "sv": {
+          "text": "Helt visst i tankens stilla världshav än\ndär ligga många obekanta öar,\noch mången stjärna speglas där kanske\nej hittills upptäckt utav forskarns öga.",
+          "source": "k2.esaias-tegner.tegner-epilog"
+        },
+        "fr": {
+          "text": "Sans nul doute, dans l’océan paisible de la pensée\nbien des îles inconnues se trouvent encore,\net plus d’une étoile s’y reflète peut-être\nque l’œil du chercheur n’a pas encore découverte.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        },
+        "lt": {
+          "text": "Tikrai tyliame minties vandenyne\ndar yra daug nežinomų salų,\nir ne viena žvaigždė ten galbūt atsispindi,\ndar neatrasta tyrėjo akies.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        },
+        "es": {
+          "text": "Sin duda, en el tranquilo océano del pensamiento\nhay aún muchas islas desconocidas,\ny quizá se refleja allí más de una estrella\nque el ojo del investigador no ha descubierto todavía.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        }
+      }
+    },
+    {
+      "id": "k2.esaias-tegner.84",
+      "theme": "creativity",
+      "work": "k2.esaias-tegner.tegner-epilog",
+      "locator": "Epilog",
+      "original": "sv",
+      "origin": [
+        "SE"
+      ],
+      "versions": {
+        "en": {
+          "text": "Everything inspired strikes like lightning: it is\nthe child of a moment, but the moment\nof its effect goes on through centuries.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        },
+        "de": {
+          "text": "Alles Geniale trifft wie ein Blitz: Es ist\nein Kind des Augenblicks, doch der Augenblick\nseiner Wirkung reicht durch Jahrhunderte.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        },
+        "sv": {
+          "text": "Allt snillrikt träffar som en blixt: det är\nett ögonblickets barn, men ögonblicket\nutav dess verkan går igenom sekler.",
+          "source": "k2.esaias-tegner.tegner-epilog"
+        },
+        "fr": {
+          "text": "Tout ce qui est génial frappe comme l’éclair : c’est\nl’enfant d’un instant, mais l’instant\nde son effet traverse les siècles.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        },
+        "lt": {
+          "text": "Visa, kas genialu, trenkia kaip žaibas: tai\nakimirkos vaikas, bet jo poveikio\nakimirka tęsiasi šimtmečius.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        },
+        "es": {
+          "text": "Todo lo genial golpea como un rayo: es\nhijo de un instante, pero el instante\nde su efecto atraviesa los siglos.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        }
+      }
+    },
+    {
+      "id": "k2.friedrich-nietzsche.20",
+      "theme": "kindness",
+      "work": "k2.friedrich-nietzsche.nietzsche-ma",
+      "locator": "Menschliches, Allzumenschliches I, 589",
+      "original": "de",
+      "origin": [
+        "DE"
+      ],
+      "versions": {
+        "en": {
+          "text": "The best way to begin a day well is to think, on awakening, whether we cannot give pleasure during the day to at least one person.",
+          "source": "k2.friedrich-nietzsche.nietzsche-zimmern"
+        },
+        "de": {
+          "text": "Das beste Mittel, jeden Tag gut zu beginnen, ist: beim Erwachen daran zu denken, ob man nicht wenigstens einem Menschen an diesem Tage eine Freude machen könne.",
+          "source": "k2.friedrich-nietzsche.nietzsche-ma"
+        },
+        "sv": {
+          "text": "Det bästa sättet att börja varje dag väl är att vid uppvaknandet tänka på om man inte kan glädja åtminstone en människa den dagen.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Le meilleur moyen de bien commencer chaque journée est de se demander, au réveil, si l’on ne pourrait pas faire plaisir ce jour-là à au moins une personne.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Geriausias būdas gerai pradėti kiekvieną dieną – pabudus pagalvoti, ar negalėtum tą dieną nudžiuginti bent vieno žmogaus.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "El mejor modo de empezar bien cada día es pensar, al despertar, si no se podría alegrar ese día al menos a una persona.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "k2.friedrich-nietzsche.21",
+      "theme": "clarity",
+      "work": "k2.friedrich-nietzsche.nietzsche-ma",
+      "locator": "Menschliches, Allzumenschliches I, 483",
+      "original": "de",
+      "origin": [
+        "DE"
+      ],
+      "versions": {
+        "en": {
+          "text": "Convictions are more dangerous enemies of truth than lies.",
+          "source": "k2.friedrich-nietzsche.nietzsche-zimmern"
+        },
+        "de": {
+          "text": "Ueberzeugungen sind gefährlichere Feinde der Wahrheit, als Lügen.",
+          "source": "k2.friedrich-nietzsche.nietzsche-ma"
+        },
+        "sv": {
+          "text": "Övertygelser är farligare fiender till sanningen än lögner.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Les convictions sont des ennemies de la vérité plus dangereuses que les mensonges.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Įsitikinimai yra pavojingesni tiesos priešai nei melas.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "Las convicciones son enemigas de la verdad más peligrosas que las mentiras.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "k2.friedrich-nietzsche.22",
+      "theme": "friendship",
+      "work": "k2.friedrich-nietzsche.nietzsche-ma",
+      "locator": "Menschliches, Allzumenschliches I, 499",
+      "original": "de",
+      "origin": [
+        "DE"
+      ],
+      "versions": {
+        "en": {
+          "text": "Fellowship in joy, and, not sympathy in sorrow, makes people friends.",
+          "source": "k2.friedrich-nietzsche.nietzsche-zimmern"
+        },
+        "de": {
+          "text": "Mitfreude, nicht Mitleiden, macht den Freund.",
+          "source": "k2.friedrich-nietzsche.nietzsche-ma"
+        },
+        "sv": {
+          "text": "Medglädje, inte medlidande, gör vännen.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "C’est la joie partagée, et non la compassion, qui fait l’ami.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Draugą daro bendras džiaugsmas, o ne užuojauta.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "La alegría compartida, no la compasión, hace al amigo.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      },
+      "corrections": [
+        {
+          "printed": "Mit Freude, nicht",
+          "reads": "Mitfreude, nicht"
+        }
+      ]
+    },
+    {
+      "id": "k2.friedrich-nietzsche.23",
+      "theme": "forgiveness",
+      "work": "k2.friedrich-nietzsche.nietzsche-ma",
+      "locator": "Menschliches, Allzumenschliches I, 292",
+      "original": "de",
+      "origin": [
+        "DE"
+      ],
+      "versions": {
+        "en": {
+          "text": "Throw off the displeasure at your nature, forgive yourself your own individuality, for in any case you have in yourself a ladder with a hundred steps upon which you can mount to knowledge.",
+          "source": "k2.friedrich-nietzsche.nietzsche-zimmern"
+        },
+        "de": {
+          "text": "Wirf das Missvergnügen über dein Wesen ab, verzeihe dir dein eignes Ich, denn in jedem Falle hast du an dir eine Leiter mit hundert Sprossen, auf welchen du zur Erkenntniss steigen kannst.",
+          "source": "k2.friedrich-nietzsche.nietzsche-ma"
+        },
+        "sv": {
+          "text": "Kasta av dig missnöjet med ditt väsen, förlåt dig ditt eget jag, ty du har i alla fall i dig en stege med hundra steg som du kan stiga upp till insikt på.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Rejette le mécontentement de ta nature, pardonne-toi ton propre moi, car tu as en tout cas en toi une échelle de cent échelons par lesquels tu peux monter à la connaissance.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Nusimesk nepasitenkinimą savo prigimtimi, atleisk sau savo paties „aš“, nes bet kuriuo atveju turi savyje kopėčias su šimtu skersinių, kuriomis gali kopti į pažinimą.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "Arroja el descontento con tu naturaleza, perdónate tu propio yo, pues en todo caso tienes en ti una escalera de cien peldaños por la que puedes subir al conocimiento.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "k2.friedrich-nietzsche.24",
+      "theme": "understanding",
+      "work": "k2.friedrich-nietzsche.nietzsche-ma",
+      "locator": "Menschliches, Allzumenschliches I, 624",
+      "original": "de",
+      "origin": [
+        "DE"
+      ],
+      "versions": {
+        "en": {
+          "text": "Every one has his good day, when he finds his higher self; and true humanity demands that a person shall be estimated according to this state and not according to his work-days of constraint and bondage.",
+          "source": "k2.friedrich-nietzsche.nietzsche-zimmern"
+        },
+        "de": {
+          "text": "Ein jeder hat seinen guten Tag, wo er sein höheres Selbst findet; und die wahre Humanität verlangt, jemanden nur nach diesem Zustande und nicht nach den Werktagen der Unfreiheit und Knechtung zu schätzen.",
+          "source": "k2.friedrich-nietzsche.nietzsche-ma"
+        },
+        "sv": {
+          "text": "Var och en har sin goda dag, då han finner sitt högre jag; och sann mänsklighet kräver att man bedömer någon bara efter detta tillstånd och inte efter ofrihetens och träldomens vardagar.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Chacun a son bon jour, où il trouve son moi supérieur ; et la vraie humanité exige qu’on n’estime quelqu’un que d’après cet état, et non d’après ses jours ouvrables de contrainte et de servitude.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Kiekvienas turi savo gerą dieną, kai randa savo aukštesnįjį „aš“; ir tikras žmoniškumas reikalauja vertinti žmogų tik pagal šią būseną, o ne pagal nelaisvės ir vergovės darbadienius.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "Cada cual tiene su día bueno, en que encuentra su yo superior; y la verdadera humanidad exige juzgar a alguien solo según ese estado y no según sus días laborables de sujeción y servidumbre.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "k2.friedrich-nietzsche.25",
+      "theme": "resilience",
+      "work": "k2.friedrich-nietzsche.nietzsche-gd",
+      "locator": "Götzen-Dämmerung, Sprüche und Pfeile 8",
+      "original": "de",
+      "origin": [
+        "DE"
+      ],
+      "versions": {
+        "en": {
+          "text": "What does not kill me makes me stronger.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "de": {
+          "text": "Was mich nicht umbringt, macht mich stärker.",
+          "source": "k2.friedrich-nietzsche.nietzsche-gd"
+        },
+        "sv": {
+          "text": "Det som inte dödar mig gör mig starkare.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Ce qui ne me tue pas me rend plus fort.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Kas manęs nenužudo, padaro mane stipresnį.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "Lo que no me mata me hace más fuerte.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "k2.gustavo-adolfo-becquer.43",
+      "theme": "wonder",
+      "work": "k2.gustavo-adolfo-becquer.becquer-iv",
+      "locator": "Rimas, IV",
+      "original": "es",
+      "origin": [
+        "ES"
+      ],
+      "versions": {
+        "en": {
+          "text": "Do not say that, its treasure spent\nand lacking themes, the lyre has fallen silent:\nthere may be no poets; but there will always\nbe poetry.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "de": {
+          "text": "Sagt nicht, die Leier sei verstummt,\nihr Schatz erschöpft, aus Mangel an Stoff:\nmag es keine Dichter geben – doch immer\nwird es Poesie geben.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Säg inte att lyran tystnat,\nmed skatten uttömd, i brist på ämnen:\ndet kan finnas inga poeter; men alltid\nkommer det att finnas poesi.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Ne dites pas que, son trésor épuisé,\nfaute de sujets, la lyre s’est tue :\nil pourra ne plus y avoir de poètes ; mais toujours\nil y aura de la poésie.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Nesakykit, kad, išsėmusi lobį\nir stokodama temų, lyra nutilo:\ngali nebūti poetų, bet visada\nbus poezijos.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "No digais que agotado su tesoro,\nde asuntos falta, enmudeció la lira:\npodrá no haber poetas; pero siempre\nhabrá poesía.",
+          "source": "k2.gustavo-adolfo-becquer.becquer-iv"
+        }
+      }
+    },
+    {
+      "id": "k2.jean-de-la-bruyere.10",
+      "theme": "generosity",
+      "work": "k2.jean-de-la-bruyere.labruyere-fr",
+      "locator": "Du cœur, 41",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "However disinterested we may be with regard to those we love, we must sometimes constrain ourselves for their sake, and have the generosity to accept gifts.",
+          "source": "k2.jean-de-la-bruyere.labruyere-vanlaun"
+        },
+        "de": {
+          "text": "Wie uneigennützig man gegenüber denen, die man liebt, auch sein mag, man muss sich ihnen zuliebe manchmal überwinden und die Großzügigkeit haben, zu empfangen.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Hur osjälvisk man än är mot dem man älskar, måste man ibland tvinga sig för deras skull och ha generositeten att ta emot.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Quelque désintéressement qu'on ait à l'égard de ceux qu'on aime, il faut quelquefois se contraindre pour eux, et avoir la générosité de recevoir.",
+          "source": "k2.jean-de-la-bruyere.labruyere-fr"
+        },
+        "lt": {
+          "text": "Kad ir kokie nesavanaudiški būtume tiems, kuriuos mylime, kartais dėl jų turime save prispausti ir turėti dosnumo priimti.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Por desinteresado que uno sea con quienes ama, a veces hay que hacerse violencia por ellos y tener la generosidad de recibir.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "k2.jean-de-la-bruyere.6",
+      "theme": "joy",
+      "work": "k2.jean-de-la-bruyere.labruyere-fr",
+      "locator": "Du cœur, 63",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "We must laugh before we are happy, or else we may die before ever having laughed at all.",
+          "source": "k2.jean-de-la-bruyere.labruyere-vanlaun"
+        },
+        "de": {
+          "text": "Man muss lachen, bevor man glücklich ist, aus Furcht, zu sterben, ohne gelacht zu haben.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Man måste skratta innan man är lycklig, av fruktan att dö utan att ha skrattat.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Il faut rire avant que d'être heureux, de peur de mourir sans avoir ri.",
+          "source": "k2.jean-de-la-bruyere.labruyere-fr"
+        },
+        "lt": {
+          "text": "Reikia juoktis dar prieš tampant laimingam, kad nenumirtum taip ir nepasijuokęs.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Hay que reír antes de ser feliz, por miedo a morir sin haber reído.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "k2.jean-de-la-bruyere.7",
+      "theme": "presence",
+      "work": "k2.jean-de-la-bruyere.labruyere-fr",
+      "locator": "Du cœur, 23",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "To be in the company of those whom we love satisfies us; it does not signify whether we dream of them, speak or not speak to them, think of them or think of indifferent things, as long as we are near them.",
+          "source": "k2.jean-de-la-bruyere.labruyere-vanlaun"
+        },
+        "de": {
+          "text": "Mit Menschen zusammen zu sein, die man liebt, das genügt; träumen, mit ihnen sprechen, nicht mit ihnen sprechen, an sie denken, an gleichgültigere Dinge denken, aber in ihrer Nähe – alles ist gleich.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Att vara med människor man älskar, det räcker; att drömma, tala med dem, inte tala med dem, tänka på dem, tänka på likgiltigare ting, men nära dem – allt är detsamma.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Être avec des gens qu'on aime, cela suffit; rêver, leur parler, ne leur parler point, penser à eux, penser à des choses plus indifférentes, mais auprès d'eux, tout est égal.",
+          "source": "k2.jean-de-la-bruyere.labruyere-fr"
+        },
+        "lt": {
+          "text": "Būti su žmonėmis, kuriuos myli, – to ir gana; svajoti, kalbėtis su jais, nekalbėti, galvoti apie juos ar apie visai kitus dalykus, bet būnant šalia jų, – viskas vienodai gera.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Estar con la gente a la que uno quiere basta; soñar, hablarles, no hablarles, pensar en ellos, pensar en cosas más indiferentes, pero junto a ellos, todo da igual.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "k2.jean-de-la-bruyere.8",
+      "theme": "humility",
+      "work": "k2.jean-de-la-bruyere.labruyere-fr",
+      "locator": "Du mérite personnel, 17",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "Modesty is to merit what shade is to figures in a picture; it gives it strength and makes it stand out.",
+          "source": "k2.jean-de-la-bruyere.labruyere-vanlaun"
+        },
+        "de": {
+          "text": "Die Bescheidenheit ist dem Verdienst, was die Schatten den Figuren auf einem Gemälde sind: Sie verleiht ihm Kraft und Tiefe.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Blygsamheten är för förtjänsten vad skuggorna är för figurerna i en målning: den ger den kraft och djup.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "La modestie est au mérite ce que les ombres sont aux figures dans un tableau: elle lui donne de la force et du relief.",
+          "source": "k2.jean-de-la-bruyere.labruyere-fr"
+        },
+        "lt": {
+          "text": "Kuklumas nuopelnui yra tas pats, kas šešėliai figūroms paveiksle: jis suteikia jam jėgos ir reljefo.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "La modestia es al mérito lo que las sombras son a las figuras de un cuadro: le da fuerza y relieve.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "k2.jean-de-la-bruyere.9",
+      "theme": "friendship",
+      "work": "k2.jean-de-la-bruyere.labruyere-fr",
+      "locator": "Du cœur, 4",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "Time, which strengthens friendship, weakens love.",
+          "source": "k2.jean-de-la-bruyere.labruyere-vanlaun"
+        },
+        "de": {
+          "text": "Die Zeit, die Freundschaften stärkt, schwächt die Liebe.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Tiden, som stärker vänskapen, försvagar kärleken.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Le temps, qui fortifie les amitiés, affaiblit l'amour.",
+          "source": "k2.jean-de-la-bruyere.labruyere-fr"
+        },
+        "lt": {
+          "text": "Laikas, kuris stiprina draugystę, silpnina meilę.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "El tiempo, que fortalece las amistades, debilita el amor.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "k2.johann-wolfgang-von-goet.0",
+      "theme": "creativity",
+      "work": "k2.johann-wolfgang-von-goet.goethe-wj2",
+      "locator": "Betrachtungen im Sinne der Wanderer; Saunders no. 1",
+      "original": "de",
+      "origin": [
+        "DE"
+      ],
+      "versions": {
+        "en": {
+          "text": "There is nothing worth thinking but it has been thought before; we must only try to think it again.",
+          "source": "k2.johann-wolfgang-von-goet.goethe-saunders"
+        },
+        "de": {
+          "text": "Alles Gescheite ist schon gedacht worden, man muß nur versuchen, es noch einmal zu denken.",
+          "source": "k2.johann-wolfgang-von-goet.goethe-wj2"
+        },
+        "sv": {
+          "text": "Allt klokt är redan tänkt, man måste bara försöka tänka det en gång till.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Tout ce qui est sensé a déjà été pensé ; il faut seulement essayer de le penser encore une fois.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Viskas, kas išmintinga, jau buvo apmąstyta; reikia tik pabandyti tai apmąstyti dar kartą.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "Todo lo sensato ya ha sido pensado; solo hay que intentar pensarlo una vez más.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "k2.johann-wolfgang-von-goet.1",
+      "theme": "clarity",
+      "work": "k2.johann-wolfgang-von-goet.goethe-wj2",
+      "locator": "Betrachtungen im Sinne der Wanderer; Saunders no. 2",
+      "original": "de",
+      "origin": [
+        "DE"
+      ],
+      "versions": {
+        "en": {
+          "text": "How can a man come to know himself? Never by thinking, but by doing. Try to do your duty, and you will know at once what you are worth.",
+          "source": "k2.johann-wolfgang-von-goet.goethe-saunders"
+        },
+        "de": {
+          "text": "Wie kann man sich selbst kennen lernen? Durch Betrachten niemals, wohl aber durch Handeln. Versuche deine Pflicht zu tun, und du weißt gleich, was an dir ist.",
+          "source": "k2.johann-wolfgang-von-goet.goethe-wj2"
+        },
+        "sv": {
+          "text": "Hur kan man lära känna sig själv? Aldrig genom betraktande, men väl genom handling. Försök göra din plikt, så vet du genast vad du går för.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Comment peut-on apprendre à se connaître soi-même ? Jamais par la contemplation, mais bien par l’action. Essaie de faire ton devoir, et tu sauras aussitôt ce que tu vaux.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Kaip galima pažinti save? Niekada ne stebint, o veikiant. Pabandyk atlikti savo pareigą, ir tuoj sužinosi, ko esi vertas.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "¿Cómo puede uno llegar a conocerse a sí mismo? Nunca contemplando, pero sí actuando. Intenta cumplir tu deber y sabrás enseguida lo que hay en ti.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "k2.johann-wolfgang-von-goet.2",
+      "theme": "self_respect",
+      "work": "k2.johann-wolfgang-von-goet.goethe-wj2",
+      "locator": "Betrachtungen im Sinne der Wanderer; Saunders no. 20",
+      "original": "de",
+      "origin": [
+        "DE"
+      ],
+      "versions": {
+        "en": {
+          "text": "It is a great error to take oneself for more than one is, or for less than one is worth.",
+          "source": "k2.johann-wolfgang-von-goet.goethe-saunders"
+        },
+        "de": {
+          "text": "Ein großer Fehler: daß man sich mehr dünkt, als man ist, und sich weniger schätzt, als man wert ist.",
+          "source": "k2.johann-wolfgang-von-goet.goethe-wj2"
+        },
+        "sv": {
+          "text": "Ett stort fel: att man tror sig vara mer än man är, och värderar sig lägre än man är värd.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Une grande faute : se croire plus qu’on n’est, et s’estimer moins qu’on ne vaut.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Didelė klaida – laikyti save daugiau, nei esi, ir vertinti save mažiau, nei esi vertas.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "Un gran error: creerse más de lo que uno es y estimarse menos de lo que uno vale.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "k2.johann-wolfgang-von-goet.3",
+      "theme": "connection",
+      "work": "k2.johann-wolfgang-von-goet.goethe-wj2",
+      "locator": "Betrachtungen im Sinne der Wanderer; Saunders no. 34",
+      "original": "de",
+      "origin": [
+        "DE"
+      ],
+      "versions": {
+        "en": {
+          "text": "A man is really alive only when he delights in the good-will of others.",
+          "source": "k2.johann-wolfgang-von-goet.goethe-saunders"
+        },
+        "de": {
+          "text": "Man ist nur eigentlich lebendig, wenn man sich des Wohlwollens andrer freut.",
+          "source": "k2.johann-wolfgang-von-goet.goethe-wj2"
+        },
+        "sv": {
+          "text": "Man är egentligen levande bara när man gläds åt andras välvilja.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "On n’est vraiment vivant que lorsqu’on se réjouit de la bienveillance des autres.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Iš tiesų gyvas esi tik tada, kai džiaugiesi kitų geranoriškumu.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "Uno solo está verdaderamente vivo cuando se alegra de la benevolencia de los demás.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "k2.johann-wolfgang-von-goet.4",
+      "theme": "learning",
+      "work": "k2.johann-wolfgang-von-goet.goethe-wj3",
+      "locator": "Aus Makariens Archiv; Saunders no. 324",
+      "original": "de",
+      "origin": [
+        "DE"
+      ],
+      "versions": {
+        "en": {
+          "text": "It is not enough to know, we must also apply; it is not enough to will, we must also do.",
+          "source": "k2.johann-wolfgang-von-goet.goethe-saunders"
+        },
+        "de": {
+          "text": "Es ist nicht genug, zu wissen, man muß auch anwenden; es ist nicht genug, zu wollen, man muß auch tun.",
+          "source": "k2.johann-wolfgang-von-goet.goethe-wj3"
+        },
+        "sv": {
+          "text": "Det är inte nog att veta, man måste också tillämpa; det är inte nog att vilja, man måste också handla.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Il ne suffit pas de savoir, il faut aussi appliquer ; il ne suffit pas de vouloir, il faut aussi agir.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Neužtenka žinoti – reikia ir pritaikyti; neužtenka norėti – reikia ir daryti.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "No basta saber, hay que aplicar; no basta querer, hay que hacer.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "k2.johann-wolfgang-von-goet.5",
+      "theme": "optimism",
+      "work": "k2.johann-wolfgang-von-goet.goethe-wj2",
+      "locator": "Betrachtungen im Sinne der Wanderer; Saunders no. 28",
+      "original": "de",
+      "origin": [
+        "DE"
+      ],
+      "versions": {
+        "en": {
+          "text": "Love of truth shows itself in this, that a man knows how to find and value the good in everything.",
+          "source": "k2.johann-wolfgang-von-goet.goethe-saunders"
+        },
+        "de": {
+          "text": "Wahrheitsliebe zeigt sich darin, daß man überall das Gute zu finden und zu schätzen weiß.",
+          "source": "k2.johann-wolfgang-von-goet.goethe-wj2"
+        },
+        "sv": {
+          "text": "Sanningskärlek visar sig i att man överallt förmår finna och uppskatta det goda.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "L’amour de la vérité se montre en ceci : savoir trouver et apprécier partout ce qui est bon.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Tiesos meilė pasireiškia tuo, kad visur moki rasti ir įvertinti tai, kas gera.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "El amor a la verdad se muestra en saber encontrar y apreciar lo bueno en todas partes.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "k2.joseph-joubert.65",
+      "theme": "flexibility",
+      "work": "k2.joseph-joubert.joubert-fr",
+      "locator": "Pensées, titre VIII",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "We should always keep open and free a corner of our head in which to make room for the opinions of our friends.",
+          "source": "k2.joseph-joubert.joubert-attwell"
+        },
+        "de": {
+          "text": "Man muss im Kopf immer eine offene und freie Ecke haben, um den Meinungen seiner Freunde dort einen Platz zu geben und sie im Vorübergehen zu beherbergen.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Man bör alltid ha en öppen och fri vrå i huvudet, för att ge plats åt sina vänners åsikter och hysa dem i förbigående.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Il faut toujours avoir dans la tête un coin ouvert et libre, pour y donner une place aux opinions de ses amis, et les y loger en passant.",
+          "source": "k2.joseph-joubert.joubert-fr"
+        },
+        "lt": {
+          "text": "Galvoje visada reikia turėti atvirą ir laisvą kampelį, kad jame rastų vietos draugų nuomonės ir galėtų ten apsistoti.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Hay que tener siempre en la cabeza un rincón abierto y libre, para dar cabida a las opiniones de los amigos y alojarlas al pasar.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "k2.joseph-joubert.66",
+      "theme": "kindness",
+      "work": "k2.joseph-joubert.joubert-fr",
+      "locator": "Pensées, titre VIII",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "Politeness is the flower of humanity. He who is not polite enough is not human enough.",
+          "source": "k2.joseph-joubert.joubert-attwell"
+        },
+        "de": {
+          "text": "Die Höflichkeit ist die Blüte der Menschlichkeit. Wer nicht höflich genug ist, ist nicht menschlich genug.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Artigheten är mänsklighetens blomma. Den som inte är artig nog är inte mänsklig nog.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "La politesse est la fleur de l'humanité. Qui n'est pas assez poli, n'est pas assez humain.",
+          "source": "k2.joseph-joubert.joubert-fr"
+        },
+        "lt": {
+          "text": "Mandagumas – žmoniškumo žiedas. Kas nepakankamai mandagus, tas nepakankamai žmogiškas.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "La cortesía es la flor de la humanidad. Quien no es bastante cortés no es bastante humano.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      },
+      "corrections": [
+        {
+          "printed": "DOLITENESS is",
+          "reads": "Politeness is"
+        }
+      ]
+    },
+    {
+      "id": "k2.joseph-joubert.67",
+      "theme": "learning",
+      "work": "k2.joseph-joubert.joubert-fr",
+      "locator": "Pensées, titre XIX",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "To teach is to learn twice.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "de": {
+          "text": "Lehren heißt zweimal lernen.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Att undervisa är att lära två gånger.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Enseigner, c'est apprendre deux fois.",
+          "source": "k2.joseph-joubert.joubert-fr"
+        },
+        "lt": {
+          "text": "Mokyti – tai mokytis du kartus.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Enseñar es aprender dos veces.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "k2.joseph-joubert.68",
+      "theme": "understanding",
+      "work": "k2.joseph-joubert.joubert-fr",
+      "locator": "Pensées, titre VIII",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "The aim of an argument or a discussion should not be victory, but improvement.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "de": {
+          "text": "Das Ziel eines Streits oder einer Diskussion soll nicht der Sieg sein, sondern die Verbesserung.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Målet med en tvist eller en diskussion bör inte vara seger, utan förbättring.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Le but de la dispute ou de la discussion ne doit pas être la victoire, mais l'amélioration.",
+          "source": "k2.joseph-joubert.joubert-fr"
+        },
+        "lt": {
+          "text": "Ginčo ar diskusijos tikslas turi būti ne pergalė, o pagerėjimas.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "El fin de la disputa o de la discusión no debe ser la victoria, sino la mejora.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "k2.joseph-joubert.69",
+      "theme": "growth",
+      "work": "k2.joseph-joubert.joubert-fr",
+      "locator": "Pensées, titre XIX",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "Children have more need of models than of critics.",
+          "source": "k2.joseph-joubert.joubert-attwell"
+        },
+        "de": {
+          "text": "Kinder brauchen mehr Vorbilder als Kritiker.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Barn behöver förebilder mer än kritiker.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Les enfants ont plus besoin de modèles que de critiques.",
+          "source": "k2.joseph-joubert.joubert-fr"
+        },
+        "lt": {
+          "text": "Vaikams labiau reikia pavyzdžių nei kritikų.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Los niños necesitan más modelos que críticos.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "k2.lithuanian-proverb.52",
+      "theme": "patience",
+      "work": "k2.lithuanian-proverb.lt-patarles",
+      "locator": "Lietuvių patarlės, A",
+      "original": "lt",
+      "origin": [
+        "LT"
+      ],
+      "versions": {
+        "en": {
+          "text": "A stone is patient, but a person is more patient still.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "de": {
+          "text": "Der Stein ist geduldig, doch der Mensch ist noch geduldiger.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "sv": {
+          "text": "Stenen är tålig, men människan är ännu tåligare.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "fr": {
+          "text": "La pierre est patiente, mais l’homme l’est plus encore.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "lt": {
+          "text": "Akmuo kantrus, o žmogus – dar kantresnis.",
+          "source": "k2.lithuanian-proverb.lt-patarles"
+        },
+        "es": {
+          "text": "La piedra es paciente, pero el hombre lo es todavía más.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        }
+      }
+    },
+    {
+      "id": "k2.lithuanian-proverb.53",
+      "theme": "perseverance",
+      "work": "k2.lithuanian-proverb.lt-patarles",
+      "locator": "Lietuvių patarlės, B",
+      "original": "lt",
+      "origin": [
+        "LT"
+      ],
+      "versions": {
+        "en": {
+          "text": "Without patience there is no strength.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "de": {
+          "text": "Ohne Geduld keine Kraft.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "sv": {
+          "text": "Utan tålamod ingen styrka.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "fr": {
+          "text": "Sans patience, point de puissance.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "lt": {
+          "text": "Be kantrybės nėra galybės.",
+          "source": "k2.lithuanian-proverb.lt-patarles"
+        },
+        "es": {
+          "text": "Sin paciencia no hay fuerza.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        }
+      }
+    },
+    {
+      "id": "k2.lithuanian-proverb.54",
+      "theme": "learning",
+      "work": "k2.lithuanian-proverb.lt-patarles",
+      "locator": "Lietuvių patarlės, A",
+      "original": "lt",
+      "origin": [
+        "LT"
+      ],
+      "versions": {
+        "en": {
+          "text": "You will live a whole lifetime still learning.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "de": {
+          "text": "Ein ganzes Leben lang lernt man.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "sv": {
+          "text": "Hela livet lever man och lär.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "fr": {
+          "text": "On passe toute sa vie à apprendre.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "lt": {
+          "text": "Amžių pragyvensi besimokydamas.",
+          "source": "k2.lithuanian-proverb.lt-patarles"
+        },
+        "es": {
+          "text": "Toda la vida se vive aprendiendo.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        }
+      }
+    },
+    {
+      "id": "k2.lithuanian-proverb.55",
+      "theme": "joy",
+      "work": "k2.lithuanian-proverb.lt-patarles",
+      "locator": "Lietuvių patarlės, D",
+      "original": "lt",
+      "origin": [
+        "LT"
+      ],
+      "versions": {
+        "en": {
+          "text": "A song shortens the day, a song lightens the work.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "de": {
+          "text": "Ein Lied verkürzt den Tag, ein Lied erleichtert die Arbeit.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "sv": {
+          "text": "En sång gör dagen kort, en sång gör arbetet lätt.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "fr": {
+          "text": "La chanson raccourcit le jour, la chanson allège le travail.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "lt": {
+          "text": "Daina dieną trumpina, daina darbą lengvina.",
+          "source": "k2.lithuanian-proverb.lt-patarles"
+        },
+        "es": {
+          "text": "La canción acorta el día, la canción aligera el trabajo.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        }
+      }
+    },
+    {
+      "id": "k2.lithuanian-proverb.56",
+      "theme": "perseverance",
+      "work": "k2.lithuanian-proverb.lt-patarles",
+      "locator": "Lietuvių patarlės, D",
+      "original": "lt",
+      "origin": [
+        "LT"
+      ],
+      "versions": {
+        "en": {
+          "text": "The roots of work are bitter, but its fruits are sweet.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "de": {
+          "text": "Die Wurzeln der Arbeit sind bitter, doch ihre Früchte sind süß.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "sv": {
+          "text": "Arbetets rötter är bittra, men dess frukter är söta.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "fr": {
+          "text": "Les racines du travail sont amères, mais ses fruits sont doux.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "lt": {
+          "text": "Darbo šaknys karčios, bet jo vaisiai saldūs.",
+          "source": "k2.lithuanian-proverb.lt-patarles"
+        },
+        "es": {
+          "text": "Las raíces del trabajo son amargas, pero sus frutos son dulces.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        }
+      }
+    },
+    {
+      "id": "k2.lithuanian-proverb.57",
+      "theme": "friendship",
+      "work": "k2.lithuanian-proverb.lt-patarles",
+      "locator": "Lietuvių patarlės, A",
+      "original": "lt",
+      "origin": [
+        "LT"
+      ],
+      "versions": {
+        "en": {
+          "text": "You know a horse on the journey, and a friend in trouble.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "de": {
+          "text": "Das Pferd erkennt man auf der Reise, den Freund in der Not.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "sv": {
+          "text": "Hästen känner man på resan, och vännen i nöden.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "fr": {
+          "text": "On connaît le cheval en voyage, et l’ami dans le malheur.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "lt": {
+          "text": "Arklį pažinsi kelionėj, o draugą – bėdoj.",
+          "source": "k2.lithuanian-proverb.lt-patarles"
+        },
+        "es": {
+          "text": "Al caballo se le conoce en el viaje, y al amigo en la desgracia.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        }
+      }
+    },
+    {
+      "id": "k2.lithuanian-proverb.58",
+      "theme": "generosity",
+      "work": "k2.lithuanian-proverb.lt-patarles",
+      "locator": "Lietuvių patarlės, D",
+      "original": "lt",
+      "origin": [
+        "LT"
+      ],
+      "versions": {
+        "en": {
+          "text": "When you do people good, do not wait for a return.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "de": {
+          "text": "Wenn du den Menschen Gutes tust, erwarte keine Gegenleistung.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "sv": {
+          "text": "När du gör människor gott, vänta inte på gentjänst.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "fr": {
+          "text": "Quand tu fais du bien aux gens, n’en attends pas de retour.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "lt": {
+          "text": "Darydamas žmonėms ką gera, nelauk atsigeravimo.",
+          "source": "k2.lithuanian-proverb.lt-patarles"
+        },
+        "es": {
+          "text": "Cuando hagas el bien a la gente, no esperes nada a cambio.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        }
+      }
+    },
+    {
+      "id": "k2.luc-de-clapiers-marquis-.70",
+      "theme": "creativity",
+      "work": "k2.luc-de-clapiers-marquis-.vauvenargues-fr",
+      "locator": "Réflexions et maximes, 127",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "Great thoughts come from the heart.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "de": {
+          "text": "Große Gedanken kommen aus dem Herzen.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Stora tankar kommer från hjärtat.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Les grandes pensées viennent du cœur.",
+          "source": "k2.luc-de-clapiers-marquis-.vauvenargues-fr"
+        },
+        "lt": {
+          "text": "Didžios mintys ateina iš širdies.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Los grandes pensamientos vienen del corazón.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "k2.luc-de-clapiers-marquis-.71",
+      "theme": "patience",
+      "work": "k2.luc-de-clapiers-marquis-.vauvenargues-fr",
+      "locator": "Réflexions et maximes, 251",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "Patience is the art of hoping.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "de": {
+          "text": "Geduld ist die Kunst zu hoffen.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Tålamod är konsten att hoppas.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "La patience est l'art d'espérer.",
+          "source": "k2.luc-de-clapiers-marquis-.vauvenargues-fr"
+        },
+        "lt": {
+          "text": "Kantrybė – tai menas tikėtis.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "La paciencia es el arte de esperar.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "k2.luc-de-clapiers-marquis-.72",
+      "theme": "courage",
+      "work": "k2.luc-de-clapiers-marquis-.vauvenargues-fr",
+      "locator": "Réflexions et maximes, 142",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "To carry out great things, one must live as if one were never going to die.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "de": {
+          "text": "Um große Dinge auszuführen, muss man leben, als ob man nie sterben müsste.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "För att utföra stora ting måste man leva som om man aldrig skulle dö.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Pour exécuter de grandes choses, il faut vivre comme si on ne devait jamais mourir.",
+          "source": "k2.luc-de-clapiers-marquis-.vauvenargues-fr"
+        },
+        "lt": {
+          "text": "Norint nuveikti didelių darbų, reikia gyventi taip, lyg niekada nemirtum.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Para llevar a cabo grandes cosas, hay que vivir como si nunca se fuera a morir.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "k2.luc-de-clapiers-marquis-.73",
+      "theme": "presence",
+      "work": "k2.luc-de-clapiers-marquis-.vauvenargues-fr",
+      "locator": "Réflexions et maximes, 143",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "The thought of death deceives us, for it makes us forget to live.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "de": {
+          "text": "Der Gedanke an den Tod täuscht uns, denn er lässt uns vergessen zu leben.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Tanken på döden bedrar oss, ty den får oss att glömma att leva.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "La pensée de la mort nous trompe, car elle nous fait oublier de vivre.",
+          "source": "k2.luc-de-clapiers-marquis-.vauvenargues-fr"
+        },
+        "lt": {
+          "text": "Mintis apie mirtį mus apgauna, nes priverčia pamiršti gyventi.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "El pensamiento de la muerte nos engaña, pues nos hace olvidar vivir.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "k2.luc-de-clapiers-marquis-.74",
+      "theme": "trust",
+      "work": "k2.luc-de-clapiers-marquis-.vauvenargues-fr",
+      "locator": "Réflexions et maximes, 128",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "Good instinct has no need of reason, but it gives it.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "de": {
+          "text": "Der gute Instinkt braucht die Vernunft nicht, aber er gibt sie.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Den goda instinkten behöver inte förnuftet, men den ger det.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Le bon instinct n'a pas besoin de la raison, mais il la donne.",
+          "source": "k2.luc-de-clapiers-marquis-.vauvenargues-fr"
+        },
+        "lt": {
+          "text": "Geram instinktui protas nereikalingas, bet jis protą suteikia.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "El buen instinto no necesita de la razón, pero la da.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "k2.maironis-jonas-maciulis.59",
+      "theme": "change",
+      "work": "k2.maironis-jonas-maciulis.maironis-upe",
+      "locator": "Nebeužtvenksi upės, stanza 1",
+      "original": "lt",
+      "origin": [
+        "LT"
+      ],
+      "versions": {
+        "en": {
+          "text": "You can no longer dam the river’s flow,\nthough it may go its way slowly;\nyou can no longer hold back what is rising anew,\nthough you may fear to greet it.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "de": {
+          "text": "Du dämmst den Lauf des Flusses nicht mehr ein,\nmag er auch langsam seines Weges gehen;\ndu hältst das neue Aufsteigen nicht mehr auf,\nauch wenn dir bangt, es zu begrüßen.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "sv": {
+          "text": "Du dämmer inte längre flodens lopp,\näven om den går sin väg sakta;\ndu håller inte längre tillbaka det nya som reser sig,\näven om du räds att hälsa det.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "fr": {
+          "text": "Tu n’endigueras plus le cours du fleuve,\nmême s’il s’en va lentement ;\ntu ne retiendras plus l’essor nouveau,\nmême s’il te fait peur de l’accueillir.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "lt": {
+          "text": "Nebeužtvenksi upės bėgimo,\nNorint sau eitų ji pamažu;\nNebsulaikysi naujo kilimo,\nNors jį pasveikint tau ir baisu.",
+          "source": "k2.maironis-jonas-maciulis.maironis-upe"
+        },
+        "es": {
+          "text": "Ya no podrás represar el curso del río,\naunque vaya despacio;\nya no podrás contener el nuevo impulso,\naunque te dé miedo saludarlo.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        }
+      }
+    },
+    {
+      "id": "k2.maironis-jonas-maciulis.60",
+      "theme": "hope",
+      "work": "k2.maironis-jonas-maciulis.maironis-salin",
+      "locator": "Šalin dūsavimai, stanza 4",
+      "original": "lt",
+      "origin": [
+        "LT"
+      ],
+      "versions": {
+        "en": {
+          "text": "Let not the fist rule the world today,\nbut love, faith and light!",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "de": {
+          "text": "Nicht die Faust soll heute die Welt regieren,\nsondern Liebe, Glaube, Licht!",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "sv": {
+          "text": "Må inte näven styra världen i dag,\nutan kärlek, tro och ljus!",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "fr": {
+          "text": "Que ce ne soit pas le poing qui gouverne le monde aujourd’hui,\nmais l’amour, la foi, la lumière !",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "lt": {
+          "text": "Ne kumštė tevaldo pasaulį šiandieną,\nBet meilė, tikyba, šviesa!",
+          "source": "k2.maironis-jonas-maciulis.maironis-salin"
+        },
+        "es": {
+          "text": "¡Que no gobierne hoy el mundo el puño,\nsino el amor, la fe y la luz!",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        }
+      }
+    },
+    {
+      "id": "k2.maironis-jonas-maciulis.61",
+      "theme": "purpose",
+      "work": "k2.maironis-jonas-maciulis.maironis-pasitikejimas",
+      "locator": "Pasitikėjimas savimi, stanza 7",
+      "original": "lt",
+      "origin": [
+        "LT"
+      ],
+      "versions": {
+        "en": {
+          "text": "To work, to work, as long as death\nhas not cut down the young head!\nFor days and strength, like a river’s wave,\nrun on and will not stop running.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "de": {
+          "text": "An die Arbeit, an die Arbeit, solange der Tod\ndas junge Haupt noch nicht gefällt hat!\nDenn Tage und Kräfte, wie die Welle des Flusses,\nfließen dahin und halten nicht an.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "sv": {
+          "text": "Till arbetet, till arbetet, så länge döden\ninte har fällt det unga huvudet!\nTy dagar och krafter, som flodens våg,\nrinner bort och stannar aldrig.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "fr": {
+          "text": "Au travail, au travail, tant que la mort\nn’a pas abattu la jeune tête !\nCar les jours et les forces, comme la vague du fleuve,\ns’en vont sans jamais s’arrêter.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "lt": {
+          "text": "Į darbą, į darbą, lig kolei mirtis\nJaunos neatkirto galvos!\nJuk dienos ir jėgos kaip upės vilnis\nVis bėga ir bėgt nesustos.",
+          "source": "k2.maironis-jonas-maciulis.maironis-pasitikejimas"
+        },
+        "es": {
+          "text": "¡Al trabajo, al trabajo, mientras la muerte\nno haya segado la joven cabeza!\nPues los días y las fuerzas, como la ola del río,\ncorren y no dejarán de correr.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        }
+      }
+    },
+    {
+      "id": "k2.marie-von-ebner-eschenba.75",
+      "theme": "forgiveness",
+      "work": "k2.marie-von-ebner-eschenba.ebner-aphorismen",
+      "locator": "Aphorismen",
+      "original": "de",
+      "origin": [
+        "AT"
+      ],
+      "versions": {
+        "en": {
+          "text": "We should always forgive: the repentant for their sake, the unrepentant for ours.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "de": {
+          "text": "Wir sollen immer verzeihen, dem Reuigen um seinetwillen, dem Reuelosen um unseretwillen.",
+          "source": "k2.marie-von-ebner-eschenba.ebner-aphorismen"
+        },
+        "sv": {
+          "text": "Vi bör alltid förlåta, den ångerfulle för hans egen skull, den obotfärdige för vår skull.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Nous devons toujours pardonner : au repentant pour lui-même, à celui qui ne se repent pas pour nous-mêmes.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Visada turime atleisti: besigailinčiam – dėl jo paties, nesigailinčiam – dėl savęs.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "Debemos perdonar siempre: al arrepentido por él, al que no se arrepiente por nosotros.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "k2.marie-von-ebner-eschenba.76",
+      "theme": "gratitude",
+      "work": "k2.marie-von-ebner-eschenba.ebner-aphorismen",
+      "locator": "Aphorismen",
+      "original": "de",
+      "origin": [
+        "AT"
+      ],
+      "versions": {
+        "en": {
+          "text": "Into every great joy there mingles a feeling of gratitude.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "de": {
+          "text": "In jede hohe Freude mischt sich eine Empfindung der Dankbarkeit.",
+          "source": "k2.marie-von-ebner-eschenba.ebner-aphorismen"
+        },
+        "sv": {
+          "text": "I varje stor glädje blandar sig en känsla av tacksamhet.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "À toute grande joie se mêle un sentiment de gratitude.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Į kiekvieną didelį džiaugsmą įsilieja dėkingumo jausmas.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "En toda gran alegría se mezcla un sentimiento de gratitud.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "k2.marie-von-ebner-eschenba.77",
+      "theme": "acceptance",
+      "work": "k2.marie-von-ebner-eschenba.ebner-aphorismen",
+      "locator": "Aphorismen",
+      "original": "de",
+      "origin": [
+        "AT"
+      ],
+      "versions": {
+        "en": {
+          "text": "It is not what we experience, but how we feel what we experience, that makes up our fate.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "de": {
+          "text": "Nicht, was wir erleben, sondern wie wir empfinden, was wir erleben, macht unser Schicksal aus.",
+          "source": "k2.marie-von-ebner-eschenba.ebner-aphorismen"
+        },
+        "sv": {
+          "text": "Det är inte vad vi upplever, utan hur vi känner inför det vi upplever, som utgör vårt öde.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Ce n’est pas ce que nous vivons, mais la manière dont nous ressentons ce que nous vivons, qui fait notre destin.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Mūsų likimą lemia ne tai, ką patiriame, o tai, kaip jaučiame tai, ką patiriame.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "No es lo que vivimos, sino cómo sentimos lo que vivimos, lo que forma nuestro destino.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "k2.marie-von-ebner-eschenba.78",
+      "theme": "presence",
+      "work": "k2.marie-von-ebner-eschenba.ebner-aphorismen",
+      "locator": "Aphorismen",
+      "original": "de",
+      "origin": [
+        "AT"
+      ],
+      "versions": {
+        "en": {
+          "text": "Mastery over the moment is mastery over life.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "de": {
+          "text": "Die Herrschaft über den Augenblick ist die Herrschaft über das Leben.",
+          "source": "k2.marie-von-ebner-eschenba.ebner-aphorismen"
+        },
+        "sv": {
+          "text": "Herraväldet över ögonblicket är herraväldet över livet.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "La maîtrise de l’instant est la maîtrise de la vie.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Valdyti akimirką – tai valdyti gyvenimą.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "El dominio del instante es el dominio de la vida.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "k2.miguel-de-cervantes.32",
+      "theme": "integrity",
+      "work": "k2.miguel-de-cervantes.cervantes-es",
+      "locator": "Don Quijote, parte I, cap. 4",
+      "original": "es",
+      "origin": [
+        "ES"
+      ],
+      "versions": {
+        "en": {
+          "text": "everyone is the son of his works.",
+          "source": "k2.miguel-de-cervantes.cervantes-ormsby"
+        },
+        "de": {
+          "text": "jeder ist der Sohn seiner Werke.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "var och en är son av sina gärningar.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "chacun est fils de ses œuvres.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "kiekvienas yra savo darbų sūnus.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "cada uno es hijo de sus obras.",
+          "source": "k2.miguel-de-cervantes.cervantes-es"
+        }
+      }
+    },
+    {
+      "id": "k2.miguel-de-cervantes.33",
+      "theme": "hope",
+      "work": "k2.miguel-de-cervantes.cervantes-es",
+      "locator": "Don Quijote, parte I, cap. 21",
+      "original": "es",
+      "origin": [
+        "ES"
+      ],
+      "versions": {
+        "en": {
+          "text": "Where one door shuts, another opens.",
+          "source": "k2.miguel-de-cervantes.cervantes-ormsby"
+        },
+        "de": {
+          "text": "Wo sich eine Tür schließt, öffnet sich eine andere.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Där en dörr stängs, öppnas en annan.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Là où une porte se ferme, une autre s’ouvre.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Kur viena durys užsidaro, kitos atsidaro.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "donde una puerta se cierra, otra se abre.",
+          "source": "k2.miguel-de-cervantes.cervantes-es"
+        }
+      }
+    },
+    {
+      "id": "k2.miguel-de-cervantes.34",
+      "theme": "freedom",
+      "work": "k2.miguel-de-cervantes.cervantes-es",
+      "locator": "Don Quijote, parte II, cap. 58",
+      "original": "es",
+      "origin": [
+        "ES"
+      ],
+      "versions": {
+        "en": {
+          "text": "Freedom, Sancho, is one of the most precious gifts that heaven has bestowed upon men; no treasures that the earth holds buried or the sea conceals can compare with it",
+          "source": "k2.miguel-de-cervantes.cervantes-ormsby"
+        },
+        "de": {
+          "text": "Die Freiheit, Sancho, ist eine der kostbarsten Gaben, die der Himmel den Menschen geschenkt hat; ihr können die Schätze nicht gleichkommen, die die Erde birgt und das Meer verhüllt.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Friheten, Sancho, är en av de dyrbaraste gåvor som himlen har gett människorna; med den kan inte de skatter mäta sig som jorden gömmer eller havet döljer.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "La liberté, Sancho, est l’un des dons les plus précieux que les cieux aient faits aux hommes ; les trésors que renferme la terre ou que cache la mer ne peuvent l’égaler.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Laisvė, Sančo, yra viena brangiausių dovanų, kurias dangus davė žmonėms; su ja negali lygintis nei žemės slepiami, nei jūros dengiami lobiai.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "La libertad, Sancho, es uno de los más preciosos dones que a los hombres dieron los cielos; con ella no pueden igualarse los tesoros que encierra la tierra ni el mar encubre",
+          "source": "k2.miguel-de-cervantes.cervantes-es"
+        }
+      }
+    },
+    {
+      "id": "k2.miguel-de-cervantes.35",
+      "theme": "curiosity",
+      "work": "k2.miguel-de-cervantes.cervantes-es",
+      "locator": "Don Quijote, parte II, cap. 25",
+      "original": "es",
+      "origin": [
+        "ES"
+      ],
+      "versions": {
+        "en": {
+          "text": "he who reads much and travels much sees and knows a great deal.",
+          "source": "k2.miguel-de-cervantes.cervantes-ormsby"
+        },
+        "de": {
+          "text": "wer viel liest und viel reist, sieht viel und weiß viel.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "den som läser mycket och reser mycket ser mycket och vet mycket.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "qui lit beaucoup et voyage beaucoup voit beaucoup et sait beaucoup.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "kas daug skaito ir daug keliauja, tas daug mato ir daug žino.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "el que lee mucho y anda mucho, vee mucho y sabe mucho.",
+          "source": "k2.miguel-de-cervantes.cervantes-es"
+        }
+      }
+    },
+    {
+      "id": "k2.miguel-de-cervantes.81",
+      "theme": "perseverance",
+      "work": "k2.miguel-de-cervantes.cervantes-es",
+      "locator": "Don Quijote, parte II, cap. 43",
+      "original": "es",
+      "origin": [
+        "ES"
+      ],
+      "versions": {
+        "en": {
+          "text": "diligence is the mother of good fortune, and indolence, its opposite, never yet attained the object of an honest ambition.",
+          "source": "k2.miguel-de-cervantes.cervantes-ormsby"
+        },
+        "de": {
+          "text": "der Fleiß ist die Mutter des Glücks, und die Faulheit, sein Gegenteil, hat noch nie das Ziel erreicht, nach dem ein guter Wunsch verlangt.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "flit är lyckans moder, och lättjan, dess motsats, har aldrig nått det mål som en god önskan begär.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "la diligence est mère de la bonne fortune, et la paresse, son contraire, n’est jamais parvenue au terme que réclame un bon désir.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "uolumas yra sėkmės motina, o tingumas, jo priešingybė, niekada nepasiekė tikslo, kurio trokšta geras noras.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "la diligencia es madre de la buena ventura, y la pereza, su contraria, jamás llegó al término que pide un buen deseo.",
+          "source": "k2.miguel-de-cervantes.cervantes-es"
+        }
+      }
+    },
+    {
+      "id": "k2.nicolas-de-chamfort.11",
+      "theme": "joy",
+      "work": "k2.nicolas-de-chamfort.chamfort-fr",
+      "locator": "Maximes et pensées, ch. 1",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "The most wasted of all days is the one on which we have not laughed.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "de": {
+          "text": "Der verlorenste aller Tage ist der, an dem man nicht gelacht hat.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Den mest förlorade av alla dagar är den då man inte har skrattat.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "La plus perdue de toutes les journées est celle où l'on n'a pas ri.",
+          "source": "k2.nicolas-de-chamfort.chamfort-fr"
+        },
+        "lt": {
+          "text": "Labiausiai prarasta iš visų dienų yra ta, kurią nesijuokei.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "El más perdido de todos los días es aquel en que no se ha reído.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "k2.nicolas-de-chamfort.12",
+      "theme": "integrity",
+      "work": "k2.nicolas-de-chamfort.chamfort-fr",
+      "locator": "Maximes et pensées",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "One must be just before being generous, as one has shirts before having lace.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "de": {
+          "text": "Man muss gerecht sein, bevor man großzügig ist, so wie man Hemden hat, bevor man Spitzen hat.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Man måste vara rättvis innan man är generös, liksom man har skjortor innan man har spetsar.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Il faut être juste avant d'être généreux, comme on a des chemises avant d'avoir des dentelles.",
+          "source": "k2.nicolas-de-chamfort.chamfort-fr"
+        },
+        "lt": {
+          "text": "Reikia būti teisingam prieš būnant dosniam, kaip pirma turi marškinius, o tik paskui nėrinius.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Hay que ser justo antes de ser generoso, como se tienen camisas antes de tener encajes.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "k2.nicolas-de-chamfort.13",
+      "theme": "resilience",
+      "work": "k2.nicolas-de-chamfort.chamfort-fr",
+      "locator": "Maximes et pensées",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "Thought consoles for everything and remedies everything. If at times it does you harm, ask it for the remedy for the harm it has done you, and it will give it to you.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "de": {
+          "text": "Das Denken tröstet über alles und hilft gegen alles. Wenn es Ihnen manchmal wehtut, bitten Sie es um das Heilmittel für das Weh, das es Ihnen angetan hat; es wird es Ihnen geben.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Tanken tröstar i allt och botar allt. Om den ibland gör dig illa, be den om botemedlet mot det onda den gjort dig, så ger den dig det.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "La pensée console de tout, et remédie à tout. Si quelquefois elle vous fait du mal, demandez-lui le remède du mal qu'elle vous a fait, elle vous le donnera.",
+          "source": "k2.nicolas-de-chamfort.chamfort-fr"
+        },
+        "lt": {
+          "text": "Mintis paguodžia dėl visko ir nuo visko gydo. Jei kartais ji tau sukelia skausmo, paprašyk jos vaistų nuo to skausmo, ir ji tau juos duos.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "El pensamiento consuela de todo y todo lo remedia. Si alguna vez os hace daño, pedidle el remedio del mal que os ha hecho, y os lo dará.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "k2.nicolas-de-chamfort.14",
+      "theme": "freedom",
+      "work": "k2.nicolas-de-chamfort.chamfort-fr",
+      "locator": "Maximes et pensées",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "Nature has not said to me: do not be poor; still less: be rich; but she cries out to me: be independent.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "de": {
+          "text": "Die Natur hat mir nicht gesagt: Sei nicht arm; noch weniger: Sei reich; aber sie ruft mir zu: Sei unabhängig.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Naturen har inte sagt till mig: var inte fattig; än mindre: var rik; men den ropar till mig: var oberoende.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "La nature ne m'a point dit: ne sois point pauvre; encore moins: sois riche; mais elle me crie: sois indépendant.",
+          "source": "k2.nicolas-de-chamfort.chamfort-fr"
+        },
+        "lt": {
+          "text": "Gamta man nesakė: nebūk vargšas; juo labiau: būk turtingas; bet ji man šaukia: būk nepriklausomas.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "La naturaleza no me ha dicho: no seas pobre; menos aún: sé rico; pero me grita: sé independiente.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "k2.nicolas-de-chamfort.15",
+      "theme": "kindness",
+      "work": "k2.nicolas-de-chamfort.chamfort-fr",
+      "locator": "Maximes et pensées",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "It is commonly said that we grow attached through the good we do. That is a kindness of nature. It is right that the reward for doing good should be to love.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "de": {
+          "text": "Man sagt gewöhnlich, man gewinne durch seine Wohltaten Zuneigung. Das ist eine Güte der Natur. Es ist gerecht, dass der Lohn des Wohltuns das Lieben ist.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Man säger ofta att man fäster sig vid andra genom sina välgärningar. Det är en godhet i naturen. Det är rätt att lönen för att göra gott är att älska.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "On dit communément qu'on s'attache par ses bienfaits. C'est une bonté de la nature. Il est juste que la récompense de bien faire soit d'aimer.",
+          "source": "k2.nicolas-de-chamfort.chamfort-fr"
+        },
+        "lt": {
+          "text": "Paprastai sakoma, kad prisirišame per savo gerus darbus. Tai gamtos gerumas. Teisinga, kad atlygis už gera būtų meilė.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Suele decirse que uno se encariña por sus favores. Es una bondad de la naturaleza. Es justo que la recompensa de hacer el bien sea amar.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "k2.nicolas-de-chamfort.82",
+      "theme": "connection",
+      "work": "k2.nicolas-de-chamfort.chamfort-fr",
+      "locator": "Maximes et pensées",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "There are repetitions for the ear and for the mind; there are none for the heart.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "de": {
+          "text": "Es gibt Wiederholungen für das Ohr und für den Geist; für das Herz gibt es keine.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Det finns upprepningar för örat och för förståndet; för hjärtat finns det inga.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Il y a des redites pour l'oreille et pour l'esprit; il n'y en a point pour le cœur.",
+          "source": "k2.nicolas-de-chamfort.chamfort-fr"
+        },
+        "lt": {
+          "text": "Yra pasikartojimų ausiai ir protui; širdžiai jų nėra.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Hay repeticiones para el oído y para el espíritu; no las hay para el corazón.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "k2.samuel-johnson.62",
+      "theme": "learning",
+      "work": "k2.samuel-johnson.johnson-rasselas",
+      "locator": "Rasselas, ch. 30",
+      "original": "en",
+      "origin": [
+        "GB"
+      ],
+      "versions": {
+        "en": {
+          "text": "Example is always more efficacious than precept.",
+          "source": "k2.samuel-johnson.johnson-rasselas"
+        },
+        "de": {
+          "text": "Das Beispiel wirkt immer mehr als die Lehre.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Exemplet verkar alltid mer än föreskriften.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "L’exemple est toujours plus efficace que le précepte.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Pavyzdys visada veiksmingesnis už pamokymą.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "El ejemplo es siempre más eficaz que el precepto.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "k2.samuel-johnson.63",
+      "theme": "renewal",
+      "work": "k2.samuel-johnson.johnson-rasselas",
+      "locator": "Rasselas, ch. 35",
+      "original": "en",
+      "origin": [
+        "GB"
+      ],
+      "versions": {
+        "en": {
+          "text": "Do not suffer life to stagnate: it will grow muddy for want of motion; commit yourself again to the current of the world",
+          "source": "k2.samuel-johnson.johnson-rasselas"
+        },
+        "de": {
+          "text": "Lass das Leben nicht stillstehen: Es wird trüb aus Mangel an Bewegung; vertraue dich wieder der Strömung der Welt an.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Låt inte livet stagnera: det blir grumligt av brist på rörelse; anförtro dig åter åt världens ström.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Ne laisse pas la vie stagner : elle deviendrait bourbeuse faute de mouvement ; confie-toi de nouveau au courant du monde.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Neleisk gyvenimui sustingti: be judėjimo jis apsidrums; vėl pasiduok pasaulio srovei.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "No dejes que la vida se estanque: se enturbiará por falta de movimiento; entrégate de nuevo a la corriente del mundo.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "k2.samuel-johnson.64",
+      "theme": "acceptance",
+      "work": "k2.samuel-johnson.johnson-rasselas",
+      "locator": "Rasselas, ch. 35",
+      "original": "en",
+      "origin": [
+        "GB"
+      ],
+      "versions": {
+        "en": {
+          "text": "Distance has the same effect on the mind as on the eye; and while we glide along the stream of time, whatever we leave behind us is always lessening, and that which we approach increasing in magnitude.",
+          "source": "k2.samuel-johnson.johnson-rasselas"
+        },
+        "de": {
+          "text": "Die Entfernung wirkt auf den Geist wie auf das Auge; und während wir auf dem Strom der Zeit dahingleiten, wird alles, was wir hinter uns lassen, immer kleiner, und das, dem wir uns nähern, immer größer.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Avståndet verkar på sinnet som på ögat; och medan vi glider fram på tidens ström, blir allt vi lämnar bakom oss allt mindre, och det vi närmar oss allt större.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "La distance produit sur l’esprit le même effet que sur l’œil ; et tandis que nous glissons sur le fleuve du temps, tout ce que nous laissons derrière nous diminue sans cesse, et ce dont nous approchons grandit.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Atstumas veikia protą taip pat kaip akį; ir kol slenkame laiko srove, visa, ką paliekame už nugaros, vis mažėja, o tai, prie ko artėjame, vis didėja.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "La distancia produce en la mente el mismo efecto que en el ojo; y mientras nos deslizamos por la corriente del tiempo, todo lo que dejamos atrás se va empequeñeciendo, y lo que se acerca va creciendo.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "k2.swedish-proverb.47",
+      "theme": "optimism",
+      "work": "k2.swedish-proverb.sv-ordsprak",
+      "locator": "Svenska ordspråk, E",
+      "original": "sv",
+      "origin": [
+        "SE"
+      ],
+      "versions": {
+        "en": {
+          "text": "A cloudy morning makes a clear day.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        },
+        "de": {
+          "text": "Ein trüber Morgen macht einen klaren Tag.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        },
+        "sv": {
+          "text": "En mulen morgon gör en klar dag.",
+          "source": "k2.swedish-proverb.sv-ordsprak"
+        },
+        "fr": {
+          "text": "Matin nuageux fait journée claire.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        },
+        "lt": {
+          "text": "Apsiniaukęs rytas atneša giedrą dieną.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        },
+        "es": {
+          "text": "Una mañana nublada hace un día claro.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        }
+      }
+    },
+    {
+      "id": "k2.swedish-proverb.48",
+      "theme": "curiosity",
+      "work": "k2.swedish-proverb.sv-ordsprak",
+      "locator": "Svenska ordspråk, D",
+      "original": "sv",
+      "origin": [
+        "SE"
+      ],
+      "versions": {
+        "en": {
+          "text": "Whoever is too shy to ask is ashamed to learn.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        },
+        "de": {
+          "text": "Wer sich scheut zu fragen, schämt sich zu lernen.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        },
+        "sv": {
+          "text": "Den som blygs att fråga, skäms vid att lära.",
+          "source": "k2.swedish-proverb.sv-ordsprak"
+        },
+        "fr": {
+          "text": "Qui a honte de demander a honte d’apprendre.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        },
+        "lt": {
+          "text": "Kas drovisi klausti, tas gėdijasi mokytis.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        },
+        "es": {
+          "text": "Quien se avergüenza de preguntar se avergüenza de aprender.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        }
+      }
+    },
+    {
+      "id": "k2.swedish-proverb.49",
+      "theme": "rest",
+      "work": "k2.swedish-proverb.sv-ordsprak",
+      "locator": "Svenska ordspråk, E",
+      "original": "sv",
+      "origin": [
+        "SE"
+      ],
+      "versions": {
+        "en": {
+          "text": "After work well done, rest is good.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        },
+        "de": {
+          "text": "Nach getaner Arbeit ist die Ruhe gut.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        },
+        "sv": {
+          "text": "Efter fullgjort arbete är vilan god.",
+          "source": "k2.swedish-proverb.sv-ordsprak"
+        },
+        "fr": {
+          "text": "Après le travail accompli, le repos est bon.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        },
+        "lt": {
+          "text": "Po atlikto darbo poilsis malonus.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        },
+        "es": {
+          "text": "Después del trabajo cumplido, el descanso es bueno.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        }
+      }
+    },
+    {
+      "id": "k2.swedish-proverb.50",
+      "theme": "belonging",
+      "work": "k2.swedish-proverb.sv-ordsprak",
+      "locator": "Svenska ordspråk, E",
+      "original": "sv",
+      "origin": [
+        "SE"
+      ],
+      "versions": {
+        "en": {
+          "text": "A good neighbour is half of life.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        },
+        "de": {
+          "text": "Ein guter Nachbar ist das halbe Leben.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        },
+        "sv": {
+          "text": "En god granne är halva livet.",
+          "source": "k2.swedish-proverb.sv-ordsprak"
+        },
+        "fr": {
+          "text": "Un bon voisin, c’est la moitié de la vie.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        },
+        "lt": {
+          "text": "Geras kaimynas – pusė gyvenimo.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        },
+        "es": {
+          "text": "Un buen vecino es media vida.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        }
+      }
+    },
+    {
+      "id": "k2.swedish-proverb.51",
+      "theme": "patience",
+      "work": "k2.swedish-proverb.sv-ordsprak",
+      "locator": "Svenska ordspråk, A",
+      "original": "sv",
+      "origin": [
+        "SE"
+      ],
+      "versions": {
+        "en": {
+          "text": "The day is never so long that evening does not come.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        },
+        "de": {
+          "text": "Nie ist der Tag so lang, dass der Abend nicht käme.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        },
+        "sv": {
+          "text": "Aldrig är dagen så lång, att inte aftonen kommer.",
+          "source": "k2.swedish-proverb.sv-ordsprak"
+        },
+        "fr": {
+          "text": "Jamais le jour n’est si long que le soir ne vienne.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        },
+        "lt": {
+          "text": "Niekada diena nebūna tokia ilga, kad neateitų vakaras.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        },
+        "es": {
+          "text": "Nunca es el día tan largo que no llegue la tarde.",
+          "ai": "Claude Opus 5.5",
+          "from": "sv"
+        }
+      }
+    },
+    {
+      "id": "k2.victor-hugo.79",
+      "theme": "connection",
+      "work": "k2.victor-hugo.hugo-mis1",
+      "locator": "Les Misérables, I, livre 5, ch. 4",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "The supreme happiness of life consists in the conviction that one is loved; loved for one’s own sake—let us say rather, loved in spite of one’s self",
+          "source": "k2.victor-hugo.hugo-hapgood"
+        },
+        "de": {
+          "text": "Das höchste Glück des Lebens ist die Gewissheit, geliebt zu werden; um seiner selbst willen geliebt, besser gesagt: trotz seiner selbst geliebt.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Livets högsta lycka är vissheten om att man är älskad; älskad för sin egen skull, eller snarare: älskad trots sig själv.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Le suprême bonheur de la vie, c'est la conviction qu'on est aimé; aimé pour soi-même, disons mieux, aimé malgré soi-même",
+          "source": "k2.victor-hugo.hugo-mis1"
+        },
+        "lt": {
+          "text": "Didžiausia gyvenimo laimė – įsitikinimas, kad esi mylimas; mylimas dėl savęs paties, o dar geriau – mylimas nepaisant savęs paties.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "La suprema felicidad de la vida es la convicción de que uno es amado; amado por sí mismo, digamos mejor, amado a pesar de sí mismo.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "k2.victor-hugo.80",
+      "theme": "joy",
+      "work": "k2.victor-hugo.hugo-mis5",
+      "locator": "Les Misérables, V, livre 6, ch. 2",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "To love, or to have loved,—this suffices. Demand nothing more.",
+          "source": "k2.victor-hugo.hugo-hapgood"
+        },
+        "de": {
+          "text": "Lieben oder geliebt haben, das genügt. Verlangt nichts weiter.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Att älska eller att ha älskat, det räcker. Begär ingenting mer.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Aimer ou avoir aimé, cela suffit. Ne demandez rien ensuite.",
+          "source": "k2.victor-hugo.hugo-mis5"
+        },
+        "lt": {
+          "text": "Mylėti ar būti mylėjus – to gana. Nieko daugiau neprašykite.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Amar o haber amado, eso basta. No pidáis nada más.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    }
+  ]
+}

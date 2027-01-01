@@ -238,3 +238,7 @@ With the looser rules of D019 the research agents found something nearly everywh
 ## 2027-01-01 — All 195 countries
 
 The fourth search round found the last four: Dzongkha sayings for Bhutan, a nineteenth-century Brunei poem on Malay Wikisource, Tetum proverbs from a 2025 thesis for Timor-Leste, and, for Nauru, only the Book of Proverbs in the 1918 Nauruan Bible — a weak link, kept because no Nauruan saying could be checked. With 74 more quotations for countries that had only one, the library reached 700. Claude Code (Claude Opus 5.5) wrote all translations into the app languages and marked them as such.
+
+## 2027-01-02 — 1,000
+
+Babuni asked to make it 1,000. Four research agents of Claude Code (Claude Opus 5.5) worked in parallel (European classics, English and classical writers, world proverbs, and countries with a single quotation) after a usage-limit pause, and wrote their results in one shared format that a small builder turned into library files. Every wording was checked against its edition by `tools/quotes.py verify`: 1,156 sourced wordings in 365 texts. The library now holds 1,009 quotations from all 195 countries.

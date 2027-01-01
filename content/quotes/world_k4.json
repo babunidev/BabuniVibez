@@ -1,0 +1,4872 @@
+{
+  "sources": [
+    {
+      "id": "k4.traditional-anonymous.ja",
+      "author": "Traditional (anonymous)",
+      "title": "日本の諺 (Japanese Wikiquote)",
+      "tradition": "Japanese proverb",
+      "edition": "Wikiquote, page text as fetched January 2027",
+      "language": "ja",
+      "url": "https://ja.wikiquote.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AE%E8%AB%BA",
+      "text_url": "https://ja.wikiquote.org/w/index.php?title=%E6%97%A5%E6%9C%AC%E3%81%AE%E8%AB%BA&action=raw",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Japanisches Sprichwort",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Japanskt ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbe japonais",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Japonų patarlė",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbio japonés",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.vi",
+      "author": "Traditional (anonymous)",
+      "title": "Tục ngữ Việt Nam (Vietnamese Wikiquote)",
+      "tradition": "Vietnamese proverb",
+      "edition": "Wikiquote, page text as fetched January 2027",
+      "language": "vi",
+      "url": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c+ng%E1%BB%AF+Vi%E1%BB%87t+Nam",
+      "text_url": "https://vi.wikiquote.org/w/index.php?title=T%E1%BB%A5c+ng%E1%BB%AF+Vi%E1%BB%87t+Nam&action=raw",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Vietnamesisches Sprichwort",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Vietnamesiskt ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbe vietnamien",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Vietnamiečių patarlė",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbio vietnamita",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.fa",
+      "author": "Traditional (anonymous)",
+      "title": "ضرب‌المثل‌های فارسی (Persian Wikiquote)",
+      "tradition": "Persian proverb",
+      "edition": "Wikiquote, page text as fetched January 2027",
+      "language": "fa",
+      "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C+%D9%81%D8%A7%D8%B1%D8%B3%DB%8C",
+      "text_url": "https://fa.wikiquote.org/w/index.php?title=%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C+%D9%81%D8%A7%D8%B1%D8%B3%DB%8C&action=raw",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Persisches Sprichwort",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Persiskt ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbe persan",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Persų patarlė",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbio persa",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.yi",
+      "author": "Traditional (anonymous)",
+      "title": "פתגמים יידישאיים (Hebrew Wikiquote, section with the Yiddish originals)",
+      "tradition": "Yiddish proverb",
+      "edition": "Wikiquote, page text as fetched January 2027",
+      "language": "yi",
+      "url": "https://he.wikiquote.org/wiki/%D7%A4%D7%AA%D7%92%D7%9E%D7%99%D7%9D+%D7%99%D7%99%D7%93%D7%99%D7%A9%D7%90%D7%99%D7%99%D7%9D",
+      "text_url": "https://he.wikiquote.org/w/index.php?title=%D7%A4%D7%AA%D7%92%D7%9E%D7%99%D7%9D+%D7%99%D7%99%D7%93%D7%99%D7%A9%D7%90%D7%99%D7%99%D7%9D&action=raw",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Jiddisches Sprichwort",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Jiddischt ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbe yiddish",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Jidiš patarlė",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbio yidis",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.eu",
+      "author": "Traditional (anonymous)",
+      "title": "Euskal atsotitzak (Basque Wikiquote)",
+      "tradition": "Basque proverb",
+      "edition": "Wikiquote, page text as fetched January 2027",
+      "language": "eu",
+      "url": "https://eu.wikiquote.org/wiki/Euskal+atsotitzak",
+      "text_url": "https://eu.wikiquote.org/w/index.php?title=Euskal+atsotitzak&action=raw",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Baskisches Sprichwort",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Baskiskt ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbe basque",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Baskų patarlė",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Refrán vasco",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.cy",
+      "author": "Traditional (anonymous)",
+      "title": "Diarhebion Cymraeg (Welsh Wikiquote)",
+      "tradition": "Welsh proverb",
+      "edition": "Wikiquote, page text as fetched January 2027",
+      "language": "cy",
+      "url": "https://cy.wikiquote.org/wiki/Diarhebion+Cymraeg",
+      "text_url": "https://cy.wikiquote.org/w/index.php?title=Diarhebion+Cymraeg&action=raw",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Walisisches Sprichwort",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Walesiskt ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbe gallois",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Velsiečių patarlė",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbio galés",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.ka",
+      "author": "Traditional (anonymous)",
+      "title": "ქართული ანდაზები (Georgian Wikiquote)",
+      "tradition": "Georgian proverb",
+      "edition": "Wikiquote, page text as fetched January 2027",
+      "language": "ka",
+      "url": "https://ka.wikiquote.org/wiki/%E1%83%A5%E1%83%90%E1%83%A0%E1%83%97%E1%83%A3%E1%83%9A%E1%83%98+%E1%83%90%E1%83%9C%E1%83%93%E1%83%90%E1%83%96%E1%83%94%E1%83%91%E1%83%98",
+      "text_url": "https://ka.wikiquote.org/w/index.php?title=%E1%83%A5%E1%83%90%E1%83%A0%E1%83%97%E1%83%A3%E1%83%9A%E1%83%98+%E1%83%90%E1%83%9C%E1%83%93%E1%83%90%E1%83%96%E1%83%94%E1%83%91%E1%83%98&action=raw",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Georgisches Sprichwort",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Georgiskt ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbe géorgien",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Gruzinų patarlė",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbio georgiano",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.hi",
+      "author": "Traditional (anonymous)",
+      "title": "हिन्दी लोकोक्तियाँ (Hindi Wikiquote)",
+      "tradition": "Hindi proverb",
+      "edition": "Wikiquote, page text as fetched January 2027",
+      "language": "hi",
+      "url": "https://hi.wikiquote.org/wiki/%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80+%E0%A4%B2%E0%A5%8B%E0%A4%95%E0%A5%8B%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81",
+      "text_url": "https://hi.wikiquote.org/w/index.php?title=%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80+%E0%A4%B2%E0%A5%8B%E0%A4%95%E0%A5%8B%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81&action=raw",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Hindi-Sprichwort",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Hindiordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbe hindi",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Hindi patarlė",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbio hindi",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.bho",
+      "author": "Traditional (anonymous)",
+      "title": "भोजपुरी लोकोक्तियाँ (Hindi Wikiquote, Bhojpuri proverbs)",
+      "tradition": "Bhojpuri proverb",
+      "edition": "Wikiquote, page text as fetched January 2027",
+      "language": "bho",
+      "url": "https://hi.wikiquote.org/wiki/%E0%A4%AD%E0%A5%8B%E0%A4%9C%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%80+%E0%A4%B2%E0%A5%8B%E0%A4%95%E0%A5%8B%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81",
+      "text_url": "https://hi.wikiquote.org/w/index.php?title=%E0%A4%AD%E0%A5%8B%E0%A4%9C%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%80+%E0%A4%B2%E0%A5%8B%E0%A4%95%E0%A5%8B%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81&action=raw",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Bhojpuri-Sprichwort",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Bhojpuriordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbe bhojpuri",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Bhodžpurių patarlė",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbio bhojpuri",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.su",
+      "author": "Traditional (anonymous)",
+      "title": "Peribahasa Sunda (Indonesian Wikiquote)",
+      "tradition": "Sundanese proverb",
+      "edition": "Wikiquote, page text as fetched January 2027",
+      "language": "su",
+      "url": "https://id.wikiquote.org/wiki/Peribahasa+Sunda",
+      "text_url": "https://id.wikiquote.org/w/index.php?title=Peribahasa+Sunda&action=raw",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Sundanesisches Sprichwort",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Sundanesiskt ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbe soundanais",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Sundų patarlė",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbio sundanés",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.min",
+      "author": "Traditional (anonymous)",
+      "title": "Peribahasa Minangkabau (Indonesian Wikiquote)",
+      "tradition": "Minangkabau proverb",
+      "edition": "Wikiquote, page text as fetched January 2027",
+      "language": "min",
+      "url": "https://id.wikiquote.org/wiki/Peribahasa+Minangkabau",
+      "text_url": "https://id.wikiquote.org/w/index.php?title=Peribahasa+Minangkabau&action=raw",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Minangkabau-Sprichwort",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Minangkabauiskt ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbe minangkabau",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Minangkabau patarlė",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbio minangkabau",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.nan",
+      "author": "Traditional (anonymous)",
+      "title": "閩南語諺語 (Chinese Wikiquote)",
+      "tradition": "Taiwanese Hokkien proverb",
+      "edition": "Wikiquote, page text as fetched January 2027",
+      "language": "nan",
+      "url": "https://zh.wikiquote.org/wiki/%E9%96%A9%E5%8D%97%E8%AA%9E%E8%AB%BA%E8%AA%9E",
+      "text_url": "https://zh.wikiquote.org/w/index.php?title=%E9%96%A9%E5%8D%97%E8%AA%9E%E8%AB%BA%E8%AA%9E&action=raw",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Taiwanisches Sprichwort (Hokkien)",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Taiwanesiskt ordspråk (hokkien)",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbe taïwanais (hokkien)",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Taivaniečių patarlė (hokkien)",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbio taiwanés (hokkien)",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.yue",
+      "author": "Traditional (anonymous)",
+      "title": "廣東話諺語 (Chinese Wikiquote)",
+      "tradition": "Cantonese proverb",
+      "edition": "Wikiquote, page text as fetched January 2027",
+      "language": "yue",
+      "url": "https://zh.wikiquote.org/wiki/%E5%BB%A3%E6%9D%B1%E8%A9%B1%E8%AB%BA%E8%AA%9E",
+      "text_url": "https://zh.wikiquote.org/w/index.php?title=%E5%BB%A3%E6%9D%B1%E8%A9%B1%E8%AB%BA%E8%AA%9E&action=raw",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Kantonesisches Sprichwort",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Kantonesiskt ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbe cantonais",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Kantoniečių patarlė",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbio cantonés",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.haw",
+      "author": "Traditional (anonymous)",
+      "title": "Hawaiian proverbs (English Wikiquote, Hawaiian wording)",
+      "tradition": "Hawaiian proverb",
+      "edition": "Wikiquote, page text as fetched January 2027",
+      "language": "haw",
+      "url": "https://en.wikiquote.org/wiki/Hawaiian+proverbs",
+      "text_url": "https://en.wikiquote.org/w/index.php?title=Hawaiian+proverbs&action=raw",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Hawaiisches Sprichwort",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Hawaiiskt ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbe hawaïen",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Havajiečių patarlė",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbio hawaiano",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.te",
+      "author": "Traditional (anonymous)",
+      "title": "Telugu proverbs (English Wikiquote, Telugu wording from M. W. Carr’s collection, 1868)",
+      "tradition": "Telugu proverb",
+      "edition": "Wikiquote, page text as fetched January 2027",
+      "language": "te",
+      "url": "https://en.wikiquote.org/wiki/Telugu+proverbs",
+      "text_url": "https://en.wikiquote.org/w/index.php?title=Telugu+proverbs&action=raw",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Telugu-Sprichwort",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Teluguordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbe télougou",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Telugų patarlė",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbio telugu",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.bn",
+      "author": "Traditional (anonymous)",
+      "title": "বাংলা প্রবাদ (Bengali Wikiquote)",
+      "tradition": "Bengali proverb",
+      "edition": "Wikiquote, page text as fetched January 2027",
+      "language": "bn",
+      "url": "https://bn.wikiquote.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE+%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%A6",
+      "text_url": "https://bn.wikiquote.org/w/index.php?title=%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE+%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%A6&action=raw",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Bengalisches Sprichwort",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Bengaliskt ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbe bengali",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Bengalų patarlė",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbio bengalí",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.el-a",
+      "author": "Traditional (anonymous)",
+      "title": "Ελληνικές παροιμίες/Α (Greek Wikiquote)",
+      "tradition": "Greek proverb",
+      "edition": "Wikiquote, page text as fetched January 2027",
+      "language": "el",
+      "url": "https://el.wikiquote.org/wiki/%CE%95%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CE%AD%CF%82+%CF%80%CE%B1%CF%81%CE%BF%CE%B9%CE%BC%CE%AF%CE%B5%CF%82%2F%CE%91",
+      "text_url": "https://el.wikiquote.org/w/index.php?title=%CE%95%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CE%AD%CF%82+%CF%80%CE%B1%CF%81%CE%BF%CE%B9%CE%BC%CE%AF%CE%B5%CF%82%2F%CE%91&action=raw",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Griechisches Sprichwort",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Grekiskt ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbe grec",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Graikų patarlė",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbio griego",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.el-k",
+      "author": "Traditional (anonymous)",
+      "title": "Ελληνικές παροιμίες/Κ (Greek Wikiquote)",
+      "tradition": "Greek proverb",
+      "edition": "Wikiquote, page text as fetched January 2027",
+      "language": "el",
+      "url": "https://el.wikiquote.org/wiki/%CE%95%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CE%AD%CF%82+%CF%80%CE%B1%CF%81%CE%BF%CE%B9%CE%BC%CE%AF%CE%B5%CF%82%2F%CE%9A",
+      "text_url": "https://el.wikiquote.org/w/index.php?title=%CE%95%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CE%AD%CF%82+%CF%80%CE%B1%CF%81%CE%BF%CE%B9%CE%BC%CE%AF%CE%B5%CF%82%2F%CE%9A&action=raw",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Griechisches Sprichwort",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Grekiskt ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbe grec",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Graikų patarlė",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbio griego",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.hy",
+      "author": "Traditional (anonymous)",
+      "title": "Հայկական առածներ (Armenian Wikiquote)",
+      "tradition": "Armenian proverb",
+      "edition": "Wikiquote, page text as fetched January 2027",
+      "language": "hy",
+      "url": "https://hy.wikiquote.org/wiki/%D5%80%D5%A1%D5%B5%D5%AF%D5%A1%D5%AF%D5%A1%D5%B6+%D5%A1%D5%BC%D5%A1%D5%AE%D5%B6%D5%A5%D6%80",
+      "text_url": "https://hy.wikiquote.org/w/index.php?title=%D5%80%D5%A1%D5%B5%D5%AF%D5%A1%D5%AF%D5%A1%D5%B6+%D5%A1%D5%BC%D5%A1%D5%AE%D5%B6%D5%A5%D6%80&action=raw",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Armenisches Sprichwort",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Armeniskt ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbe arménien",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Armėnų patarlė",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbio armenio",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.he",
+      "author": "Traditional (anonymous)",
+      "title": "פתגמים עבריים (Hebrew Wikiquote)",
+      "tradition": "Hebrew proverb",
+      "edition": "Wikiquote, page text as fetched January 2027",
+      "language": "he",
+      "url": "https://he.wikiquote.org/wiki/%D7%A4%D7%AA%D7%92%D7%9E%D7%99%D7%9D+%D7%A2%D7%91%D7%A8%D7%99%D7%99%D7%9D",
+      "text_url": "https://he.wikiquote.org/w/index.php?title=%D7%A4%D7%AA%D7%92%D7%9E%D7%99%D7%9D+%D7%A2%D7%91%D7%A8%D7%99%D7%99%D7%9D&action=raw",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Hebräisches Sprichwort",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Hebreiskt ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbe hébreu",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Hebrajų patarlė",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbio hebreo",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.ta",
+      "author": "Traditional (anonymous)",
+      "title": "தமிழ்ப் பழமொழிகளும் சொலவடைகளும் (Tamil Wikiquote)",
+      "tradition": "Tamil proverb",
+      "edition": "Wikiquote, page text as fetched January 2027",
+      "language": "ta",
+      "url": "https://ta.wikiquote.org/wiki/%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D%E0%AE%AA%E0%AF%8D+%E0%AE%AA%E0%AE%B4%E0%AE%AE%E0%AF%8A%E0%AE%B4%E0%AE%BF%E0%AE%95%E0%AE%B3%E0%AF%81%E0%AE%AE%E0%AF%8D+%E0%AE%9A%E0%AF%8A%E0%AE%B2%E0%AE%B5%E0%AE%9F%E0%AF%88%E0%AE%95%E0%AE%B3%E0%AF%81%E0%AE%AE%E0%AF%8D",
+      "text_url": "https://ta.wikiquote.org/w/index.php?title=%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D%E0%AE%AA%E0%AF%8D+%E0%AE%AA%E0%AE%B4%E0%AE%AE%E0%AF%8A%E0%AE%B4%E0%AE%BF%E0%AE%95%E0%AE%B3%E0%AF%81%E0%AE%AE%E0%AF%8D+%E0%AE%9A%E0%AF%8A%E0%AE%B2%E0%AE%B5%E0%AE%9F%E0%AF%88%E0%AE%95%E0%AE%B3%E0%AF%81%E0%AE%AE%E0%AF%8D&action=raw",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Tamilisches Sprichwort",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Tamilskt ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbe tamoul",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Tamilų patarlė",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbio tamil",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.tr-b",
+      "author": "Traditional (anonymous)",
+      "title": "Türkçe atasözleri/B (Turkish Wikiquote)",
+      "tradition": "Turkish proverb",
+      "edition": "Wikiquote, page text as fetched January 2027",
+      "language": "tr",
+      "url": "https://tr.wikiquote.org/wiki/T%C3%BCrk%C3%A7e+atas%C3%B6zleri%2FB",
+      "text_url": "https://tr.wikiquote.org/w/index.php?title=T%C3%BCrk%C3%A7e+atas%C3%B6zleri%2FB&action=raw",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Türkisches Sprichwort",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Turkiskt ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbe turc",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Turkų patarlė",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbio turco",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.tr-d",
+      "author": "Traditional (anonymous)",
+      "title": "Türkçe atasözleri/D (Turkish Wikiquote)",
+      "tradition": "Turkish proverb",
+      "edition": "Wikiquote, page text as fetched January 2027",
+      "language": "tr",
+      "url": "https://tr.wikiquote.org/wiki/T%C3%BCrk%C3%A7e+atas%C3%B6zleri%2FD",
+      "text_url": "https://tr.wikiquote.org/w/index.php?title=T%C3%BCrk%C3%A7e+atas%C3%B6zleri%2FD&action=raw",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Türkisches Sprichwort",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Turkiskt ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbe turc",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Turkų patarlė",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbio turco",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.tr-s",
+      "author": "Traditional (anonymous)",
+      "title": "Türkçe atasözleri/S (Turkish Wikiquote)",
+      "tradition": "Turkish proverb",
+      "edition": "Wikiquote, page text as fetched January 2027",
+      "language": "tr",
+      "url": "https://tr.wikiquote.org/wiki/T%C3%BCrk%C3%A7e+atas%C3%B6zleri%2FS",
+      "text_url": "https://tr.wikiquote.org/w/index.php?title=T%C3%BCrk%C3%A7e+atas%C3%B6zleri%2FS&action=raw",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Türkisches Sprichwort",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Turkiskt ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbe turc",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Turkų patarlė",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbio turco",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.sw",
+      "author": "Traditional (anonymous)",
+      "title": "Swahili proverbs (English Wikiquote, Swahili wording)",
+      "tradition": "Swahili proverb",
+      "edition": "Wikiquote, page text as fetched January 2027",
+      "language": "sw",
+      "url": "https://en.wikiquote.org/wiki/Swahili+proverbs",
+      "text_url": "https://en.wikiquote.org/w/index.php?title=Swahili+proverbs&action=raw",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Swahili-Sprichwort",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Swahiliordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbe swahili",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Suahilių patarlė",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbio suajili",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.mi",
+      "author": "Traditional (anonymous)",
+      "title": "Maori proverbs (English Wikiquote, Māori wording)",
+      "tradition": "Māori proverb",
+      "edition": "Wikiquote, page text as fetched January 2027",
+      "language": "mi",
+      "url": "https://en.wikiquote.org/wiki/Maori+proverbs",
+      "text_url": "https://en.wikiquote.org/w/index.php?title=Maori+proverbs&action=raw",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Māori-Sprichwort",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Maoriskt ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbe maori",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Maorių patarlė",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbio maorí",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.sq",
+      "author": "Traditional (anonymous)",
+      "title": "Albanian proverbs (English Wikiquote, Albanian wording)",
+      "tradition": "Albanian proverb",
+      "edition": "Wikiquote, page text as fetched January 2027",
+      "language": "sq",
+      "url": "https://en.wikiquote.org/wiki/Albanian+proverbs",
+      "text_url": "https://en.wikiquote.org/w/index.php?title=Albanian+proverbs&action=raw",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Albanisches Sprichwort",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Albanskt ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbe albanais",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Albanų patarlė",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbio albanés",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.id",
+      "author": "Traditional (anonymous)",
+      "title": "Indonesian proverbs (English Wikiquote, Indonesian wording)",
+      "tradition": "Indonesian proverb",
+      "edition": "Wikiquote, page text as fetched January 2027",
+      "language": "id",
+      "url": "https://en.wikiquote.org/wiki/Indonesian+proverbs",
+      "text_url": "https://en.wikiquote.org/w/index.php?title=Indonesian+proverbs&action=raw",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Indonesisches Sprichwort",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Indonesiskt ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbe indonésien",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Indonezų patarlė",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbio indonesio",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "id": "k4.traditional-anonymous.0",
+      "theme": "resilience",
+      "work": "k4.traditional-anonymous.ja",
+      "locator": "か行, か",
+      "original": "ja",
+      "origin": [
+        "JP"
+      ],
+      "original_text": {
+        "text": "風の中で育った木は根が強い",
+        "source": "k4.traditional-anonymous.ja"
+      },
+      "versions": {
+        "en": {
+          "text": "A tree that grew up in the wind has strong roots.",
+          "ai": "Claude Opus 5.5",
+          "from": "ja"
+        },
+        "de": {
+          "text": "Ein Baum, der im Wind aufgewachsen ist, hat starke Wurzeln.",
+          "ai": "Claude Opus 5.5",
+          "from": "ja"
+        },
+        "sv": {
+          "text": "Ett träd som vuxit upp i vinden har starka rötter.",
+          "ai": "Claude Opus 5.5",
+          "from": "ja"
+        },
+        "fr": {
+          "text": "L’arbre qui a grandi dans le vent a des racines solides.",
+          "ai": "Claude Opus 5.5",
+          "from": "ja"
+        },
+        "lt": {
+          "text": "Vėjyje užaugęs medis turi tvirtas šaknis.",
+          "ai": "Claude Opus 5.5",
+          "from": "ja"
+        },
+        "es": {
+          "text": "El árbol que creció en el viento tiene raíces fuertes.",
+          "ai": "Claude Opus 5.5",
+          "from": "ja"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.1",
+      "theme": "flexibility",
+      "work": "k4.traditional-anonymous.ja",
+      "locator": "あ行, お",
+      "original": "ja",
+      "origin": [
+        "JP"
+      ],
+      "original_text": {
+        "text": "押してもだめなら引いてみろ",
+        "source": "k4.traditional-anonymous.ja"
+      },
+      "versions": {
+        "en": {
+          "text": "If pushing does not work, try pulling.",
+          "ai": "Claude Opus 5.5",
+          "from": "ja"
+        },
+        "de": {
+          "text": "Wenn Drücken nicht hilft, versuch es mit Ziehen.",
+          "ai": "Claude Opus 5.5",
+          "from": "ja"
+        },
+        "sv": {
+          "text": "Om det inte går att trycka, försök att dra.",
+          "ai": "Claude Opus 5.5",
+          "from": "ja"
+        },
+        "fr": {
+          "text": "Si pousser ne marche pas, essaie de tirer.",
+          "ai": "Claude Opus 5.5",
+          "from": "ja"
+        },
+        "lt": {
+          "text": "Jei stumti nepavyksta, pabandyk traukti.",
+          "ai": "Claude Opus 5.5",
+          "from": "ja"
+        },
+        "es": {
+          "text": "Si empujar no funciona, prueba a tirar.",
+          "ai": "Claude Opus 5.5",
+          "from": "ja"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.10",
+      "theme": "curiosity",
+      "work": "k4.traditional-anonymous.fa",
+      "locator": "ا",
+      "original": "fa",
+      "origin": [
+        "IR"
+      ],
+      "original_text": {
+        "text": "اول بچش، بعد بگو بی‌نمکه",
+        "source": "k4.traditional-anonymous.fa"
+      },
+      "versions": {
+        "en": {
+          "text": "First taste it, then say it lacks salt.",
+          "ai": "Claude Opus 5.5",
+          "from": "fa"
+        },
+        "de": {
+          "text": "Erst kosten, dann sagen, es fehle Salz.",
+          "ai": "Claude Opus 5.5",
+          "from": "fa"
+        },
+        "sv": {
+          "text": "Smaka först, säg sedan att det saknar salt.",
+          "ai": "Claude Opus 5.5",
+          "from": "fa"
+        },
+        "fr": {
+          "text": "Goûte d’abord, dis ensuite que ça manque de sel.",
+          "ai": "Claude Opus 5.5",
+          "from": "fa"
+        },
+        "lt": {
+          "text": "Pirma paragauk, paskui sakyk, kad trūksta druskos.",
+          "ai": "Claude Opus 5.5",
+          "from": "fa"
+        },
+        "es": {
+          "text": "Primero pruébalo, después di que le falta sal.",
+          "ai": "Claude Opus 5.5",
+          "from": "fa"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.11",
+      "theme": "self_respect",
+      "work": "k4.traditional-anonymous.fa",
+      "locator": "خ",
+      "original": "fa",
+      "origin": [
+        "IR"
+      ],
+      "original_text": {
+        "text": "خوش آن چاهی که آب از خود برآرد",
+        "source": "k4.traditional-anonymous.fa"
+      },
+      "versions": {
+        "en": {
+          "text": "Happy the well that brings up its water from itself.",
+          "ai": "Claude Opus 5.5",
+          "from": "fa"
+        },
+        "de": {
+          "text": "Glücklich der Brunnen, der sein Wasser aus sich selbst heraufbringt.",
+          "ai": "Claude Opus 5.5",
+          "from": "fa"
+        },
+        "sv": {
+          "text": "Lycklig är den brunn som hämtar sitt vatten ur sig själv.",
+          "ai": "Claude Opus 5.5",
+          "from": "fa"
+        },
+        "fr": {
+          "text": "Heureux le puits qui tire son eau de lui-même.",
+          "ai": "Claude Opus 5.5",
+          "from": "fa"
+        },
+        "lt": {
+          "text": "Laimingas šulinys, kuris vandenį semia iš savęs.",
+          "ai": "Claude Opus 5.5",
+          "from": "fa"
+        },
+        "es": {
+          "text": "Dichoso el pozo que saca el agua de sí mismo.",
+          "ai": "Claude Opus 5.5",
+          "from": "fa"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.12",
+      "theme": "simplicity",
+      "work": "k4.traditional-anonymous.fa",
+      "locator": "خ",
+      "original": "fa",
+      "origin": [
+        "IR"
+      ],
+      "original_text": {
+        "text": "یک ده آباد به از صد شهر خراب",
+        "source": "k4.traditional-anonymous.fa"
+      },
+      "versions": {
+        "en": {
+          "text": "One thriving village is better than a hundred ruined cities.",
+          "ai": "Claude Opus 5.5",
+          "from": "fa"
+        },
+        "de": {
+          "text": "Ein blühendes Dorf ist besser als hundert zerstörte Städte.",
+          "ai": "Claude Opus 5.5",
+          "from": "fa"
+        },
+        "sv": {
+          "text": "En blomstrande by är bättre än hundra förstörda städer.",
+          "ai": "Claude Opus 5.5",
+          "from": "fa"
+        },
+        "fr": {
+          "text": "Un village prospère vaut mieux que cent villes en ruine.",
+          "ai": "Claude Opus 5.5",
+          "from": "fa"
+        },
+        "lt": {
+          "text": "Vienas klestintis kaimas geriau nei šimtas sugriautų miestų.",
+          "ai": "Claude Opus 5.5",
+          "from": "fa"
+        },
+        "es": {
+          "text": "Una aldea próspera vale más que cien ciudades en ruinas.",
+          "ai": "Claude Opus 5.5",
+          "from": "fa"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.13",
+      "theme": "friendship",
+      "work": "k4.traditional-anonymous.fa",
+      "locator": "د",
+      "original": "fa",
+      "origin": [
+        "IR"
+      ],
+      "original_text": {
+        "text": "دوست همه‌کس، دوست هیچ‌کس نیست",
+        "source": "k4.traditional-anonymous.fa"
+      },
+      "versions": {
+        "en": {
+          "text": "The friend of everyone is the friend of no one.",
+          "ai": "Claude Opus 5.5",
+          "from": "fa"
+        },
+        "de": {
+          "text": "Wer jedermanns Freund ist, ist niemandes Freund.",
+          "ai": "Claude Opus 5.5",
+          "from": "fa"
+        },
+        "sv": {
+          "text": "Den som är allas vän är ingens vän.",
+          "ai": "Claude Opus 5.5",
+          "from": "fa"
+        },
+        "fr": {
+          "text": "L’ami de tout le monde n’est l’ami de personne.",
+          "ai": "Claude Opus 5.5",
+          "from": "fa"
+        },
+        "lt": {
+          "text": "Visų draugas – niekieno draugas.",
+          "ai": "Claude Opus 5.5",
+          "from": "fa"
+        },
+        "es": {
+          "text": "El amigo de todos no es amigo de nadie.",
+          "ai": "Claude Opus 5.5",
+          "from": "fa"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.14",
+      "theme": "acceptance",
+      "work": "k4.traditional-anonymous.yi",
+      "locator": "פתגמים עם המקור ביידיש",
+      "original": "yi",
+      "origin": [
+        "PL",
+        "LT",
+        "UA"
+      ],
+      "original_text": {
+        "text": "אַ מיאוסע לאַטע איז בעסער ווי אַ שיינעם לאָך",
+        "source": "k4.traditional-anonymous.yi"
+      },
+      "versions": {
+        "en": {
+          "text": "An ugly patch is better than a beautiful hole.",
+          "ai": "Claude Opus 5.5",
+          "from": "yi"
+        },
+        "de": {
+          "text": "Ein hässlicher Flicken ist besser als ein schönes Loch.",
+          "ai": "Claude Opus 5.5",
+          "from": "yi"
+        },
+        "sv": {
+          "text": "En ful lapp är bättre än ett vackert hål.",
+          "ai": "Claude Opus 5.5",
+          "from": "yi"
+        },
+        "fr": {
+          "text": "Une vilaine pièce vaut mieux qu’un beau trou.",
+          "ai": "Claude Opus 5.5",
+          "from": "yi"
+        },
+        "lt": {
+          "text": "Negraži lopinė geriau už gražią skylę.",
+          "ai": "Claude Opus 5.5",
+          "from": "yi"
+        },
+        "es": {
+          "text": "Un remiendo feo es mejor que un agujero bonito.",
+          "ai": "Claude Opus 5.5",
+          "from": "yi"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.15",
+      "theme": "kindness",
+      "work": "k4.traditional-anonymous.yi",
+      "locator": "פתגמים עם המקור ביידיש",
+      "original": "yi",
+      "origin": [
+        "PL",
+        "LT",
+        "UA"
+      ],
+      "original_text": {
+        "text": "אַ קלאַפ פֿאַרגייט, אַ וואָרט באַשטייט",
+        "source": "k4.traditional-anonymous.yi"
+      },
+      "versions": {
+        "en": {
+          "text": "A blow passes; a word remains.",
+          "ai": "Claude Opus 5.5",
+          "from": "yi"
+        },
+        "de": {
+          "text": "Ein Schlag vergeht, ein Wort besteht.",
+          "ai": "Claude Opus 5.5",
+          "from": "yi"
+        },
+        "sv": {
+          "text": "Ett slag går över, ett ord består.",
+          "ai": "Claude Opus 5.5",
+          "from": "yi"
+        },
+        "fr": {
+          "text": "Un coup passe, une parole demeure.",
+          "ai": "Claude Opus 5.5",
+          "from": "yi"
+        },
+        "lt": {
+          "text": "Smūgis praeina, žodis išlieka.",
+          "ai": "Claude Opus 5.5",
+          "from": "yi"
+        },
+        "es": {
+          "text": "Un golpe pasa; una palabra permanece.",
+          "ai": "Claude Opus 5.5",
+          "from": "yi"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.16",
+      "theme": "resilience",
+      "work": "k4.traditional-anonymous.yi",
+      "locator": "פתגמים עם המקור ביידיש",
+      "original": "yi",
+      "origin": [
+        "PL",
+        "LT",
+        "UA"
+      ],
+      "original_text": {
+        "text": "ס'איז אײַנגענעם צו רעדן וועגן געוועזענע צרות",
+        "source": "k4.traditional-anonymous.yi"
+      },
+      "versions": {
+        "en": {
+          "text": "It is pleasant to talk about troubles that are past.",
+          "ai": "Claude Opus 5.5",
+          "from": "yi"
+        },
+        "de": {
+          "text": "Es ist angenehm, über vergangene Sorgen zu reden.",
+          "ai": "Claude Opus 5.5",
+          "from": "yi"
+        },
+        "sv": {
+          "text": "Det är behagligt att tala om bekymmer som har gått över.",
+          "ai": "Claude Opus 5.5",
+          "from": "yi"
+        },
+        "fr": {
+          "text": "Il est agréable de parler des soucis passés.",
+          "ai": "Claude Opus 5.5",
+          "from": "yi"
+        },
+        "lt": {
+          "text": "Malonu kalbėti apie praėjusias bėdas.",
+          "ai": "Claude Opus 5.5",
+          "from": "yi"
+        },
+        "es": {
+          "text": "Es agradable hablar de las penas pasadas.",
+          "ai": "Claude Opus 5.5",
+          "from": "yi"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.17",
+      "theme": "understanding",
+      "work": "k4.traditional-anonymous.yi",
+      "locator": "פתגמים עם המקור ביידיש",
+      "original": "yi",
+      "origin": [
+        "PL",
+        "LT",
+        "UA"
+      ],
+      "original_text": {
+        "text": "יעדער שטעקן האָט צוויי עקן",
+        "source": "k4.traditional-anonymous.yi"
+      },
+      "versions": {
+        "en": {
+          "text": "Every stick has two ends.",
+          "ai": "Claude Opus 5.5",
+          "from": "yi"
+        },
+        "de": {
+          "text": "Jeder Stock hat zwei Enden.",
+          "ai": "Claude Opus 5.5",
+          "from": "yi"
+        },
+        "sv": {
+          "text": "Varje käpp har två ändar.",
+          "ai": "Claude Opus 5.5",
+          "from": "yi"
+        },
+        "fr": {
+          "text": "Chaque bâton a deux bouts.",
+          "ai": "Claude Opus 5.5",
+          "from": "yi"
+        },
+        "lt": {
+          "text": "Kiekviena lazda turi du galus.",
+          "ai": "Claude Opus 5.5",
+          "from": "yi"
+        },
+        "es": {
+          "text": "Todo palo tiene dos extremos.",
+          "ai": "Claude Opus 5.5",
+          "from": "yi"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.18",
+      "theme": "humility",
+      "work": "k4.traditional-anonymous.yi",
+      "locator": "פתגמים עם המקור ביידיש",
+      "original": "yi",
+      "origin": [
+        "PL",
+        "LT",
+        "UA"
+      ],
+      "original_text": {
+        "text": "אַ מענטש טראַכט און גאָט לאַכט",
+        "source": "k4.traditional-anonymous.yi"
+      },
+      "versions": {
+        "en": {
+          "text": "A person plans, and God laughs.",
+          "ai": "Claude Opus 5.5",
+          "from": "yi"
+        },
+        "de": {
+          "text": "Der Mensch denkt, und Gott lacht.",
+          "ai": "Claude Opus 5.5",
+          "from": "yi"
+        },
+        "sv": {
+          "text": "Människan planerar och Gud skrattar.",
+          "ai": "Claude Opus 5.5",
+          "from": "yi"
+        },
+        "fr": {
+          "text": "L’homme fait des plans, et Dieu rit.",
+          "ai": "Claude Opus 5.5",
+          "from": "yi"
+        },
+        "lt": {
+          "text": "Žmogus planuoja, o Dievas juokiasi.",
+          "ai": "Claude Opus 5.5",
+          "from": "yi"
+        },
+        "es": {
+          "text": "El hombre hace planes y Dios se ríe.",
+          "ai": "Claude Opus 5.5",
+          "from": "yi"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.19",
+      "theme": "rest",
+      "work": "k4.traditional-anonymous.eu",
+      "locator": "A",
+      "original": "eu",
+      "origin": [
+        "ES",
+        "FR"
+      ],
+      "original_text": {
+        "text": "Ametsa gogoaren igandea",
+        "source": "k4.traditional-anonymous.eu"
+      },
+      "versions": {
+        "en": {
+          "text": "A dream is the mind’s Sunday.",
+          "ai": "Claude Opus 5.5",
+          "from": "eu"
+        },
+        "de": {
+          "text": "Der Traum ist der Sonntag des Geistes.",
+          "ai": "Claude Opus 5.5",
+          "from": "eu"
+        },
+        "sv": {
+          "text": "Drömmen är sinnets söndag.",
+          "ai": "Claude Opus 5.5",
+          "from": "eu"
+        },
+        "fr": {
+          "text": "Le rêve est le dimanche de l’esprit.",
+          "ai": "Claude Opus 5.5",
+          "from": "eu"
+        },
+        "lt": {
+          "text": "Sapnas – sielos sekmadienis.",
+          "ai": "Claude Opus 5.5",
+          "from": "eu"
+        },
+        "es": {
+          "text": "El sueño es el domingo del alma.",
+          "ai": "Claude Opus 5.5",
+          "from": "eu"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.2",
+      "theme": "kindness",
+      "work": "k4.traditional-anonymous.ja",
+      "locator": "な行, な",
+      "original": "ja",
+      "origin": [
+        "JP"
+      ],
+      "original_text": {
+        "text": "情けは人の為ならず",
+        "source": "k4.traditional-anonymous.ja"
+      },
+      "versions": {
+        "en": {
+          "text": "Kindness is not only for the sake of others.",
+          "ai": "Claude Opus 5.5",
+          "from": "ja"
+        },
+        "de": {
+          "text": "Güte tut man nicht nur um der anderen willen.",
+          "ai": "Claude Opus 5.5",
+          "from": "ja"
+        },
+        "sv": {
+          "text": "Vänlighet är inte bara för andras skull.",
+          "ai": "Claude Opus 5.5",
+          "from": "ja"
+        },
+        "fr": {
+          "text": "La bonté n’est pas seulement pour autrui.",
+          "ai": "Claude Opus 5.5",
+          "from": "ja"
+        },
+        "lt": {
+          "text": "Gerumas – ne vien dėl kitų.",
+          "ai": "Claude Opus 5.5",
+          "from": "ja"
+        },
+        "es": {
+          "text": "La bondad no es solo por el bien de los demás.",
+          "ai": "Claude Opus 5.5",
+          "from": "ja"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.20",
+      "theme": "perseverance",
+      "work": "k4.traditional-anonymous.eu",
+      "locator": "A",
+      "original": "eu",
+      "origin": [
+        "ES",
+        "FR"
+      ],
+      "original_text": {
+        "text": "Arian-arian xehetzen da burnia",
+        "source": "k4.traditional-anonymous.eu"
+      },
+      "versions": {
+        "en": {
+          "text": "Little by little, iron is worn away.",
+          "ai": "Claude Opus 5.5",
+          "from": "eu"
+        },
+        "de": {
+          "text": "Nach und nach wird das Eisen zerrieben.",
+          "ai": "Claude Opus 5.5",
+          "from": "eu"
+        },
+        "sv": {
+          "text": "Lite i taget nöts järnet ner.",
+          "ai": "Claude Opus 5.5",
+          "from": "eu"
+        },
+        "fr": {
+          "text": "Peu à peu, le fer s’use.",
+          "ai": "Claude Opus 5.5",
+          "from": "eu"
+        },
+        "lt": {
+          "text": "Pamažu nudyla ir geležis.",
+          "ai": "Claude Opus 5.5",
+          "from": "eu"
+        },
+        "es": {
+          "text": "Poco a poco se desgasta el hierro.",
+          "ai": "Claude Opus 5.5",
+          "from": "eu"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.21",
+      "theme": "friendship",
+      "work": "k4.traditional-anonymous.eu",
+      "locator": "A",
+      "original": "eu",
+      "origin": [
+        "ES",
+        "FR"
+      ],
+      "original_text": {
+        "text": "Adiskide onekin orduak labur",
+        "source": "k4.traditional-anonymous.eu"
+      },
+      "versions": {
+        "en": {
+          "text": "With good friends, the hours are short.",
+          "ai": "Claude Opus 5.5",
+          "from": "eu"
+        },
+        "de": {
+          "text": "Mit guten Freunden sind die Stunden kurz.",
+          "ai": "Claude Opus 5.5",
+          "from": "eu"
+        },
+        "sv": {
+          "text": "Med goda vänner är timmarna korta.",
+          "ai": "Claude Opus 5.5",
+          "from": "eu"
+        },
+        "fr": {
+          "text": "Avec de bons amis, les heures sont courtes.",
+          "ai": "Claude Opus 5.5",
+          "from": "eu"
+        },
+        "lt": {
+          "text": "Su gerais draugais valandos trumpos.",
+          "ai": "Claude Opus 5.5",
+          "from": "eu"
+        },
+        "es": {
+          "text": "Con buenos amigos, las horas son cortas.",
+          "ai": "Claude Opus 5.5",
+          "from": "eu"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.22",
+      "theme": "acceptance",
+      "work": "k4.traditional-anonymous.eu",
+      "locator": "A (Refranes y Sentencias, 1596)",
+      "original": "eu",
+      "origin": [
+        "ES",
+        "FR"
+      ],
+      "original_text": {
+        "text": "Ahal dezagun legez eta ez nahi dugun legez",
+        "source": "k4.traditional-anonymous.eu"
+      },
+      "versions": {
+        "en": {
+          "text": "As we can, and not as we would like.",
+          "ai": "Claude Opus 5.5",
+          "from": "eu"
+        },
+        "de": {
+          "text": "So, wie wir können, und nicht so, wie wir wollen.",
+          "ai": "Claude Opus 5.5",
+          "from": "eu"
+        },
+        "sv": {
+          "text": "Så som vi kan, och inte så som vi vill.",
+          "ai": "Claude Opus 5.5",
+          "from": "eu"
+        },
+        "fr": {
+          "text": "Comme nous le pouvons, et non comme nous le voudrions.",
+          "ai": "Claude Opus 5.5",
+          "from": "eu"
+        },
+        "lt": {
+          "text": "Kaip galime, o ne kaip norėtume.",
+          "ai": "Claude Opus 5.5",
+          "from": "eu"
+        },
+        "es": {
+          "text": "Como podamos, y no como queramos.",
+          "ai": "Claude Opus 5.5",
+          "from": "eu"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.23",
+      "theme": "humility",
+      "work": "k4.traditional-anonymous.cy",
+      "locator": "A",
+      "original": "cy",
+      "origin": [
+        "GB"
+      ],
+      "original_text": {
+        "text": "A fo ben, bid bont",
+        "source": "k4.traditional-anonymous.cy"
+      },
+      "versions": {
+        "en": {
+          "text": "Whoever would be a leader, let him be a bridge.",
+          "ai": "Claude Opus 5.5",
+          "from": "cy"
+        },
+        "de": {
+          "text": "Wer führen will, der sei eine Brücke.",
+          "ai": "Claude Opus 5.5",
+          "from": "cy"
+        },
+        "sv": {
+          "text": "Den som vill leda må vara en bro.",
+          "ai": "Claude Opus 5.5",
+          "from": "cy"
+        },
+        "fr": {
+          "text": "Qui veut être chef, qu’il soit un pont.",
+          "ai": "Claude Opus 5.5",
+          "from": "cy"
+        },
+        "lt": {
+          "text": "Kas nori vadovauti, tebūna tiltas.",
+          "ai": "Claude Opus 5.5",
+          "from": "cy"
+        },
+        "es": {
+          "text": "Quien quiera ser jefe, que sea puente.",
+          "ai": "Claude Opus 5.5",
+          "from": "cy"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.24",
+      "theme": "hope",
+      "work": "k4.traditional-anonymous.cy",
+      "locator": "B",
+      "original": "cy",
+      "origin": [
+        "GB"
+      ],
+      "original_text": {
+        "text": "Bu weithiau heb haf; ni bu erioed heb wanwyn",
+        "source": "k4.traditional-anonymous.cy"
+      },
+      "versions": {
+        "en": {
+          "text": "There has sometimes been no summer; there has never been no spring.",
+          "ai": "Claude Opus 5.5",
+          "from": "cy"
+        },
+        "de": {
+          "text": "Manchmal gab es keinen Sommer; nie gab es keinen Frühling.",
+          "ai": "Claude Opus 5.5",
+          "from": "cy"
+        },
+        "sv": {
+          "text": "Ibland har det inte blivit någon sommar; aldrig har det varit utan vår.",
+          "ai": "Claude Opus 5.5",
+          "from": "cy"
+        },
+        "fr": {
+          "text": "Il y a eu parfois des années sans été ; jamais sans printemps.",
+          "ai": "Claude Opus 5.5",
+          "from": "cy"
+        },
+        "lt": {
+          "text": "Kartais vasaros nebūdavo; be pavasario – niekada.",
+          "ai": "Claude Opus 5.5",
+          "from": "cy"
+        },
+        "es": {
+          "text": "A veces no hubo verano; nunca faltó la primavera.",
+          "ai": "Claude Opus 5.5",
+          "from": "cy"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.25",
+      "theme": "change",
+      "work": "k4.traditional-anonymous.cy",
+      "locator": "C",
+      "original": "cy",
+      "origin": [
+        "GB"
+      ],
+      "original_text": {
+        "text": "Ceir llawer cam gwag trwy sefyll yn llonydd",
+        "source": "k4.traditional-anonymous.cy"
+      },
+      "versions": {
+        "en": {
+          "text": "Many a false step is made by standing still.",
+          "ai": "Claude Opus 5.5",
+          "from": "cy"
+        },
+        "de": {
+          "text": "Mancher Fehltritt geschieht durch Stillstehen.",
+          "ai": "Claude Opus 5.5",
+          "from": "cy"
+        },
+        "sv": {
+          "text": "Mången felsteg tas genom att stå stilla.",
+          "ai": "Claude Opus 5.5",
+          "from": "cy"
+        },
+        "fr": {
+          "text": "Bien des faux pas se font en restant immobile.",
+          "ai": "Claude Opus 5.5",
+          "from": "cy"
+        },
+        "lt": {
+          "text": "Ne vienas klaidingas žingsnis žengiamas stovint vietoje.",
+          "ai": "Claude Opus 5.5",
+          "from": "cy"
+        },
+        "es": {
+          "text": "Muchos pasos en falso se dan quedándose quieto.",
+          "ai": "Claude Opus 5.5",
+          "from": "cy"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.26",
+      "theme": "growth",
+      "work": "k4.traditional-anonymous.cy",
+      "locator": "B",
+      "original": "cy",
+      "origin": [
+        "GB"
+      ],
+      "original_text": {
+        "text": "Bach hedyn pob mawredd",
+        "source": "k4.traditional-anonymous.cy"
+      },
+      "versions": {
+        "en": {
+          "text": "Small is the seed of every greatness.",
+          "ai": "Claude Opus 5.5",
+          "from": "cy"
+        },
+        "de": {
+          "text": "Klein ist der Same jeder Größe.",
+          "ai": "Claude Opus 5.5",
+          "from": "cy"
+        },
+        "sv": {
+          "text": "Litet är fröet till all storhet.",
+          "ai": "Claude Opus 5.5",
+          "from": "cy"
+        },
+        "fr": {
+          "text": "Petite est la graine de toute grandeur.",
+          "ai": "Claude Opus 5.5",
+          "from": "cy"
+        },
+        "lt": {
+          "text": "Maža kiekvienos didybės sėkla.",
+          "ai": "Claude Opus 5.5",
+          "from": "cy"
+        },
+        "es": {
+          "text": "Pequeña es la semilla de toda grandeza.",
+          "ai": "Claude Opus 5.5",
+          "from": "cy"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.27",
+      "theme": "curiosity",
+      "work": "k4.traditional-anonymous.cy",
+      "locator": "C",
+      "original": "cy",
+      "origin": [
+        "GB"
+      ],
+      "original_text": {
+        "text": "Cwsg yw bywyd heb lyfrau",
+        "source": "k4.traditional-anonymous.cy"
+      },
+      "versions": {
+        "en": {
+          "text": "Life without books is sleep.",
+          "ai": "Claude Opus 5.5",
+          "from": "cy"
+        },
+        "de": {
+          "text": "Ein Leben ohne Bücher ist Schlaf.",
+          "ai": "Claude Opus 5.5",
+          "from": "cy"
+        },
+        "sv": {
+          "text": "Ett liv utan böcker är sömn.",
+          "ai": "Claude Opus 5.5",
+          "from": "cy"
+        },
+        "fr": {
+          "text": "Une vie sans livres est un sommeil.",
+          "ai": "Claude Opus 5.5",
+          "from": "cy"
+        },
+        "lt": {
+          "text": "Gyvenimas be knygų – miegas.",
+          "ai": "Claude Opus 5.5",
+          "from": "cy"
+        },
+        "es": {
+          "text": "La vida sin libros es sueño.",
+          "ai": "Claude Opus 5.5",
+          "from": "cy"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.28",
+      "theme": "optimism",
+      "work": "k4.traditional-anonymous.ka",
+      "locator": "ი",
+      "original": "ka",
+      "origin": [
+        "GE"
+      ],
+      "original_text": {
+        "text": "იმედიანი შიმშილიც კარგიაო",
+        "source": "k4.traditional-anonymous.ka"
+      },
+      "versions": {
+        "en": {
+          "text": "Even hunger is good when there is hope.",
+          "ai": "Claude Opus 5.5",
+          "from": "ka"
+        },
+        "de": {
+          "text": "Selbst der Hunger ist gut, wenn Hoffnung da ist.",
+          "ai": "Claude Opus 5.5",
+          "from": "ka"
+        },
+        "sv": {
+          "text": "Även hunger är god när det finns hopp.",
+          "ai": "Claude Opus 5.5",
+          "from": "ka"
+        },
+        "fr": {
+          "text": "Même la faim est bonne quand il y a de l’espoir.",
+          "ai": "Claude Opus 5.5",
+          "from": "ka"
+        },
+        "lt": {
+          "text": "Net alkis geras, kai yra vilties.",
+          "ai": "Claude Opus 5.5",
+          "from": "ka"
+        },
+        "es": {
+          "text": "Hasta el hambre es buena cuando hay esperanza.",
+          "ai": "Claude Opus 5.5",
+          "from": "ka"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.29",
+      "theme": "connection",
+      "work": "k4.traditional-anonymous.ka",
+      "locator": "ხ",
+      "original": "ka",
+      "origin": [
+        "GE"
+      ],
+      "original_text": {
+        "text": "ხალხი ქვევრივით არის, რასაც ჩასძახებ, იმას ამოგძახებს",
+        "source": "k4.traditional-anonymous.ka"
+      },
+      "versions": {
+        "en": {
+          "text": "People are like a wine jar: what you call into it, it calls back to you.",
+          "ai": "Claude Opus 5.5",
+          "from": "ka"
+        },
+        "de": {
+          "text": "Die Menschen sind wie ein Weinkrug: Was du hineinrufst, ruft er dir zurück.",
+          "ai": "Claude Opus 5.5",
+          "from": "ka"
+        },
+        "sv": {
+          "text": "Människor är som en vinkruka: det du ropar ner i den ropar den tillbaka.",
+          "ai": "Claude Opus 5.5",
+          "from": "ka"
+        },
+        "fr": {
+          "text": "Les gens sont comme une jarre à vin : ce que tu y cries, elle te le renvoie.",
+          "ai": "Claude Opus 5.5",
+          "from": "ka"
+        },
+        "lt": {
+          "text": "Žmonės kaip vyno ąsotis: ką į jį šūktelsi, tą jis tau ir atsilieps.",
+          "ai": "Claude Opus 5.5",
+          "from": "ka"
+        },
+        "es": {
+          "text": "La gente es como una tinaja: lo que gritas dentro, te lo devuelve.",
+          "ai": "Claude Opus 5.5",
+          "from": "ka"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.3",
+      "theme": "courage",
+      "work": "k4.traditional-anonymous.ja",
+      "locator": "あ行, あ",
+      "original": "ja",
+      "origin": [
+        "JP"
+      ],
+      "original_text": {
+        "text": "案ずるより産むが易し",
+        "source": "k4.traditional-anonymous.ja"
+      },
+      "versions": {
+        "en": {
+          "text": "Giving birth is easier than worrying about it.",
+          "ai": "Claude Opus 5.5",
+          "from": "ja"
+        },
+        "de": {
+          "text": "Gebären ist leichter, als sich darum zu sorgen.",
+          "ai": "Claude Opus 5.5",
+          "from": "ja"
+        },
+        "sv": {
+          "text": "Att föda är lättare än att oroa sig för det.",
+          "ai": "Claude Opus 5.5",
+          "from": "ja"
+        },
+        "fr": {
+          "text": "Accoucher est plus facile que de s’en inquiéter.",
+          "ai": "Claude Opus 5.5",
+          "from": "ja"
+        },
+        "lt": {
+          "text": "Pagimdyti lengviau, nei dėl to nerimauti.",
+          "ai": "Claude Opus 5.5",
+          "from": "ja"
+        },
+        "es": {
+          "text": "Dar a luz es más fácil que preocuparse por ello.",
+          "ai": "Claude Opus 5.5",
+          "from": "ja"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.30",
+      "theme": "creativity",
+      "work": "k4.traditional-anonymous.ka",
+      "locator": "ხ",
+      "original": "ka",
+      "origin": [
+        "GE"
+      ],
+      "original_text": {
+        "text": "ხერხი სჯობია ღონესა, თუ კაცი მოიგონებსა",
+        "source": "k4.traditional-anonymous.ka"
+      },
+      "versions": {
+        "en": {
+          "text": "Ingenuity beats strength, if a person can think of it.",
+          "ai": "Claude Opus 5.5",
+          "from": "ka"
+        },
+        "de": {
+          "text": "List ist besser als Kraft, wenn man nur darauf kommt.",
+          "ai": "Claude Opus 5.5",
+          "from": "ka"
+        },
+        "sv": {
+          "text": "Påhittighet slår styrka, om man bara kommer på den.",
+          "ai": "Claude Opus 5.5",
+          "from": "ka"
+        },
+        "fr": {
+          "text": "L’astuce vaut mieux que la force, si l’on sait la trouver.",
+          "ai": "Claude Opus 5.5",
+          "from": "ka"
+        },
+        "lt": {
+          "text": "Išmonė pranašesnė už jėgą, jei tik žmogus ją sugalvoja.",
+          "ai": "Claude Opus 5.5",
+          "from": "ka"
+        },
+        "es": {
+          "text": "El ingenio vale más que la fuerza, si uno sabe encontrarlo.",
+          "ai": "Claude Opus 5.5",
+          "from": "ka"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.31",
+      "theme": "learning",
+      "work": "k4.traditional-anonymous.hi",
+      "locator": "ठ",
+      "original": "hi",
+      "origin": [
+        "IN"
+      ],
+      "original_text": {
+        "text": "ठेस लगे बुद्धि बढ़े",
+        "source": "k4.traditional-anonymous.hi"
+      },
+      "versions": {
+        "en": {
+          "text": "A knock makes wisdom grow.",
+          "ai": "Claude Opus 5.5",
+          "from": "hi"
+        },
+        "de": {
+          "text": "Ein Stoß lässt die Klugheit wachsen.",
+          "ai": "Claude Opus 5.5",
+          "from": "hi"
+        },
+        "sv": {
+          "text": "En smäll får förståndet att växa.",
+          "ai": "Claude Opus 5.5",
+          "from": "hi"
+        },
+        "fr": {
+          "text": "Un coup reçu fait grandir la sagesse.",
+          "ai": "Claude Opus 5.5",
+          "from": "hi"
+        },
+        "lt": {
+          "text": "Smūgis išmintį augina.",
+          "ai": "Claude Opus 5.5",
+          "from": "hi"
+        },
+        "es": {
+          "text": "Un golpe hace crecer la sensatez.",
+          "ai": "Claude Opus 5.5",
+          "from": "hi"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.32",
+      "theme": "understanding",
+      "work": "k4.traditional-anonymous.hi",
+      "locator": "ज",
+      "original": "hi",
+      "origin": [
+        "IN"
+      ],
+      "original_text": {
+        "text": "जेते जग में मनुज हैं तेते अहैं विचार",
+        "source": "k4.traditional-anonymous.hi"
+      },
+      "versions": {
+        "en": {
+          "text": "As many people as there are in the world, so many thoughts there are.",
+          "ai": "Claude Opus 5.5",
+          "from": "hi"
+        },
+        "de": {
+          "text": "So viele Menschen es auf der Welt gibt, so viele Gedanken gibt es.",
+          "ai": "Claude Opus 5.5",
+          "from": "hi"
+        },
+        "sv": {
+          "text": "Så många människor det finns i världen, så många tankar finns det.",
+          "ai": "Claude Opus 5.5",
+          "from": "hi"
+        },
+        "fr": {
+          "text": "Autant d’hommes dans le monde, autant de pensées.",
+          "ai": "Claude Opus 5.5",
+          "from": "hi"
+        },
+        "lt": {
+          "text": "Kiek pasaulyje žmonių, tiek ir minčių.",
+          "ai": "Claude Opus 5.5",
+          "from": "hi"
+        },
+        "es": {
+          "text": "Cuantas personas hay en el mundo, tantos pensamientos hay.",
+          "ai": "Claude Opus 5.5",
+          "from": "hi"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.33",
+      "theme": "flexibility",
+      "work": "k4.traditional-anonymous.hi",
+      "locator": "ज",
+      "original": "hi",
+      "origin": [
+        "IN"
+      ],
+      "original_text": {
+        "text": "जैसी चले बयार, तब तैसी दीजे ओट",
+        "source": "k4.traditional-anonymous.hi"
+      },
+      "versions": {
+        "en": {
+          "text": "As the wind blows, so set up your shelter.",
+          "ai": "Claude Opus 5.5",
+          "from": "hi"
+        },
+        "de": {
+          "text": "Wie der Wind weht, so stell deinen Schutz auf.",
+          "ai": "Claude Opus 5.5",
+          "from": "hi"
+        },
+        "sv": {
+          "text": "Som vinden blåser, så ska du ställa upp ditt skydd.",
+          "ai": "Claude Opus 5.5",
+          "from": "hi"
+        },
+        "fr": {
+          "text": "Selon le vent qui souffle, dresse ton abri.",
+          "ai": "Claude Opus 5.5",
+          "from": "hi"
+        },
+        "lt": {
+          "text": "Kaip vėjas pučia, taip ir užuovėją statyk.",
+          "ai": "Claude Opus 5.5",
+          "from": "hi"
+        },
+        "es": {
+          "text": "Según sople el viento, así pon tu resguardo.",
+          "ai": "Claude Opus 5.5",
+          "from": "hi"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.34",
+      "theme": "presence",
+      "work": "k4.traditional-anonymous.bho",
+      "locator": "कहावतें",
+      "original": "bho",
+      "origin": [
+        "IN",
+        "NP"
+      ],
+      "original_text": {
+        "text": "मन चंगा त कठवती में गंगा",
+        "source": "k4.traditional-anonymous.bho"
+      },
+      "versions": {
+        "en": {
+          "text": "If the heart is pure, the Ganges is in the washing bowl.",
+          "ai": "Claude Opus 5.5",
+          "from": "bho"
+        },
+        "de": {
+          "text": "Ist das Herz rein, so ist der Ganges in der Waschschüssel.",
+          "ai": "Claude Opus 5.5",
+          "from": "bho"
+        },
+        "sv": {
+          "text": "Är hjärtat rent finns Ganges i tvättfatet.",
+          "ai": "Claude Opus 5.5",
+          "from": "bho"
+        },
+        "fr": {
+          "text": "Si le cœur est pur, le Gange est dans la bassine.",
+          "ai": "Claude Opus 5.5",
+          "from": "bho"
+        },
+        "lt": {
+          "text": "Jei širdis tyra, Gangas – ir dubenyje.",
+          "ai": "Claude Opus 5.5",
+          "from": "bho"
+        },
+        "es": {
+          "text": "Si el corazón está limpio, el Ganges está en la palangana.",
+          "ai": "Claude Opus 5.5",
+          "from": "bho"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.35",
+      "theme": "integrity",
+      "work": "k4.traditional-anonymous.bho",
+      "locator": "कहावतें",
+      "original": "bho",
+      "origin": [
+        "IN",
+        "NP"
+      ],
+      "original_text": {
+        "text": "साँच के आँच नाहीं लागेला",
+        "source": "k4.traditional-anonymous.bho"
+      },
+      "versions": {
+        "en": {
+          "text": "Truth is not touched by the flame.",
+          "ai": "Claude Opus 5.5",
+          "from": "bho"
+        },
+        "de": {
+          "text": "Die Wahrheit wird von der Flamme nicht versengt.",
+          "ai": "Claude Opus 5.5",
+          "from": "bho"
+        },
+        "sv": {
+          "text": "Sanningen rörs inte av lågan.",
+          "ai": "Claude Opus 5.5",
+          "from": "bho"
+        },
+        "fr": {
+          "text": "La vérité ne craint pas la flamme.",
+          "ai": "Claude Opus 5.5",
+          "from": "bho"
+        },
+        "lt": {
+          "text": "Tiesos liepsna nepaliečia.",
+          "ai": "Claude Opus 5.5",
+          "from": "bho"
+        },
+        "es": {
+          "text": "A la verdad no la alcanza la llama.",
+          "ai": "Claude Opus 5.5",
+          "from": "bho"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.36",
+      "theme": "forgiveness",
+      "work": "k4.traditional-anonymous.bho",
+      "locator": "कहावतें",
+      "original": "bho",
+      "origin": [
+        "IN",
+        "NP"
+      ],
+      "original_text": {
+        "text": "आदमी के काम हअए गलती कइल",
+        "source": "k4.traditional-anonymous.bho"
+      },
+      "versions": {
+        "en": {
+          "text": "Making mistakes is what people do.",
+          "ai": "Claude Opus 5.5",
+          "from": "bho"
+        },
+        "de": {
+          "text": "Fehler zu machen ist das, was Menschen tun.",
+          "ai": "Claude Opus 5.5",
+          "from": "bho"
+        },
+        "sv": {
+          "text": "Att göra misstag är vad människor gör.",
+          "ai": "Claude Opus 5.5",
+          "from": "bho"
+        },
+        "fr": {
+          "text": "Faire des erreurs, c’est le propre des gens.",
+          "ai": "Claude Opus 5.5",
+          "from": "bho"
+        },
+        "lt": {
+          "text": "Klysti – žmogaus darbas.",
+          "ai": "Claude Opus 5.5",
+          "from": "bho"
+        },
+        "es": {
+          "text": "Equivocarse es cosa de personas.",
+          "ai": "Claude Opus 5.5",
+          "from": "bho"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.37",
+      "theme": "connection",
+      "work": "k4.traditional-anonymous.bho",
+      "locator": "कहावतें",
+      "original": "bho",
+      "origin": [
+        "IN",
+        "NP"
+      ],
+      "original_text": {
+        "text": "घर में दिया बारी के मंदिर में दिया बारल जाला",
+        "source": "k4.traditional-anonymous.bho"
+      },
+      "versions": {
+        "en": {
+          "text": "First a lamp is lit at home, and then a lamp in the temple.",
+          "ai": "Claude Opus 5.5",
+          "from": "bho"
+        },
+        "de": {
+          "text": "Erst zündet man zu Hause eine Lampe an, dann im Tempel.",
+          "ai": "Claude Opus 5.5",
+          "from": "bho"
+        },
+        "sv": {
+          "text": "Först tänder man en lampa hemma, sedan i templet.",
+          "ai": "Claude Opus 5.5",
+          "from": "bho"
+        },
+        "fr": {
+          "text": "On allume d’abord une lampe à la maison, puis au temple.",
+          "ai": "Claude Opus 5.5",
+          "from": "bho"
+        },
+        "lt": {
+          "text": "Pirma žiburys uždegamas namie, paskui šventykloje.",
+          "ai": "Claude Opus 5.5",
+          "from": "bho"
+        },
+        "es": {
+          "text": "Primero se enciende una lámpara en casa, y luego en el templo.",
+          "ai": "Claude Opus 5.5",
+          "from": "bho"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.38",
+      "theme": "perseverance",
+      "work": "k4.traditional-anonymous.su",
+      "locator": "C",
+      "original": "su",
+      "origin": [
+        "ID"
+      ],
+      "original_text": {
+        "text": "Cikaracak ninggang batu laun laun jadi legok",
+        "source": "k4.traditional-anonymous.su"
+      },
+      "versions": {
+        "en": {
+          "text": "The trickle falling on the stone slowly, slowly makes a hollow.",
+          "ai": "Claude Opus 5.5",
+          "from": "su"
+        },
+        "de": {
+          "text": "Das Rinnsal, das auf den Stein fällt, höhlt ihn langsam, langsam aus.",
+          "ai": "Claude Opus 5.5",
+          "from": "su"
+        },
+        "sv": {
+          "text": "Droppet som faller på stenen gör långsamt, långsamt en grop.",
+          "ai": "Claude Opus 5.5",
+          "from": "su"
+        },
+        "fr": {
+          "text": "Le filet d’eau qui tombe sur la pierre la creuse lentement, lentement.",
+          "ai": "Claude Opus 5.5",
+          "from": "su"
+        },
+        "lt": {
+          "text": "Ant akmens krintanti srovelė pamažu, pamažu išgraužia duobutę.",
+          "ai": "Claude Opus 5.5",
+          "from": "su"
+        },
+        "es": {
+          "text": "El chorrito que cae sobre la piedra, poco a poco, la va ahuecando.",
+          "ai": "Claude Opus 5.5",
+          "from": "su"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.39",
+      "theme": "compassion",
+      "work": "k4.traditional-anonymous.su",
+      "locator": "S",
+      "original": "su",
+      "origin": [
+        "ID"
+      ],
+      "original_text": {
+        "text": "Silih asih, silih asah, silih asuh",
+        "source": "k4.traditional-anonymous.su"
+      },
+      "versions": {
+        "en": {
+          "text": "Love one another, sharpen one another, look after one another.",
+          "ai": "Claude Opus 5.5",
+          "from": "su"
+        },
+        "de": {
+          "text": "Einander lieben, einander schärfen, einander behüten.",
+          "ai": "Claude Opus 5.5",
+          "from": "su"
+        },
+        "sv": {
+          "text": "Älska varandra, slipa varandra, vårda varandra.",
+          "ai": "Claude Opus 5.5",
+          "from": "su"
+        },
+        "fr": {
+          "text": "S’aimer les uns les autres, s’aiguiser les uns les autres, prendre soin les uns des autres.",
+          "ai": "Claude Opus 5.5",
+          "from": "su"
+        },
+        "lt": {
+          "text": "Vienas kitą mylėti, vienas kitą galąsti, vienas kitu rūpintis.",
+          "ai": "Claude Opus 5.5",
+          "from": "su"
+        },
+        "es": {
+          "text": "Amarse unos a otros, afilarse unos a otros, cuidarse unos a otros.",
+          "ai": "Claude Opus 5.5",
+          "from": "su"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.4",
+      "theme": "belonging",
+      "work": "k4.traditional-anonymous.ja",
+      "locator": "さ行, す",
+      "original": "ja",
+      "origin": [
+        "JP"
+      ],
+      "original_text": {
+        "text": "住めば都",
+        "source": "k4.traditional-anonymous.ja"
+      },
+      "versions": {
+        "en": {
+          "text": "Live in a place, and it becomes your capital.",
+          "ai": "Claude Opus 5.5",
+          "from": "ja"
+        },
+        "de": {
+          "text": "Wo man wohnt, da wird die Hauptstadt.",
+          "ai": "Claude Opus 5.5",
+          "from": "ja"
+        },
+        "sv": {
+          "text": "Där man bor blir huvudstaden.",
+          "ai": "Claude Opus 5.5",
+          "from": "ja"
+        },
+        "fr": {
+          "text": "Là où l’on vit devient la capitale.",
+          "ai": "Claude Opus 5.5",
+          "from": "ja"
+        },
+        "lt": {
+          "text": "Kur gyveni, ten tavo sostinė.",
+          "ai": "Claude Opus 5.5",
+          "from": "ja"
+        },
+        "es": {
+          "text": "Donde uno vive, allí está la capital.",
+          "ai": "Claude Opus 5.5",
+          "from": "ja"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.40",
+      "theme": "resilience",
+      "work": "k4.traditional-anonymous.su",
+      "locator": "T",
+      "original": "su",
+      "origin": [
+        "ID"
+      ],
+      "original_text": {
+        "text": "Tina peurih jadi peurah",
+        "source": "k4.traditional-anonymous.su"
+      },
+      "versions": {
+        "en": {
+          "text": "Out of pain comes strength.",
+          "ai": "Claude Opus 5.5",
+          "from": "su"
+        },
+        "de": {
+          "text": "Aus dem Schmerz wird Kraft.",
+          "ai": "Claude Opus 5.5",
+          "from": "su"
+        },
+        "sv": {
+          "text": "Ur smärtan kommer styrka.",
+          "ai": "Claude Opus 5.5",
+          "from": "su"
+        },
+        "fr": {
+          "text": "De la douleur naît la force.",
+          "ai": "Claude Opus 5.5",
+          "from": "su"
+        },
+        "lt": {
+          "text": "Iš skausmo gimsta stiprybė.",
+          "ai": "Claude Opus 5.5",
+          "from": "su"
+        },
+        "es": {
+          "text": "Del dolor nace la fuerza.",
+          "ai": "Claude Opus 5.5",
+          "from": "su"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.41",
+      "theme": "learning",
+      "work": "k4.traditional-anonymous.su",
+      "locator": "S",
+      "original": "su",
+      "origin": [
+        "ID"
+      ],
+      "original_text": {
+        "text": "Sato busana daging, jalma busana élmu",
+        "source": "k4.traditional-anonymous.su"
+      },
+      "versions": {
+        "en": {
+          "text": "An animal is clothed in flesh; a person is clothed in knowledge.",
+          "ai": "Claude Opus 5.5",
+          "from": "su"
+        },
+        "de": {
+          "text": "Das Tier ist in Fleisch gekleidet, der Mensch in Wissen.",
+          "ai": "Claude Opus 5.5",
+          "from": "su"
+        },
+        "sv": {
+          "text": "Djuret är klätt i kött, människan i kunskap.",
+          "ai": "Claude Opus 5.5",
+          "from": "su"
+        },
+        "fr": {
+          "text": "L’animal est vêtu de chair, l’homme est vêtu de savoir.",
+          "ai": "Claude Opus 5.5",
+          "from": "su"
+        },
+        "lt": {
+          "text": "Gyvūną rengia mėsa, žmogų – žinios.",
+          "ai": "Claude Opus 5.5",
+          "from": "su"
+        },
+        "es": {
+          "text": "El animal se viste de carne; la persona se viste de saber.",
+          "ai": "Claude Opus 5.5",
+          "from": "su"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.42",
+      "theme": "wonder",
+      "work": "k4.traditional-anonymous.min",
+      "locator": "introduction",
+      "original": "min",
+      "origin": [
+        "ID"
+      ],
+      "original_text": {
+        "text": "Alam takambang jadi guru",
+        "source": "k4.traditional-anonymous.min"
+      },
+      "versions": {
+        "en": {
+          "text": "Nature spread open becomes the teacher.",
+          "ai": "Claude Opus 5.5",
+          "from": "min"
+        },
+        "de": {
+          "text": "Die ausgebreitete Natur wird zum Lehrer.",
+          "ai": "Claude Opus 5.5",
+          "from": "min"
+        },
+        "sv": {
+          "text": "Den utbredda naturen blir läraren.",
+          "ai": "Claude Opus 5.5",
+          "from": "min"
+        },
+        "fr": {
+          "text": "La nature déployée devient le maître.",
+          "ai": "Claude Opus 5.5",
+          "from": "min"
+        },
+        "lt": {
+          "text": "Išsiskleidusi gamta tampa mokytoja.",
+          "ai": "Claude Opus 5.5",
+          "from": "min"
+        },
+        "es": {
+          "text": "La naturaleza desplegada se vuelve maestra.",
+          "ai": "Claude Opus 5.5",
+          "from": "min"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.43",
+      "theme": "belonging",
+      "work": "k4.traditional-anonymous.min",
+      "locator": "A-B",
+      "original": "min",
+      "origin": [
+        "ID"
+      ],
+      "original_text": {
+        "text": "Ado samo dimakan, tak ado samo ditahan",
+        "source": "k4.traditional-anonymous.min"
+      },
+      "versions": {
+        "en": {
+          "text": "When there is food, we eat it together; when there is none, we bear it together.",
+          "ai": "Claude Opus 5.5",
+          "from": "min"
+        },
+        "de": {
+          "text": "Ist etwas da, essen wir es gemeinsam; ist nichts da, ertragen wir es gemeinsam.",
+          "ai": "Claude Opus 5.5",
+          "from": "min"
+        },
+        "sv": {
+          "text": "Finns det något äter vi det tillsammans; finns det inget uthärdar vi det tillsammans.",
+          "ai": "Claude Opus 5.5",
+          "from": "min"
+        },
+        "fr": {
+          "text": "S’il y a de quoi, on le mange ensemble ; s’il n’y a rien, on l’endure ensemble.",
+          "ai": "Claude Opus 5.5",
+          "from": "min"
+        },
+        "lt": {
+          "text": "Kai yra – kartu valgome, kai nėra – kartu kenčiame.",
+          "ai": "Claude Opus 5.5",
+          "from": "min"
+        },
+        "es": {
+          "text": "Si hay, lo comemos juntos; si no hay, lo aguantamos juntos.",
+          "ai": "Claude Opus 5.5",
+          "from": "min"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.44",
+      "theme": "trust",
+      "work": "k4.traditional-anonymous.nan",
+      "locator": "語錄",
+      "original": "nan",
+      "origin": [
+        "CN"
+      ],
+      "original_text": {
+        "text": "一枝草，一點露",
+        "source": "k4.traditional-anonymous.nan"
+      },
+      "versions": {
+        "en": {
+          "text": "Every blade of grass has its drop of dew.",
+          "ai": "Claude Opus 5.5",
+          "from": "nan"
+        },
+        "de": {
+          "text": "Jeder Grashalm hat seinen Tautropfen.",
+          "ai": "Claude Opus 5.5",
+          "from": "nan"
+        },
+        "sv": {
+          "text": "Varje grässtrå har sin daggdroppe.",
+          "ai": "Claude Opus 5.5",
+          "from": "nan"
+        },
+        "fr": {
+          "text": "Chaque brin d’herbe a sa goutte de rosée.",
+          "ai": "Claude Opus 5.5",
+          "from": "nan"
+        },
+        "lt": {
+          "text": "Kiekvienas žolės stiebelis turi savo rasos lašą.",
+          "ai": "Claude Opus 5.5",
+          "from": "nan"
+        },
+        "es": {
+          "text": "Cada brizna de hierba tiene su gota de rocío.",
+          "ai": "Claude Opus 5.5",
+          "from": "nan"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.45",
+      "theme": "forgiveness",
+      "work": "k4.traditional-anonymous.nan",
+      "locator": "語錄",
+      "original": "nan",
+      "origin": [
+        "CN"
+      ],
+      "original_text": {
+        "text": "人情留一線，日後好相看",
+        "source": "k4.traditional-anonymous.nan"
+      },
+      "versions": {
+        "en": {
+          "text": "Leave one thread of goodwill, and later you can look each other in the face.",
+          "ai": "Claude Opus 5.5",
+          "from": "nan"
+        },
+        "de": {
+          "text": "Lass einen Faden Wohlwollen übrig, dann könnt ihr euch später in die Augen sehen.",
+          "ai": "Claude Opus 5.5",
+          "from": "nan"
+        },
+        "sv": {
+          "text": "Lämna en tråd av välvilja kvar, så kan ni senare se varandra i ögonen.",
+          "ai": "Claude Opus 5.5",
+          "from": "nan"
+        },
+        "fr": {
+          "text": "Garde un fil de bienveillance, et plus tard vous pourrez vous regarder en face.",
+          "ai": "Claude Opus 5.5",
+          "from": "nan"
+        },
+        "lt": {
+          "text": "Palik vieną geros valios siūlą, ir vėliau galėsite pažvelgti vienas kitam į akis.",
+          "ai": "Claude Opus 5.5",
+          "from": "nan"
+        },
+        "es": {
+          "text": "Deja un hilo de buena voluntad, y después podréis miraros a la cara.",
+          "ai": "Claude Opus 5.5",
+          "from": "nan"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.46",
+      "theme": "resilience",
+      "work": "k4.traditional-anonymous.nan",
+      "locator": "語錄",
+      "original": "nan",
+      "origin": [
+        "CN"
+      ],
+      "original_text": {
+        "text": "拍斷手骨,顛倒勇",
+        "source": "k4.traditional-anonymous.nan"
+      },
+      "versions": {
+        "en": {
+          "text": "A broken arm bone grows back stronger.",
+          "ai": "Claude Opus 5.5",
+          "from": "nan"
+        },
+        "de": {
+          "text": "Ein gebrochener Armknochen wird umso stärker.",
+          "ai": "Claude Opus 5.5",
+          "from": "nan"
+        },
+        "sv": {
+          "text": "Ett brutet armben växer ihop starkare.",
+          "ai": "Claude Opus 5.5",
+          "from": "nan"
+        },
+        "fr": {
+          "text": "L’os du bras brisé devient d’autant plus fort.",
+          "ai": "Claude Opus 5.5",
+          "from": "nan"
+        },
+        "lt": {
+          "text": "Sulaužytas rankos kaulas suauga dar stipresnis.",
+          "ai": "Claude Opus 5.5",
+          "from": "nan"
+        },
+        "es": {
+          "text": "El hueso del brazo roto se vuelve aún más fuerte.",
+          "ai": "Claude Opus 5.5",
+          "from": "nan"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.47",
+      "theme": "balance",
+      "work": "k4.traditional-anonymous.nan",
+      "locator": "語錄",
+      "original": "nan",
+      "origin": [
+        "CN"
+      ],
+      "original_text": {
+        "text": "有風不通駛盡帆",
+        "source": "k4.traditional-anonymous.nan"
+      },
+      "versions": {
+        "en": {
+          "text": "Even with a good wind, do not hoist every sail.",
+          "ai": "Claude Opus 5.5",
+          "from": "nan"
+        },
+        "de": {
+          "text": "Auch bei gutem Wind setze nicht alle Segel.",
+          "ai": "Claude Opus 5.5",
+          "from": "nan"
+        },
+        "sv": {
+          "text": "Även i god vind ska du inte sätta alla segel.",
+          "ai": "Claude Opus 5.5",
+          "from": "nan"
+        },
+        "fr": {
+          "text": "Même par bon vent, ne hisse pas toutes les voiles.",
+          "ai": "Claude Opus 5.5",
+          "from": "nan"
+        },
+        "lt": {
+          "text": "Net ir pučiant geram vėjui, neiškelk visų burių.",
+          "ai": "Claude Opus 5.5",
+          "from": "nan"
+        },
+        "es": {
+          "text": "Aun con buen viento, no despliegues todas las velas.",
+          "ai": "Claude Opus 5.5",
+          "from": "nan"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.48",
+      "theme": "learning",
+      "work": "k4.traditional-anonymous.yue",
+      "locator": "語錄",
+      "original": "yue",
+      "origin": [
+        "CN"
+      ],
+      "original_text": {
+        "text": "補漏趁天晴，讀書趁年輕",
+        "source": "k4.traditional-anonymous.yue"
+      },
+      "versions": {
+        "en": {
+          "text": "Mend the roof while the sky is clear; study while you are young.",
+          "ai": "Claude Opus 5.5",
+          "from": "yue"
+        },
+        "de": {
+          "text": "Flicke das Dach, solange der Himmel klar ist; lerne, solange du jung bist.",
+          "ai": "Claude Opus 5.5",
+          "from": "yue"
+        },
+        "sv": {
+          "text": "Laga taket medan himlen är klar; studera medan du är ung.",
+          "ai": "Claude Opus 5.5",
+          "from": "yue"
+        },
+        "fr": {
+          "text": "Répare le toit tant que le ciel est clair ; étudie tant que tu es jeune.",
+          "ai": "Claude Opus 5.5",
+          "from": "yue"
+        },
+        "lt": {
+          "text": "Taisyk stogą, kol dangus giedras; mokykis, kol jaunas.",
+          "ai": "Claude Opus 5.5",
+          "from": "yue"
+        },
+        "es": {
+          "text": "Repara el tejado mientras el cielo está despejado; estudia mientras eres joven.",
+          "ai": "Claude Opus 5.5",
+          "from": "yue"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.49",
+      "theme": "generosity",
+      "work": "k4.traditional-anonymous.yue",
+      "locator": "語錄",
+      "original": "yue",
+      "origin": [
+        "CN"
+      ],
+      "original_text": {
+        "text": "一人有福，帶挈成屋",
+        "source": "k4.traditional-anonymous.yue"
+      },
+      "versions": {
+        "en": {
+          "text": "When one person has good fortune, it lifts the whole house.",
+          "ai": "Claude Opus 5.5",
+          "from": "yue"
+        },
+        "de": {
+          "text": "Hat einer Glück, so trägt es das ganze Haus mit.",
+          "ai": "Claude Opus 5.5",
+          "from": "yue"
+        },
+        "sv": {
+          "text": "När en person har tur lyfter det hela huset.",
+          "ai": "Claude Opus 5.5",
+          "from": "yue"
+        },
+        "fr": {
+          "text": "Quand une personne a de la chance, toute la maison en profite.",
+          "ai": "Claude Opus 5.5",
+          "from": "yue"
+        },
+        "lt": {
+          "text": "Kai vienam nusišypso laimė, ji pakelia visus namus.",
+          "ai": "Claude Opus 5.5",
+          "from": "yue"
+        },
+        "es": {
+          "text": "Cuando una persona tiene suerte, arrastra consigo a toda la casa.",
+          "ai": "Claude Opus 5.5",
+          "from": "yue"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.5",
+      "theme": "creativity",
+      "work": "k4.traditional-anonymous.vi",
+      "locator": "C",
+      "original": "vi",
+      "origin": [
+        "VN"
+      ],
+      "original_text": {
+        "text": "Cái khó ló cái khôn",
+        "source": "k4.traditional-anonymous.vi"
+      },
+      "versions": {
+        "en": {
+          "text": "Hardship brings out cleverness.",
+          "ai": "Claude Opus 5.5",
+          "from": "vi"
+        },
+        "de": {
+          "text": "Die Not bringt die Klugheit hervor.",
+          "ai": "Claude Opus 5.5",
+          "from": "vi"
+        },
+        "sv": {
+          "text": "Svårigheten lockar fram klokheten.",
+          "ai": "Claude Opus 5.5",
+          "from": "vi"
+        },
+        "fr": {
+          "text": "La difficulté fait jaillir l’ingéniosité.",
+          "ai": "Claude Opus 5.5",
+          "from": "vi"
+        },
+        "lt": {
+          "text": "Sunkumas išryškina išmonę.",
+          "ai": "Claude Opus 5.5",
+          "from": "vi"
+        },
+        "es": {
+          "text": "La dificultad hace brotar el ingenio.",
+          "ai": "Claude Opus 5.5",
+          "from": "vi"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.50",
+      "theme": "perseverance",
+      "work": "k4.traditional-anonymous.haw",
+      "locator": "A",
+      "original": "haw",
+      "origin": [
+        "US"
+      ],
+      "original_text": {
+        "text": "ʻAʻohe puʻu kiʻekiʻe ke hoʻāʻo ʻia e piʻi",
+        "source": "k4.traditional-anonymous.haw"
+      },
+      "versions": {
+        "en": {
+          "text": "No cliff is too high when one tries to climb it.",
+          "ai": "Claude Opus 5.5",
+          "from": "haw"
+        },
+        "de": {
+          "text": "Kein Felsen ist zu hoch, wenn man versucht, ihn zu erklimmen.",
+          "ai": "Claude Opus 5.5",
+          "from": "haw"
+        },
+        "sv": {
+          "text": "Ingen klippa är för hög när man försöker bestiga den.",
+          "ai": "Claude Opus 5.5",
+          "from": "haw"
+        },
+        "fr": {
+          "text": "Aucune falaise n’est trop haute quand on essaie de la gravir.",
+          "ai": "Claude Opus 5.5",
+          "from": "haw"
+        },
+        "lt": {
+          "text": "Nė viena uola nėra per aukšta, jei bandai į ją įkopti.",
+          "ai": "Claude Opus 5.5",
+          "from": "haw"
+        },
+        "es": {
+          "text": "Ningún acantilado es demasiado alto cuando uno intenta escalarlo.",
+          "ai": "Claude Opus 5.5",
+          "from": "haw"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.51",
+      "theme": "generosity",
+      "work": "k4.traditional-anonymous.haw",
+      "locator": "A",
+      "original": "haw",
+      "origin": [
+        "US"
+      ],
+      "original_text": {
+        "text": "ʻAʻohe lokomaikaʻi i nele i ke pānaʻi",
+        "source": "k4.traditional-anonymous.haw"
+      },
+      "versions": {
+        "en": {
+          "text": "No kindness has ever gone without its return.",
+          "ai": "Claude Opus 5.5",
+          "from": "haw"
+        },
+        "de": {
+          "text": "Keine Güte ist je ohne Erwiderung geblieben.",
+          "ai": "Claude Opus 5.5",
+          "from": "haw"
+        },
+        "sv": {
+          "text": "Ingen godhet har någonsin blivit utan gengäld.",
+          "ai": "Claude Opus 5.5",
+          "from": "haw"
+        },
+        "fr": {
+          "text": "Aucune bonté n’est jamais restée sans retour.",
+          "ai": "Claude Opus 5.5",
+          "from": "haw"
+        },
+        "lt": {
+          "text": "Joks gerumas niekada neliko neatlygintas.",
+          "ai": "Claude Opus 5.5",
+          "from": "haw"
+        },
+        "es": {
+          "text": "Ninguna bondad se ha quedado nunca sin respuesta.",
+          "ai": "Claude Opus 5.5",
+          "from": "haw"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.52",
+      "theme": "harmony",
+      "work": "k4.traditional-anonymous.haw",
+      "locator": "E",
+      "original": "haw",
+      "origin": [
+        "US"
+      ],
+      "original_text": {
+        "text": "E pupukahi ka manao",
+        "source": "k4.traditional-anonymous.haw"
+      },
+      "versions": {
+        "en": {
+          "text": "Let the thoughts be as one.",
+          "ai": "Claude Opus 5.5",
+          "from": "haw"
+        },
+        "de": {
+          "text": "Die Gedanken sollen eins sein.",
+          "ai": "Claude Opus 5.5",
+          "from": "haw"
+        },
+        "sv": {
+          "text": "Låt tankarna vara ett.",
+          "ai": "Claude Opus 5.5",
+          "from": "haw"
+        },
+        "fr": {
+          "text": "Que les pensées ne fassent qu’une.",
+          "ai": "Claude Opus 5.5",
+          "from": "haw"
+        },
+        "lt": {
+          "text": "Tebūna mintys vieningos.",
+          "ai": "Claude Opus 5.5",
+          "from": "haw"
+        },
+        "es": {
+          "text": "Que los pensamientos sean uno.",
+          "ai": "Claude Opus 5.5",
+          "from": "haw"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.53",
+      "theme": "presence",
+      "work": "k4.traditional-anonymous.te",
+      "locator": "M. W. Carr 1868",
+      "original": "te",
+      "origin": [
+        "IN"
+      ],
+      "original_text": {
+        "text": "రేపు అనే రోజు వున్నదా",
+        "source": "k4.traditional-anonymous.te"
+      },
+      "versions": {
+        "en": {
+          "text": "Is there a day called tomorrow?",
+          "ai": "Claude Opus 5.5",
+          "from": "te"
+        },
+        "de": {
+          "text": "Gibt es einen Tag, der Morgen heißt?",
+          "ai": "Claude Opus 5.5",
+          "from": "te"
+        },
+        "sv": {
+          "text": "Finns det en dag som heter i morgon?",
+          "ai": "Claude Opus 5.5",
+          "from": "te"
+        },
+        "fr": {
+          "text": "Existe-t-il un jour qui s’appelle demain ?",
+          "ai": "Claude Opus 5.5",
+          "from": "te"
+        },
+        "lt": {
+          "text": "Ar yra diena, vadinama rytojumi?",
+          "ai": "Claude Opus 5.5",
+          "from": "te"
+        },
+        "es": {
+          "text": "¿Existe un día que se llame mañana?",
+          "ai": "Claude Opus 5.5",
+          "from": "te"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.54",
+      "theme": "clarity",
+      "work": "k4.traditional-anonymous.te",
+      "locator": "M. W. Carr 1868, p. 3",
+      "original": "te",
+      "origin": [
+        "IN"
+      ],
+      "original_text": {
+        "text": "అంత్య నిష్టురముకన్నా ఆది నిష్టురమే మేలు",
+        "source": "k4.traditional-anonymous.te"
+      },
+      "versions": {
+        "en": {
+          "text": "A harsh word at the beginning is better than a harsh word at the end.",
+          "ai": "Claude Opus 5.5",
+          "from": "te"
+        },
+        "de": {
+          "text": "Ein hartes Wort am Anfang ist besser als eines am Ende.",
+          "ai": "Claude Opus 5.5",
+          "from": "te"
+        },
+        "sv": {
+          "text": "Ett hårt ord i början är bättre än ett i slutet.",
+          "ai": "Claude Opus 5.5",
+          "from": "te"
+        },
+        "fr": {
+          "text": "Mieux vaut une parole dure au début qu’à la fin.",
+          "ai": "Claude Opus 5.5",
+          "from": "te"
+        },
+        "lt": {
+          "text": "Geriau kietas žodis pradžioje nei pabaigoje.",
+          "ai": "Claude Opus 5.5",
+          "from": "te"
+        },
+        "es": {
+          "text": "Más vale una palabra dura al principio que al final.",
+          "ai": "Claude Opus 5.5",
+          "from": "te"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.55",
+      "theme": "humility",
+      "work": "k4.traditional-anonymous.bn",
+      "locator": "অ",
+      "original": "bn",
+      "origin": [
+        "BD",
+        "IN"
+      ],
+      "original_text": {
+        "text": "অতিবাড় বেড়োনাকো ঝড়ে পড়ে যাবে",
+        "source": "k4.traditional-anonymous.bn"
+      },
+      "versions": {
+        "en": {
+          "text": "Do not grow too tall, or the storm will bring you down.",
+          "ai": "Claude Opus 5.5",
+          "from": "bn"
+        },
+        "de": {
+          "text": "Wachse nicht zu hoch, sonst wirft dich der Sturm um.",
+          "ai": "Claude Opus 5.5",
+          "from": "bn"
+        },
+        "sv": {
+          "text": "Väx inte för högt, annars fäller dig stormen.",
+          "ai": "Claude Opus 5.5",
+          "from": "bn"
+        },
+        "fr": {
+          "text": "Ne grandis pas trop, ou la tempête te renversera.",
+          "ai": "Claude Opus 5.5",
+          "from": "bn"
+        },
+        "lt": {
+          "text": "Neišauk per aukštai – audra tave parvers.",
+          "ai": "Claude Opus 5.5",
+          "from": "bn"
+        },
+        "es": {
+          "text": "No crezcas demasiado, o la tormenta te derribará.",
+          "ai": "Claude Opus 5.5",
+          "from": "bn"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.56",
+      "theme": "patience",
+      "work": "k4.traditional-anonymous.el-a",
+      "locator": "Α",
+      "original": "el",
+      "origin": [
+        "GR",
+        "CY"
+      ],
+      "original_text": {
+        "text": "Αγάλι αγάλι γίνεται η αγουρίδα μέλι",
+        "source": "k4.traditional-anonymous.el-a"
+      },
+      "versions": {
+        "en": {
+          "text": "Slowly, slowly the sour grape turns to honey.",
+          "ai": "Claude Opus 5.5",
+          "from": "el"
+        },
+        "de": {
+          "text": "Langsam, langsam wird die saure Traube zu Honig.",
+          "ai": "Claude Opus 5.5",
+          "from": "el"
+        },
+        "sv": {
+          "text": "Sakta, sakta blir den sura druvan till honung.",
+          "ai": "Claude Opus 5.5",
+          "from": "el"
+        },
+        "fr": {
+          "text": "Doucement, doucement, le raisin vert devient miel.",
+          "ai": "Claude Opus 5.5",
+          "from": "el"
+        },
+        "lt": {
+          "text": "Pamažu, pamažu rūgšti vynuogė virsta medumi.",
+          "ai": "Claude Opus 5.5",
+          "from": "el"
+        },
+        "es": {
+          "text": "Despacio, despacio, la uva agria se vuelve miel.",
+          "ai": "Claude Opus 5.5",
+          "from": "el"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.57",
+      "theme": "balance",
+      "work": "k4.traditional-anonymous.el-a",
+      "locator": "Α",
+      "original": "el",
+      "origin": [
+        "GR",
+        "CY"
+      ],
+      "original_text": {
+        "text": "Αγάπα τον γείτονά σου, αλλά μη γκρεμίζεις και τον φράχτη",
+        "source": "k4.traditional-anonymous.el-a"
+      },
+      "versions": {
+        "en": {
+          "text": "Love your neighbour, but do not tear down the fence.",
+          "ai": "Claude Opus 5.5",
+          "from": "el"
+        },
+        "de": {
+          "text": "Liebe deinen Nachbarn, aber reiß den Zaun nicht ein.",
+          "ai": "Claude Opus 5.5",
+          "from": "el"
+        },
+        "sv": {
+          "text": "Älska din granne, men riv inte staketet.",
+          "ai": "Claude Opus 5.5",
+          "from": "el"
+        },
+        "fr": {
+          "text": "Aime ton voisin, mais n’abats pas la clôture.",
+          "ai": "Claude Opus 5.5",
+          "from": "el"
+        },
+        "lt": {
+          "text": "Mylėk savo kaimyną, bet negriauk tvoros.",
+          "ai": "Claude Opus 5.5",
+          "from": "el"
+        },
+        "es": {
+          "text": "Ama a tu vecino, pero no derribes la cerca.",
+          "ai": "Claude Opus 5.5",
+          "from": "el"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.58",
+      "theme": "optimism",
+      "work": "k4.traditional-anonymous.el-k",
+      "locator": "Κ",
+      "original": "el",
+      "origin": [
+        "GR",
+        "CY"
+      ],
+      "original_text": {
+        "text": "Κάθε εμπόδιο σε καλό",
+        "source": "k4.traditional-anonymous.el-k"
+      },
+      "versions": {
+        "en": {
+          "text": "Every obstacle is for the good.",
+          "ai": "Claude Opus 5.5",
+          "from": "el"
+        },
+        "de": {
+          "text": "Jedes Hindernis ist zum Guten.",
+          "ai": "Claude Opus 5.5",
+          "from": "el"
+        },
+        "sv": {
+          "text": "Varje hinder är till det goda.",
+          "ai": "Claude Opus 5.5",
+          "from": "el"
+        },
+        "fr": {
+          "text": "Tout obstacle est pour le bien.",
+          "ai": "Claude Opus 5.5",
+          "from": "el"
+        },
+        "lt": {
+          "text": "Kiekviena kliūtis – į gera.",
+          "ai": "Claude Opus 5.5",
+          "from": "el"
+        },
+        "es": {
+          "text": "Todo obstáculo es para bien.",
+          "ai": "Claude Opus 5.5",
+          "from": "el"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.59",
+      "theme": "joy",
+      "work": "k4.traditional-anonymous.el-k",
+      "locator": "Κ",
+      "original": "el",
+      "origin": [
+        "GR",
+        "CY"
+      ],
+      "original_text": {
+        "text": "Και με τα χίλια βάσανα πάλι η ζωή γλυκιά είναι",
+        "source": "k4.traditional-anonymous.el-k"
+      },
+      "versions": {
+        "en": {
+          "text": "Even with a thousand troubles, life is still sweet.",
+          "ai": "Claude Opus 5.5",
+          "from": "el"
+        },
+        "de": {
+          "text": "Selbst mit tausend Plagen ist das Leben doch süß.",
+          "ai": "Claude Opus 5.5",
+          "from": "el"
+        },
+        "sv": {
+          "text": "Även med tusen bekymmer är livet ändå ljuvt.",
+          "ai": "Claude Opus 5.5",
+          "from": "el"
+        },
+        "fr": {
+          "text": "Même avec mille tourments, la vie reste douce.",
+          "ai": "Claude Opus 5.5",
+          "from": "el"
+        },
+        "lt": {
+          "text": "Net ir su tūkstančiu vargų gyvenimas vis tiek saldus.",
+          "ai": "Claude Opus 5.5",
+          "from": "el"
+        },
+        "es": {
+          "text": "Aun con mil penas, la vida sigue siendo dulce.",
+          "ai": "Claude Opus 5.5",
+          "from": "el"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.6",
+      "theme": "integrity",
+      "work": "k4.traditional-anonymous.vi",
+      "locator": "C",
+      "original": "vi",
+      "origin": [
+        "VN"
+      ],
+      "original_text": {
+        "text": "Cây ngay không sợ chết đứng",
+        "source": "k4.traditional-anonymous.vi"
+      },
+      "versions": {
+        "en": {
+          "text": "A straight tree is not afraid of dying on its feet.",
+          "ai": "Claude Opus 5.5",
+          "from": "vi"
+        },
+        "de": {
+          "text": "Ein gerader Baum fürchtet nicht, aufrecht zu sterben.",
+          "ai": "Claude Opus 5.5",
+          "from": "vi"
+        },
+        "sv": {
+          "text": "Ett rakt träd är inte rädd för att dö stående.",
+          "ai": "Claude Opus 5.5",
+          "from": "vi"
+        },
+        "fr": {
+          "text": "L’arbre droit ne craint pas de mourir debout.",
+          "ai": "Claude Opus 5.5",
+          "from": "vi"
+        },
+        "lt": {
+          "text": "Tiesus medis nebijo mirti stovėdamas.",
+          "ai": "Claude Opus 5.5",
+          "from": "vi"
+        },
+        "es": {
+          "text": "El árbol recto no teme morir de pie.",
+          "ai": "Claude Opus 5.5",
+          "from": "vi"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.60",
+      "theme": "flexibility",
+      "work": "k4.traditional-anonymous.el-k",
+      "locator": "Κ",
+      "original": "el",
+      "origin": [
+        "GR",
+        "CY"
+      ],
+      "original_text": {
+        "text": "Καιρός πανιά, καιρός κουπιά",
+        "source": "k4.traditional-anonymous.el-k"
+      },
+      "versions": {
+        "en": {
+          "text": "A time for sails, a time for oars.",
+          "ai": "Claude Opus 5.5",
+          "from": "el"
+        },
+        "de": {
+          "text": "Eine Zeit für Segel, eine Zeit für Ruder.",
+          "ai": "Claude Opus 5.5",
+          "from": "el"
+        },
+        "sv": {
+          "text": "En tid för segel, en tid för åror.",
+          "ai": "Claude Opus 5.5",
+          "from": "el"
+        },
+        "fr": {
+          "text": "Un temps pour les voiles, un temps pour les rames.",
+          "ai": "Claude Opus 5.5",
+          "from": "el"
+        },
+        "lt": {
+          "text": "Metas burėms, metas irklams.",
+          "ai": "Claude Opus 5.5",
+          "from": "el"
+        },
+        "es": {
+          "text": "Tiempo de velas, tiempo de remos.",
+          "ai": "Claude Opus 5.5",
+          "from": "el"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.61",
+      "theme": "optimism",
+      "work": "k4.traditional-anonymous.hy",
+      "locator": "Ա",
+      "original": "hy",
+      "origin": [
+        "AM"
+      ],
+      "original_text": {
+        "text": "Արևն ամպի տակ չի մնա",
+        "source": "k4.traditional-anonymous.hy"
+      },
+      "versions": {
+        "en": {
+          "text": "The sun does not stay under the cloud.",
+          "ai": "Claude Opus 5.5",
+          "from": "hy"
+        },
+        "de": {
+          "text": "Die Sonne bleibt nicht unter der Wolke.",
+          "ai": "Claude Opus 5.5",
+          "from": "hy"
+        },
+        "sv": {
+          "text": "Solen stannar inte under molnet.",
+          "ai": "Claude Opus 5.5",
+          "from": "hy"
+        },
+        "fr": {
+          "text": "Le soleil ne reste pas sous le nuage.",
+          "ai": "Claude Opus 5.5",
+          "from": "hy"
+        },
+        "lt": {
+          "text": "Saulė po debesiu neužsilieka.",
+          "ai": "Claude Opus 5.5",
+          "from": "hy"
+        },
+        "es": {
+          "text": "El sol no se queda bajo la nube.",
+          "ai": "Claude Opus 5.5",
+          "from": "hy"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.62",
+      "theme": "curiosity",
+      "work": "k4.traditional-anonymous.hy",
+      "locator": "Ի",
+      "original": "hy",
+      "origin": [
+        "AM"
+      ],
+      "original_text": {
+        "text": "Ինչքան լեզու գիտես՝ այնքան մարդ ես",
+        "source": "k4.traditional-anonymous.hy"
+      },
+      "versions": {
+        "en": {
+          "text": "As many languages as you know, so many people you are.",
+          "ai": "Claude Opus 5.5",
+          "from": "hy"
+        },
+        "de": {
+          "text": "So viele Sprachen du kannst, so viele Menschen bist du.",
+          "ai": "Claude Opus 5.5",
+          "from": "hy"
+        },
+        "sv": {
+          "text": "Så många språk du kan, så många människor är du.",
+          "ai": "Claude Opus 5.5",
+          "from": "hy"
+        },
+        "fr": {
+          "text": "Autant de langues tu connais, autant de personnes tu es.",
+          "ai": "Claude Opus 5.5",
+          "from": "hy"
+        },
+        "lt": {
+          "text": "Kiek kalbų moki, tiek kartų esi žmogus.",
+          "ai": "Claude Opus 5.5",
+          "from": "hy"
+        },
+        "es": {
+          "text": "Cuantas lenguas sabes, tantas personas eres.",
+          "ai": "Claude Opus 5.5",
+          "from": "hy"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.63",
+      "theme": "humility",
+      "work": "k4.traditional-anonymous.hy",
+      "locator": "Բ",
+      "original": "hy",
+      "origin": [
+        "AM"
+      ],
+      "original_text": {
+        "text": "Բարատու (պտղատու) ծառը գլուխը կախ կգցի",
+        "source": "k4.traditional-anonymous.hy"
+      },
+      "versions": {
+        "en": {
+          "text": "The tree that bears fruit bows its head.",
+          "ai": "Claude Opus 5.5",
+          "from": "hy"
+        },
+        "de": {
+          "text": "Der Baum, der Früchte trägt, neigt sein Haupt.",
+          "ai": "Claude Opus 5.5",
+          "from": "hy"
+        },
+        "sv": {
+          "text": "Trädet som bär frukt böjer sitt huvud.",
+          "ai": "Claude Opus 5.5",
+          "from": "hy"
+        },
+        "fr": {
+          "text": "L’arbre qui porte des fruits incline la tête.",
+          "ai": "Claude Opus 5.5",
+          "from": "hy"
+        },
+        "lt": {
+          "text": "Vaisius vedantis medis nulenkia galvą.",
+          "ai": "Claude Opus 5.5",
+          "from": "hy"
+        },
+        "es": {
+          "text": "El árbol que da fruto inclina la cabeza.",
+          "ai": "Claude Opus 5.5",
+          "from": "hy"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.64",
+      "theme": "forgiveness",
+      "work": "k4.traditional-anonymous.hy",
+      "locator": "Լ",
+      "original": "hy",
+      "origin": [
+        "AM"
+      ],
+      "original_text": {
+        "text": "Լավությանը լավություն` ամեն մարդու բանն ա, վատությանը լավություն` մարդ մարդու բանն ա",
+        "source": "k4.traditional-anonymous.hy"
+      },
+      "versions": {
+        "en": {
+          "text": "Good for good is anyone’s doing; good for evil is the doing of a true human being.",
+          "ai": "Claude Opus 5.5",
+          "from": "hy"
+        },
+        "de": {
+          "text": "Gutes für Gutes kann jeder; Gutes für Böses kann nur ein wahrer Mensch.",
+          "ai": "Claude Opus 5.5",
+          "from": "hy"
+        },
+        "sv": {
+          "text": "Gott för gott gör vem som helst; gott för ont gör en sann människa.",
+          "ai": "Claude Opus 5.5",
+          "from": "hy"
+        },
+        "fr": {
+          "text": "Rendre le bien pour le bien, tout le monde le fait ; rendre le bien pour le mal, c’est l’affaire d’un vrai être humain.",
+          "ai": "Claude Opus 5.5",
+          "from": "hy"
+        },
+        "lt": {
+          "text": "Gera už gera – kiekvieno darbas; gera už bloga – tikro žmogaus darbas.",
+          "ai": "Claude Opus 5.5",
+          "from": "hy"
+        },
+        "es": {
+          "text": "Bien por bien lo hace cualquiera; bien por mal lo hace una verdadera persona.",
+          "ai": "Claude Opus 5.5",
+          "from": "hy"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.65",
+      "theme": "gratitude",
+      "work": "k4.traditional-anonymous.he",
+      "locator": "ב",
+      "original": "he",
+      "origin": [
+        "IL"
+      ],
+      "original_text": {
+        "text": "בור ששתית ממנו מים אל תזרוק בו אבן",
+        "source": "k4.traditional-anonymous.he"
+      },
+      "versions": {
+        "en": {
+          "text": "Do not throw a stone into the well you drank from.",
+          "ai": "Claude Opus 5.5",
+          "from": "he"
+        },
+        "de": {
+          "text": "Wirf keinen Stein in den Brunnen, aus dem du getrunken hast.",
+          "ai": "Claude Opus 5.5",
+          "from": "he"
+        },
+        "sv": {
+          "text": "Kasta inte sten i brunnen du har druckit ur.",
+          "ai": "Claude Opus 5.5",
+          "from": "he"
+        },
+        "fr": {
+          "text": "Ne jette pas de pierre dans le puits où tu as bu.",
+          "ai": "Claude Opus 5.5",
+          "from": "he"
+        },
+        "lt": {
+          "text": "Nemesk akmens į šulinį, iš kurio gėrei.",
+          "ai": "Claude Opus 5.5",
+          "from": "he"
+        },
+        "es": {
+          "text": "No arrojes piedras al pozo del que bebiste.",
+          "ai": "Claude Opus 5.5",
+          "from": "he"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.66",
+      "theme": "learning",
+      "work": "k4.traditional-anonymous.he",
+      "locator": "א",
+      "original": "he",
+      "origin": [
+        "IL"
+      ],
+      "original_text": {
+        "text": "אֵין חָכָם כְּבַעַל נִסָּיוֹן",
+        "source": "k4.traditional-anonymous.he"
+      },
+      "versions": {
+        "en": {
+          "text": "There is no sage like the one who has experience.",
+          "ai": "Claude Opus 5.5",
+          "from": "he"
+        },
+        "de": {
+          "text": "Kein Weiser gleicht dem, der Erfahrung hat.",
+          "ai": "Claude Opus 5.5",
+          "from": "he"
+        },
+        "sv": {
+          "text": "Ingen vis är som den som har erfarenhet.",
+          "ai": "Claude Opus 5.5",
+          "from": "he"
+        },
+        "fr": {
+          "text": "Il n’est pas de sage comme celui qui a de l’expérience.",
+          "ai": "Claude Opus 5.5",
+          "from": "he"
+        },
+        "lt": {
+          "text": "Nėra išminčiaus, prilygstančio patyrusiam.",
+          "ai": "Claude Opus 5.5",
+          "from": "he"
+        },
+        "es": {
+          "text": "No hay sabio como el que tiene experiencia.",
+          "ai": "Claude Opus 5.5",
+          "from": "he"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.67",
+      "theme": "resilience",
+      "work": "k4.traditional-anonymous.ta",
+      "locator": "அ",
+      "original": "ta",
+      "origin": [
+        "IN",
+        "LK"
+      ],
+      "original_text": {
+        "text": "அடிக்க அடிக்கப் பந்து விசை கொள்ளும்",
+        "source": "k4.traditional-anonymous.ta"
+      },
+      "versions": {
+        "en": {
+          "text": "The harder you strike a ball, the higher it springs.",
+          "ai": "Claude Opus 5.5",
+          "from": "ta"
+        },
+        "de": {
+          "text": "Je öfter man den Ball schlägt, desto mehr Schwung bekommt er.",
+          "ai": "Claude Opus 5.5",
+          "from": "ta"
+        },
+        "sv": {
+          "text": "Ju mer man slår bollen, desto mer fart får den.",
+          "ai": "Claude Opus 5.5",
+          "from": "ta"
+        },
+        "fr": {
+          "text": "Plus on frappe la balle, plus elle prend d’élan.",
+          "ai": "Claude Opus 5.5",
+          "from": "ta"
+        },
+        "lt": {
+          "text": "Kuo labiau mušamas kamuolys, tuo aukščiau jis šoka.",
+          "ai": "Claude Opus 5.5",
+          "from": "ta"
+        },
+        "es": {
+          "text": "Cuanto más se golpea la pelota, más impulso toma.",
+          "ai": "Claude Opus 5.5",
+          "from": "ta"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.68",
+      "theme": "patience",
+      "work": "k4.traditional-anonymous.ta",
+      "locator": "பொ",
+      "original": "ta",
+      "origin": [
+        "IN",
+        "LK"
+      ],
+      "original_text": {
+        "text": "பொறுத்தார் பூமி ஆள்வார் பொங்கினார் காட்டாள்வார்",
+        "source": "k4.traditional-anonymous.ta"
+      },
+      "versions": {
+        "en": {
+          "text": "The patient rule the earth; the hot-tempered rule the wilderness.",
+          "ai": "Claude Opus 5.5",
+          "from": "ta"
+        },
+        "de": {
+          "text": "Die Geduldigen beherrschen die Erde, die Aufbrausenden die Wildnis.",
+          "ai": "Claude Opus 5.5",
+          "from": "ta"
+        },
+        "sv": {
+          "text": "De tålmodiga härskar över jorden, de hetlevrade över vildmarken.",
+          "ai": "Claude Opus 5.5",
+          "from": "ta"
+        },
+        "fr": {
+          "text": "Les patients gouvernent la terre ; les emportés gouvernent la brousse.",
+          "ai": "Claude Opus 5.5",
+          "from": "ta"
+        },
+        "lt": {
+          "text": "Kantrieji valdo žemę, karštakošiai – girią.",
+          "ai": "Claude Opus 5.5",
+          "from": "ta"
+        },
+        "es": {
+          "text": "Los pacientes gobiernan la tierra; los coléricos, la selva.",
+          "ai": "Claude Opus 5.5",
+          "from": "ta"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.69",
+      "theme": "integrity",
+      "work": "k4.traditional-anonymous.ta",
+      "locator": "ப",
+      "original": "ta",
+      "origin": [
+        "IN",
+        "LK"
+      ],
+      "original_text": {
+        "text": "பணம் போனாலும் குணம் போகாது",
+        "source": "k4.traditional-anonymous.ta"
+      },
+      "versions": {
+        "en": {
+          "text": "Even if money goes, character does not.",
+          "ai": "Claude Opus 5.5",
+          "from": "ta"
+        },
+        "de": {
+          "text": "Auch wenn das Geld geht, der Charakter geht nicht.",
+          "ai": "Claude Opus 5.5",
+          "from": "ta"
+        },
+        "sv": {
+          "text": "Även om pengarna går, går inte karaktären.",
+          "ai": "Claude Opus 5.5",
+          "from": "ta"
+        },
+        "fr": {
+          "text": "Même si l’argent s’en va, le caractère demeure.",
+          "ai": "Claude Opus 5.5",
+          "from": "ta"
+        },
+        "lt": {
+          "text": "Net jei pinigai dingsta, būdas lieka.",
+          "ai": "Claude Opus 5.5",
+          "from": "ta"
+        },
+        "es": {
+          "text": "Aunque se vaya el dinero, el carácter no se va.",
+          "ai": "Claude Opus 5.5",
+          "from": "ta"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.7",
+      "theme": "perseverance",
+      "work": "k4.traditional-anonymous.vi",
+      "locator": "C",
+      "original": "vi",
+      "origin": [
+        "VN"
+      ],
+      "original_text": {
+        "text": "Có chí thì nên",
+        "source": "k4.traditional-anonymous.vi"
+      },
+      "versions": {
+        "en": {
+          "text": "Where there is will, things come to be.",
+          "ai": "Claude Opus 5.5",
+          "from": "vi"
+        },
+        "de": {
+          "text": "Wo Wille ist, da gelingt es.",
+          "ai": "Claude Opus 5.5",
+          "from": "vi"
+        },
+        "sv": {
+          "text": "Där viljan finns, där lyckas det.",
+          "ai": "Claude Opus 5.5",
+          "from": "vi"
+        },
+        "fr": {
+          "text": "Qui a de la volonté réussit.",
+          "ai": "Claude Opus 5.5",
+          "from": "vi"
+        },
+        "lt": {
+          "text": "Kur yra ryžto, ten ir pavyksta.",
+          "ai": "Claude Opus 5.5",
+          "from": "vi"
+        },
+        "es": {
+          "text": "Donde hay voluntad, las cosas se logran.",
+          "ai": "Claude Opus 5.5",
+          "from": "vi"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.70",
+      "theme": "confidence",
+      "work": "k4.traditional-anonymous.ta",
+      "locator": "ஆ",
+      "original": "ta",
+      "origin": [
+        "IN",
+        "LK"
+      ],
+      "original_text": {
+        "text": "ஆனையின் அதிகாரம் சிற்றெறும்பினிடம் செல்லாது",
+        "source": "k4.traditional-anonymous.ta"
+      },
+      "versions": {
+        "en": {
+          "text": "The elephant’s power does not reach the little ant.",
+          "ai": "Claude Opus 5.5",
+          "from": "ta"
+        },
+        "de": {
+          "text": "Die Macht des Elefanten reicht nicht bis zur kleinen Ameise.",
+          "ai": "Claude Opus 5.5",
+          "from": "ta"
+        },
+        "sv": {
+          "text": "Elefantens makt når inte den lilla myran.",
+          "ai": "Claude Opus 5.5",
+          "from": "ta"
+        },
+        "fr": {
+          "text": "Le pouvoir de l’éléphant ne s’exerce pas sur la petite fourmi.",
+          "ai": "Claude Opus 5.5",
+          "from": "ta"
+        },
+        "lt": {
+          "text": "Dramblio valdžia mažos skruzdės nepasiekia.",
+          "ai": "Claude Opus 5.5",
+          "from": "ta"
+        },
+        "es": {
+          "text": "El poder del elefante no alcanza a la pequeña hormiga.",
+          "ai": "Claude Opus 5.5",
+          "from": "ta"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.71",
+      "theme": "humility",
+      "work": "k4.traditional-anonymous.tr-b",
+      "locator": "B",
+      "original": "tr",
+      "origin": [
+        "TR"
+      ],
+      "original_text": {
+        "text": "Başak büyüdükçe boynunu eğer",
+        "source": "k4.traditional-anonymous.tr-b"
+      },
+      "versions": {
+        "en": {
+          "text": "The ear of grain bows its neck as it grows.",
+          "ai": "Claude Opus 5.5",
+          "from": "tr"
+        },
+        "de": {
+          "text": "Die Ähre neigt den Hals, je größer sie wird.",
+          "ai": "Claude Opus 5.5",
+          "from": "tr"
+        },
+        "sv": {
+          "text": "Axet böjer nacken ju mer det växer.",
+          "ai": "Claude Opus 5.5",
+          "from": "tr"
+        },
+        "fr": {
+          "text": "L’épi baisse la tête à mesure qu’il grandit.",
+          "ai": "Claude Opus 5.5",
+          "from": "tr"
+        },
+        "lt": {
+          "text": "Varpa, kuo labiau auga, tuo žemiau lenkiasi.",
+          "ai": "Claude Opus 5.5",
+          "from": "tr"
+        },
+        "es": {
+          "text": "La espiga inclina el cuello a medida que crece.",
+          "ai": "Claude Opus 5.5",
+          "from": "tr"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.72",
+      "theme": "learning",
+      "work": "k4.traditional-anonymous.tr-b",
+      "locator": "B",
+      "original": "tr",
+      "origin": [
+        "TR"
+      ],
+      "original_text": {
+        "text": "Bilmemek ayıp değil öğrenmemek ayıptır",
+        "source": "k4.traditional-anonymous.tr-b"
+      },
+      "versions": {
+        "en": {
+          "text": "Not knowing is no shame; not learning is.",
+          "ai": "Claude Opus 5.5",
+          "from": "tr"
+        },
+        "de": {
+          "text": "Nicht zu wissen ist keine Schande; nicht zu lernen schon.",
+          "ai": "Claude Opus 5.5",
+          "from": "tr"
+        },
+        "sv": {
+          "text": "Att inte veta är ingen skam; att inte lära sig är det.",
+          "ai": "Claude Opus 5.5",
+          "from": "tr"
+        },
+        "fr": {
+          "text": "Ne pas savoir n’est pas une honte ; ne pas apprendre, si.",
+          "ai": "Claude Opus 5.5",
+          "from": "tr"
+        },
+        "lt": {
+          "text": "Nežinoti – ne gėda; gėda nesimokyti.",
+          "ai": "Claude Opus 5.5",
+          "from": "tr"
+        },
+        "es": {
+          "text": "No saber no es vergüenza; no aprender, sí.",
+          "ai": "Claude Opus 5.5",
+          "from": "tr"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.73",
+      "theme": "connection",
+      "work": "k4.traditional-anonymous.tr-b",
+      "locator": "B",
+      "original": "tr",
+      "origin": [
+        "TR"
+      ],
+      "original_text": {
+        "text": "Bir selam bin hatır yapar",
+        "source": "k4.traditional-anonymous.tr-b"
+      },
+      "versions": {
+        "en": {
+          "text": "One greeting makes a thousand fond memories.",
+          "ai": "Claude Opus 5.5",
+          "from": "tr"
+        },
+        "de": {
+          "text": "Ein Gruß schafft tausend gute Erinnerungen.",
+          "ai": "Claude Opus 5.5",
+          "from": "tr"
+        },
+        "sv": {
+          "text": "En hälsning skapar tusen goda minnen.",
+          "ai": "Claude Opus 5.5",
+          "from": "tr"
+        },
+        "fr": {
+          "text": "Un salut fait mille bons souvenirs.",
+          "ai": "Claude Opus 5.5",
+          "from": "tr"
+        },
+        "lt": {
+          "text": "Vienas pasisveikinimas sukuria tūkstantį gerų prisiminimų.",
+          "ai": "Claude Opus 5.5",
+          "from": "tr"
+        },
+        "es": {
+          "text": "Un saludo crea mil buenos recuerdos.",
+          "ai": "Claude Opus 5.5",
+          "from": "tr"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.74",
+      "theme": "trust",
+      "work": "k4.traditional-anonymous.tr-s",
+      "locator": "S",
+      "original": "tr",
+      "origin": [
+        "TR"
+      ],
+      "original_text": {
+        "text": "Su akar yatağını bulur",
+        "source": "k4.traditional-anonymous.tr-s"
+      },
+      "versions": {
+        "en": {
+          "text": "Water flows and finds its bed.",
+          "ai": "Claude Opus 5.5",
+          "from": "tr"
+        },
+        "de": {
+          "text": "Das Wasser fließt und findet sein Bett.",
+          "ai": "Claude Opus 5.5",
+          "from": "tr"
+        },
+        "sv": {
+          "text": "Vattnet rinner och hittar sin fåra.",
+          "ai": "Claude Opus 5.5",
+          "from": "tr"
+        },
+        "fr": {
+          "text": "L’eau coule et trouve son lit.",
+          "ai": "Claude Opus 5.5",
+          "from": "tr"
+        },
+        "lt": {
+          "text": "Vanduo teka ir randa savo vagą.",
+          "ai": "Claude Opus 5.5",
+          "from": "tr"
+        },
+        "es": {
+          "text": "El agua corre y encuentra su cauce.",
+          "ai": "Claude Opus 5.5",
+          "from": "tr"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.75",
+      "theme": "forgiveness",
+      "work": "k4.traditional-anonymous.tr-d",
+      "locator": "D",
+      "original": "tr",
+      "origin": [
+        "TR"
+      ],
+      "original_text": {
+        "text": "Dağ dumansız insan hatasız olmaz",
+        "source": "k4.traditional-anonymous.tr-d"
+      },
+      "versions": {
+        "en": {
+          "text": "No mountain is without mist, and no person without fault.",
+          "ai": "Claude Opus 5.5",
+          "from": "tr"
+        },
+        "de": {
+          "text": "Kein Berg ist ohne Nebel und kein Mensch ohne Fehler.",
+          "ai": "Claude Opus 5.5",
+          "from": "tr"
+        },
+        "sv": {
+          "text": "Inget berg är utan dimma och ingen människa utan fel.",
+          "ai": "Claude Opus 5.5",
+          "from": "tr"
+        },
+        "fr": {
+          "text": "Pas de montagne sans brume, pas d’homme sans faute.",
+          "ai": "Claude Opus 5.5",
+          "from": "tr"
+        },
+        "lt": {
+          "text": "Nėra kalno be rūko ir žmogaus be klaidų.",
+          "ai": "Claude Opus 5.5",
+          "from": "tr"
+        },
+        "es": {
+          "text": "No hay montaña sin niebla ni persona sin falta.",
+          "ai": "Claude Opus 5.5",
+          "from": "tr"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.76",
+      "theme": "rest",
+      "work": "k4.traditional-anonymous.sw",
+      "locator": "list",
+      "original": "sw",
+      "origin": [
+        "TZ",
+        "KE"
+      ],
+      "original_text": {
+        "text": "Dhamiri safi ni tandiko laini",
+        "source": "k4.traditional-anonymous.sw"
+      },
+      "versions": {
+        "en": {
+          "text": "A clear conscience is a soft sleeping mat.",
+          "ai": "Claude Opus 5.5",
+          "from": "sw"
+        },
+        "de": {
+          "text": "Ein reines Gewissen ist eine weiche Schlafmatte.",
+          "ai": "Claude Opus 5.5",
+          "from": "sw"
+        },
+        "sv": {
+          "text": "Ett rent samvete är en mjuk sovmatta.",
+          "ai": "Claude Opus 5.5",
+          "from": "sw"
+        },
+        "fr": {
+          "text": "Une conscience pure est une natte moelleuse.",
+          "ai": "Claude Opus 5.5",
+          "from": "sw"
+        },
+        "lt": {
+          "text": "Švari sąžinė – minkštas miego kilimėlis.",
+          "ai": "Claude Opus 5.5",
+          "from": "sw"
+        },
+        "es": {
+          "text": "Una conciencia limpia es una estera blanda.",
+          "ai": "Claude Opus 5.5",
+          "from": "sw"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.77",
+      "theme": "belonging",
+      "work": "k4.traditional-anonymous.sw",
+      "locator": "list",
+      "original": "sw",
+      "origin": [
+        "TZ",
+        "KE"
+      ],
+      "original_text": {
+        "text": "Mtu ni watu",
+        "source": "k4.traditional-anonymous.sw"
+      },
+      "versions": {
+        "en": {
+          "text": "A person is people.",
+          "ai": "Claude Opus 5.5",
+          "from": "sw"
+        },
+        "de": {
+          "text": "Ein Mensch ist Menschen.",
+          "ai": "Claude Opus 5.5",
+          "from": "sw"
+        },
+        "sv": {
+          "text": "En människa är människor.",
+          "ai": "Claude Opus 5.5",
+          "from": "sw"
+        },
+        "fr": {
+          "text": "Une personne, ce sont des gens.",
+          "ai": "Claude Opus 5.5",
+          "from": "sw"
+        },
+        "lt": {
+          "text": "Žmogus – tai žmonės.",
+          "ai": "Claude Opus 5.5",
+          "from": "sw"
+        },
+        "es": {
+          "text": "Una persona es gente.",
+          "ai": "Claude Opus 5.5",
+          "from": "sw"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.78",
+      "theme": "self_respect",
+      "work": "k4.traditional-anonymous.sw",
+      "locator": "list",
+      "original": "sw",
+      "origin": [
+        "TZ",
+        "KE"
+      ],
+      "original_text": {
+        "text": "Usisafirie nyota ya mwenzio",
+        "source": "k4.traditional-anonymous.sw"
+      },
+      "versions": {
+        "en": {
+          "text": "Do not set sail by someone else’s star.",
+          "ai": "Claude Opus 5.5",
+          "from": "sw"
+        },
+        "de": {
+          "text": "Segle nicht nach dem Stern eines anderen.",
+          "ai": "Claude Opus 5.5",
+          "from": "sw"
+        },
+        "sv": {
+          "text": "Segla inte efter någon annans stjärna.",
+          "ai": "Claude Opus 5.5",
+          "from": "sw"
+        },
+        "fr": {
+          "text": "Ne navigue pas à l’étoile d’un autre.",
+          "ai": "Claude Opus 5.5",
+          "from": "sw"
+        },
+        "lt": {
+          "text": "Neplauk pagal kito žvaigždę.",
+          "ai": "Claude Opus 5.5",
+          "from": "sw"
+        },
+        "es": {
+          "text": "No navegues guiándote por la estrella de otro.",
+          "ai": "Claude Opus 5.5",
+          "from": "sw"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.79",
+      "theme": "patience",
+      "work": "k4.traditional-anonymous.sw",
+      "locator": "list",
+      "original": "sw",
+      "origin": [
+        "TZ",
+        "KE"
+      ],
+      "original_text": {
+        "text": "Pole pole ndio mwendo",
+        "source": "k4.traditional-anonymous.sw"
+      },
+      "versions": {
+        "en": {
+          "text": "Slowly, slowly is the way to go.",
+          "ai": "Claude Opus 5.5",
+          "from": "sw"
+        },
+        "de": {
+          "text": "Langsam, langsam – so geht man.",
+          "ai": "Claude Opus 5.5",
+          "from": "sw"
+        },
+        "sv": {
+          "text": "Sakta, sakta är sättet att gå.",
+          "ai": "Claude Opus 5.5",
+          "from": "sw"
+        },
+        "fr": {
+          "text": "Doucement, doucement, c’est ainsi qu’on avance.",
+          "ai": "Claude Opus 5.5",
+          "from": "sw"
+        },
+        "lt": {
+          "text": "Pamažu, pamažu – taip ir keliaujama.",
+          "ai": "Claude Opus 5.5",
+          "from": "sw"
+        },
+        "es": {
+          "text": "Despacio, despacio, así se camina.",
+          "ai": "Claude Opus 5.5",
+          "from": "sw"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.8",
+      "theme": "gratitude",
+      "work": "k4.traditional-anonymous.vi",
+      "locator": "A",
+      "original": "vi",
+      "origin": [
+        "VN"
+      ],
+      "original_text": {
+        "text": "Ăn quả nhớ kẻ trồng cây",
+        "source": "k4.traditional-anonymous.vi"
+      },
+      "versions": {
+        "en": {
+          "text": "When you eat the fruit, remember who planted the tree.",
+          "ai": "Claude Opus 5.5",
+          "from": "vi"
+        },
+        "de": {
+          "text": "Wenn du die Frucht isst, denk an den, der den Baum gepflanzt hat.",
+          "ai": "Claude Opus 5.5",
+          "from": "vi"
+        },
+        "sv": {
+          "text": "När du äter frukten, minns den som planterade trädet.",
+          "ai": "Claude Opus 5.5",
+          "from": "vi"
+        },
+        "fr": {
+          "text": "Quand tu manges le fruit, souviens-toi de celui qui a planté l’arbre.",
+          "ai": "Claude Opus 5.5",
+          "from": "vi"
+        },
+        "lt": {
+          "text": "Valgydamas vaisių, prisimink, kas pasodino medį.",
+          "ai": "Claude Opus 5.5",
+          "from": "vi"
+        },
+        "es": {
+          "text": "Cuando comas el fruto, recuerda a quien plantó el árbol.",
+          "ai": "Claude Opus 5.5",
+          "from": "vi"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.80",
+      "theme": "humility",
+      "work": "k4.traditional-anonymous.mi",
+      "locator": "list",
+      "original": "mi",
+      "origin": [
+        "NZ"
+      ],
+      "original_text": {
+        "text": "Kaore te kumara e korero mo tona ake reka",
+        "source": "k4.traditional-anonymous.mi"
+      },
+      "versions": {
+        "en": {
+          "text": "The kūmara does not speak of its own sweetness.",
+          "ai": "Claude Opus 5.5",
+          "from": "mi"
+        },
+        "de": {
+          "text": "Die Süßkartoffel spricht nicht von ihrer eigenen Süße.",
+          "ai": "Claude Opus 5.5",
+          "from": "mi"
+        },
+        "sv": {
+          "text": "Sötpotatisen talar inte om sin egen sötma.",
+          "ai": "Claude Opus 5.5",
+          "from": "mi"
+        },
+        "fr": {
+          "text": "La patate douce ne parle pas de sa propre douceur.",
+          "ai": "Claude Opus 5.5",
+          "from": "mi"
+        },
+        "lt": {
+          "text": "Saldžioji bulvė nekalba apie savo saldumą.",
+          "ai": "Claude Opus 5.5",
+          "from": "mi"
+        },
+        "es": {
+          "text": "El boniato no habla de su propio dulzor.",
+          "ai": "Claude Opus 5.5",
+          "from": "mi"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.81",
+      "theme": "hope",
+      "work": "k4.traditional-anonymous.sq",
+      "locator": "list",
+      "original": "sq",
+      "origin": [
+        "AL"
+      ],
+      "original_text": {
+        "text": "Mali me mal nuk piqen, njeriu me njeriun piqen",
+        "source": "k4.traditional-anonymous.sq"
+      },
+      "versions": {
+        "en": {
+          "text": "Mountain does not meet mountain, but person meets person.",
+          "ai": "Claude Opus 5.5",
+          "from": "sq"
+        },
+        "de": {
+          "text": "Berg trifft nicht auf Berg, doch Mensch trifft auf Mensch.",
+          "ai": "Claude Opus 5.5",
+          "from": "sq"
+        },
+        "sv": {
+          "text": "Berg möter inte berg, men människa möter människa.",
+          "ai": "Claude Opus 5.5",
+          "from": "sq"
+        },
+        "fr": {
+          "text": "La montagne ne rencontre pas la montagne, mais l’homme rencontre l’homme.",
+          "ai": "Claude Opus 5.5",
+          "from": "sq"
+        },
+        "lt": {
+          "text": "Kalnas su kalnu nesusitinka, o žmogus su žmogumi susitinka.",
+          "ai": "Claude Opus 5.5",
+          "from": "sq"
+        },
+        "es": {
+          "text": "Monte con monte no se encuentran, pero persona con persona sí.",
+          "ai": "Claude Opus 5.5",
+          "from": "sq"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.82",
+      "theme": "renewal",
+      "work": "k4.traditional-anonymous.id",
+      "locator": "list",
+      "original": "id",
+      "origin": [
+        "ID"
+      ],
+      "original_text": {
+        "text": "Patah tumbuh hilang berganti",
+        "source": "k4.traditional-anonymous.id"
+      },
+      "versions": {
+        "en": {
+          "text": "What breaks grows again; what is lost is replaced.",
+          "ai": "Claude Opus 5.5",
+          "from": "id"
+        },
+        "de": {
+          "text": "Was bricht, wächst nach; was verloren geht, wird ersetzt.",
+          "ai": "Claude Opus 5.5",
+          "from": "id"
+        },
+        "sv": {
+          "text": "Det som bryts växer igen; det som går förlorat ersätts.",
+          "ai": "Claude Opus 5.5",
+          "from": "id"
+        },
+        "fr": {
+          "text": "Ce qui se brise repousse ; ce qui se perd est remplacé.",
+          "ai": "Claude Opus 5.5",
+          "from": "id"
+        },
+        "lt": {
+          "text": "Kas lūžta – atauga, kas dingsta – pakeičiama.",
+          "ai": "Claude Opus 5.5",
+          "from": "id"
+        },
+        "es": {
+          "text": "Lo que se rompe vuelve a crecer; lo que se pierde se reemplaza.",
+          "ai": "Claude Opus 5.5",
+          "from": "id"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.83",
+      "theme": "peace",
+      "work": "k4.traditional-anonymous.id",
+      "locator": "list",
+      "original": "id",
+      "origin": [
+        "ID"
+      ],
+      "original_text": {
+        "text": "Kepala boleh panas, tetapi hati harus tetap dingin",
+        "source": "k4.traditional-anonymous.id"
+      },
+      "versions": {
+        "en": {
+          "text": "The head may be hot, but the heart must stay cool.",
+          "ai": "Claude Opus 5.5",
+          "from": "id"
+        },
+        "de": {
+          "text": "Der Kopf darf heiß sein, aber das Herz muss kühl bleiben.",
+          "ai": "Claude Opus 5.5",
+          "from": "id"
+        },
+        "sv": {
+          "text": "Huvudet får vara hett, men hjärtat måste förbli svalt.",
+          "ai": "Claude Opus 5.5",
+          "from": "id"
+        },
+        "fr": {
+          "text": "La tête peut être chaude, mais le cœur doit rester froid.",
+          "ai": "Claude Opus 5.5",
+          "from": "id"
+        },
+        "lt": {
+          "text": "Galva gali būti karšta, bet širdis turi likti vėsi.",
+          "ai": "Claude Opus 5.5",
+          "from": "id"
+        },
+        "es": {
+          "text": "La cabeza puede estar caliente, pero el corazón debe seguir frío.",
+          "ai": "Claude Opus 5.5",
+          "from": "id"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.84",
+      "theme": "integrity",
+      "work": "k4.traditional-anonymous.yue",
+      "locator": "語錄",
+      "original": "yue",
+      "origin": [
+        "CN"
+      ],
+      "original_text": {
+        "text": "自身唔正，教人唔聲",
+        "source": "k4.traditional-anonymous.yue"
+      },
+      "versions": {
+        "en": {
+          "text": "If you are not upright yourself, your teaching carries no voice.",
+          "ai": "Claude Opus 5.5",
+          "from": "yue"
+        },
+        "de": {
+          "text": "Bist du selbst nicht aufrecht, hat deine Lehre keine Stimme.",
+          "ai": "Claude Opus 5.5",
+          "from": "yue"
+        },
+        "sv": {
+          "text": "Är du inte själv rättskaffens har din undervisning ingen röst.",
+          "ai": "Claude Opus 5.5",
+          "from": "yue"
+        },
+        "fr": {
+          "text": "Si tu n’es pas droit toi-même, ton enseignement n’a pas de voix.",
+          "ai": "Claude Opus 5.5",
+          "from": "yue"
+        },
+        "lt": {
+          "text": "Jei pats nesi doras, tavo mokymas neturi balso.",
+          "ai": "Claude Opus 5.5",
+          "from": "yue"
+        },
+        "es": {
+          "text": "Si tú mismo no eres recto, tu enseñanza no tiene voz.",
+          "ai": "Claude Opus 5.5",
+          "from": "yue"
+        }
+      }
+    },
+    {
+      "id": "k4.traditional-anonymous.9",
+      "theme": "patience",
+      "work": "k4.traditional-anonymous.fa",
+      "locator": "ب",
+      "original": "fa",
+      "origin": [
+        "IR"
+      ],
+      "original_text": {
+        "text": "با یک گل بهار نمی‌شه",
+        "source": "k4.traditional-anonymous.fa"
+      },
+      "versions": {
+        "en": {
+          "text": "One flower does not make a spring.",
+          "ai": "Claude Opus 5.5",
+          "from": "fa"
+        },
+        "de": {
+          "text": "Eine Blume macht noch keinen Frühling.",
+          "ai": "Claude Opus 5.5",
+          "from": "fa"
+        },
+        "sv": {
+          "text": "En blomma gör ingen vår.",
+          "ai": "Claude Opus 5.5",
+          "from": "fa"
+        },
+        "fr": {
+          "text": "Une fleur ne fait pas le printemps.",
+          "ai": "Claude Opus 5.5",
+          "from": "fa"
+        },
+        "lt": {
+          "text": "Viena gėlė pavasario nepadaro.",
+          "ai": "Claude Opus 5.5",
+          "from": "fa"
+        },
+        "es": {
+          "text": "Una flor no hace primavera.",
+          "ai": "Claude Opus 5.5",
+          "from": "fa"
+        }
+      }
+    }
+  ]
+}

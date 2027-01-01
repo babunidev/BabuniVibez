@@ -1,0 +1,3159 @@
+{
+  "sources": [
+    {
+      "id": "k1.maurice-maeterlinck.maet-fr",
+      "author": "Maurice Maeterlinck",
+      "title": "La sagesse et la destinée",
+      "tradition": "European literature",
+      "edition": "Paris, Fasquelle, 1899",
+      "language": "fr",
+      "url": "https://archive.org/details/lasagesseetlades00maetuoft",
+      "text_url": "https://archive.org/download/lasagesseetlades00maetuoft/lasagesseetlades00maetuoft_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Europäische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Europeisk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature européenne",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Europos literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura europea",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k1.maurice-maeterlinck.maet-en",
+      "author": "Maurice Maeterlinck",
+      "title": "Wisdom and Destiny",
+      "tradition": "European literature",
+      "edition": "translated by Alfred Sutro, 1898",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/4349",
+      "text_url": "https://www.gutenberg.org/cache/epub/4349/pg4349.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Europäische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Europeisk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature européenne",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Europos literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura europea",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k1.henri-frederic-amiel.amiel-fr1",
+      "author": "Henri-Frédéric Amiel",
+      "title": "Fragments d'un journal intime, tome I",
+      "tradition": "European literature",
+      "edition": "précédés d'une étude par Edmond Scherer, dixième édition, Genève, Georg (archive.org item dated 1908)",
+      "language": "fr",
+      "url": "https://archive.org/details/fragmentsdunjou02amie",
+      "text_url": "https://archive.org/download/fragmentsdunjou02amie/fragmentsdunjou02amie_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Europäische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Europeisk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature européenne",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Europos literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura europea",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k1.henri-frederic-amiel.amiel-fr2",
+      "author": "Henri-Frédéric Amiel",
+      "title": "Fragments d'un journal intime, tome II",
+      "tradition": "European literature",
+      "edition": "précédés d'une étude par Edmond Scherer, dixième édition, Genève, Georg (archive.org item dated 1908)",
+      "language": "fr",
+      "url": "https://archive.org/details/fragmentsdunjou01amie",
+      "text_url": "https://archive.org/download/fragmentsdunjou01amie/fragmentsdunjou01amie_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Europäische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Europeisk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature européenne",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Europos literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura europea",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k1.henri-frederic-amiel.amiel-en",
+      "author": "Henri-Frédéric Amiel",
+      "title": "Amiel's Journal",
+      "tradition": "European literature",
+      "edition": "translated by Mrs Humphry Ward, 1885",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/8545",
+      "text_url": "https://www.gutenberg.org/cache/epub/8545/pg8545.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Europäische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Europeisk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature européenne",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Europos literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura europea",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k1.henry-lawson.lawson",
+      "author": "Henry Lawson",
+      "title": "Verses, Popular and Humorous",
+      "tradition": "Australian literature",
+      "edition": "Sydney, Angus & Robertson, 1900",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/52066",
+      "text_url": "https://www.gutenberg.org/cache/epub/52066/pg52066.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Australische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Australisk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature australienne",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Australijos literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura australiana",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k1.a-b-banjo-paterson.paterson",
+      "author": "A. B. (Banjo) Paterson",
+      "title": "The Man from Snowy River and Other Verses",
+      "tradition": "Australian literature",
+      "edition": "Sydney, Angus & Robertson, 1895",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/213",
+      "text_url": "https://www.gutenberg.org/cache/epub/213/pg213.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Australische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Australisk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature australienne",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Australijos literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura australiana",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k1.adam-lindsay-gordon.gordon",
+      "author": "Adam Lindsay Gordon",
+      "title": "Poems of Adam Lindsay Gordon",
+      "tradition": "Australian literature",
+      "edition": "first published 1870 (as in the library: gordon.poems.1870)",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/258",
+      "text_url": "https://www.gutenberg.org/cache/epub/258/pg258.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Australische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Australisk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature australienne",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Australijos literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura australiana",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k1.jose-rizal.noli-es",
+      "author": "José Rizal",
+      "title": "Noli me tángere",
+      "tradition": "Philippine literature",
+      "edition": "Spanish original, 1887 (Project Gutenberg edition)",
+      "language": "es",
+      "url": "https://www.gutenberg.org/ebooks/47584",
+      "text_url": "https://www.gutenberg.org/cache/epub/47584/pg47584.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Philippinische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Filippinsk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature philippine",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Filipinų literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura filipina",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k1.jose-rizal.noli-en",
+      "author": "José Rizal",
+      "title": "The Social Cancer (Noli me tángere)",
+      "tradition": "Philippine literature",
+      "edition": "translated by Charles Derbyshire, 1912",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/6737",
+      "text_url": "https://www.gutenberg.org/cache/epub/6737/pg6737.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Philippinische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Filippinsk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature philippine",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Filipinų literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura filipina",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k1.jose-rizal.fili-es",
+      "author": "José Rizal",
+      "title": "El filibusterismo",
+      "tradition": "Philippine literature",
+      "edition": "Spanish original, Ghent 1891 (Project Gutenberg edition)",
+      "language": "es",
+      "url": "https://www.gutenberg.org/ebooks/30903",
+      "text_url": "https://www.gutenberg.org/cache/epub/30903/pg30903.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Philippinische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Filippinsk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature philippine",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Filipinų literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura filipina",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k1.jose-rizal.fili-en",
+      "author": "José Rizal",
+      "title": "The Reign of Greed (El filibusterismo)",
+      "tradition": "Philippine literature",
+      "edition": "translated by Charles Derbyshire, 1912",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/10676",
+      "text_url": "https://www.gutenberg.org/cache/epub/10676/pg10676.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Philippinische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Filippinsk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature philippine",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Filipinų literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura filipina",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k1.ilocano-proverb.wq-ph",
+      "author": "Ilocano proverb",
+      "title": "Filipino proverbs",
+      "tradition": "Asian proverbs",
+      "edition": "English Wikiquote (citing Northern Illinois University, SEAsite 'Philippine Proverbs')",
+      "language": "ilo",
+      "url": "https://en.wikiquote.org/wiki/Filipino_proverbs",
+      "text_url": "https://en.wikiquote.org/w/index.php?title=Filipino_proverbs&action=raw",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Asiatische Sprichwörter",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Asiatiska ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbes asiatiques",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Azijos patarlės",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbios asiáticos",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "k1.uzbek-proverb.wq-uz",
+      "author": "Uzbek proverb",
+      "title": "Oʻzbek maqollari",
+      "tradition": "Asian proverbs",
+      "edition": "Uzbek Wikiquote (citing Mirzayev, Musoqulov, Sarimsoqov, Oʻzbek xalq maqollari, Tashkent 2003)",
+      "language": "uz",
+      "url": "https://uz.wikiquote.org/wiki/O%CA%BBzbek_maqollari",
+      "text_url": "https://uz.wikiquote.org/w/index.php?title=O%CA%BBzbek_maqollari&action=raw",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Asiatische Sprichwörter",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Asiatiska ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbes asiatiques",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Azijos patarlės",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbios asiáticos",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "k1.sudanese-proverb.wq-sd",
+      "author": "Sudanese proverb",
+      "title": "أمثال سودانية (Sudanese proverbs)",
+      "tradition": "Arabic proverbs",
+      "edition": "Arabic Wikiquote (as in the library: wikiquote.ar.sudan)",
+      "language": "apd",
+      "url": "https://ar.wikiquote.org/wiki/أمثال_سودانية",
+      "text_url": "https://ar.wikiquote.org/w/index.php?title=%D8%A3%D9%85%D8%AB%D8%A7%D9%84_%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A%D8%A9&action=raw",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Arabische Sprichwörter",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Arabiska ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbes arabes",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Arabų patarlės",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbios árabes",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "k1.makalanga-proverb-record.hall",
+      "author": "Makalanga proverb (recorded by R. N. Hall)",
+      "title": "Great Zimbabwe, Mashonaland, Rhodesia",
+      "tradition": "African proverbs",
+      "edition": "R. N. Hall, 1905 (HTML edition: the proverbs table is contiguous per cell)",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/62501",
+      "text_url": "https://www.gutenberg.org/cache/epub/62501/pg62501-images.html",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Afrikanische Sprichwörter",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Afrikanska ordspråk",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Proverbes africains",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Afrikos patarlės",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Proverbios africanos",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k1.ndebele-proverb.wq-nd",
+      "author": "Ndebele proverb",
+      "title": "Ndebele proverbs",
+      "tradition": "African proverbs",
+      "edition": "English Wikiquote (citing J. N. Pelling, Ndebele proverbs and other sayings, Gweru 1977, and P. Moyo, Izaga lomdabuko wazo, 2011)",
+      "language": "nd",
+      "url": "https://en.wikiquote.org/wiki/Ndebele_proverbs",
+      "text_url": "https://en.wikiquote.org/w/index.php?title=Ndebele_proverbs&action=raw",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Afrikanische Sprichwörter",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Afrikanska ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbes africains",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Afrikos patarlės",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbios africanos",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "k1.a-gilbertese-elder-recor.grimble",
+      "author": "A Gilbertese elder (recorded by Arthur Grimble)",
+      "title": "Myths from the Gilbert Islands, Folk-Lore vol. XXXIII",
+      "tradition": "Pacific tradition",
+      "edition": "Arthur Grimble, 1922",
+      "language": "en",
+      "url": "https://archive.org/details/folkloreaquarterlyreview33",
+      "text_url": "https://archive.org/download/folkloreaquarterlyreview33/folkloreaquarterlyreview33_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Pazifische Überlieferung",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Stillahavstradition",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Tradition du Pacifique",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Ramiojo vandenyno tradicija",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Tradición del Pacífico",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k1.kiribati-proverb.mpp-ki",
+      "author": "Kiribati proverb",
+      "title": "2026 Pacific Language Guide: Kiribati",
+      "tradition": "Pacific proverbs",
+      "edition": "New Zealand Ministry for Pacific Peoples, 2026",
+      "language": "gil",
+      "url": "https://www.mpp.govt.nz/programmes-and-funding/pacific-languages/pacific-language-weeks/kiribati-language-week/",
+      "text_url": "https://www.mpp.govt.nz/assets/2026-pacific-language-week-assets/Kiribati-Language-Week-2026/2026-MPP-Pacific-Language-Guide-Kiribati.pdf",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Pazifische Sprichwörter",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Stillahavsordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbes du Pacifique",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Ramiojo vandenyno patarlės",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbios del Pacífico",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "k1.bislama-proverb.mpp-vu",
+      "author": "Bislama proverb",
+      "title": "2026 Pacific Language Guide: Vanuatu Bislama",
+      "tradition": "Pacific proverbs",
+      "edition": "New Zealand Ministry for Pacific Peoples, 2026 (as in the library: mpp.bislama.2026)",
+      "language": "bi",
+      "url": "https://www.mpp.govt.nz/",
+      "text_url": "https://www.mpp.govt.nz/assets/2026-pacific-language-week-assets/Vanuatu-Bislama-Language-Week-2026/2026-MPP-Pacific-Language-Guide-Vanuatu-Bislama.pdf",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Pazifische Sprichwörter",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Stillahavsordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbes du Pacifique",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Ramiojo vandenyno patarlės",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbios del Pacífico",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "k1.kweyol-proverb-dominica.dm-birds",
+      "author": "Kwéyòl proverb (Dominica)",
+      "title": "Lison Kwéyòl: Birds",
+      "tradition": "Caribbean proverbs",
+      "edition": "Domnitjen Magazine (Dominica)",
+      "language": "acf",
+      "url": "https://domnitjen.com/articles/leisure/lison-kweyol/birds.html",
+      "text_url": "https://domnitjen.com/articles/leisure/lison-kweyol/birds.html",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Karibische Sprichwörter",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Karibiska ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbes caribéens",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Karibų patarlės",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbios caribeños",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "k1.kweyol-proverb-dominica.dm-greet",
+      "author": "Kwéyòl proverb (Dominica)",
+      "title": "Lison Kwéyòl: Greetings",
+      "tradition": "Caribbean proverbs",
+      "edition": "Domnitjen Magazine (Dominica)",
+      "language": "acf",
+      "url": "https://domnitjen.com/articles/leisure/lison-kweyol/greetings.html",
+      "text_url": "https://domnitjen.com/articles/leisure/lison-kweyol/greetings.html",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Karibische Sprichwörter",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Karibiska ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbes caribéens",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Karibų patarlės",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbios caribeños",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "k1.kweyol-proverb-dominica.dm-sea",
+      "author": "Kwéyòl proverb (Dominica)",
+      "title": "Lison Kwéyòl: The Sea",
+      "tradition": "Caribbean proverbs",
+      "edition": "Domnitjen Magazine (as in the library: domnitjen.sea)",
+      "language": "acf",
+      "url": "https://domnitjen.com/articles/leisure/lison-kweyol/the-sea.html",
+      "text_url": "https://domnitjen.com/articles/leisure/lison-kweyol/the-sea.html",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Karibische Sprichwörter",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Karibiska ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbes caribéens",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Karibų patarlės",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbios caribeños",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "k1.abba-thulle-ibedul-of-ko.keate",
+      "author": "Abba Thulle (Ibedul of Koror), recorded by George Keate",
+      "title": "An Account of the Pelew Islands",
+      "tradition": "Pacific tradition",
+      "edition": "George Keate, fifth edition, 1803 (as in the library: keate.pelew.1803)",
+      "language": "en",
+      "url": "https://archive.org/details/b22013313",
+      "text_url": "https://archive.org/download/b22013313/b22013313_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Pazifische Überlieferung",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Stillahavstradition",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Tradition du Pacifique",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Ramiojo vandenyno tradicija",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Tradición del Pacífico",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k1.nauruan-bible-enogen-man.nauru",
+      "author": "Nauruan Bible (Eñõgen Man, Proverbs)",
+      "title": "Bibel ñaran aen Gott",
+      "tradition": "Pacific tradition",
+      "edition": "translated by Philip A. Delaporte with Nauruan helpers, New York 1918 (as in the library: last.nr.6)",
+      "language": "na",
+      "url": "https://archive.org/details/nauruan-bible-1918",
+      "text_url": "https://archive.org/download/nauruan-bible-1918/Nauruan%20Bible%201918_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Pazifische Überlieferung",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Stillahavstradition",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Tradition du Pacifique",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Ramiojo vandenyno tradicija",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Tradición del Pacífico",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k1.baoule-proverb.cellidd",
+      "author": "Baoulé proverb",
+      "title": "Grammaire des proverbes africains (CELLIDD no. 1, vol. 2)",
+      "tradition": "African proverbs",
+      "edition": "Université d'Abomey-Calavi, 2020 (as in the library: cellidd.baoule.2020)",
+      "language": "bci",
+      "url": "https://dspace.uac.bj/bitstreams/aa9d19fd-600a-49e8-be1d-95c2b5e25e60/download",
+      "text_url": "https://dspace.uac.bj/bitstreams/aa9d19fd-600a-49e8-be1d-95c2b5e25e60/download",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Afrikanische Sprichwörter",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Afrikanska ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbes africains",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Afrikos patarlės",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbios africanos",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "k1.ewondo-jaunde-proverb-re.nekes",
+      "author": "Ewondo (Jaunde) proverb, recorded by Hermann Nekes",
+      "title": "Die Sprache der Jaunde in Kamerun",
+      "tradition": "African proverbs",
+      "edition": "Deutsche Kolonialsprachen V, 1911 (as in the library: nekes.jaunde.1911)",
+      "language": "de",
+      "url": "https://archive.org/details/diesprachederjau00nekeuoft",
+      "text_url": "https://archive.org/download/diesprachederjau00nekeuoft/diesprachederjau00nekeuoft_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Afrikanische Sprichwörter",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Afrikanska ordspråk",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Proverbes africains",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Afrikos patarlės",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Proverbios africanos",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k1.temne-proverb-recorded-b.schlenker",
+      "author": "Temne proverb, recorded by C. F. Schlenker",
+      "title": "A Collection of Temne Traditions, Fables and Proverbs",
+      "tradition": "African proverbs",
+      "edition": "C. F. Schlenker, London 1861 (as in the library: schlenker.temne.1861)",
+      "language": "en",
+      "url": "https://archive.org/details/collectionoftemn00schl",
+      "text_url": "https://archive.org/download/collectionoftemn00schl/collectionoftemn00schl_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Afrikanische Sprichwörter",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Afrikanska ordspråk",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Proverbes africains",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Afrikos patarlės",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Proverbios africanos",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k1.sao-tome-creole-proverb-.schuchardt",
+      "author": "São Tomé creole proverb, recorded by Hugo Schuchardt",
+      "title": "Kreolische Studien I: Ueber das Negerportugiesische von S. Thomé",
+      "tradition": "African proverbs",
+      "edition": "Hugo Schuchardt, Wien 1882 (as in the library: schuchardt.thome.1882)",
+      "language": "de",
+      "url": "https://archive.org/details/kreolischestudi00schugoog",
+      "text_url": "https://archive.org/download/kreolischestudi00schugoog/kreolischestudi00schugoog_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Afrikanische Sprichwörter",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Afrikanska ordspråk",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Proverbes africains",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Afrikos patarlės",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Proverbios africanos",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k1.gbaya-bodoe-saying-to-we.roulon",
+      "author": "Gbaya ’bodoe saying (tó-wèn)",
+      "title": "La parole pilée : accès au symbolisme chez les Gbaya ’bodoe de Centrafrique",
+      "tradition": "African proverbs",
+      "edition": "Paulette Roulon-Doko, Cahiers de littérature orale 66, 2009 (as in the library: roulon.gbaya.2009)",
+      "language": "gbp",
+      "url": "https://hal.science/hal-00720155v1",
+      "text_url": "https://hal.science/hal-00720155v1/document",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Afrikanische Sprichwörter",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Afrikanska ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbes africains",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Afrikos patarlės",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbios africanos",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "k1.antonio-onofri-captain-r.bruc",
+      "author": "Antonio Onofri, Captain Regent of San Marino (reply to Gaspard Monge, 1797)",
+      "title": "The Republic of San Marino",
+      "tradition": "European literature",
+      "edition": "Charles Bruc, translated from the French (anonymous translator), Cambridge, Riverside Press, 1880",
+      "language": "en",
+      "url": "https://archive.org/details/republicsanmari00brucgoog",
+      "text_url": "https://archive.org/download/republicsanmari00brucgoog/republicsanmari00brucgoog_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Europäische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Europeisk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature européenne",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Europos literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura europea",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k1.antiguan-proverb-recited.jaf-ag",
+      "author": "Antiguan proverb (recited by George W. Edwards of Greenbay, Antigua)",
+      "title": "Folk-Lore from Antigua, British West Indies (Journal of American Folklore 34, no. 131)",
+      "tradition": "Caribbean proverbs",
+      "edition": "John H. Johnson, 1921 (as in the library: jaf.antigua.1921)",
+      "language": "aig",
+      "url": "https://archive.org/details/sim_journal-of-american-folklore_january-march-1921_34_131",
+      "text_url": "https://archive.org/download/sim_journal-of-american-folklore_january-march-1921_34_131/sim_journal-of-american-folklore_january-march-1921_34_131_djvu.txt",
+      "rights": "Anonymous traditional saying, not protected by copyright; only its original wording is quoted from this edition (D019). The translations are our own.",
+      "i18n": {
+        "de": {
+          "tradition": "Karibische Sprichwörter",
+          "rights": "Anonyme überlieferte Redensart, nicht urheberrechtlich geschützt; aus dieser Ausgabe wird nur der Wortlaut im Original zitiert (D019). Die Übersetzungen sind unsere eigenen."
+        },
+        "sv": {
+          "tradition": "Karibiska ordspråk",
+          "rights": "Anonymt traditionellt talesätt, inte upphovsrättsskyddat; endast originalordalydelsen citeras ur denna utgåva (D019). Översättningarna är våra egna."
+        },
+        "fr": {
+          "tradition": "Proverbes caribéens",
+          "rights": "Dicton traditionnel anonyme, non protégé par le droit d’auteur ; seule sa formulation originale est citée d’après cette édition (D019). Les traductions sont les nôtres."
+        },
+        "lt": {
+          "tradition": "Karibų patarlės",
+          "rights": "Anoniminis tradicinis posakis, nesaugomas autorių teisių; iš šio leidimo cituojama tik originali jo formuluotė (D019). Vertimai – mūsų."
+        },
+        "es": {
+          "tradition": "Proverbios caribeños",
+          "rights": "Dicho tradicional anónimo, no protegido por derechos de autor; de esta edición solo se cita su formulación original (D019). Las traducciones son nuestras."
+        }
+      }
+    },
+    {
+      "id": "k1.lau-proverbial-saying-ta.ivens",
+      "author": "Lau proverbial saying (tarifulaa), recorded by W. G. Ivens",
+      "title": "The Island Builders of the Pacific",
+      "tradition": "Pacific proverbs",
+      "edition": "Walter G. Ivens, 1930 (as in the library: ivens.islandbuilders.1930)",
+      "language": "en",
+      "url": "https://archive.org/details/islandbuildersof0000walt",
+      "text_url": "https://archive.org/download/islandbuildersof0000walt/islandbuildersof0000walt_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Pazifische Sprichwörter",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Stillahavsordspråk",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Proverbes du Pacifique",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Ramiojo vandenyno patarlės",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Proverbios del Pacífico",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k1.commoro-chief-of-the-lat.baker",
+      "author": "Commoro, chief of the Latooka (recorded by Samuel White Baker)",
+      "title": "The Albert N'yanza, Great Basin of the Nile",
+      "tradition": "African tradition",
+      "edition": "Samuel White Baker, 1866 (as in the library: baker.albert.1866)",
+      "language": "en",
+      "url": "https://archive.org/details/albertnyanzagrea00sirs",
+      "text_url": "https://archive.org/download/albertnyanzagrea00sirs/albertnyanzagrea00sirs_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Afrikanische Überlieferung",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Afrikansk tradition",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Tradition africaine",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Afrikos tradicija",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Tradición africana",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "k1.hassaniya-proverb-record.basset",
+      "author": "Hassaniya proverb, recorded by René Basset",
+      "title": "Mission au Sénégal, tome I",
+      "tradition": "Arabic proverbs",
+      "edition": "René Basset, Paris 1909 (Notes sur le hassania; additions et corrections)",
+      "language": "fr",
+      "url": "https://archive.org/details/missionausng01bass",
+      "text_url": "https://archive.org/download/missionausng01bass/missionausng01bass_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Arabische Sprichwörter",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Arabiska ordspråk",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Proverbes arabes",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Arabų patarlės",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Proverbios árabes",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "id": "k1.a-b-banjo-paterson.7",
+      "theme": "wonder",
+      "work": "k1.a-b-banjo-paterson.paterson",
+      "locator": "“Clancy of the Overflow”",
+      "original": "en",
+      "origin": [
+        "AU"
+      ],
+      "versions": {
+        "en": {
+          "text": "And the bush hath friends to meet him, and their kindly voices greet him\nIn the murmur of the breezes and the river on its bars,\nAnd he sees the vision splendid of the sunlit plains extended,\nAnd at night the wond'rous glory of the everlasting stars.",
+          "source": "k1.a-b-banjo-paterson.paterson"
+        },
+        "de": {
+          "text": "Und der Busch hat Freunde, die ihn empfangen, und ihre freundlichen Stimmen grüßen ihn\nim Murmeln der Brise und des Flusses über seinen Sandbänken,\nund er sieht das herrliche Bild der weiten, sonnenbeschienenen Ebenen\nund nachts die wunderbare Pracht der ewigen Sterne.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Och bushen har vänner som möter honom, och deras vänliga röster hälsar honom\ni brisens sus och i floden över sina sandbankar,\noch han ser den härliga synen av de vida, solbelysta slätterna\noch om natten de eviga stjärnornas underbara prakt.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Et la brousse a des amis pour l’accueillir, et leurs voix bienveillantes le saluent\ndans le murmure des brises et de la rivière sur ses bancs de sable,\net il voit la vision splendide des plaines ensoleillées à perte de vue,\net la nuit la gloire merveilleuse des étoiles éternelles.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "O krūmynai turi draugų jam pasitikti, ir jų malonūs balsai jį sveikina\nvėjelio šnaresy ir upės čiurlenime per seklumas,\nir jis regi nuostabų vaizdą plačių saulėtų lygumų,\no naktį – stebuklingą amžinųjų žvaigždžių didybę.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Y el monte tiene amigos que lo reciben, y sus voces amables lo saludan\nen el murmullo de las brisas y del río sobre sus bancos de arena,\ny ve la visión espléndida de las llanuras soleadas que se extienden,\ny de noche la gloria maravillosa de las estrellas eternas.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "k1.a-gilbertese-elder-recor.21",
+      "theme": "clarity",
+      "work": "k1.a-gilbertese-elder-recor.grimble",
+      "locator": "Myths from the Gilbert Islands, opening paragraph, p. 91",
+      "original": "gil",
+      "origin": [
+        "KI"
+      ],
+      "versions": {
+        "en": {
+          "text": "It is fitting that I should begin with the Beginning of Things. Then there shall be no going back and no confusion of heart.",
+          "source": "k1.a-gilbertese-elder-recor.grimble"
+        },
+        "de": {
+          "text": "Es ziemt sich, dass ich mit dem Anfang der Dinge beginne. Dann gibt es kein Zurück und keine Verwirrung des Herzens.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Det är passande att jag börjar med Tingens Början. Då blir det ingen återvändo och ingen förvirring i hjärtat.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Il convient que je commence par le Commencement des Choses. Alors il n’y aura ni retour en arrière ni confusion du cœur.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Dera, kad pradėčiau nuo Daiktų Pradžios. Tada nebus nei grįžimo atgal, nei širdies sumišimo.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Conviene que empiece por el Principio de las Cosas. Así no habrá vuelta atrás ni confusión del corazón.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      },
+      "corrections": [
+        {
+          "printed": "fitting | that",
+          "reads": "fitting that"
+        }
+      ]
+    },
+    {
+      "id": "k1.abba-thulle-ibedul-of-ko.29",
+      "theme": "friendship",
+      "work": "k1.abba-thulle-ibedul-of-ko.keate",
+      "locator": "November 1783, p. 169",
+      "original": "pau",
+      "origin": [
+        "PW"
+      ],
+      "versions": {
+        "en": {
+          "text": "I shall receive you, or any of your people, in friendship, and rejoice to see you again.",
+          "source": "k1.abba-thulle-ibedul-of-ko.keate"
+        },
+        "de": {
+          "text": "Ich werde dich oder jeden deiner Leute in Freundschaft empfangen und mich freuen, dich wiederzusehen.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Jag ska ta emot dig, eller vem som helst av ditt folk, i vänskap och glädjas åt att se dig igen.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Je te recevrai, toi ou n’importe lequel des tiens, en ami, et me réjouirai de te revoir.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Priimsiu tave ar bet kurį iš tavo žmonių draugiškai ir džiaugsiuosi vėl tave išvydęs.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Te recibiré a ti, o a cualquiera de los tuyos, con amistad, y me alegraré de volver a verte.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "k1.adam-lindsay-gordon.8",
+      "theme": "courage",
+      "work": "k1.adam-lindsay-gordon.gordon",
+      "locator": "“Ye Wearie Wayfarer”, Fytte IV, “In Utrumque Paratus”",
+      "original": "en",
+      "origin": [
+        "AU"
+      ],
+      "versions": {
+        "en": {
+          "text": "No game was ever yet worth a rap\nFor a rational man to play,\nInto which no accident, no mishap,\nCould possibly find its way.",
+          "source": "k1.adam-lindsay-gordon.gordon"
+        },
+        "de": {
+          "text": "Noch nie war ein Spiel einen Pfifferling wert,\ndas ein vernünftiger Mensch spielen mag,\nin das kein Zufall, kein Missgeschick\nje seinen Weg finden konnte.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Aldrig har ett spel varit värt ett dugg\nför en förnuftig människa att spela,\ndit ingen olyckshändelse, inget missöde\nnågonsin kunde hitta vägen.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Aucun jeu n’a jamais valu un sou\nqu’un homme sensé veuille jouer,\nsi nul accident, nulle mésaventure\nne pouvait jamais s’y glisser.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Joks žaidimas dar nebuvo vertas nė skatiko,\nkad protingas žmogus jį žaistų,\njei į jį jokia nelaimė, joks nesėkmės atvejis\nniekaip negalėjo įsibrauti.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Ningún juego ha valido jamás un comino\npara que un hombre sensato lo juegue,\nsi en él ningún accidente, ningún percance\npodía abrirse camino.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "k1.antiguan-proverb-recited.39",
+      "theme": "presence",
+      "work": "k1.antiguan-proverb-recited.jaf-ag",
+      "locator": "Proverbs and Riddles, Proverbs no. 1, p. 82",
+      "original": "aig",
+      "origin": [
+        "AG"
+      ],
+      "original_text": {
+        "text": "On account of one latch a man has los’ his whole fortune.",
+        "source": "k1.antiguan-proverb-recited.jaf-ag"
+      },
+      "versions": {
+        "en": {
+          "text": "For want of one latch, a man has lost his whole fortune.",
+          "ai": "Claude Opus 5.5",
+          "from": "aig"
+        },
+        "de": {
+          "text": "Wegen eines einzigen Riegels hat ein Mann sein ganzes Vermögen verloren.",
+          "ai": "Claude Opus 5.5",
+          "from": "aig"
+        },
+        "sv": {
+          "text": "För en enda regels skull har en man förlorat hela sin förmögenhet.",
+          "ai": "Claude Opus 5.5",
+          "from": "aig"
+        },
+        "fr": {
+          "text": "À cause d’un seul loquet, un homme a perdu toute sa fortune.",
+          "ai": "Claude Opus 5.5",
+          "from": "aig"
+        },
+        "lt": {
+          "text": "Dėl vienos sklendės žmogus prarado visą savo turtą.",
+          "ai": "Claude Opus 5.5",
+          "from": "aig"
+        },
+        "es": {
+          "text": "Por un solo pestillo, un hombre ha perdido toda su fortuna.",
+          "ai": "Claude Opus 5.5",
+          "from": "aig"
+        }
+      }
+    },
+    {
+      "id": "k1.antonio-onofri-captain-r.38",
+      "theme": "simplicity",
+      "work": "k1.antonio-onofri-captain-r.bruc",
+      "locator": "Chapter on Bonaparte and Monge, p. 142",
+      "original": "it",
+      "origin": [
+        "SM"
+      ],
+      "versions": {
+        "en": {
+          "text": "As you know, citizen envoy, simplicity of manners and a sacred sentiment of liberty are the only inheritance that we have received from our fathers; we rejoice in having preserved it through so many centuries without injury from the efforts of ambition, the hatred of the powerful, and the envy of our enemies.",
+          "source": "k1.antonio-onofri-captain-r.bruc"
+        },
+        "de": {
+          "text": "Wie du weißt, Bürger Gesandter, sind schlichte Sitten und ein heiliges Gefühl der Freiheit das einzige Erbe, das wir von unseren Vätern empfangen haben; wir freuen uns, es durch so viele Jahrhunderte bewahrt zu haben, unversehrt von den Bemühungen des Ehrgeizes, dem Hass der Mächtigen und dem Neid unserer Feinde.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Som du vet, medborgare sändebud, är enkla seder och en helig känsla för frihet det enda arv vi har fått av våra fäder; vi gläds åt att ha bevarat det genom så många sekler, oskadat av ärelystnadens strävanden, de mäktigas hat och våra fienders avund.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Comme tu le sais, citoyen envoyé, la simplicité des mœurs et un sentiment sacré de la liberté sont le seul héritage que nous ayons reçu de nos pères ; nous nous réjouissons de l’avoir conservé à travers tant de siècles, intact malgré les efforts de l’ambition, la haine des puissants et l’envie de nos ennemis.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Kaip žinai, piliete pasiuntiny, paprasti papročiai ir šventas laisvės jausmas yra vienintelis palikimas, kurį gavome iš savo tėvų; džiaugiamės išsaugoję jį per tiek amžių nepažeistą nei garbėtroškos pastangų, nei galingųjų neapykantos, nei priešų pavydo.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Como sabes, ciudadano enviado, la sencillez de costumbres y un sentimiento sagrado de la libertad son la única herencia que hemos recibido de nuestros padres; nos alegramos de haberla conservado durante tantos siglos, sin daño por los esfuerzos de la ambición, el odio de los poderosos y la envidia de nuestros enemigos.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      },
+      "corrections": [
+        {
+          "printed": "eflforts",
+          "reads": "efforts"
+        }
+      ]
+    },
+    {
+      "id": "k1.baoule-proverb.31",
+      "theme": "learning",
+      "work": "k1.baoule-proverb.cellidd",
+      "locator": "Corpus 2, proverb 7",
+      "original": "bci",
+      "origin": [
+        "CI"
+      ],
+      "original_text": {
+        "text": "Bakanwanɔ fa sin : yaki nu ma nɔ fa",
+        "source": "k1.baoule-proverb.cellidd"
+      },
+      "versions": {
+        "en": {
+          "text": "The child wants to take hold of the fire: let it take hold.",
+          "ai": "Claude Opus 5.5",
+          "from": "bci"
+        },
+        "de": {
+          "text": "Das Kind will das Feuer anfassen: Lass es anfassen.",
+          "ai": "Claude Opus 5.5",
+          "from": "bci"
+        },
+        "sv": {
+          "text": "Barnet vill ta i elden: låt det ta.",
+          "ai": "Claude Opus 5.5",
+          "from": "bci"
+        },
+        "fr": {
+          "text": "L’enfant veut prendre le feu : laisse-le prendre.",
+          "ai": "Claude Opus 5.5",
+          "from": "bci"
+        },
+        "lt": {
+          "text": "Vaikas nori paimti ugnį – leisk jam paimti.",
+          "ai": "Claude Opus 5.5",
+          "from": "bci"
+        },
+        "es": {
+          "text": "El niño quiere agarrar el fuego: déjalo agarrarlo.",
+          "ai": "Claude Opus 5.5",
+          "from": "bci"
+        }
+      }
+    },
+    {
+      "id": "k1.bislama-proverb.24",
+      "theme": "presence",
+      "work": "k1.bislama-proverb.mpp-vu",
+      "locator": "Proverbs",
+      "original": "bi",
+      "origin": [
+        "VU"
+      ],
+      "original_text": {
+        "text": "Yu stanap long bak blong totel afta yu lukaotem totel.",
+        "source": "k1.bislama-proverb.mpp-vu"
+      },
+      "versions": {
+        "en": {
+          "text": "You stand on the turtle's back while you look for the turtle.",
+          "ai": "Claude Opus 5.5",
+          "from": "bi"
+        },
+        "de": {
+          "text": "Du stehst auf dem Rücken der Schildkröte, während du die Schildkröte suchst.",
+          "ai": "Claude Opus 5.5",
+          "from": "bi"
+        },
+        "sv": {
+          "text": "Du står på sköldpaddans rygg medan du letar efter sköldpaddan.",
+          "ai": "Claude Opus 5.5",
+          "from": "bi"
+        },
+        "fr": {
+          "text": "Tu es debout sur le dos de la tortue pendant que tu cherches la tortue.",
+          "ai": "Claude Opus 5.5",
+          "from": "bi"
+        },
+        "lt": {
+          "text": "Stovi ant vėžlio nugaros, o pats ieškai vėžlio.",
+          "ai": "Claude Opus 5.5",
+          "from": "bi"
+        },
+        "es": {
+          "text": "Estás de pie sobre el lomo de la tortuga mientras buscas la tortuga.",
+          "ai": "Claude Opus 5.5",
+          "from": "bi"
+        }
+      }
+    },
+    {
+      "id": "k1.bislama-proverb.25",
+      "theme": "learning",
+      "work": "k1.bislama-proverb.mpp-vu",
+      "locator": "Proverbs",
+      "original": "bi",
+      "origin": [
+        "VU"
+      ],
+      "original_text": {
+        "text": "Nabangga taem hem i kam natora, bae had blong benem.",
+        "source": "k1.bislama-proverb.mpp-vu"
+      },
+      "versions": {
+        "en": {
+          "text": "When the banyan has grown old, it is hard to bend.",
+          "ai": "Claude Opus 5.5",
+          "from": "bi"
+        },
+        "de": {
+          "text": "Wenn der Banyanbaum alt geworden ist, lässt er sich schwer biegen.",
+          "ai": "Claude Opus 5.5",
+          "from": "bi"
+        },
+        "sv": {
+          "text": "När banyanträdet har blivit gammalt är det svårt att böja.",
+          "ai": "Claude Opus 5.5",
+          "from": "bi"
+        },
+        "fr": {
+          "text": "Quand le banian a vieilli, il est difficile à plier.",
+          "ai": "Claude Opus 5.5",
+          "from": "bi"
+        },
+        "lt": {
+          "text": "Kai banjanmedis paseno, jį sunku palenkti.",
+          "ai": "Claude Opus 5.5",
+          "from": "bi"
+        },
+        "es": {
+          "text": "Cuando el baniano ha envejecido, es difícil doblarlo.",
+          "ai": "Claude Opus 5.5",
+          "from": "bi"
+        }
+      }
+    },
+    {
+      "id": "k1.commoro-chief-of-the-lat.41",
+      "theme": "wonder",
+      "work": "k1.commoro-chief-of-the-lat.baker",
+      "locator": "Volume I, chapter VI, conversation with Commoro, p. 168",
+      "original": "lot",
+      "origin": [
+        "SS"
+      ],
+      "versions": {
+        "en": {
+          "text": "Well, how do you account for it? It is a thing I cannot understand; it occurs to me every night.",
+          "source": "k1.commoro-chief-of-the-lat.baker"
+        },
+        "de": {
+          "text": "Nun, wie erklärst du es dir? Es ist etwas, das ich nicht verstehen kann; es geschieht mir jede Nacht.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Nå, hur förklarar du det? Det är något jag inte kan förstå; det händer mig varje natt.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Eh bien, comment l’expliques-tu ? C’est une chose que je ne peux pas comprendre ; elle m’arrive chaque nuit.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Na, o kaip tu tai paaiškini? Tai dalykas, kurio negaliu suprasti; tai nutinka man kiekvieną naktį.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Bueno, ¿cómo lo explicas tú? Es algo que no puedo entender; me sucede cada noche.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "k1.commoro-chief-of-the-lat.42",
+      "theme": "curiosity",
+      "work": "k1.commoro-chief-of-the-lat.baker",
+      "locator": "Volume I, chapter VI, p. 170",
+      "original": "lot",
+      "origin": [
+        "SS"
+      ],
+      "versions": {
+        "en": {
+          "text": "Suppose you get to the great lake, what will you do with it? What will be the good of it?",
+          "source": "k1.commoro-chief-of-the-lat.baker"
+        },
+        "de": {
+          "text": "Angenommen, du erreichst den großen See, was wirst du mit ihm anfangen? Wozu wird er gut sein?",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Anta att du kommer fram till den stora sjön, vad ska du göra med den? Vad ska den vara bra för?",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Suppose que tu arrives au grand lac, qu’en feras-tu ? À quoi te servira-t-il ?",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Tarkime, pasieksi didįjį ežerą – ką su juo darysi? Kokia iš to nauda?",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Supón que llegas al gran lago, ¿qué harás con él? ¿De qué te servirá?",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "k1.ewondo-jaunde-proverb-re.32",
+      "theme": "connection",
+      "work": "k1.ewondo-jaunde-proverb-re.nekes",
+      "locator": "§ 87, p. 64",
+      "original": "ewo",
+      "origin": [
+        "CM"
+      ],
+      "versions": {
+        "en": {
+          "text": "five hunting nets do not miss the antelope.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "de": {
+          "text": "fünf Jagdnetze verfehlen nicht die Leiche der Antilope.",
+          "source": "k1.ewondo-jaunde-proverb-re.nekes"
+        },
+        "sv": {
+          "text": "fem jaktnät missar inte antilopen.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "cinq filets de chasse ne manquent pas l’antilope.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "penki medžioklės tinklai antilopės nepraleidžia.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "cinco redes de caza no fallan a la antílope.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "k1.ewondo-jaunde-proverb-re.33",
+      "theme": "friendship",
+      "work": "k1.ewondo-jaunde-proverb-re.nekes",
+      "locator": "§ 87, p. 64",
+      "original": "ewo",
+      "origin": [
+        "CM"
+      ],
+      "versions": {
+        "en": {
+          "text": "does the body of a dead man who had companions stay lying on the road?",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "de": {
+          "text": "bleibt wohl die Leiche des Toten, der Begleiter hat, auf dem Wege liegen?",
+          "source": "k1.ewondo-jaunde-proverb-re.nekes"
+        },
+        "sv": {
+          "text": "blir väl kroppen efter en död som hade följeslagare liggande på vägen?",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "le corps d’un mort qui avait des compagnons reste-t-il donc couché sur le chemin ?",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "argi lieka gulėti kelyje kūnas mirusiojo, kuris turėjo palydovų?",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "¿acaso queda tirado en el camino el cuerpo de un muerto que tenía compañeros?",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "k1.gbaya-bodoe-saying-to-we.36",
+      "theme": "flexibility",
+      "work": "k1.gbaya-bodoe-saying-to-we.roulon",
+      "locator": "Structuration et mécanisme de fonctionnement",
+      "original": "gbp",
+      "origin": [
+        "CF"
+      ],
+      "original_text": {
+        "text": "pɛ́r ɲɛ́m wí ná, kéí kpɔ̀ɲá nɛ̀ ɗɔ̀ɔ̀",
+        "source": "k1.gbaya-bodoe-saying-to-we.roulon"
+      },
+      "versions": {
+        "en": {
+          "text": "If a belt does not fit, you take it off by letting it slip down.",
+          "ai": "Claude Opus 5.5",
+          "from": "gbp"
+        },
+        "de": {
+          "text": "Wenn ein Gürtel nicht passt, zieht man ihn ab, indem man ihn nach unten gleiten lässt.",
+          "ai": "Claude Opus 5.5",
+          "from": "gbp"
+        },
+        "sv": {
+          "text": "Om ett bälte inte passar tar man av det genom att låta det glida ner.",
+          "ai": "Claude Opus 5.5",
+          "from": "gbp"
+        },
+        "fr": {
+          "text": "Si une ceinture ne va pas, on la retire en la laissant glisser.",
+          "ai": "Claude Opus 5.5",
+          "from": "gbp"
+        },
+        "lt": {
+          "text": "Jei diržas netinka, jį nusiimi leisdamas nuslysti žemyn.",
+          "ai": "Claude Opus 5.5",
+          "from": "gbp"
+        },
+        "es": {
+          "text": "Si un cinturón no sirve, se quita dejándolo resbalar hacia abajo.",
+          "ai": "Claude Opus 5.5",
+          "from": "gbp"
+        }
+      }
+    },
+    {
+      "id": "k1.gbaya-bodoe-saying-to-we.37",
+      "theme": "acceptance",
+      "work": "k1.gbaya-bodoe-saying-to-we.roulon",
+      "locator": "Structuration et mécanisme de fonctionnement",
+      "original": "gbp",
+      "origin": [
+        "CF"
+      ],
+      "original_text": {
+        "text": "wéwéì nɛ́ zàŋ táná, ʔèì ɲɔ́ŋ, ʔéí ɲɔ̀ɲà bé tà",
+        "source": "k1.gbaya-bodoe-saying-to-we.roulon"
+      },
+      "versions": {
+        "en": {
+          "text": "A person is like turtle tripe: you eat it, and you eat little pebbles.",
+          "ai": "Claude Opus 5.5",
+          "from": "gbp"
+        },
+        "de": {
+          "text": "Der Mensch ist wie Schildkrötenkutteln: Man isst sie, und man isst kleine Steinchen mit.",
+          "ai": "Claude Opus 5.5",
+          "from": "gbp"
+        },
+        "sv": {
+          "text": "Människan är som sköldpaddsinälvor: man äter dem, och man äter små stenar.",
+          "ai": "Claude Opus 5.5",
+          "from": "gbp"
+        },
+        "fr": {
+          "text": "L’homme est une tripe de tortue : on la mange, on mange de petits cailloux.",
+          "ai": "Claude Opus 5.5",
+          "from": "gbp"
+        },
+        "lt": {
+          "text": "Žmogus – kaip vėžlio žarnos: valgai jas ir suvalgai mažų akmenukų.",
+          "ai": "Claude Opus 5.5",
+          "from": "gbp"
+        },
+        "es": {
+          "text": "La persona es como tripa de tortuga: se come, y se comen piedrecitas.",
+          "ai": "Claude Opus 5.5",
+          "from": "gbp"
+        }
+      }
+    },
+    {
+      "id": "k1.hassaniya-proverb-record.43",
+      "theme": "balance",
+      "work": "k1.hassaniya-proverb-record.basset",
+      "locator": "Additions et corrections, p. 620, note 3",
+      "original": "mey",
+      "origin": [
+        "MR"
+      ],
+      "versions": {
+        "en": {
+          "text": "The smell of a stone is neither good nor bad.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "de": {
+          "text": "Der Geruch eines Steins ist weder gut noch schlecht.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "En stens doft är varken god eller dålig.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "L'odeur d'une pierre n'est ni bonne, ni mauvaise.",
+          "source": "k1.hassaniya-proverb-record.basset"
+        },
+        "lt": {
+          "text": "Akmens kvapas nei geras, nei blogas.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "El olor de una piedra no es ni bueno ni malo.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "k1.hassaniya-proverb-record.44",
+      "theme": "learning",
+      "work": "k1.hassaniya-proverb-record.basset",
+      "locator": "Additions et corrections, p. 644, note 1",
+      "original": "mey",
+      "origin": [
+        "MR"
+      ],
+      "versions": {
+        "en": {
+          "text": "whoever has been bitten by a snake is afraid of a rope.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "de": {
+          "text": "wer von einer Schlange gebissen wurde, fürchtet sich vor einem Strick.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "den som har blivit biten av en orm är rädd för ett rep.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "celui qui a été mordu par un serpent a peur d'une corde.",
+          "source": "k1.hassaniya-proverb-record.basset"
+        },
+        "lt": {
+          "text": "kas buvo įkąstas gyvatės, bijo virvės.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "quien ha sido mordido por una serpiente teme a una cuerda.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      },
+      "corrections": [
+        {
+          "printed": "a y été",
+          "reads": "a été"
+        }
+      ]
+    },
+    {
+      "id": "k1.henri-frederic-amiel.3",
+      "theme": "acceptance",
+      "work": "k1.henri-frederic-amiel.amiel-fr2",
+      "locator": "Fragments d'un journal intime, tome II / Amiel's Journal (1874)",
+      "original": "fr",
+      "origin": [
+        "CH"
+      ],
+      "versions": {
+        "en": {
+          "text": "To know how to grow old is the master work of wisdom, and one of the most difficult chapters in the great art of living.",
+          "source": "k1.henri-frederic-amiel.amiel-en"
+        },
+        "de": {
+          "text": "Zu altern verstehen ist das Meisterwerk der Weisheit und eines der schwierigsten Kapitel der großen Kunst zu leben.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Att kunna åldras är vishetens mästerverk och ett av de svåraste kapitlen i den stora konsten att leva.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Savoir vieillir est le chef-d'œuvre de la sagesse et l'une des plus difficiles parties du grand art de vivre.",
+          "source": "k1.henri-frederic-amiel.amiel-fr2"
+        },
+        "lt": {
+          "text": "Mokėti senti – išminties šedevras ir viena sunkiausių didžiojo gyvenimo meno dalių.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Saber envejecer es la obra maestra de la sabiduría y una de las partes más difíciles del gran arte de vivir.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "k1.henri-frederic-amiel.4",
+      "theme": "rest",
+      "work": "k1.henri-frederic-amiel.amiel-fr1",
+      "locator": "Fragments d'un journal intime, tome I, 2 décembre 1851 / Amiel's Journal, December 2, 1851",
+      "original": "fr",
+      "origin": [
+        "CH"
+      ],
+      "versions": {
+        "en": {
+          "text": "Let mystery have its place in you; do not be always turning up your whole soil with the plowshare of self-examination, but leave a little fallow corner in your heart ready for any seed the winds may bring, and reserve a nook of shadow for the passing bird; keep a place in your heart for the unexpected guests, an altar for the unknown God.",
+          "source": "k1.henri-frederic-amiel.amiel-en"
+        },
+        "de": {
+          "text": "Lass in dir dem Geheimnis seinen Platz, pflüge dich nicht immer ganz mit der Pflugschar der Selbstprüfung um, sondern lass in deinem Herzen einen kleinen Winkel brach für die Samen, die die Winde bringen, und bewahre ein schattiges Eckchen für die Vögel des Himmels, die vorüberziehen; halte in deiner Seele einen Platz frei für den Gast, den du nicht erwartest, und einen Altar für den unbekannten Gott.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Ge mysteriet sin plats i dig, plöj inte alltid upp hela dig med självrannsakans bill, utan lämna en liten vrå i ditt hjärta i träda för de frön som vindarna för med sig, och spara en liten skuggig hörna för himlens fåglar som flyger förbi; ha i din själ en plats för gästen du inte väntar, och ett altare för den okände guden.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Fais en toi la part du mystère, ne te laboure pas toujours tout entier du soc de l'examen, mais laisse en ton cœur un petit angle en jachères pour les semences qu'apportent les vents, et réserve un petit coin d'ombrage pour les oiseaux du ciel qui passent; aie en ton âme une place pour l'hôte que tu n'attends pas, et un autel pour le dieu inconnu.",
+          "source": "k1.henri-frederic-amiel.amiel-fr1"
+        },
+        "lt": {
+          "text": "Palik savyje vietos paslapčiai, ne visada išarki save visą savistabos noragu, bet palik širdyje mažą pūdymo kampelį sėkloms, kurias atneša vėjai, ir pasilik pavėsingą kertelę pro šalį skrendantiems dangaus paukščiams; turėk sieloje vietos svečiui, kurio nelauki, ir aukurą nežinomam dievui.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Deja en ti su parte al misterio, no te ares siempre entero con la reja del examen, sino deja en tu corazón un pequeño rincón en barbecho para las semillas que traen los vientos, y reserva un rinconcito de sombra para los pájaros del cielo que pasan; ten en tu alma un lugar para el huésped que no esperas, y un altar para el dios desconocido.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "k1.henri-frederic-amiel.5",
+      "theme": "growth",
+      "work": "k1.henri-frederic-amiel.amiel-fr2",
+      "locator": "Fragments d'un journal intime, tome II / Amiel's Journal (1874)",
+      "original": "fr",
+      "origin": [
+        "CH"
+      ],
+      "versions": {
+        "en": {
+          "text": "When the garland of youth fades on our brow, let us try at least to have the virtues of maturity; may we grow better, gentler, graver, like the fruit of the vine, while its leaf withers and falls.",
+          "source": "k1.henri-frederic-amiel.amiel-en"
+        },
+        "de": {
+          "text": "Wenn der Kranz der Jugend auf unserer Stirn welkt, lasst uns wenigstens die Tugenden der Reife zu haben versuchen; lasst uns besser, sanfter, ernster werden, wie die Frucht des Weinstocks, während sein Laub gelb wird und abfällt.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "När ungdomens krans vissnar på vår panna, låt oss åtminstone försöka ha mognadens dygder; låt oss bli bättre, mildare, allvarligare, som vinrankans frukt medan bladen gulnar och faller.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Quand la couronne de la jeunesse se fane sur notre front, tâchons du moins d'avoir les vertus de la maturité; devenons meilleurs, plus doux, plus graves, comme le fruit de la vigne à mesure que le pampre jaunit et s'effeuille.",
+          "source": "k1.henri-frederic-amiel.amiel-fr2"
+        },
+        "lt": {
+          "text": "Kai ant mūsų kaktos vysta jaunystės vainikas, bent stenkimės turėti brandos dorybes; tapkime geresni, švelnesni, rimtesni, kaip vynmedžio vaisius, kai jo lapai gelsta ir krinta.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Cuando la corona de la juventud se marchita en nuestra frente, procuremos al menos tener las virtudes de la madurez; volvámonos mejores, más dulces, más graves, como el fruto de la vid a medida que el pámpano amarillea y se deshoja.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      },
+      "corrections": [
+        {
+          "printed": "gi-aves",
+          "reads": "graves"
+        },
+        {
+          "printed": "s'elîeuille",
+          "reads": "s'effeuille"
+        }
+      ]
+    },
+    {
+      "id": "k1.henry-lawson.6",
+      "theme": "hope",
+      "work": "k1.henry-lawson.lawson",
+      "locator": "“Old Stone Chimney”",
+      "original": "en",
+      "origin": [
+        "AU"
+      ],
+      "versions": {
+        "en": {
+          "text": "But hope is strong, and his heart grew bolder,\nAnd over his sorrows he raised his head,\nHe turned his swag to the other shoulder,\nAnd plodded on with a firmer tread.",
+          "source": "k1.henry-lawson.lawson"
+        },
+        "de": {
+          "text": "Doch die Hoffnung ist stark, und sein Herz wurde kühner,\nund über seinen Kummer erhob er den Kopf,\ner schob sein Bündel auf die andere Schulter\nund stapfte weiter mit festerem Schritt.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Men hoppet är starkt, och hans hjärta blev djärvare,\növer sina sorger lyfte han huvudet,\nhan flyttade packningen till andra axeln\noch traskade vidare med fastare steg.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Mais l’espoir est fort, et son cœur s’enhardit,\nau-dessus de ses chagrins il releva la tête,\nil passa son baluchon sur l’autre épaule\net reprit sa marche d’un pas plus ferme.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Bet viltis stipri, ir jo širdis tapo drąsesnė,\nvirš savo sielvartų jis pakėlė galvą,\npersimetė ryšulį ant kito peties\nir žingsniavo toliau tvirtesniu žingsniu.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Pero la esperanza es fuerte, y su corazón se hizo más audaz,\npor encima de sus penas levantó la cabeza,\npasó el hatillo al otro hombro\ny siguió adelante con paso más firme.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "k1.ilocano-proverb.11",
+      "theme": "learning",
+      "work": "k1.ilocano-proverb.wq-ph",
+      "locator": "Ilocano proverbs section",
+      "original": "ilo",
+      "origin": [
+        "PH"
+      ],
+      "original_text": {
+        "text": "Awán kas iti sursúro a sanikuá, ta daytá awán makatákaw kenká.",
+        "source": "k1.ilocano-proverb.wq-ph"
+      },
+      "versions": {
+        "en": {
+          "text": "There is no wealth like learning, for no one can steal it from you.",
+          "ai": "Claude Opus 5.5",
+          "from": "ilo"
+        },
+        "de": {
+          "text": "Kein Besitz gleicht dem Wissen, denn niemand kann es dir stehlen.",
+          "ai": "Claude Opus 5.5",
+          "from": "ilo"
+        },
+        "sv": {
+          "text": "Ingen egendom är som kunskap, för ingen kan stjäla den från dig.",
+          "ai": "Claude Opus 5.5",
+          "from": "ilo"
+        },
+        "fr": {
+          "text": "Nul bien ne vaut le savoir, car personne ne peut te le voler.",
+          "ai": "Claude Opus 5.5",
+          "from": "ilo"
+        },
+        "lt": {
+          "text": "Nėra turto, prilygstančio mokslui, nes niekas negali jo pavogti.",
+          "ai": "Claude Opus 5.5",
+          "from": "ilo"
+        },
+        "es": {
+          "text": "No hay riqueza como el saber, porque nadie te lo puede robar.",
+          "ai": "Claude Opus 5.5",
+          "from": "ilo"
+        }
+      }
+    },
+    {
+      "id": "k1.jose-rizal.10",
+      "theme": "purpose",
+      "work": "k1.jose-rizal.fili-es",
+      "locator": "El filibusterismo, final chapter (Padre Florentino) / The Reign of Greed, chapter XXXIX",
+      "original": "es",
+      "origin": [
+        "PH"
+      ],
+      "versions": {
+        "en": {
+          "text": "Where are the youth who will consecrate their golden hours, their illusions, and their enthusiasm to the welfare of their native land?",
+          "source": "k1.jose-rizal.fili-en"
+        },
+        "de": {
+          "text": "Wo ist die Jugend, die ihre rosigen Stunden, ihre Träume und ihre Begeisterung dem Wohl ihres Vaterlandes weihen wird?",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Var är den ungdom som ska viga sina rosenröda timmar, sina drömmar och sin entusiasm åt sitt fosterlands bästa?",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Où est la jeunesse qui consacrera ses heures roses, ses illusions et son enthousiasme au bien de sa patrie ?",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Kur yra jaunimas, kuris paskirs savo rausvas valandas, svajones ir entuziazmą savo tėvynės gerovei?",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "¿Dónde está la juventud que ha de consagrar sus rosadas horas, sus ilusiones y entusiasmo al bien de su patria?",
+          "source": "k1.jose-rizal.fili-es"
+        }
+      }
+    },
+    {
+      "id": "k1.jose-rizal.9",
+      "theme": "hope",
+      "work": "k1.jose-rizal.noli-es",
+      "locator": "Noli me tángere, chapter LXIII (Elías's last words) / The Social Cancer, chapter 63",
+      "original": "es",
+      "origin": [
+        "PH"
+      ],
+      "versions": {
+        "en": {
+          "text": "I die without seeing the dawn brighten over my native land! You, who have it to see, welcome it--and forget not those who have fallen during the night!",
+          "source": "k1.jose-rizal.noli-en"
+        },
+        "de": {
+          "text": "Ich sterbe, ohne die Morgenröte über meinem Vaterland leuchten zu sehen! Ihr, die ihr sie sehen werdet, begrüßt sie … und vergesst nicht jene, die in der Nacht gefallen sind!",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Jag dör utan att se gryningen lysa över mitt fosterland! Ni som ska få se den, hälsa den … och glöm inte dem som har fallit under natten!",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Je meurs sans voir l’aurore briller sur ma patrie ! Vous qui la verrez, saluez-la… et n’oubliez pas ceux qui sont tombés pendant la nuit !",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Mirštu neišvydęs aušros, šviečiančios virš mano tėvynės! Jūs, kurie ją išvysite, pasveikinkite ją… ir nepamirškite tų, kurie krito naktį!",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "¡Muero sin ver la aurora brillar sobre mi patria!... ¡vosotros, que la habéis de ver, saludadla... no os olvidéis de los que han caído durante la noche!",
+          "source": "k1.jose-rizal.noli-es"
+        }
+      }
+    },
+    {
+      "id": "k1.kiribati-proverb.22",
+      "theme": "confidence",
+      "work": "k1.kiribati-proverb.mpp-ki",
+      "locator": "Proverbs",
+      "original": "gil",
+      "origin": [
+        "KI"
+      ],
+      "original_text": {
+        "text": "Kana matan te noo",
+        "source": "k1.kiribati-proverb.mpp-ki"
+      },
+      "versions": {
+        "en": {
+          "text": "Eat the eye of the onlookers.",
+          "ai": "Claude Opus 5.5",
+          "from": "gil"
+        },
+        "de": {
+          "text": "Iss das Auge der Zuschauer.",
+          "ai": "Claude Opus 5.5",
+          "from": "gil"
+        },
+        "sv": {
+          "text": "Ät åskådarnas öga.",
+          "ai": "Claude Opus 5.5",
+          "from": "gil"
+        },
+        "fr": {
+          "text": "Mange l’œil des spectateurs.",
+          "ai": "Claude Opus 5.5",
+          "from": "gil"
+        },
+        "lt": {
+          "text": "Suvalgyk žiūrovų akį.",
+          "ai": "Claude Opus 5.5",
+          "from": "gil"
+        },
+        "es": {
+          "text": "Cómete el ojo de los que miran.",
+          "ai": "Claude Opus 5.5",
+          "from": "gil"
+        }
+      }
+    },
+    {
+      "id": "k1.kiribati-proverb.23",
+      "theme": "learning",
+      "work": "k1.kiribati-proverb.mpp-ki",
+      "locator": "Proverbs",
+      "original": "gil",
+      "origin": [
+        "KI"
+      ],
+      "original_text": {
+        "text": "Te reirei bon te matau ae kookona",
+        "source": "k1.kiribati-proverb.mpp-ki"
+      },
+      "versions": {
+        "en": {
+          "text": "Education is a magic hook.",
+          "ai": "Claude Opus 5.5",
+          "from": "gil"
+        },
+        "de": {
+          "text": "Bildung ist ein Zauberhaken.",
+          "ai": "Claude Opus 5.5",
+          "from": "gil"
+        },
+        "sv": {
+          "text": "Utbildning är en magisk krok.",
+          "ai": "Claude Opus 5.5",
+          "from": "gil"
+        },
+        "fr": {
+          "text": "L’éducation est un hameçon magique.",
+          "ai": "Claude Opus 5.5",
+          "from": "gil"
+        },
+        "lt": {
+          "text": "Mokslas – stebuklingas kabliukas.",
+          "ai": "Claude Opus 5.5",
+          "from": "gil"
+        },
+        "es": {
+          "text": "La educación es un anzuelo mágico.",
+          "ai": "Claude Opus 5.5",
+          "from": "gil"
+        }
+      }
+    },
+    {
+      "id": "k1.kweyol-proverb-dominica.26",
+      "theme": "patience",
+      "work": "k1.kweyol-proverb-dominica.dm-birds",
+      "locator": "Proverbs",
+      "original": "acf",
+      "origin": [
+        "DM"
+      ],
+      "original_text": {
+        "text": "Piti a piti, zozyo ka fè nich.",
+        "source": "k1.kweyol-proverb-dominica.dm-birds"
+      },
+      "versions": {
+        "en": {
+          "text": "Little by little, the bird builds its nest.",
+          "ai": "Claude Opus 5.5",
+          "from": "acf"
+        },
+        "de": {
+          "text": "Nach und nach baut der Vogel sein Nest.",
+          "ai": "Claude Opus 5.5",
+          "from": "acf"
+        },
+        "sv": {
+          "text": "Lite i taget bygger fågeln sitt bo.",
+          "ai": "Claude Opus 5.5",
+          "from": "acf"
+        },
+        "fr": {
+          "text": "Petit à petit, l’oiseau fait son nid.",
+          "ai": "Claude Opus 5.5",
+          "from": "acf"
+        },
+        "lt": {
+          "text": "Po truputį paukštis suka lizdą.",
+          "ai": "Claude Opus 5.5",
+          "from": "acf"
+        },
+        "es": {
+          "text": "Poco a poco, el pájaro hace su nido.",
+          "ai": "Claude Opus 5.5",
+          "from": "acf"
+        }
+      }
+    },
+    {
+      "id": "k1.kweyol-proverb-dominica.27",
+      "theme": "connection",
+      "work": "k1.kweyol-proverb-dominica.dm-greet",
+      "locator": "Proverbs",
+      "original": "acf",
+      "origin": [
+        "DM"
+      ],
+      "original_text": {
+        "text": "De mountany pa ka jwenn, me de moun ke jwenn.",
+        "source": "k1.kweyol-proverb-dominica.dm-greet"
+      },
+      "versions": {
+        "en": {
+          "text": "Two mountains cannot meet, but two people will.",
+          "ai": "Claude Opus 5.5",
+          "from": "acf"
+        },
+        "de": {
+          "text": "Zwei Berge können sich nicht begegnen, aber zwei Menschen werden es.",
+          "ai": "Claude Opus 5.5",
+          "from": "acf"
+        },
+        "sv": {
+          "text": "Två berg kan inte mötas, men två människor kommer att göra det.",
+          "ai": "Claude Opus 5.5",
+          "from": "acf"
+        },
+        "fr": {
+          "text": "Deux montagnes ne peuvent pas se rencontrer, mais deux personnes, si.",
+          "ai": "Claude Opus 5.5",
+          "from": "acf"
+        },
+        "lt": {
+          "text": "Du kalnai negali susitikti, o du žmonės susitiks.",
+          "ai": "Claude Opus 5.5",
+          "from": "acf"
+        },
+        "es": {
+          "text": "Dos montañas no pueden encontrarse, pero dos personas sí.",
+          "ai": "Claude Opus 5.5",
+          "from": "acf"
+        }
+      }
+    },
+    {
+      "id": "k1.kweyol-proverb-dominica.28",
+      "theme": "humility",
+      "work": "k1.kweyol-proverb-dominica.dm-sea",
+      "locator": "Kwéyòl Proverbs",
+      "original": "acf",
+      "origin": [
+        "DM"
+      ],
+      "original_text": {
+        "text": "Gwan bato ti vwèl",
+        "source": "k1.kweyol-proverb-dominica.dm-sea"
+      },
+      "versions": {
+        "en": {
+          "text": "Big boat, small sail.",
+          "ai": "Claude Opus 5.5",
+          "from": "acf"
+        },
+        "de": {
+          "text": "Großes Boot, kleines Segel.",
+          "ai": "Claude Opus 5.5",
+          "from": "acf"
+        },
+        "sv": {
+          "text": "Stor båt, litet segel.",
+          "ai": "Claude Opus 5.5",
+          "from": "acf"
+        },
+        "fr": {
+          "text": "Grand bateau, petite voile.",
+          "ai": "Claude Opus 5.5",
+          "from": "acf"
+        },
+        "lt": {
+          "text": "Didelė valtis, maža burė.",
+          "ai": "Claude Opus 5.5",
+          "from": "acf"
+        },
+        "es": {
+          "text": "Barco grande, vela pequeña.",
+          "ai": "Claude Opus 5.5",
+          "from": "acf"
+        }
+      }
+    },
+    {
+      "id": "k1.lau-proverbial-saying-ta.40",
+      "theme": "balance",
+      "work": "k1.lau-proverbial-saying-ta.ivens",
+      "locator": "Miscellaneous, proverbial sayings, p. 279",
+      "original": "llu",
+      "origin": [
+        "SB"
+      ],
+      "versions": {
+        "en": {
+          "text": "A big turtle has a big appetite, a little turtle has a little appetite.",
+          "source": "k1.lau-proverbial-saying-ta.ivens"
+        },
+        "de": {
+          "text": "Eine große Schildkröte hat großen Hunger, eine kleine Schildkröte hat kleinen Hunger.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "En stor sköldpadda har stor aptit, en liten sköldpadda har liten aptit.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Une grosse tortue a un gros appétit, une petite tortue a un petit appétit.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Didelis vėžlys turi didelį apetitą, mažas vėžlys – mažą.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Una tortuga grande tiene mucho apetito, una tortuga pequeña tiene poco apetito.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "k1.makalanga-proverb-record.18",
+      "theme": "presence",
+      "work": "k1.makalanga-proverb-record.hall",
+      "locator": "Chapter on the Makalanga, proverbs table",
+      "original": "sn",
+      "origin": [
+        "ZW"
+      ],
+      "versions": {
+        "en": {
+          "text": "The grass which is in the belly of the wild ox is his own; that which is in his mouth he might die with.",
+          "source": "k1.makalanga-proverb-record.hall"
+        },
+        "de": {
+          "text": "Das Gras im Bauch des wilden Ochsen gehört ihm; mit dem in seinem Maul könnte er sterben.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Gräset i vildoxens mage är hans eget; med det som är i hans mun kan han dö.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "L’herbe qui est dans le ventre du bœuf sauvage lui appartient ; celle qui est dans sa bouche, il pourrait mourir avec.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Žolė laukinio jaučio pilve – jo paties; su ta, kuri jo burnoje, jis gali ir mirti.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "La hierba que está en el vientre del buey salvaje es suya; con la que está en su boca podría morir.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "k1.maurice-maeterlinck.0",
+      "theme": "connection",
+      "work": "k1.maurice-maeterlinck.maet-fr",
+      "locator": "La sagesse et la destinée, XXXI / Wisdom and Destiny, section 31",
+      "original": "fr",
+      "origin": [
+        "BE"
+      ],
+      "versions": {
+        "en": {
+          "text": "Wisdom is the lamp of love, and love is the oil of the lamp.",
+          "source": "k1.maurice-maeterlinck.maet-en"
+        },
+        "de": {
+          "text": "Die Weisheit ist das Licht der Liebe, und die Liebe ist die Nahrung des Lichts.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Visheten är kärlekens ljus, och kärleken är ljusets näring.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "La sagesse est la lumière de l'amour, et l'amour est l'aliment de la lumière.",
+          "source": "k1.maurice-maeterlinck.maet-fr"
+        },
+        "lt": {
+          "text": "Išmintis yra meilės šviesa, o meilė – šviesos maistas.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "La sabiduría es la luz del amor, y el amor es el alimento de la luz.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "k1.maurice-maeterlinck.1",
+      "theme": "growth",
+      "work": "k1.maurice-maeterlinck.maet-fr",
+      "locator": "La sagesse et la destinée, XXXI / Wisdom and Destiny, section 31",
+      "original": "fr",
+      "origin": [
+        "BE"
+      ],
+      "versions": {
+        "en": {
+          "text": "If you love, you must needs become wise; be wise, and you surely shall love.",
+          "source": "k1.maurice-maeterlinck.maet-en"
+        },
+        "de": {
+          "text": "Liebt, und ihr werdet weise; werdet weise, und ihr werdet lieben müssen.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Älska, och ni blir visa; bli visa, och ni måste älska.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Aimez et vous deviendrez sage ; devenez sage et vous devrez aimer.",
+          "source": "k1.maurice-maeterlinck.maet-fr"
+        },
+        "lt": {
+          "text": "Mylėkite, ir tapsite išmintingi; tapkite išmintingi, ir turėsite mylėti.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Amad y os volveréis sabios; volveos sabios y tendréis que amar.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "k1.maurice-maeterlinck.2",
+      "theme": "perseverance",
+      "work": "k1.maurice-maeterlinck.maet-fr",
+      "locator": "La sagesse et la destinée, X / Wisdom and Destiny, section 10",
+      "original": "fr",
+      "origin": [
+        "BE"
+      ],
+      "versions": {
+        "en": {
+          "text": "There comes no adventure but wears to our soul the shape of our everyday thoughts; and deeds of heroism are but offered to those who, for many long years, have been heroes in obscurity and silence.",
+          "source": "k1.maurice-maeterlinck.maet-en"
+        },
+        "de": {
+          "text": "Jedes Abenteuer, das sich uns bietet, zeigt sich unserer Seele in der Gestalt unserer gewohnten Gedanken, und noch nie hat sich eine heldenhafte Gelegenheit jemandem geboten, der nicht seit vielen Jahren ein stiller und unbekannter Held war.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Varje äventyr som dyker upp visar sig för vår själ i våra vardagliga tankars gestalt, och aldrig har ett heroiskt tillfälle erbjudits den som inte under många år varit en tyst och okänd hjälte.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Toute aventure qui se présente, se présente à notre âme sous la forme de nos pensées habituelles, et aucune occasion héroïque ne s'est jamais offerte à celui qui n'était pas un héros silencieux et obscur depuis un grand nombre d'années.",
+          "source": "k1.maurice-maeterlinck.maet-fr"
+        },
+        "lt": {
+          "text": "Kiekvienas nuotykis, kuris pasitaiko, mūsų sielai pasirodo įprastų mūsų minčių pavidalu, ir jokia didvyriška proga niekada nepasitaikė tam, kas daugybę metų nebuvo tylus ir nežinomas didvyris.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Toda aventura que se presenta se presenta a nuestra alma bajo la forma de nuestros pensamientos habituales, y jamás se ha ofrecido una ocasión heroica a quien no era desde hacía muchos años un héroe silencioso y oscuro.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "k1.nauruan-bible-enogen-man.30",
+      "theme": "kindness",
+      "work": "k1.nauruan-bible-enogen-man.nauru",
+      "locator": "Eñõgen Man (Proverbs) 16:24, leaf n684",
+      "original": "na",
+      "origin": [
+        "NR"
+      ],
+      "original_text": {
+        "text": "Eñõg ñan omo tekei manorin meli, eta ea anin, mõ õtsimoret erõ.",
+        "source": "k1.nauruan-bible-enogen-man.nauru"
+      },
+      "versions": {
+        "en": {
+          "text": "Kind words are like honeycomb, sweet to the soul and healing to the bones.",
+          "ai": "Claude Opus 5.5",
+          "from": "na"
+        },
+        "de": {
+          "text": "Freundliche Worte sind wie Honigseim, süß für die Seele und heilsam für die Gebeine.",
+          "ai": "Claude Opus 5.5",
+          "from": "na"
+        },
+        "sv": {
+          "text": "Vänliga ord är som honung, ljuva för själen och läkande för benen.",
+          "ai": "Claude Opus 5.5",
+          "from": "na"
+        },
+        "fr": {
+          "text": "Les paroles aimables sont comme un rayon de miel, douces à l’âme et salutaires aux os.",
+          "ai": "Claude Opus 5.5",
+          "from": "na"
+        },
+        "lt": {
+          "text": "Malonūs žodžiai – kaip korys: saldūs sielai ir gydantys kaulus.",
+          "ai": "Claude Opus 5.5",
+          "from": "na"
+        },
+        "es": {
+          "text": "Las palabras amables son como panal de miel, dulces para el alma y medicina para los huesos.",
+          "ai": "Claude Opus 5.5",
+          "from": "na"
+        }
+      },
+      "corrections": [
+        {
+          "printed": "Eñóg",
+          "reads": "Eñõg"
+        },
+        {
+          "printed": "ea.anin",
+          "reads": "ea anin"
+        },
+        {
+          "printed": "6tsimoret",
+          "reads": "õtsimoret"
+        },
+        {
+          "printed": "erù,",
+          "reads": "erõ."
+        }
+      ]
+    },
+    {
+      "id": "k1.ndebele-proverb.19",
+      "theme": "kindness",
+      "work": "k1.ndebele-proverb.wq-nd",
+      "locator": "Quotes (Pelling 1977, p. 29)",
+      "original": "nd",
+      "origin": [
+        "ZW"
+      ],
+      "original_text": {
+        "text": "Ikhotha eyikhothayo.",
+        "source": "k1.ndebele-proverb.wq-nd"
+      },
+      "versions": {
+        "en": {
+          "text": "It licks the one that licks it.",
+          "ai": "Claude Opus 5.5",
+          "from": "nd"
+        },
+        "de": {
+          "text": "Sie leckt die, die sie leckt.",
+          "ai": "Claude Opus 5.5",
+          "from": "nd"
+        },
+        "sv": {
+          "text": "Den slickar den som slickar den.",
+          "ai": "Claude Opus 5.5",
+          "from": "nd"
+        },
+        "fr": {
+          "text": "Elle lèche celle qui la lèche.",
+          "ai": "Claude Opus 5.5",
+          "from": "nd"
+        },
+        "lt": {
+          "text": "Ji laižo tą, kuri laižo ją.",
+          "ai": "Claude Opus 5.5",
+          "from": "nd"
+        },
+        "es": {
+          "text": "Lame a la que la lame.",
+          "ai": "Claude Opus 5.5",
+          "from": "nd"
+        }
+      }
+    },
+    {
+      "id": "k1.ndebele-proverb.20",
+      "theme": "harmony",
+      "work": "k1.ndebele-proverb.wq-nd",
+      "locator": "Quotes (list of further sayings)",
+      "original": "nd",
+      "origin": [
+        "ZW"
+      ],
+      "original_text": {
+        "text": "Kusinwa kudedelwana",
+        "source": "k1.ndebele-proverb.wq-nd"
+      },
+      "versions": {
+        "en": {
+          "text": "When dancing, we make room for one another.",
+          "ai": "Claude Opus 5.5",
+          "from": "nd"
+        },
+        "de": {
+          "text": "Beim Tanzen macht man einander Platz.",
+          "ai": "Claude Opus 5.5",
+          "from": "nd"
+        },
+        "sv": {
+          "text": "När man dansar ger man varandra plats.",
+          "ai": "Claude Opus 5.5",
+          "from": "nd"
+        },
+        "fr": {
+          "text": "Quand on danse, on se fait place les uns aux autres.",
+          "ai": "Claude Opus 5.5",
+          "from": "nd"
+        },
+        "lt": {
+          "text": "Šokant užleidžiama vieta vieni kitiems.",
+          "ai": "Claude Opus 5.5",
+          "from": "nd"
+        },
+        "es": {
+          "text": "Al bailar, nos hacemos sitio unos a otros.",
+          "ai": "Claude Opus 5.5",
+          "from": "nd"
+        }
+      }
+    },
+    {
+      "id": "k1.sao-tome-creole-proverb-.35",
+      "theme": "change",
+      "work": "k1.sao-tome-creole-proverb-.schuchardt",
+      "locator": "IV. Sprichwörter, no. 2",
+      "original": "cri",
+      "origin": [
+        "ST"
+      ],
+      "versions": {
+        "en": {
+          "text": "What is dear becomes cheap.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "de": {
+          "text": "Das was ist theuer, wird billig.",
+          "source": "k1.sao-tome-creole-proverb-.schuchardt"
+        },
+        "sv": {
+          "text": "Det som är dyrt blir billigt.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Ce qui est cher devient bon marché.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Kas brangu, tampa pigu.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "Lo que es caro se vuelve barato.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "k1.sudanese-proverb.15",
+      "theme": "flexibility",
+      "work": "k1.sudanese-proverb.wq-sd",
+      "locator": "Letter أ / ك",
+      "original": "apd",
+      "origin": [
+        "SD"
+      ],
+      "original_text": {
+        "text": "إن غلبك سدها وسع قدها",
+        "source": "k1.sudanese-proverb.wq-sd"
+      },
+      "versions": {
+        "en": {
+          "text": "If you cannot close it, make it wider.",
+          "ai": "Claude Opus 5.5",
+          "from": "apd"
+        },
+        "de": {
+          "text": "Wenn du es nicht schließen kannst, mach es weiter.",
+          "ai": "Claude Opus 5.5",
+          "from": "apd"
+        },
+        "sv": {
+          "text": "Om du inte kan stänga det, gör det större.",
+          "ai": "Claude Opus 5.5",
+          "from": "apd"
+        },
+        "fr": {
+          "text": "Si tu n’arrives pas à le fermer, élargis-le.",
+          "ai": "Claude Opus 5.5",
+          "from": "apd"
+        },
+        "lt": {
+          "text": "Jei negali to uždaryti, praplatink.",
+          "ai": "Claude Opus 5.5",
+          "from": "apd"
+        },
+        "es": {
+          "text": "Si no puedes cerrarlo, agrándalo.",
+          "ai": "Claude Opus 5.5",
+          "from": "apd"
+        }
+      }
+    },
+    {
+      "id": "k1.sudanese-proverb.16",
+      "theme": "rest",
+      "work": "k1.sudanese-proverb.wq-sd",
+      "locator": "Section ا ل",
+      "original": "apd",
+      "origin": [
+        "SD"
+      ],
+      "original_text": {
+        "text": "الباب البجيب الريح سدو واستريح.",
+        "source": "k1.sudanese-proverb.wq-sd"
+      },
+      "versions": {
+        "en": {
+          "text": "The door that lets in the wind: shut it and rest.",
+          "ai": "Claude Opus 5.5",
+          "from": "apd"
+        },
+        "de": {
+          "text": "Die Tür, die den Wind hereinlässt: schließ sie und ruh dich aus.",
+          "ai": "Claude Opus 5.5",
+          "from": "apd"
+        },
+        "sv": {
+          "text": "Dörren som släpper in vinden: stäng den och vila.",
+          "ai": "Claude Opus 5.5",
+          "from": "apd"
+        },
+        "fr": {
+          "text": "La porte qui fait entrer le vent, ferme-la et repose-toi.",
+          "ai": "Claude Opus 5.5",
+          "from": "apd"
+        },
+        "lt": {
+          "text": "Duris, pro kurias pučia vėjas, uždaryk ir ilsėkis.",
+          "ai": "Claude Opus 5.5",
+          "from": "apd"
+        },
+        "es": {
+          "text": "La puerta que trae el viento, ciérrala y descansa.",
+          "ai": "Claude Opus 5.5",
+          "from": "apd"
+        }
+      }
+    },
+    {
+      "id": "k1.sudanese-proverb.17",
+      "theme": "humility",
+      "work": "k1.sudanese-proverb.wq-sd",
+      "locator": "Section ا ل",
+      "original": "apd",
+      "origin": [
+        "SD"
+      ],
+      "original_text": {
+        "text": "البراميل الفاضية بتعمل كركبة",
+        "source": "k1.sudanese-proverb.wq-sd"
+      },
+      "versions": {
+        "en": {
+          "text": "Empty barrels make the most noise.",
+          "ai": "Claude Opus 5.5",
+          "from": "apd"
+        },
+        "de": {
+          "text": "Leere Fässer machen den meisten Lärm.",
+          "ai": "Claude Opus 5.5",
+          "from": "apd"
+        },
+        "sv": {
+          "text": "Tomma tunnor skramlar mest.",
+          "ai": "Claude Opus 5.5",
+          "from": "apd"
+        },
+        "fr": {
+          "text": "Les tonneaux vides font le plus de bruit.",
+          "ai": "Claude Opus 5.5",
+          "from": "apd"
+        },
+        "lt": {
+          "text": "Tuščios statinės labiausiai tarška.",
+          "ai": "Claude Opus 5.5",
+          "from": "apd"
+        },
+        "es": {
+          "text": "Los barriles vacíos hacen más ruido.",
+          "ai": "Claude Opus 5.5",
+          "from": "apd"
+        }
+      }
+    },
+    {
+      "id": "k1.temne-proverb-recorded-b.34",
+      "theme": "acceptance",
+      "work": "k1.temne-proverb-recorded-b.schlenker",
+      "locator": "Proverbs, no. 7, p. 100",
+      "original": "tem",
+      "origin": [
+        "SL"
+      ],
+      "versions": {
+        "en": {
+          "text": "The more thou strugglest, the more thou wilt be caught.",
+          "source": "k1.temne-proverb-recorded-b.schlenker"
+        },
+        "de": {
+          "text": "Je mehr du zappelst, desto fester wirst du gefangen.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Ju mer du sprattlar, desto fastare blir du fångad.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Plus tu te débats, plus tu seras pris.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Kuo labiau blaškaisi, tuo labiau įsipainioji.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Cuanto más forcejeas, más atrapado quedas.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      },
+      "corrections": [
+        {
+          "printed": "TLe",
+          "reads": "The"
+        },
+        {
+          "printed": "struggles!",
+          "reads": "strugglest"
+        }
+      ]
+    },
+    {
+      "id": "k1.uzbek-proverb.12",
+      "theme": "generosity",
+      "work": "k1.uzbek-proverb.wq-uz",
+      "locator": "Section J",
+      "original": "uz",
+      "origin": [
+        "UZ"
+      ],
+      "original_text": {
+        "text": "Joyimiz tor boʻlsa ham, koʻnglimiz keng boʻlsin.",
+        "source": "k1.uzbek-proverb.wq-uz"
+      },
+      "versions": {
+        "en": {
+          "text": "Though our place be narrow, let our hearts be wide.",
+          "ai": "Claude Opus 5.5",
+          "from": "uz"
+        },
+        "de": {
+          "text": "Mag unser Platz auch eng sein, so sei doch unser Herz weit.",
+          "ai": "Claude Opus 5.5",
+          "from": "uz"
+        },
+        "sv": {
+          "text": "Må vår plats vara trång, låt ändå våra hjärtan vara vida.",
+          "ai": "Claude Opus 5.5",
+          "from": "uz"
+        },
+        "fr": {
+          "text": "Même si notre place est étroite, que notre cœur soit large.",
+          "ai": "Claude Opus 5.5",
+          "from": "uz"
+        },
+        "lt": {
+          "text": "Tegul mūsų vieta ankšta, bet širdis tebūna plati.",
+          "ai": "Claude Opus 5.5",
+          "from": "uz"
+        },
+        "es": {
+          "text": "Aunque nuestro sitio sea estrecho, que nuestro corazón sea ancho.",
+          "ai": "Claude Opus 5.5",
+          "from": "uz"
+        }
+      }
+    },
+    {
+      "id": "k1.uzbek-proverb.13",
+      "theme": "courage",
+      "work": "k1.uzbek-proverb.wq-uz",
+      "locator": "Section K",
+      "original": "uz",
+      "origin": [
+        "UZ"
+      ],
+      "original_text": {
+        "text": "Koʻz qoʻrqoq, qoʻl botir.",
+        "source": "k1.uzbek-proverb.wq-uz"
+      },
+      "versions": {
+        "en": {
+          "text": "The eye is a coward, the hand is brave.",
+          "ai": "Claude Opus 5.5",
+          "from": "uz"
+        },
+        "de": {
+          "text": "Das Auge ist feige, die Hand ist mutig.",
+          "ai": "Claude Opus 5.5",
+          "from": "uz"
+        },
+        "sv": {
+          "text": "Ögat är fegt, handen är modig.",
+          "ai": "Claude Opus 5.5",
+          "from": "uz"
+        },
+        "fr": {
+          "text": "L’œil est peureux, la main est brave.",
+          "ai": "Claude Opus 5.5",
+          "from": "uz"
+        },
+        "lt": {
+          "text": "Akys bailios, rankos drąsios.",
+          "ai": "Claude Opus 5.5",
+          "from": "uz"
+        },
+        "es": {
+          "text": "El ojo es cobarde, la mano es valiente.",
+          "ai": "Claude Opus 5.5",
+          "from": "uz"
+        }
+      }
+    },
+    {
+      "id": "k1.uzbek-proverb.14",
+      "theme": "integrity",
+      "work": "k1.uzbek-proverb.wq-uz",
+      "locator": "Section H",
+      "original": "uz",
+      "origin": [
+        "UZ"
+      ],
+      "original_text": {
+        "text": "Haqiqat egiladi, ammo sinmaydi.",
+        "source": "k1.uzbek-proverb.wq-uz"
+      },
+      "versions": {
+        "en": {
+          "text": "Truth bends, but it does not break.",
+          "ai": "Claude Opus 5.5",
+          "from": "uz"
+        },
+        "de": {
+          "text": "Die Wahrheit biegt sich, aber sie bricht nicht.",
+          "ai": "Claude Opus 5.5",
+          "from": "uz"
+        },
+        "sv": {
+          "text": "Sanningen böjer sig, men den brister inte.",
+          "ai": "Claude Opus 5.5",
+          "from": "uz"
+        },
+        "fr": {
+          "text": "La vérité plie, mais ne rompt pas.",
+          "ai": "Claude Opus 5.5",
+          "from": "uz"
+        },
+        "lt": {
+          "text": "Tiesa linksta, bet nelūžta.",
+          "ai": "Claude Opus 5.5",
+          "from": "uz"
+        },
+        "es": {
+          "text": "La verdad se dobla, pero no se rompe.",
+          "ai": "Claude Opus 5.5",
+          "from": "uz"
+        }
+      }
+    }
+  ]
+}
