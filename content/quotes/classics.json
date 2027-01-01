@@ -1172,6 +1172,9 @@
       "work": "bacon.essays.1625",
       "locator": "Of Studies",
       "original": "en",
+      "origin": [
+        "GB"
+      ],
       "versions": {
         "en": {
           "text": "Studies serve for delight, for ornament, and for ability.",
@@ -1210,6 +1213,9 @@
       "work": "confucius.lyall.1909",
       "locator": "Book I, 1",
       "original": "zh",
+      "origin": [
+        "CN"
+      ],
       "versions": {
         "en": {
           "text": "To learn and then do, is not that a pleasure? When friends come from afar do we not rejoice? To live unknown and not fret, is not that to be a gentleman?",
@@ -1248,6 +1254,9 @@
       "work": "dhammapada.muller.1881",
       "locator": "Verse 5",
       "original": "pi",
+      "origin": [
+        "IN"
+      ],
       "versions": {
         "en": {
           "text": "For hatred does not cease by hatred at any time: hatred ceases by love, this is an old rule.",
@@ -1286,6 +1295,9 @@
       "work": "emerson.essays.1841",
       "locator": "Self-Reliance",
       "original": "en",
+      "origin": [
+        "US"
+      ],
       "versions": {
         "en": {
           "text": "Trust thyself: every heart vibrates to that iron string.",
@@ -1324,6 +1336,10 @@
       "work": "epictetus.carter.1758",
       "locator": "Section 1",
       "original": "grc",
+      "origin": [
+        "TR",
+        "GR"
+      ],
       "versions": {
         "en": {
           "text": "Some things are in our control and others not.",
@@ -1362,6 +1378,9 @@
       "work": "gita.arnold.1885",
       "locator": "Chapter II (2.47)",
       "original": "sa",
+      "origin": [
+        "IN"
+      ],
       "versions": {
         "en": {
           "text": "Let right deeds be Thy motive, not the fruit which comes from them.",
@@ -1400,6 +1419,9 @@
       "work": "laozi.legge.1891",
       "locator": "Chapter 64",
       "original": "zh",
+      "origin": [
+        "CN"
+      ],
       "versions": {
         "en": {
           "text": "The tree which fills the arms grew from the tiniest sprout; the tower of nine storeys rose from a (small) heap of earth; the journey of a thousand li commenced with a single step.",
@@ -1438,6 +1460,9 @@
       "work": "laozi.legge.1891",
       "locator": "Chapter 33",
       "original": "zh",
+      "origin": [
+        "CN"
+      ],
       "versions": {
         "en": {
           "text": "He who knows other men is discerning; he who knows himself is intelligent.",
@@ -1476,6 +1501,9 @@
       "work": "marcus.long.1862",
       "locator": "Book IV",
       "original": "grc",
+      "origin": [
+        "IT"
+      ],
       "versions": {
         "en": {
           "text": "The universe is transformation: life is opinion.",
@@ -1514,6 +1542,9 @@
       "work": "montaigne.essais.1595",
       "locator": "Book I, chapter 39, De la solitude",
       "original": "fr",
+      "origin": [
+        "FR"
+      ],
       "versions": {
         "en": {
           "text": "The greatest thing in the world is for a man to know that he is his own.",
@@ -1551,6 +1582,9 @@
       "work": "okakura.tea.1906",
       "locator": "I. The Cup of Humanity",
       "original": "en",
+      "origin": [
+        "JP"
+      ],
       "versions": {
         "en": {
           "text": "Teaism is a cult founded on the adoration of the beautiful among the sordid facts of everyday existence.",
@@ -1589,6 +1623,9 @@
       "work": "proverbs.asv.1901",
       "locator": "Proverbs 15:1",
       "original": "he",
+      "origin": [
+        "IL"
+      ],
       "versions": {
         "en": {
           "text": "A soft answer turneth away wrath; But a grievous word stirreth up anger.",
@@ -1627,6 +1664,9 @@
       "work": "quran.pickthall.1930",
       "locator": "94:5",
       "original": "ar",
+      "origin": [
+        "SA"
+      ],
       "versions": {
         "en": {
           "text": "But lo! with hardship goeth ease.",
@@ -1665,6 +1705,9 @@
       "work": "tagore.gitanjali.1912",
       "locator": "Poem 69",
       "original": "en",
+      "origin": [
+        "IN"
+      ],
       "versions": {
         "en": {
           "text": "The same stream of life that runs through my veins night and day runs through the world and dances in rhythmic measures.",
@@ -1703,6 +1746,9 @@
       "work": "tagore.sadhana.1913",
       "locator": "Passage beginning “This world-song”",
       "original": "en",
+      "origin": [
+        "IN"
+      ],
       "versions": {
         "en": {
           "text": "No one of its notes is final, yet each reflects the infinite.",
@@ -1741,6 +1787,9 @@
       "work": "thoreau.walden.1854",
       "locator": "Where I Lived, and What I Lived For",
       "original": "en",
+      "origin": [
+        "US"
+      ],
       "versions": {
         "en": {
           "text": "Simplify, simplify.",
@@ -1779,6 +1828,9 @@
       "work": "gibran.prophet.1923",
       "locator": "On Marriage",
       "original": "en",
+      "origin": [
+        "LB"
+      ],
       "versions": {
         "en": {
           "text": "Love one another, but make not a bond of love: Let it rather be a moving sea between the shores of your souls.",
@@ -1817,6 +1869,9 @@
       "work": "gibran.prophet.1923",
       "locator": "On Work",
       "original": "en",
+      "origin": [
+        "LB"
+      ],
       "versions": {
         "en": {
           "text": "Work is love made visible.",
@@ -1855,6 +1910,9 @@
       "work": "mill.liberty.1859",
       "locator": "Chapter II, Of the Liberty of Thought and Discussion",
       "original": "en",
+      "origin": [
+        "GB"
+      ],
       "versions": {
         "en": {
           "text": "He who knows only his own side of the case, knows little of that.",
@@ -1893,6 +1951,9 @@
       "work": "okakura.tea.1906",
       "locator": "I. The Cup of Humanity",
       "original": "en",
+      "origin": [
+        "JP"
+      ],
       "versions": {
         "en": {
           "text": "Those who cannot feel the littleness of great things in themselves are apt to overlook the greatness of little things in others.",
@@ -1931,6 +1992,9 @@
       "work": "kelly.proverbs",
       "locator": "Beginning and End",
       "original": "en",
+      "origin": [
+        "GB"
+      ],
       "versions": {
         "en": {
           "text": "A good beginning makes a good ending.",
@@ -1969,6 +2033,9 @@
       "work": "franklin.wealth.1810",
       "locator": "Passage beginning “It is true, there is much to be done”",
       "original": "en",
+      "origin": [
+        "US"
+      ],
       "versions": {
         "en": {
           "text": "Constant dropping wears away stones.",
@@ -2007,6 +2074,9 @@
       "work": "franklin.wealth.1810",
       "locator": "Passage beginning “It is true, there is much to be done”",
       "original": "en",
+      "origin": [
+        "US"
+      ],
       "versions": {
         "en": {
           "text": "Little strokes fell great oaks.",
@@ -2045,6 +2115,9 @@
       "work": "atlantic.1863",
       "locator": "Passage beginning “Notice a few examples of this sort”",
       "original": "en",
+      "origin": [
+        "GB"
+      ],
       "versions": {
         "en": {
           "text": "A friend in need is a friend indeed.",
@@ -2083,6 +2156,9 @@
       "work": "atlantic.1863",
       "locator": "Passage beginning “Proverbs, then, are results of observation”",
       "original": "en",
+      "origin": [
+        "GB"
+      ],
       "versions": {
         "en": {
           "text": "Necessity is the mother of invention.",
@@ -2121,6 +2197,9 @@
       "work": "hulme.lore.1902",
       "locator": "Passage beginning “A proverb still in common use”",
       "original": "en",
+      "origin": [
+        "GB"
+      ],
       "versions": {
         "en": {
           "text": "Many hands make light work.",
@@ -2159,6 +2238,9 @@
       "work": "hulme.lore.1902",
       "locator": "Passage beginning “Very familiar examples are these”",
       "original": "en",
+      "origin": [
+        "GB"
+      ],
       "versions": {
         "en": {
           "text": "Many a little makes a mickle.",
@@ -2197,6 +2279,9 @@
       "work": "wright.burton.1906",
       "locator": "Passage on Burton's collection of West African proverbs (Yoruba country)",
       "original": "yo",
+      "origin": [
+        "NG"
+      ],
       "versions": {
         "en": {
           "text": "Anger draweth arrows from the quiver: good words draw kolas from the bag.",
@@ -2235,6 +2320,9 @@
       "work": "bohn.polyglot.1857",
       "locator": "English translation entry: Better late than never",
       "original": "en",
+      "origin": [
+        "FR"
+      ],
       "versions": {
         "en": {
           "text": "Better late than never.",
@@ -2273,6 +2361,9 @@
       "work": "dennys.china.1876",
       "locator": "Passage comparing “There’s a time for all things” with a Chinese proverb",
       "original": "zh",
+      "origin": [
+        "CN"
+      ],
       "versions": {
         "en": {
           "text": "There’s a time to fish and a time to dry nets.",
@@ -2311,6 +2402,9 @@
       "work": "preston.dictionary",
       "locator": "Dictionary entry: Practice",
       "original": "en",
+      "origin": [
+        "GB"
+      ],
       "versions": {
         "en": {
           "text": "Practice makes perfect.",
@@ -2349,6 +2443,9 @@
       "work": "appleton.dumpy.1903",
       "locator": "Proverb heading",
       "original": "en",
+      "origin": [
+        "GB"
+      ],
       "versions": {
         "en": {
           "text": "A stitch in time saves nine.",
@@ -2387,6 +2484,9 @@
       "work": "kabir.tagore.1915",
       "locator": "Poem XIV",
       "original": "hi",
+      "origin": [
+        "IN"
+      ],
       "versions": {
         "en": {
           "text": "The river and its waves are one surf: where is the difference between the river and its waves? When the wave rises, it is the water; and when it falls, it is the same water again. Tell me, Sir, where is the distinction?",
@@ -2425,6 +2525,9 @@
       "work": "nitobe.bushido.1905",
       "locator": "Chapter VI, Politeness",
       "original": "en",
+      "origin": [
+        "JP"
+      ],
       "versions": {
         "en": {
           "text": "In its highest form, politeness almost approaches love.",
@@ -2463,6 +2566,9 @@
       "work": "schreiner.farm.1883",
       "locator": "Waldo's account of his journey",
       "original": "en",
+      "origin": [
+        "ZA"
+      ],
       "versions": {
         "en": {
           "text": "I have worked at the old farm from the sun’s rising till its setting, but I have had time to think, and time to feel.",
@@ -2501,6 +2607,9 @@
       "work": "washington.slavery.1901",
       "locator": "Chapter XVI",
       "original": "en",
+      "origin": [
+        "US"
+      ],
       "versions": {
         "en": {
           "text": "Before the end of the year, I think I began learning that those who are happiest are those who do the most for others.",
@@ -2539,6 +2648,9 @@
       "work": "aristotle.chase.1847",
       "locator": "Book II, chapter 1",
       "original": "grc",
+      "origin": [
+        "GR"
+      ],
       "versions": {
         "en": {
           "text": "Or, in one word, the habits are produced from the acts of working like to them: and so what we have to do is to give a certain character to these particular acts, because the habits formed correspond to the differences of these.",

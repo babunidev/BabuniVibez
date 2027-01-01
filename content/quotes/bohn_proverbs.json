@@ -1,2488 +1,2680 @@
 {
- "sources": [
-  {
-   "id": "bohn.polyglot.1857.fr",
-   "author": "French proverb",
-   "title": "A Polyglot of Foreign Proverbs",
-   "tradition": "French Proverbs",
-   "edition": "Collected by Henry G. Bohn, London, 1857",
-   "language": "fr",
-   "url": "https://www.gutenberg.org/ebooks/51090",
-   "text_url": "https://www.gutenberg.org/cache/epub/51090/pg51090.txt",
-   "rights": "Published 1857; public domain in the US and the EU (the editor died in 1884).",
-   "i18n": {
-    "de": {
-     "author": "Französisches Sprichwort",
-     "tradition": "Französische Sprichwörter",
-     "rights": "Veröffentlicht 1857; gemeinfrei in den USA und in der EU (der Herausgeber starb 1884)."
-    },
-    "sv": {
-     "author": "Franskt ordspråk",
-     "tradition": "Franska ordspråk",
-     "rights": "Utgiven 1857; allmän egendom i USA och EU (utgivaren dog 1884)."
-    },
-    "fr": {
-     "author": "Proverbe français",
-     "tradition": "Proverbes français",
-     "rights": "Publié en 1857 ; domaine public aux États-Unis et dans l’UE (l’éditeur est mort en 1884)."
-    },
-    "lt": {
-     "author": "Prancūzų patarlė",
-     "tradition": "Prancūzų patarlės",
-     "rights": "Išleista 1857 m.; viešasis domenas JAV ir ES (sudarytojas mirė 1884 m.)."
-    },
-    "es": {
-     "author": "Refrán francés",
-     "tradition": "Refranes franceses",
-     "rights": "Publicado en 1857; dominio público en EE. UU. y en la UE (el editor murió en 1884)."
-    }
-   }
-  },
-  {
-   "id": "bohn.polyglot.1857.de",
-   "author": "German proverb",
-   "title": "A Polyglot of Foreign Proverbs",
-   "tradition": "German Proverbs",
-   "edition": "Collected by Henry G. Bohn, London, 1857",
-   "language": "de",
-   "url": "https://www.gutenberg.org/ebooks/51090",
-   "text_url": "https://www.gutenberg.org/cache/epub/51090/pg51090.txt",
-   "rights": "Published 1857; public domain in the US and the EU (the editor died in 1884).",
-   "i18n": {
-    "de": {
-     "author": "Deutsches Sprichwort",
-     "tradition": "Deutsche Sprichwörter",
-     "rights": "Veröffentlicht 1857; gemeinfrei in den USA und in der EU (der Herausgeber starb 1884)."
-    },
-    "sv": {
-     "author": "Tyskt ordspråk",
-     "tradition": "Tyska ordspråk",
-     "rights": "Utgiven 1857; allmän egendom i USA och EU (utgivaren dog 1884)."
-    },
-    "fr": {
-     "author": "Proverbe allemand",
-     "tradition": "Proverbes allemands",
-     "rights": "Publié en 1857 ; domaine public aux États-Unis et dans l’UE (l’éditeur est mort en 1884)."
-    },
-    "lt": {
-     "author": "Vokiečių patarlė",
-     "tradition": "Vokiečių patarlės",
-     "rights": "Išleista 1857 m.; viešasis domenas JAV ir ES (sudarytojas mirė 1884 m.)."
-    },
-    "es": {
-     "author": "Refrán alemán",
-     "tradition": "Refranes alemanes",
-     "rights": "Publicado en 1857; dominio público en EE. UU. y en la UE (el editor murió en 1884)."
-    }
-   }
-  },
-  {
-   "id": "bohn.polyglot.1857.es",
-   "author": "Spanish proverb",
-   "title": "A Polyglot of Foreign Proverbs",
-   "tradition": "Spanish Proverbs",
-   "edition": "Collected by Henry G. Bohn, London, 1857",
-   "language": "es",
-   "url": "https://www.gutenberg.org/ebooks/51090",
-   "text_url": "https://www.gutenberg.org/cache/epub/51090/pg51090.txt",
-   "rights": "Published 1857; public domain in the US and the EU (the editor died in 1884).",
-   "i18n": {
-    "de": {
-     "author": "Spanisches Sprichwort",
-     "tradition": "Spanische Sprichwörter",
-     "rights": "Veröffentlicht 1857; gemeinfrei in den USA und in der EU (der Herausgeber starb 1884)."
-    },
-    "sv": {
-     "author": "Spanskt ordspråk",
-     "tradition": "Spanska ordspråk",
-     "rights": "Utgiven 1857; allmän egendom i USA och EU (utgivaren dog 1884)."
-    },
-    "fr": {
-     "author": "Proverbe espagnol",
-     "tradition": "Proverbes espagnols",
-     "rights": "Publié en 1857 ; domaine public aux États-Unis et dans l’UE (l’éditeur est mort en 1884)."
-    },
-    "lt": {
-     "author": "Ispanų patarlė",
-     "tradition": "Ispanų patarlės",
-     "rights": "Išleista 1857 m.; viešasis domenas JAV ir ES (sudarytojas mirė 1884 m.)."
-    },
-    "es": {
-     "author": "Refrán español",
-     "tradition": "Refranes españoles",
-     "rights": "Publicado en 1857; dominio público en EE. UU. y en la UE (el editor murió en 1884)."
-    }
-   }
-  }
- ],
- "quotes": [
-  {
-   "id": "bohn.fr.help",
-   "theme": "confidence",
-   "work": "bohn.polyglot.1857.fr",
-   "locator": "French Proverbs, A",
-   "original": "fr",
-   "versions": {
-    "en": {
-     "text": "Help thyself and heaven will help thee.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Hilf dir selbst, dann hilft dir der Himmel.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "sv": {
-     "text": "Hjälp dig själv, så hjälper dig himlen.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "fr": {
-     "text": "Aide-toi, le ciel t’aidera.",
-     "source": "bohn.polyglot.1857.fr"
-    },
-    "lt": {
-     "text": "Padėk sau, ir dangus tau padės.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "es": {
-     "text": "Ayúdate y el cielo te ayudará.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    }
-   }
-  },
-  {
-   "id": "bohn.fr.little",
-   "theme": "connection",
-   "work": "bohn.polyglot.1857.fr",
-   "locator": "French Proverbs, A",
-   "original": "fr",
-   "versions": {
-    "en": {
-     "text": "Love me a little, but love me long.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Lieb mich ein wenig, aber hör nicht auf.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "sv": {
-     "text": "Älska mig lite, men fortsätt.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "fr": {
-     "text": "Aime-moi un peu, mais continue.",
-     "source": "bohn.polyglot.1857.fr"
-    },
-    "lt": {
-     "text": "Mylėk mane truputį, bet nesiliauk.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "es": {
-     "text": "Quiéreme un poco, pero sigue queriéndome.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    }
-   }
-  },
-  {
-   "id": "bohn.fr.beginning",
-   "theme": "renewal",
-   "work": "bohn.polyglot.1857.fr",
-   "locator": "French Proverbs, A",
-   "original": "fr",
-   "versions": {
-    "en": {
-     "text": "Everything must have a beginning.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Alles hat einen Anfang.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "sv": {
-     "text": "Allting har en början.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "fr": {
-     "text": "A tout il y a commencement.",
-     "source": "bohn.polyglot.1857.fr"
-    },
-    "lt": {
-     "text": "Viskas turi pradžią.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "es": {
-     "text": "Todo tiene un comienzo.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    }
-   }
-  },
-  {
-   "id": "bohn.fr.need",
-   "theme": "friendship",
-   "work": "bohn.polyglot.1857.fr",
-   "locator": "French Proverbs, A",
-   "original": "fr",
-   "versions": {
-    "en": {
-     "text": "A friend is known in time of need.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "In der Not erkennt man den Freund.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "sv": {
-     "text": "I nöden känner man vännen.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "fr": {
-     "text": "Au besoin l’on connaît l’ami.",
-     "source": "bohn.polyglot.1857.fr"
-    },
-    "lt": {
-     "text": "Draugą pažinsi nelaimėje.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "es": {
-     "text": "En la necesidad se conoce al amigo.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    }
-   }
-  },
-  {
-   "id": "bohn.fr.tomorrow",
-   "theme": "trust",
-   "work": "bohn.polyglot.1857.fr",
-   "locator": "French Proverbs, C",
-   "original": "fr",
-   "versions": {
-    "en": {
-     "text": "Every to-morrow brings its bread.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Jedes Morgen bringt sein Brot.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "sv": {
-     "text": "Varje morgondag har sitt bröd med sig.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "fr": {
-     "text": "Chaque demain apporte son pain.",
-     "source": "bohn.polyglot.1857.fr"
-    },
-    "lt": {
-     "text": "Kiekvienas rytojus atneša savo duonos.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "es": {
-     "text": "Cada mañana trae su pan.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    }
-   }
-  },
-  {
-   "id": "bohn.fr.drop",
-   "theme": "perseverance",
-   "work": "bohn.polyglot.1857.fr",
-   "locator": "French Proverbs, G",
-   "original": "fr",
-   "versions": {
-    "en": {
-     "text": "Drop by drop fills the tub.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Tropfen um Tropfen füllt den Bottich.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "sv": {
-     "text": "Droppe för droppe fylls karet.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "fr": {
-     "text": "Goutte à goutte emplit la cuve.",
-     "source": "bohn.polyglot.1857.fr"
-    },
-    "lt": {
-     "text": "Lašas po lašo pripildo kubilą.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "es": {
-     "text": "Gota a gota se llena la tina.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    }
-   }
-  },
-  {
-   "id": "bohn.fr.slowly",
-   "theme": "patience",
-   "work": "bohn.polyglot.1857.fr",
-   "locator": "French Proverbs, H",
-   "original": "fr",
-   "versions": {
-    "en": {
-     "text": "Dress slowly when you are in a hurry.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Kleide dich langsam an, wenn du es eilig hast.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "sv": {
-     "text": "Klä dig långsamt när du har bråttom.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "fr": {
-     "text": "Habille-toi lentement quand tu es pressé.",
-     "source": "bohn.polyglot.1857.fr"
-    },
-    "lt": {
-     "text": "Kai skubi, renkis lėtai.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "es": {
-     "text": "Vístete despacio cuando tengas prisa.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    }
-   }
-  },
-  {
-   "id": "bohn.fr.leap",
-   "theme": "flexibility",
-   "work": "bohn.polyglot.1857.fr",
-   "locator": "French Proverbs, I",
-   "original": "fr",
-   "versions": {
-    "en": {
-     "text": "One must step back to make the better leap.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Man muss zurückgehen, um besser zu springen.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "sv": {
-     "text": "Man måste ta sats bakåt för att hoppa bättre.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "fr": {
-     "text": "Il faut reculer pour mieux sauter.",
-     "source": "bohn.polyglot.1857.fr"
-    },
-    "lt": {
-     "text": "Reikia atsitraukti, kad geriau nušoktum.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "es": {
-     "text": "Hay que retroceder para saltar mejor.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    }
-   }
-  },
-  {
-   "id": "bohn.fr.firststep",
-   "theme": "courage",
-   "work": "bohn.polyglot.1857.fr",
-   "locator": "French Proverbs, I",
-   "original": "fr",
-   "versions": {
-    "en": {
-     "text": "The first step is all the difficulty.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Nur der erste Schritt fällt schwer.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "sv": {
-     "text": "Det är bara första steget som kostar.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "fr": {
-     "text": "Il n’y a que le premier pas qui coûte.",
-     "source": "bohn.polyglot.1857.fr"
-    },
-    "lt": {
-     "text": "Sunkus tik pirmas žingsnis.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "es": {
-     "text": "Solo cuesta el primer paso.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    }
-   }
-  },
-  {
-   "id": "bohn.fr.secondstep",
-   "theme": "growth",
-   "work": "bohn.polyglot.1857.fr",
-   "locator": "French Proverbs, L",
-   "original": "fr",
-   "versions": {
-    "en": {
-     "text": "The first step binds one to the second.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Der erste Schritt führt zum zweiten.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "sv": {
-     "text": "Det första steget förpliktar till det andra.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "fr": {
-     "text": "Le premier pas engage au second.",
-     "source": "bohn.polyglot.1857.fr"
-    },
-    "lt": {
-     "text": "Pirmas žingsnis veda į antrą.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "es": {
-     "text": "El primer paso lleva al segundo.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    }
-   }
-  },
-  {
-   "id": "bohn.fr.presents",
-   "theme": "generosity",
-   "work": "bohn.polyglot.1857.fr",
-   "locator": "French Proverbs, L",
-   "original": "fr",
-   "versions": {
-    "en": {
-     "text": "Little presents maintain friendship.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Kleine Geschenke erhalten die Freundschaft.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "sv": {
-     "text": "Små gåvor håller vänskapen vid liv.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "fr": {
-     "text": "Les petits cadeaux entretiennent l’amitié.",
-     "source": "bohn.polyglot.1857.fr"
-    },
-    "lt": {
-     "text": "Maželės dovanos palaiko draugystę.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "es": {
-     "text": "Los pequeños regalos mantienen la amistad.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    }
-   }
-  },
-  {
-   "id": "bohn.fr.road",
-   "theme": "friendship",
-   "work": "bohn.polyglot.1857.fr",
-   "locator": "French Proverbs, M",
-   "original": "fr",
-   "versions": {
-    "en": {
-     "text": "Better to have a friend on the road than gold or silver in your purse.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Besser einen Freund auf dem Weg als Gold oder Silber im Gürtel.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "sv": {
-     "text": "Bättre en vän på vägen än guld eller silver i bältet.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "fr": {
-     "text": "Mieux vaut avoir ami en voye qu’or ou argent en corroye.",
-     "source": "bohn.polyglot.1857.fr"
-    },
-    "lt": {
-     "text": "Geriau draugas kelyje nei auksas ar sidabras diržinėje.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "es": {
-     "text": "Más vale un amigo en el camino que oro o plata en el cinto.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    }
-   }
-  },
-  {
-   "id": "bohn.fr.rage",
-   "theme": "courage",
-   "work": "bohn.polyglot.1857.fr",
-   "locator": "French Proverbs, M",
-   "original": "fr",
-   "versions": {
-    "en": {
-     "text": "Rage avails less than courage.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Wut vermag weniger als Mut.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "sv": {
-     "text": "Raseri förmår mindre än mod.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "fr": {
-     "text": "Moins vaut rage que courage.",
-     "source": "bohn.polyglot.1857.fr"
-    },
-    "lt": {
-     "text": "Įniršis gali mažiau nei drąsa.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "es": {
-     "text": "Menos vale la rabia que el coraje.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    }
-   }
-  },
-  {
-   "id": "bohn.fr.failing",
-   "theme": "learning",
-   "work": "bohn.polyglot.1857.fr",
-   "locator": "French Proverbs, O",
-   "original": "fr",
-   "versions": {
-    "en": {
-     "text": "One learns by failing.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Man lernt, indem man fehlt.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "sv": {
-     "text": "Man lär sig genom att misslyckas.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "fr": {
-     "text": "On apprend en faillant.",
-     "source": "bohn.polyglot.1857.fr"
-    },
-    "lt": {
-     "text": "Mokomasi klystant.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "es": {
-     "text": "Se aprende fallando.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    }
-   }
-  },
-  {
-   "id": "bohn.fr.littlething",
-   "theme": "kindness",
-   "work": "bohn.polyglot.1857.fr",
-   "locator": "French Proverbs, P",
-   "original": "fr",
-   "versions": {
-    "en": {
-     "text": "A little thing often helps.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Eine kleine Sache hilft oft.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "sv": {
-     "text": "En liten sak hjälper ofta.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "fr": {
-     "text": "Petite chose aide souvent.",
-     "source": "bohn.polyglot.1857.fr"
-    },
-    "lt": {
-     "text": "Mažas dalykas dažnai padeda.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "es": {
-     "text": "Una cosa pequeña ayuda a menudo.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    }
-   }
-  },
-  {
-   "id": "bohn.fr.hope",
-   "theme": "hope",
-   "work": "bohn.polyglot.1857.fr",
-   "locator": "French Proverbs, Q",
-   "original": "fr",
-   "versions": {
-    "en": {
-     "text": "Who could live without hope?",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Wer könnte ohne Hoffnung leben?",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "sv": {
-     "text": "Vem skulle kunna leva utan hopp?",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "fr": {
-     "text": "Qui pourrait vivre sans espoir?",
-     "source": "bohn.polyglot.1857.fr"
-    },
-    "lt": {
-     "text": "Kas galėtų gyventi be vilties?",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "es": {
-     "text": "¿Quién podría vivir sin esperanza?",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    }
-   }
-  },
-  {
-   "id": "bohn.fr.givetwice",
-   "theme": "generosity",
-   "work": "bohn.polyglot.1857.fr",
-   "locator": "French Proverbs, Q",
-   "original": "fr",
-   "versions": {
-    "en": {
-     "text": "He gives twice who gives in a trice.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Wer schnell gibt, gibt doppelt.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "sv": {
-     "text": "Den som ger snart ger två gånger.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "fr": {
-     "text": "Qui tôt donne, deux fois donne.",
-     "source": "bohn.polyglot.1857.fr"
-    },
-    "lt": {
-     "text": "Kas greitai duoda, dukart duoda.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "es": {
-     "text": "Quien pronto da, dos veces da.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    }
-   }
-  },
-  {
-   "id": "bohn.fr.mother",
-   "theme": "belonging",
-   "work": "bohn.polyglot.1857.fr",
-   "locator": "French Proverbs, T",
-   "original": "fr",
-   "versions": {
-    "en": {
-     "text": "Mother’s love is ever in its spring.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Mütterliche Zärtlichkeit erneuert sich immer.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "sv": {
-     "text": "En moders ömhet förnyas alltid.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "fr": {
-     "text": "Tendresse maternelle toujours se renouvelle.",
-     "source": "bohn.polyglot.1857.fr"
-    },
-    "lt": {
-     "text": "Motinos švelnumas visada atsinaujina.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "es": {
-     "text": "La ternura materna siempre se renueva.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    }
-   }
-  },
-  {
-   "id": "bohn.fr.littlehelp",
-   "theme": "kindness",
-   "work": "bohn.polyglot.1857.fr",
-   "locator": "French Proverbs, U",
-   "original": "fr",
-   "versions": {
-    "en": {
-     "text": "A little help does a great deal.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Ein wenig Hilfe tut viel Gutes.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "sv": {
-     "text": "Lite hjälp gör mycket gott.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "fr": {
-     "text": "Un peu d’aide fait grand bien.",
-     "source": "bohn.polyglot.1857.fr"
-    },
-    "lt": {
-     "text": "Truputis pagalbos daug gero padaro.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "es": {
-     "text": "Un poco de ayuda hace mucho bien.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    }
-   }
-  },
-  {
-   "id": "bohn.fr.wind",
-   "theme": "resilience",
-   "work": "bohn.polyglot.1857.fr",
-   "locator": "French Proverbs, V",
-   "original": "fr",
-   "versions": {
-    "en": {
-     "text": "Adversity makes a man wise.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Gegenwind macht den Menschen weise.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "sv": {
-     "text": "Motvind gör människan vis.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "fr": {
-     "text": "Vent au visage rend un homme sage.",
-     "source": "bohn.polyglot.1857.fr"
-    },
-    "lt": {
-     "text": "Vėjas į veidą žmogų išmintingą padaro.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "es": {
-     "text": "El viento en la cara hace sabio al hombre.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    }
-   }
-  },
-  {
-   "id": "bohn.fr.doing",
-   "theme": "integrity",
-   "work": "bohn.polyglot.1857.fr",
-   "locator": "French Proverbs, B",
-   "original": "fr",
-   "versions": {
-    "en": {
-     "text": "Saying well causes a laugh; doing well produces silence.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Gut reden bringt zum Lachen; gut handeln bringt zum Schweigen.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "sv": {
-     "text": "Att tala väl får folk att skratta; att handla väl får dem att tystna.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "fr": {
-     "text": "Bien dire fait rire; bien faire fait taire.",
-     "source": "bohn.polyglot.1857.fr"
-    },
-    "lt": {
-     "text": "Gerai kalbėti – sukelia juoką; gerai daryti – nutildo.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    },
-    "es": {
-     "text": "Bien decir hace reír; bien hacer hace callar.",
-     "ai": "Claude Opus 5.5",
-     "from": "fr"
-    }
-   }
-  },
-  {
-   "id": "bohn.de.oldlove",
-   "theme": "friendship",
-   "work": "bohn.polyglot.1857.de",
-   "locator": "German Proverbs, A",
-   "original": "de",
-   "versions": {
-    "en": {
-     "text": "Old love does not rust.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Alte Liebe rostet nicht.",
-     "source": "bohn.polyglot.1857.de"
-    },
-    "sv": {
-     "text": "Gammal kärlek rostar inte.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "fr": {
-     "text": "Un vieil amour ne rouille pas.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "lt": {
-     "text": "Sena meilė nerūdija.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "es": {
-     "text": "El amor viejo no se oxida.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    }
-   }
-  },
-  {
-   "id": "bohn.de.hands",
-   "theme": "change",
-   "work": "bohn.polyglot.1857.de",
-   "locator": "German Proverbs, A",
-   "original": "de",
-   "versions": {
-    "en": {
-     "text": "Beginning and ending shake hands.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Anfang und Ende reichen einander die Hände.",
-     "source": "bohn.polyglot.1857.de"
-    },
-    "sv": {
-     "text": "Början och slut räcker varandra handen.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "fr": {
-     "text": "Le commencement et la fin se donnent la main.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "lt": {
-     "text": "Pradžia ir pabaiga paduoda viena kitai ranką.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "es": {
-     "text": "El principio y el fin se dan la mano.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    }
-   }
-  },
-  {
-   "id": "bohn.de.friendly",
-   "theme": "integrity",
-   "work": "bohn.polyglot.1857.de",
-   "locator": "German Proverbs, B",
-   "original": "de",
-   "versions": {
-    "en": {
-     "text": "Better a friendly denial than an unwilling compliance.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Besser freundlich versagen, als unwillig gewähren.",
-     "source": "bohn.polyglot.1857.de"
-    },
-    "sv": {
-     "text": "Bättre att vänligt neka än att motvilligt bevilja.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "fr": {
-     "text": "Mieux vaut refuser aimablement qu’accorder à contrecœur.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "lt": {
-     "text": "Geriau draugiškai atsisakyti nei nenoriai sutikti.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "es": {
-     "text": "Mejor negar con amabilidad que conceder de mala gana.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    }
-   }
-  },
-  {
-   "id": "bohn.de.anvil",
-   "theme": "flexibility",
-   "work": "bohn.polyglot.1857.de",
-   "locator": "German Proverbs, B",
-   "original": "de",
-   "versions": {
-    "en": {
-     "text": "If you are an anvil, be patient; if you are a hammer, strike hard.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Bist du Amboß, sei geduldig; bist du Hammer, schlage zu.",
-     "source": "bohn.polyglot.1857.de"
-    },
-    "sv": {
-     "text": "Är du städ, var tålmodig; är du hammare, slå till.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "fr": {
-     "text": "Si tu es enclume, sois patient ; si tu es marteau, frappe.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "lt": {
-     "text": "Jei esi priekalas – būk kantrus; jei esi kūjis – smok.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "es": {
-     "text": "Si eres yunque, sé paciente; si eres martillo, golpea.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    }
-   }
-  },
-  {
-   "id": "bohn.de.door",
-   "theme": "courage",
-   "work": "bohn.polyglot.1857.de",
-   "locator": "German Proverbs, D",
-   "original": "de",
-   "versions": {
-    "en": {
-     "text": "The greatest step is out of doors.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Der größte Schritt ist der aus der Thür.",
-     "source": "bohn.polyglot.1857.de"
-    },
-    "sv": {
-     "text": "Det största steget är det ut genom dörren.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "fr": {
-     "text": "Le plus grand pas est celui qui franchit la porte.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "lt": {
-     "text": "Didžiausias žingsnis – tas, kuriuo išeini pro duris.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "es": {
-     "text": "El paso más grande es el que sale por la puerta.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    }
-   }
-  },
-  {
-   "id": "bohn.de.will",
-   "theme": "purpose",
-   "work": "bohn.polyglot.1857.de",
-   "locator": "German Proverbs, D",
-   "original": "de",
-   "versions": {
-    "en": {
-     "text": "The will gives the work its name.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Der Wille giebt dem Werke den Namen.",
-     "source": "bohn.polyglot.1857.de"
-    },
-    "sv": {
-     "text": "Viljan ger verket dess namn.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "fr": {
-     "text": "C’est la volonté qui donne son nom à l’œuvre.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "lt": {
-     "text": "Valia suteikia darbui vardą.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "es": {
-     "text": "La voluntad da nombre a la obra.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    }
-   }
-  },
-  {
-   "id": "bohn.de.gifts",
-   "theme": "generosity",
-   "work": "bohn.polyglot.1857.de",
-   "locator": "German Proverbs, D",
-   "original": "de",
-   "versions": {
-    "en": {
-     "text": "Gifts are according to the giver.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Die Gaben sind wie die Geber.",
-     "source": "bohn.polyglot.1857.de"
-    },
-    "sv": {
-     "text": "Gåvorna är som givarna.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "fr": {
-     "text": "Les dons ressemblent à ceux qui les font.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "lt": {
-     "text": "Dovanos tokios, kokie jų davėjai.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "es": {
-     "text": "Los dones son como quienes los dan.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    }
-   }
-  },
-  {
-   "id": "bohn.de.hundred",
-   "theme": "friendship",
-   "work": "bohn.polyglot.1857.de",
-   "locator": "German Proverbs, E",
-   "original": "de",
-   "versions": {
-    "en": {
-     "text": "One foe is too many, and a hundred friends are too few.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Ein Feind ist zu viel, und hundert Freunde sind zu wenig.",
-     "source": "bohn.polyglot.1857.de"
-    },
-    "sv": {
-     "text": "En fiende är för mycket, och hundra vänner är för få.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "fr": {
-     "text": "Un ennemi, c’est trop, et cent amis, c’est trop peu.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "lt": {
-     "text": "Vienas priešas – per daug, o šimtas draugų – per mažai.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "es": {
-     "text": "Un enemigo es demasiado, y cien amigos son pocos.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    }
-   }
-  },
-  {
-   "id": "bohn.de.neighbours",
-   "theme": "acceptance",
-   "work": "bohn.polyglot.1857.de",
-   "locator": "German Proverbs, F",
-   "original": "de",
-   "versions": {
-    "en": {
-     "text": "Joy and sorrow are next-door neighbours.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Freud’ und Leid sind nahe Nachbarn.",
-     "source": "bohn.polyglot.1857.de"
-    },
-    "sv": {
-     "text": "Glädje och sorg är nära grannar.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "fr": {
-     "text": "La joie et la peine sont proches voisines.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "lt": {
-     "text": "Džiaugsmas ir liūdesys – artimi kaimynai.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "es": {
-     "text": "La alegría y la pena son vecinas cercanas.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    }
-   }
-  },
-  {
-   "id": "bohn.de.mill",
-   "theme": "patience",
-   "work": "bohn.polyglot.1857.de",
-   "locator": "German Proverbs, G",
-   "original": "de",
-   "versions": {
-    "en": {
-     "text": "God’s mill goes slowly, but it grinds well.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Gottes Mühle geht langsam, aber sie mahlt fein.",
-     "source": "bohn.polyglot.1857.de"
-    },
-    "sv": {
-     "text": "Guds kvarn maler långsamt, men den maler fint.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "fr": {
-     "text": "Le moulin de Dieu tourne lentement, mais il moud fin.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "lt": {
-     "text": "Dievo malūnas mala lėtai, bet smulkiai.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "es": {
-     "text": "El molino de Dios muele despacio, pero muele fino.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    }
-   }
-  },
-  {
-   "id": "bohn.de.kindness",
-   "theme": "kindness",
-   "work": "bohn.polyglot.1857.de",
-   "locator": "German Proverbs, G",
-   "original": "de",
-   "versions": {
-    "en": {
-     "text": "Kindness breaks no bones.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Güte bricht einem kein Bein.",
-     "source": "bohn.polyglot.1857.de"
-    },
-    "sv": {
-     "text": "Godhet bryter inga ben.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "fr": {
-     "text": "La bonté ne casse la jambe à personne.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "lt": {
-     "text": "Gerumas kaulų nelaužo.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "es": {
-     "text": "La bondad no le rompe a nadie una pierna.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    }
-   }
-  },
-  {
-   "id": "bohn.de.honey",
-   "theme": "kindness",
-   "work": "bohn.polyglot.1857.de",
-   "locator": "German Proverbs, M",
-   "original": "de",
-   "versions": {
-    "en": {
-     "text": "A drop of honey catches more flies than a hogshead of vinegar.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Mit einem Tropfen Honig fängt man mehr Fliegen als mit einem Oxhoft Essig.",
-     "source": "bohn.polyglot.1857.de"
-    },
-    "sv": {
-     "text": "Med en droppe honung fångar man fler flugor än med ett fat ättika.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "fr": {
-     "text": "On prend plus de mouches avec une goutte de miel qu’avec un tonneau de vinaigre.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "lt": {
-     "text": "Lašu medaus pagausi daugiau musių nei statine acto.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "es": {
-     "text": "Con una gota de miel se cazan más moscas que con un tonel de vinagre.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    }
-   }
-  },
-  {
-   "id": "bohn.de.mulberry",
-   "theme": "patience",
-   "work": "bohn.polyglot.1857.de",
-   "locator": "German Proverbs, M",
-   "original": "de",
-   "versions": {
-    "en": {
-     "text": "With patience and time the mulberry leaf becomes a silk gown.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Mit Geduld und Zeit wird’s Maulbeerblatt zum Atlas-Kleid.",
-     "source": "bohn.polyglot.1857.de"
-    },
-    "sv": {
-     "text": "Med tålamod och tid blir mullbärsbladet en sidenklänning.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "fr": {
-     "text": "Avec de la patience et du temps, la feuille de mûrier devient robe de satin.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "lt": {
-     "text": "Su kantrybe ir laiku šilkmedžio lapas tampa atlaso suknele.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "es": {
-     "text": "Con paciencia y tiempo, la hoja de morera se vuelve vestido de raso.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    }
-   }
-  },
-  {
-   "id": "bohn.de.morning",
-   "theme": "renewal",
-   "work": "bohn.polyglot.1857.de",
-   "locator": "German Proverbs, M",
-   "original": "de",
-   "versions": {
-    "en": {
-     "text": "The morning hour has gold in its mouth.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Morgenstunde hat Gold im Munde.",
-     "source": "bohn.polyglot.1857.de"
-    },
-    "sv": {
-     "text": "Morgonstund har guld i mund.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "fr": {
-     "text": "L’heure du matin a de l’or dans la bouche.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "lt": {
-     "text": "Ryto valanda turi aukso burnoje.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "es": {
-     "text": "La hora de la mañana tiene oro en la boca.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    }
-   }
-  },
-  {
-   "id": "bohn.de.content",
-   "theme": "simplicity",
-   "work": "bohn.polyglot.1857.de",
-   "locator": "German Proverbs, R",
-   "original": "de",
-   "versions": {
-    "en": {
-     "text": "He is rich enough who is contented.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Reich ist genug, wer sich genügen läßt.",
-     "source": "bohn.polyglot.1857.de"
-    },
-    "sv": {
-     "text": "Rik nog är den som låter sig nöja.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "fr": {
-     "text": "Est assez riche celui qui sait se contenter.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "lt": {
-     "text": "Pakankamai turtingas tas, kuris moka pasitenkinti.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "es": {
-     "text": "Bastante rico es quien sabe contentarse.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    }
-   }
-  },
-  {
-   "id": "bohn.de.badbeginning",
-   "theme": "optimism",
-   "work": "bohn.polyglot.1857.de",
-   "locator": "German Proverbs, S",
-   "original": "de",
-   "versions": {
-    "en": {
-     "text": "A bad beginning may make a good ending.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Schlimmer Anfang bringt wohl gutes Ende.",
-     "source": "bohn.polyglot.1857.de"
-    },
-    "sv": {
-     "text": "En dålig början kan ge ett gott slut.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "fr": {
-     "text": "Un mauvais commencement peut bien amener une bonne fin.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "lt": {
-     "text": "Bloga pradžia gali atnešti gerą pabaigą.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "es": {
-     "text": "Un mal comienzo bien puede traer un buen final.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    }
-   }
-  },
-  {
-   "id": "bohn.de.vessels",
-   "theme": "humility",
-   "work": "bohn.polyglot.1857.de",
-   "locator": "German Proverbs, V",
-   "original": "de",
-   "versions": {
-    "en": {
-     "text": "Full vessels give the least sound.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Volle Fässer klingen nicht.",
-     "source": "bohn.polyglot.1857.de"
-    },
-    "sv": {
-     "text": "Fulla tunnor klingar inte.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "fr": {
-     "text": "Les tonneaux pleins ne résonnent pas.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "lt": {
-     "text": "Pilnos statinės neskamba.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "es": {
-     "text": "Los toneles llenos no suenan.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    }
-   }
-  },
-  {
-   "id": "bohn.de.truth",
-   "theme": "clarity",
-   "work": "bohn.polyglot.1857.de",
-   "locator": "German Proverbs, W",
-   "original": "de",
-   "versions": {
-    "en": {
-     "text": "Truth gives a short answer, lies go round about.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Wahrheit giebt kurzen Bescheid, Lüge macht viel Redens.",
-     "source": "bohn.polyglot.1857.de"
-    },
-    "sv": {
-     "text": "Sanningen ger kort besked, lögnen gör många ord.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "fr": {
-     "text": "La vérité répond brièvement, le mensonge fait beaucoup de discours.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "lt": {
-     "text": "Tiesa atsako trumpai, melas daug kalba.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "es": {
-     "text": "La verdad responde breve; la mentira habla mucho.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    }
-   }
-  },
-  {
-   "id": "bohn.de.wise",
-   "theme": "learning",
-   "work": "bohn.polyglot.1857.de",
-   "locator": "German Proverbs, W",
-   "original": "de",
-   "versions": {
-    "en": {
-     "text": "A wise man, a strong man.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Weiser Mann, starker Mann.",
-     "source": "bohn.polyglot.1857.de"
-    },
-    "sv": {
-     "text": "Vis man, stark man.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "fr": {
-     "text": "Homme sage, homme fort.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "lt": {
-     "text": "Išmintingas žmogus – stiprus žmogus.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "es": {
-     "text": "Hombre sabio, hombre fuerte.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    }
-   }
-  },
-  {
-   "id": "bohn.de.need",
-   "theme": "hope",
-   "work": "bohn.polyglot.1857.de",
-   "locator": "German Proverbs, W",
-   "original": "de",
-   "versions": {
-    "en": {
-     "text": "When need is greatest, help is nearest.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Wenn die Noth am größten, ist die Hilf’ am nächsten.",
-     "source": "bohn.polyglot.1857.de"
-    },
-    "sv": {
-     "text": "När nöden är som störst är hjälpen som närmast.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "fr": {
-     "text": "Quand la détresse est la plus grande, l’aide est la plus proche.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "lt": {
-     "text": "Kai vargas didžiausias, pagalba arčiausiai.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "es": {
-     "text": "Cuando la necesidad es mayor, la ayuda está más cerca.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    }
-   }
-  },
-  {
-   "id": "bohn.de.ladder",
-   "theme": "growth",
-   "work": "bohn.polyglot.1857.de",
-   "locator": "German Proverbs, W",
-   "original": "de",
-   "versions": {
-    "en": {
-     "text": "He who would climb the ladder must begin at the bottom.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Wer die Leiter hinauf will, muß bei der untersten Sproße anfangen.",
-     "source": "bohn.polyglot.1857.de"
-    },
-    "sv": {
-     "text": "Den som vill uppför stegen måste börja på det nedersta steget.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "fr": {
-     "text": "Qui veut monter à l’échelle doit commencer par le premier échelon.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "lt": {
-     "text": "Kas nori lipti kopėčiomis, turi pradėti nuo žemiausio skersinio.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "es": {
-     "text": "Quien quiera subir la escalera debe empezar por el peldaño más bajo.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    }
-   }
-  },
-  {
-   "id": "bohn.de.receive",
-   "theme": "gratitude",
-   "work": "bohn.polyglot.1857.de",
-   "locator": "German Proverbs, W",
-   "original": "de",
-   "versions": {
-    "en": {
-     "text": "Who receives, should thank; who gives, should be silent.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Wer empfing, der rede; wer gab, der schweige.",
-     "source": "bohn.polyglot.1857.de"
-    },
-    "sv": {
-     "text": "Den som fått må tala; den som gett må tiga.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "fr": {
-     "text": "Que celui qui a reçu parle ; que celui qui a donné se taise.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "lt": {
-     "text": "Kas gavo, tegul kalba; kas davė, tegul tyli.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "es": {
-     "text": "Quien recibió, que hable; quien dio, que calle.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    }
-   }
-  },
-  {
-   "id": "bohn.de.bear",
-   "theme": "resilience",
-   "work": "bohn.polyglot.1857.de",
-   "locator": "German Proverbs, W",
-   "original": "de",
-   "versions": {
-    "en": {
-     "text": "Who would win, must learn to bear.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Wer gewinnen will, lerne vertragen.",
-     "source": "bohn.polyglot.1857.de"
-    },
-    "sv": {
-     "text": "Den som vill vinna må lära sig tåla.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "fr": {
-     "text": "Qui veut gagner doit apprendre à supporter.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "lt": {
-     "text": "Kas nori laimėti, tegul išmoksta ištverti.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "es": {
-     "text": "Quien quiera ganar, que aprenda a soportar.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    }
-   }
-  },
-  {
-   "id": "bohn.de.goodmorning",
-   "theme": "belonging",
-   "work": "bohn.polyglot.1857.de",
-   "locator": "German Proverbs, W",
-   "original": "de",
-   "versions": {
-    "en": {
-     "text": "He who has good neighbours, gets a good morning.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Wer gute Nachbarn hat, bekommt ’nen guten Morgen.",
-     "source": "bohn.polyglot.1857.de"
-    },
-    "sv": {
-     "text": "Den som har goda grannar får ett gott morgon.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "fr": {
-     "text": "Qui a de bons voisins reçoit un bonjour.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "lt": {
-     "text": "Kas turi gerų kaimynų, sulaukia gero ryto.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "es": {
-     "text": "Quien tiene buenos vecinos recibe un buenos días.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    }
-   }
-  },
-  {
-   "id": "bohn.de.helped",
-   "theme": "trust",
-   "work": "bohn.polyglot.1857.de",
-   "locator": "German Proverbs, W",
-   "original": "de",
-   "versions": {
-    "en": {
-     "text": "It is easy to help him, who is willing to be helped.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Wer sich helfen lassen will, dem ist gut zu helfen.",
-     "source": "bohn.polyglot.1857.de"
-    },
-    "sv": {
-     "text": "Den som vill låta sig hjälpas är lätt att hjälpa.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "fr": {
-     "text": "Celui qui veut bien se laisser aider est facile à aider.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "lt": {
-     "text": "Tam, kas nori, kad jam padėtų, lengva padėti.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "es": {
-     "text": "A quien se deja ayudar es fácil ayudarle.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    }
-   }
-  },
-  {
-   "id": "bohn.de.wrath",
-   "theme": "forgiveness",
-   "work": "bohn.polyglot.1857.de",
-   "locator": "German Proverbs, Z",
-   "original": "de",
-   "versions": {
-    "en": {
-     "text": "The end of wrath is the beginning of repentance.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Zornes Ausgang, der Reue Anfang.",
-     "source": "bohn.polyglot.1857.de"
-    },
-    "sv": {
-     "text": "Vredens slut är ångerns början.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "fr": {
-     "text": "La fin de la colère est le commencement du repentir.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "lt": {
-     "text": "Pykčio pabaiga – atgailos pradžia.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "es": {
-     "text": "El fin de la ira es el principio del arrepentimiento.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    }
-   }
-  },
-  {
-   "id": "bohn.de.tooold",
-   "theme": "learning",
-   "work": "bohn.polyglot.1857.de",
-   "locator": "German Proverbs, Z",
-   "original": "de",
-   "versions": {
-    "en": {
-     "text": "No one is too old to learn.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Zum Lernen ist Niemand zu alt.",
-     "source": "bohn.polyglot.1857.de"
-    },
-    "sv": {
-     "text": "Ingen är för gammal för att lära sig.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "fr": {
-     "text": "Personne n’est trop vieux pour apprendre.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "lt": {
-     "text": "Mokytis niekas nėra per senas.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "es": {
-     "text": "Nadie es demasiado viejo para aprender.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    }
-   }
-  },
-  {
-   "id": "bohn.de.many",
-   "theme": "connection",
-   "work": "bohn.polyglot.1857.de",
-   "locator": "German Proverbs, V",
-   "original": "de",
-   "versions": {
-    "en": {
-     "text": "Many can help one.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Viele können Einem helfen.",
-     "source": "bohn.polyglot.1857.de"
-    },
-    "sv": {
-     "text": "Många kan hjälpa en.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "fr": {
-     "text": "Beaucoup peuvent en aider un seul.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "lt": {
-     "text": "Daugelis gali padėti vienam.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    },
-    "es": {
-     "text": "Muchos pueden ayudar a uno.",
-     "ai": "Claude Opus 5.5",
-     "from": "de"
-    }
-   }
-  },
-  {
-   "id": "bohn.es.grateful",
-   "theme": "gratitude",
-   "work": "bohn.polyglot.1857.es",
-   "locator": "Spanish Proverbs, A",
-   "original": "es",
-   "versions": {
-    "en": {
-     "text": "To the grateful man give more than he asks.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Dem Dankbaren mehr, als er erbeten hat.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "sv": {
-     "text": "Åt den tacksamme mer än han bett om.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "fr": {
-     "text": "Au reconnaissant, plus qu’il n’a demandé.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "lt": {
-     "text": "Dėkingam – daugiau, nei prašė.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "es": {
-     "text": "Al agradecido, mas de lo pedido.",
-     "source": "bohn.polyglot.1857.es"
-    }
-   }
-  },
-  {
-   "id": "bohn.es.bold",
-   "theme": "courage",
-   "work": "bohn.polyglot.1857.es",
-   "locator": "Spanish Proverbs, A",
-   "original": "es",
-   "versions": {
-    "en": {
-     "text": "To the bold man fortune gives her hand.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Dem kühnen Menschen reicht das Glück die Hand.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "sv": {
-     "text": "Åt den djärve räcker lyckan handen.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "fr": {
-     "text": "À l’homme audacieux, la fortune tend la main.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "lt": {
-     "text": "Drąsiam žmogui laimė ištiesia ranką.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "es": {
-     "text": "Al hombre osado, la fortuna le da la mano.",
-     "source": "bohn.polyglot.1857.es"
-    }
-   }
-  },
-  {
-   "id": "bohn.es.rich",
-   "theme": "friendship",
-   "work": "bohn.polyglot.1857.es",
-   "locator": "Spanish Proverbs, A",
-   "original": "es",
-   "versions": {
-    "en": {
-     "text": "They are rich who have friends.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Reich sind die, die Freunde haben.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "sv": {
-     "text": "De är rika som har vänner.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "fr": {
-     "text": "Ceux-là sont riches qui ont des amis.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "lt": {
-     "text": "Turtingi tie, kurie turi draugų.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "es": {
-     "text": "Aquellos son ricos que tienen amigos.",
-     "source": "bohn.polyglot.1857.es"
-    }
-   }
-  },
-  {
-   "id": "bohn.es.early",
-   "theme": "renewal",
-   "work": "bohn.polyglot.1857.es",
-   "locator": "Spanish Proverbs, A",
-   "original": "es",
-   "versions": {
-    "en": {
-     "text": "God helps the early riser.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Wer früh aufsteht, dem hilft Gott.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "sv": {
-     "text": "Den som går upp tidigt hjälper Gud.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "fr": {
-     "text": "Qui se lève tôt, Dieu l’aide.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "lt": {
-     "text": "Kas anksti keliasi, tam Dievas padeda.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "es": {
-     "text": "A quien madruga, Dios le ayuda.",
-     "source": "bohn.polyglot.1857.es"
-    }
-   }
-  },
-  {
-   "id": "bohn.es.three",
-   "theme": "connection",
-   "work": "bohn.polyglot.1857.es",
-   "locator": "Spanish Proverbs, A",
-   "original": "es",
-   "versions": {
-    "en": {
-     "text": "Three who help each other are as good as six.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Drei, die einander helfen, tragen so viel wie sechs.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "sv": {
-     "text": "Tre som hjälper varandra bär som sex.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "fr": {
-     "text": "Trois qui s’entraident portent le poids de six.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "lt": {
-     "text": "Trys, padėdami vienas kitam, pakelia tiek, kiek šeši.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "es": {
-     "text": "Ayudándose tres, para peso de seis.",
-     "source": "bohn.polyglot.1857.es"
-    }
-   }
-  },
-  {
-   "id": "bohn.es.knows",
-   "theme": "humility",
-   "work": "bohn.polyglot.1857.es",
-   "locator": "Spanish Proverbs, B",
-   "original": "es",
-   "versions": {
-    "en": {
-     "text": "The wise knows that he does not know; the ignoramus thinks he knows.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Der Weise weiß wohl, dass er nicht weiß; der Tor meint, er wisse.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "sv": {
-     "text": "Den vise vet att han inte vet; dåren tror att han vet.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "fr": {
-     "text": "Le sage sait bien qu’il ne sait pas ; le sot croit savoir.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "lt": {
-     "text": "Išminčius gerai žino, kad nežino; kvailys mano, kad žino.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "es": {
-     "text": "Bien sabe el sabio que no sabe, el nescio piensa que sabe.",
-     "source": "bohn.polyglot.1857.es"
-    }
-   }
-  },
-  {
-   "id": "bohn.es.heart",
-   "theme": "resilience",
-   "work": "bohn.polyglot.1857.es",
-   "locator": "Spanish Proverbs, B",
-   "original": "es",
-   "versions": {
-    "en": {
-     "text": "A good heart breaks bad fortune.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Ein gutes Herz bricht das Unglück.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "sv": {
-     "text": "Ett gott hjärta bryter otur.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "fr": {
-     "text": "Un bon cœur brise la mauvaise fortune.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "lt": {
-     "text": "Gera širdis palaužia nelaimę.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "es": {
-     "text": "Buen corazon quebranta mala ventura.",
-     "source": "bohn.polyglot.1857.es"
-    }
-   }
-  },
-  {
-   "id": "bohn.es.courtesy",
-   "theme": "kindness",
-   "work": "bohn.polyglot.1857.es",
-   "locator": "Spanish Proverbs, C",
-   "original": "es",
-   "versions": {
-    "en": {
-     "text": "Lip courtesy avails much and costs little.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Höflichkeit im Mund ist viel wert und kostet wenig.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "sv": {
-     "text": "Artighet i orden är värd mycket och kostar lite.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "fr": {
-     "text": "La courtoisie en paroles vaut beaucoup et coûte peu.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "lt": {
-     "text": "Mandagus žodis daug vertas ir mažai kainuoja.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "es": {
-     "text": "Cortesía de boca mucho vale y poco cuesta.",
-     "source": "bohn.polyglot.1857.es"
-    }
-   }
-  },
-  {
-   "id": "bohn.es.hound",
-   "theme": "optimism",
-   "work": "bohn.polyglot.1857.es",
-   "locator": "Spanish Proverbs, E",
-   "original": "es",
-   "versions": {
-    "en": {
-     "text": "The well-bred hound, if he does not hunt to-day will hunt to-morrow.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Der Hund von guter Rasse jagt, wenn nicht heute, dann morgen.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "sv": {
-     "text": "Hunden av god ras jagar i morgon om han inte jagar i dag.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "fr": {
-     "text": "Le chien de bonne race, s’il ne chasse pas aujourd’hui, chassera demain.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "lt": {
-     "text": "Geros veislės šuo, jei nemedžioja šiandien, medžios rytoj.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "es": {
-     "text": "El can de buena raza, si hoy no caza, mañana caza.",
-     "source": "bohn.polyglot.1857.es"
-    }
-   }
-  },
-  {
-   "id": "bohn.es.grain",
-   "theme": "connection",
-   "work": "bohn.polyglot.1857.es",
-   "locator": "Spanish Proverbs, G",
-   "original": "es",
-   "versions": {
-    "en": {
-     "text": "A grain does not fill a sieve, but it helps its fellow.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Ein Korn füllt kein Sieb, aber es hilft seinem Gefährten.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "sv": {
-     "text": "Ett korn fyller inte ett såll, men det hjälper sin kamrat.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "fr": {
-     "text": "Un grain ne remplit pas le crible, mais il aide son compagnon.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "lt": {
-     "text": "Vienas grūdas rėčio nepripildo, bet padeda savo draugui.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "es": {
-     "text": "Grano no henche harnero, mas ayuda á su compañero.",
-     "source": "bohn.polyglot.1857.es"
-    }
-   }
-  },
-  {
-   "id": "bohn.es.self",
-   "theme": "compassion",
-   "work": "bohn.polyglot.1857.es",
-   "locator": "Spanish Proverbs, N",
-   "original": "es",
-   "versions": {
-    "en": {
-     "text": "You will not be loved if you care for none but yourself.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Du wirst nicht geliebt, wenn du nur für dich selbst sorgst.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "sv": {
-     "text": "Du blir inte älskad om du bara bryr dig om dig själv.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "fr": {
-     "text": "Tu ne seras pas aimé si tu ne prends soin que de toi.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "lt": {
-     "text": "Nebūsi mylimas, jei rūpiniesi tik savimi.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "es": {
-     "text": "No serás amado si de tí solo tienes cuidado.",
-     "source": "bohn.polyglot.1857.es"
-    }
-   }
-  },
-  {
-   "id": "bohn.es.light",
-   "theme": "hope",
-   "work": "bohn.polyglot.1857.es",
-   "locator": "Spanish Proverbs, Q",
-   "original": "es",
-   "versions": {
-    "en": {
-     "text": "When God gives light he gives it for all.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Wenn Gott den Tag anbrechen lässt, bricht er für alle an.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "sv": {
-     "text": "När Gud låter dagen gry, gryr den för alla.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "fr": {
-     "text": "Quand Dieu fait lever le jour, il le fait lever pour tous.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "lt": {
-     "text": "Kai Dievas leidžia išaušti, išaušta visiems.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "es": {
-     "text": "Quando Dios amanece, para todos amanece.",
-     "source": "bohn.polyglot.1857.es"
-    }
-   }
-  },
-  {
-   "id": "bohn.es.remember",
-   "theme": "trust",
-   "work": "bohn.polyglot.1857.es",
-   "locator": "Spanish Proverbs, Q",
-   "original": "es",
-   "versions": {
-    "en": {
-     "text": "He who loves well is slow to forget.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Wer recht liebt, vergisst spät.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "sv": {
-     "text": "Den som älskar väl glömmer sent.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "fr": {
-     "text": "Qui aime bien oublie tard.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "lt": {
-     "text": "Kas myli iš tiesų, pamiršta negreit.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "es": {
-     "text": "Quien bien ama, tarde olvida.",
-     "source": "bohn.polyglot.1857.es"
-    }
-   }
-  },
-  {
-   "id": "bohn.es.give",
-   "theme": "generosity",
-   "work": "bohn.polyglot.1857.es",
-   "locator": "Spanish Proverbs, Q",
-   "original": "es",
-   "versions": {
-    "en": {
-     "text": "He who would take must give.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Wer nehmen will, muss auch geben.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "sv": {
-     "text": "Den som vill ta måste ge.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "fr": {
-     "text": "Qui veut prendre doit donner.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "lt": {
-     "text": "Kas nori imti, turi ir duoti.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "es": {
-     "text": "Quien quiere tomar, conviénele dar.",
-     "source": "bohn.polyglot.1857.es"
-    }
-   }
-  },
-  {
-   "id": "bohn.es.deeds",
-   "theme": "integrity",
-   "work": "bohn.polyglot.1857.es",
-   "locator": "Spanish Proverbs, S",
-   "original": "es",
-   "versions": {
-    "en": {
-     "text": "If you love me, John, your acts will tell me so.",
-     "source": "bohn.polyglot.1857"
-    },
-    "de": {
-     "text": "Wenn du mich wirklich liebst, Juan, werden deine Taten es mir sagen.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "sv": {
-     "text": "Om du verkligen älskar mig, Juan, kommer dina gärningar att säga mig det.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "fr": {
-     "text": "Si tu m’aimes vraiment, Juan, tes actes me le diront.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "lt": {
-     "text": "Jei tikrai mane myli, Chuanai, tavo darbai man tai pasakys.",
-     "ai": "Claude Opus 5.5",
-     "from": "es"
-    },
-    "es": {
-     "text": "Si bien me quieres, Juan, tus obras me lo diran.",
-     "source": "bohn.polyglot.1857.es"
-    }
-   }
-  }
- ]
+  "sources": [
+    {
+      "id": "bohn.polyglot.1857.fr",
+      "author": "French proverb",
+      "title": "A Polyglot of Foreign Proverbs",
+      "tradition": "French Proverbs",
+      "edition": "Collected by Henry G. Bohn, London, 1857",
+      "language": "fr",
+      "url": "https://www.gutenberg.org/ebooks/51090",
+      "text_url": "https://www.gutenberg.org/cache/epub/51090/pg51090.txt",
+      "rights": "Published 1857; public domain in the US and the EU (the editor died in 1884).",
+      "i18n": {
+        "de": {
+          "author": "Französisches Sprichwort",
+          "tradition": "Französische Sprichwörter",
+          "rights": "Veröffentlicht 1857; gemeinfrei in den USA und in der EU (der Herausgeber starb 1884)."
+        },
+        "sv": {
+          "author": "Franskt ordspråk",
+          "tradition": "Franska ordspråk",
+          "rights": "Utgiven 1857; allmän egendom i USA och EU (utgivaren dog 1884)."
+        },
+        "fr": {
+          "author": "Proverbe français",
+          "tradition": "Proverbes français",
+          "rights": "Publié en 1857 ; domaine public aux États-Unis et dans l’UE (l’éditeur est mort en 1884)."
+        },
+        "lt": {
+          "author": "Prancūzų patarlė",
+          "tradition": "Prancūzų patarlės",
+          "rights": "Išleista 1857 m.; viešasis domenas JAV ir ES (sudarytojas mirė 1884 m.)."
+        },
+        "es": {
+          "author": "Refrán francés",
+          "tradition": "Refranes franceses",
+          "rights": "Publicado en 1857; dominio público en EE. UU. y en la UE (el editor murió en 1884)."
+        }
+      }
+    },
+    {
+      "id": "bohn.polyglot.1857.de",
+      "author": "German proverb",
+      "title": "A Polyglot of Foreign Proverbs",
+      "tradition": "German Proverbs",
+      "edition": "Collected by Henry G. Bohn, London, 1857",
+      "language": "de",
+      "url": "https://www.gutenberg.org/ebooks/51090",
+      "text_url": "https://www.gutenberg.org/cache/epub/51090/pg51090.txt",
+      "rights": "Published 1857; public domain in the US and the EU (the editor died in 1884).",
+      "i18n": {
+        "de": {
+          "author": "Deutsches Sprichwort",
+          "tradition": "Deutsche Sprichwörter",
+          "rights": "Veröffentlicht 1857; gemeinfrei in den USA und in der EU (der Herausgeber starb 1884)."
+        },
+        "sv": {
+          "author": "Tyskt ordspråk",
+          "tradition": "Tyska ordspråk",
+          "rights": "Utgiven 1857; allmän egendom i USA och EU (utgivaren dog 1884)."
+        },
+        "fr": {
+          "author": "Proverbe allemand",
+          "tradition": "Proverbes allemands",
+          "rights": "Publié en 1857 ; domaine public aux États-Unis et dans l’UE (l’éditeur est mort en 1884)."
+        },
+        "lt": {
+          "author": "Vokiečių patarlė",
+          "tradition": "Vokiečių patarlės",
+          "rights": "Išleista 1857 m.; viešasis domenas JAV ir ES (sudarytojas mirė 1884 m.)."
+        },
+        "es": {
+          "author": "Refrán alemán",
+          "tradition": "Refranes alemanes",
+          "rights": "Publicado en 1857; dominio público en EE. UU. y en la UE (el editor murió en 1884)."
+        }
+      }
+    },
+    {
+      "id": "bohn.polyglot.1857.es",
+      "author": "Spanish proverb",
+      "title": "A Polyglot of Foreign Proverbs",
+      "tradition": "Spanish Proverbs",
+      "edition": "Collected by Henry G. Bohn, London, 1857",
+      "language": "es",
+      "url": "https://www.gutenberg.org/ebooks/51090",
+      "text_url": "https://www.gutenberg.org/cache/epub/51090/pg51090.txt",
+      "rights": "Published 1857; public domain in the US and the EU (the editor died in 1884).",
+      "i18n": {
+        "de": {
+          "author": "Spanisches Sprichwort",
+          "tradition": "Spanische Sprichwörter",
+          "rights": "Veröffentlicht 1857; gemeinfrei in den USA und in der EU (der Herausgeber starb 1884)."
+        },
+        "sv": {
+          "author": "Spanskt ordspråk",
+          "tradition": "Spanska ordspråk",
+          "rights": "Utgiven 1857; allmän egendom i USA och EU (utgivaren dog 1884)."
+        },
+        "fr": {
+          "author": "Proverbe espagnol",
+          "tradition": "Proverbes espagnols",
+          "rights": "Publié en 1857 ; domaine public aux États-Unis et dans l’UE (l’éditeur est mort en 1884)."
+        },
+        "lt": {
+          "author": "Ispanų patarlė",
+          "tradition": "Ispanų patarlės",
+          "rights": "Išleista 1857 m.; viešasis domenas JAV ir ES (sudarytojas mirė 1884 m.)."
+        },
+        "es": {
+          "author": "Refrán español",
+          "tradition": "Refranes españoles",
+          "rights": "Publicado en 1857; dominio público en EE. UU. y en la UE (el editor murió en 1884)."
+        }
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "id": "bohn.fr.help",
+      "theme": "confidence",
+      "work": "bohn.polyglot.1857.fr",
+      "locator": "French Proverbs, A",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "Help thyself and heaven will help thee.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Hilf dir selbst, dann hilft dir der Himmel.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Hjälp dig själv, så hjälper dig himlen.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Aide-toi, le ciel t’aidera.",
+          "source": "bohn.polyglot.1857.fr"
+        },
+        "lt": {
+          "text": "Padėk sau, ir dangus tau padės.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Ayúdate y el cielo te ayudará.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "bohn.fr.little",
+      "theme": "connection",
+      "work": "bohn.polyglot.1857.fr",
+      "locator": "French Proverbs, A",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "Love me a little, but love me long.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Lieb mich ein wenig, aber hör nicht auf.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Älska mig lite, men fortsätt.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Aime-moi un peu, mais continue.",
+          "source": "bohn.polyglot.1857.fr"
+        },
+        "lt": {
+          "text": "Mylėk mane truputį, bet nesiliauk.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Quiéreme un poco, pero sigue queriéndome.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "bohn.fr.beginning",
+      "theme": "renewal",
+      "work": "bohn.polyglot.1857.fr",
+      "locator": "French Proverbs, A",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "Everything must have a beginning.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Alles hat einen Anfang.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Allting har en början.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "A tout il y a commencement.",
+          "source": "bohn.polyglot.1857.fr"
+        },
+        "lt": {
+          "text": "Viskas turi pradžią.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Todo tiene un comienzo.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "bohn.fr.need",
+      "theme": "friendship",
+      "work": "bohn.polyglot.1857.fr",
+      "locator": "French Proverbs, A",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "A friend is known in time of need.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "In der Not erkennt man den Freund.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "I nöden känner man vännen.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Au besoin l’on connaît l’ami.",
+          "source": "bohn.polyglot.1857.fr"
+        },
+        "lt": {
+          "text": "Draugą pažinsi nelaimėje.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "En la necesidad se conoce al amigo.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "bohn.fr.tomorrow",
+      "theme": "trust",
+      "work": "bohn.polyglot.1857.fr",
+      "locator": "French Proverbs, C",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "Every to-morrow brings its bread.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Jedes Morgen bringt sein Brot.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Varje morgondag har sitt bröd med sig.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Chaque demain apporte son pain.",
+          "source": "bohn.polyglot.1857.fr"
+        },
+        "lt": {
+          "text": "Kiekvienas rytojus atneša savo duonos.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Cada mañana trae su pan.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "bohn.fr.drop",
+      "theme": "perseverance",
+      "work": "bohn.polyglot.1857.fr",
+      "locator": "French Proverbs, G",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "Drop by drop fills the tub.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Tropfen um Tropfen füllt den Bottich.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Droppe för droppe fylls karet.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Goutte à goutte emplit la cuve.",
+          "source": "bohn.polyglot.1857.fr"
+        },
+        "lt": {
+          "text": "Lašas po lašo pripildo kubilą.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Gota a gota se llena la tina.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "bohn.fr.slowly",
+      "theme": "patience",
+      "work": "bohn.polyglot.1857.fr",
+      "locator": "French Proverbs, H",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "Dress slowly when you are in a hurry.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Kleide dich langsam an, wenn du es eilig hast.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Klä dig långsamt när du har bråttom.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Habille-toi lentement quand tu es pressé.",
+          "source": "bohn.polyglot.1857.fr"
+        },
+        "lt": {
+          "text": "Kai skubi, renkis lėtai.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Vístete despacio cuando tengas prisa.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "bohn.fr.leap",
+      "theme": "flexibility",
+      "work": "bohn.polyglot.1857.fr",
+      "locator": "French Proverbs, I",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "One must step back to make the better leap.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Man muss zurückgehen, um besser zu springen.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Man måste ta sats bakåt för att hoppa bättre.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Il faut reculer pour mieux sauter.",
+          "source": "bohn.polyglot.1857.fr"
+        },
+        "lt": {
+          "text": "Reikia atsitraukti, kad geriau nušoktum.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Hay que retroceder para saltar mejor.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "bohn.fr.firststep",
+      "theme": "courage",
+      "work": "bohn.polyglot.1857.fr",
+      "locator": "French Proverbs, I",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "The first step is all the difficulty.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Nur der erste Schritt fällt schwer.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Det är bara första steget som kostar.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Il n’y a que le premier pas qui coûte.",
+          "source": "bohn.polyglot.1857.fr"
+        },
+        "lt": {
+          "text": "Sunkus tik pirmas žingsnis.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Solo cuesta el primer paso.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "bohn.fr.secondstep",
+      "theme": "growth",
+      "work": "bohn.polyglot.1857.fr",
+      "locator": "French Proverbs, L",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "The first step binds one to the second.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Der erste Schritt führt zum zweiten.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Det första steget förpliktar till det andra.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Le premier pas engage au second.",
+          "source": "bohn.polyglot.1857.fr"
+        },
+        "lt": {
+          "text": "Pirmas žingsnis veda į antrą.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "El primer paso lleva al segundo.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "bohn.fr.presents",
+      "theme": "generosity",
+      "work": "bohn.polyglot.1857.fr",
+      "locator": "French Proverbs, L",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "Little presents maintain friendship.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Kleine Geschenke erhalten die Freundschaft.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Små gåvor håller vänskapen vid liv.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Les petits cadeaux entretiennent l’amitié.",
+          "source": "bohn.polyglot.1857.fr"
+        },
+        "lt": {
+          "text": "Maželės dovanos palaiko draugystę.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Los pequeños regalos mantienen la amistad.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "bohn.fr.road",
+      "theme": "friendship",
+      "work": "bohn.polyglot.1857.fr",
+      "locator": "French Proverbs, M",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "Better to have a friend on the road than gold or silver in your purse.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Besser einen Freund auf dem Weg als Gold oder Silber im Gürtel.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Bättre en vän på vägen än guld eller silver i bältet.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Mieux vaut avoir ami en voye qu’or ou argent en corroye.",
+          "source": "bohn.polyglot.1857.fr"
+        },
+        "lt": {
+          "text": "Geriau draugas kelyje nei auksas ar sidabras diržinėje.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Más vale un amigo en el camino que oro o plata en el cinto.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "bohn.fr.rage",
+      "theme": "courage",
+      "work": "bohn.polyglot.1857.fr",
+      "locator": "French Proverbs, M",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "Rage avails less than courage.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Wut vermag weniger als Mut.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Raseri förmår mindre än mod.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Moins vaut rage que courage.",
+          "source": "bohn.polyglot.1857.fr"
+        },
+        "lt": {
+          "text": "Įniršis gali mažiau nei drąsa.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Menos vale la rabia que el coraje.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "bohn.fr.failing",
+      "theme": "learning",
+      "work": "bohn.polyglot.1857.fr",
+      "locator": "French Proverbs, O",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "One learns by failing.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Man lernt, indem man fehlt.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Man lär sig genom att misslyckas.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "On apprend en faillant.",
+          "source": "bohn.polyglot.1857.fr"
+        },
+        "lt": {
+          "text": "Mokomasi klystant.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Se aprende fallando.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "bohn.fr.littlething",
+      "theme": "kindness",
+      "work": "bohn.polyglot.1857.fr",
+      "locator": "French Proverbs, P",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "A little thing often helps.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Eine kleine Sache hilft oft.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "En liten sak hjälper ofta.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Petite chose aide souvent.",
+          "source": "bohn.polyglot.1857.fr"
+        },
+        "lt": {
+          "text": "Mažas dalykas dažnai padeda.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Una cosa pequeña ayuda a menudo.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "bohn.fr.hope",
+      "theme": "hope",
+      "work": "bohn.polyglot.1857.fr",
+      "locator": "French Proverbs, Q",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "Who could live without hope?",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Wer könnte ohne Hoffnung leben?",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Vem skulle kunna leva utan hopp?",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Qui pourrait vivre sans espoir?",
+          "source": "bohn.polyglot.1857.fr"
+        },
+        "lt": {
+          "text": "Kas galėtų gyventi be vilties?",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "¿Quién podría vivir sin esperanza?",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "bohn.fr.givetwice",
+      "theme": "generosity",
+      "work": "bohn.polyglot.1857.fr",
+      "locator": "French Proverbs, Q",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "He gives twice who gives in a trice.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Wer schnell gibt, gibt doppelt.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Den som ger snart ger två gånger.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Qui tôt donne, deux fois donne.",
+          "source": "bohn.polyglot.1857.fr"
+        },
+        "lt": {
+          "text": "Kas greitai duoda, dukart duoda.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Quien pronto da, dos veces da.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "bohn.fr.mother",
+      "theme": "belonging",
+      "work": "bohn.polyglot.1857.fr",
+      "locator": "French Proverbs, T",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "Mother’s love is ever in its spring.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Mütterliche Zärtlichkeit erneuert sich immer.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "En moders ömhet förnyas alltid.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Tendresse maternelle toujours se renouvelle.",
+          "source": "bohn.polyglot.1857.fr"
+        },
+        "lt": {
+          "text": "Motinos švelnumas visada atsinaujina.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "La ternura materna siempre se renueva.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "bohn.fr.littlehelp",
+      "theme": "kindness",
+      "work": "bohn.polyglot.1857.fr",
+      "locator": "French Proverbs, U",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "A little help does a great deal.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Ein wenig Hilfe tut viel Gutes.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Lite hjälp gör mycket gott.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Un peu d’aide fait grand bien.",
+          "source": "bohn.polyglot.1857.fr"
+        },
+        "lt": {
+          "text": "Truputis pagalbos daug gero padaro.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Un poco de ayuda hace mucho bien.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "bohn.fr.wind",
+      "theme": "resilience",
+      "work": "bohn.polyglot.1857.fr",
+      "locator": "French Proverbs, V",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "Adversity makes a man wise.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Gegenwind macht den Menschen weise.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Motvind gör människan vis.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Vent au visage rend un homme sage.",
+          "source": "bohn.polyglot.1857.fr"
+        },
+        "lt": {
+          "text": "Vėjas į veidą žmogų išmintingą padaro.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "El viento en la cara hace sabio al hombre.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "bohn.fr.doing",
+      "theme": "integrity",
+      "work": "bohn.polyglot.1857.fr",
+      "locator": "French Proverbs, B",
+      "original": "fr",
+      "origin": [
+        "FR"
+      ],
+      "versions": {
+        "en": {
+          "text": "Saying well causes a laugh; doing well produces silence.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Gut reden bringt zum Lachen; gut handeln bringt zum Schweigen.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Att tala väl får folk att skratta; att handla väl får dem att tystna.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Bien dire fait rire; bien faire fait taire.",
+          "source": "bohn.polyglot.1857.fr"
+        },
+        "lt": {
+          "text": "Gerai kalbėti – sukelia juoką; gerai daryti – nutildo.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Bien decir hace reír; bien hacer hace callar.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "bohn.de.oldlove",
+      "theme": "friendship",
+      "work": "bohn.polyglot.1857.de",
+      "locator": "German Proverbs, A",
+      "original": "de",
+      "origin": [
+        "DE"
+      ],
+      "versions": {
+        "en": {
+          "text": "Old love does not rust.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Alte Liebe rostet nicht.",
+          "source": "bohn.polyglot.1857.de"
+        },
+        "sv": {
+          "text": "Gammal kärlek rostar inte.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Un vieil amour ne rouille pas.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Sena meilė nerūdija.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "El amor viejo no se oxida.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "bohn.de.hands",
+      "theme": "change",
+      "work": "bohn.polyglot.1857.de",
+      "locator": "German Proverbs, A",
+      "original": "de",
+      "origin": [
+        "DE"
+      ],
+      "versions": {
+        "en": {
+          "text": "Beginning and ending shake hands.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Anfang und Ende reichen einander die Hände.",
+          "source": "bohn.polyglot.1857.de"
+        },
+        "sv": {
+          "text": "Början och slut räcker varandra handen.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Le commencement et la fin se donnent la main.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Pradžia ir pabaiga paduoda viena kitai ranką.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "El principio y el fin se dan la mano.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "bohn.de.friendly",
+      "theme": "integrity",
+      "work": "bohn.polyglot.1857.de",
+      "locator": "German Proverbs, B",
+      "original": "de",
+      "origin": [
+        "DE"
+      ],
+      "versions": {
+        "en": {
+          "text": "Better a friendly denial than an unwilling compliance.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Besser freundlich versagen, als unwillig gewähren.",
+          "source": "bohn.polyglot.1857.de"
+        },
+        "sv": {
+          "text": "Bättre att vänligt neka än att motvilligt bevilja.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Mieux vaut refuser aimablement qu’accorder à contrecœur.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Geriau draugiškai atsisakyti nei nenoriai sutikti.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "Mejor negar con amabilidad que conceder de mala gana.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "bohn.de.anvil",
+      "theme": "flexibility",
+      "work": "bohn.polyglot.1857.de",
+      "locator": "German Proverbs, B",
+      "original": "de",
+      "origin": [
+        "DE"
+      ],
+      "versions": {
+        "en": {
+          "text": "If you are an anvil, be patient; if you are a hammer, strike hard.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Bist du Amboß, sei geduldig; bist du Hammer, schlage zu.",
+          "source": "bohn.polyglot.1857.de"
+        },
+        "sv": {
+          "text": "Är du städ, var tålmodig; är du hammare, slå till.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Si tu es enclume, sois patient ; si tu es marteau, frappe.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Jei esi priekalas – būk kantrus; jei esi kūjis – smok.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "Si eres yunque, sé paciente; si eres martillo, golpea.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "bohn.de.door",
+      "theme": "courage",
+      "work": "bohn.polyglot.1857.de",
+      "locator": "German Proverbs, D",
+      "original": "de",
+      "origin": [
+        "DE"
+      ],
+      "versions": {
+        "en": {
+          "text": "The greatest step is out of doors.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Der größte Schritt ist der aus der Thür.",
+          "source": "bohn.polyglot.1857.de"
+        },
+        "sv": {
+          "text": "Det största steget är det ut genom dörren.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Le plus grand pas est celui qui franchit la porte.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Didžiausias žingsnis – tas, kuriuo išeini pro duris.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "El paso más grande es el que sale por la puerta.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "bohn.de.will",
+      "theme": "purpose",
+      "work": "bohn.polyglot.1857.de",
+      "locator": "German Proverbs, D",
+      "original": "de",
+      "origin": [
+        "DE"
+      ],
+      "versions": {
+        "en": {
+          "text": "The will gives the work its name.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Der Wille giebt dem Werke den Namen.",
+          "source": "bohn.polyglot.1857.de"
+        },
+        "sv": {
+          "text": "Viljan ger verket dess namn.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "C’est la volonté qui donne son nom à l’œuvre.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Valia suteikia darbui vardą.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "La voluntad da nombre a la obra.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "bohn.de.gifts",
+      "theme": "generosity",
+      "work": "bohn.polyglot.1857.de",
+      "locator": "German Proverbs, D",
+      "original": "de",
+      "origin": [
+        "DE"
+      ],
+      "versions": {
+        "en": {
+          "text": "Gifts are according to the giver.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Die Gaben sind wie die Geber.",
+          "source": "bohn.polyglot.1857.de"
+        },
+        "sv": {
+          "text": "Gåvorna är som givarna.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Les dons ressemblent à ceux qui les font.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Dovanos tokios, kokie jų davėjai.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "Los dones son como quienes los dan.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "bohn.de.hundred",
+      "theme": "friendship",
+      "work": "bohn.polyglot.1857.de",
+      "locator": "German Proverbs, E",
+      "original": "de",
+      "origin": [
+        "DE"
+      ],
+      "versions": {
+        "en": {
+          "text": "One foe is too many, and a hundred friends are too few.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Ein Feind ist zu viel, und hundert Freunde sind zu wenig.",
+          "source": "bohn.polyglot.1857.de"
+        },
+        "sv": {
+          "text": "En fiende är för mycket, och hundra vänner är för få.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Un ennemi, c’est trop, et cent amis, c’est trop peu.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Vienas priešas – per daug, o šimtas draugų – per mažai.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "Un enemigo es demasiado, y cien amigos son pocos.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "bohn.de.neighbours",
+      "theme": "acceptance",
+      "work": "bohn.polyglot.1857.de",
+      "locator": "German Proverbs, F",
+      "original": "de",
+      "origin": [
+        "DE"
+      ],
+      "versions": {
+        "en": {
+          "text": "Joy and sorrow are next-door neighbours.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Freud’ und Leid sind nahe Nachbarn.",
+          "source": "bohn.polyglot.1857.de"
+        },
+        "sv": {
+          "text": "Glädje och sorg är nära grannar.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "La joie et la peine sont proches voisines.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Džiaugsmas ir liūdesys – artimi kaimynai.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "La alegría y la pena son vecinas cercanas.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "bohn.de.mill",
+      "theme": "patience",
+      "work": "bohn.polyglot.1857.de",
+      "locator": "German Proverbs, G",
+      "original": "de",
+      "origin": [
+        "DE"
+      ],
+      "versions": {
+        "en": {
+          "text": "God’s mill goes slowly, but it grinds well.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Gottes Mühle geht langsam, aber sie mahlt fein.",
+          "source": "bohn.polyglot.1857.de"
+        },
+        "sv": {
+          "text": "Guds kvarn maler långsamt, men den maler fint.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Le moulin de Dieu tourne lentement, mais il moud fin.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Dievo malūnas mala lėtai, bet smulkiai.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "El molino de Dios muele despacio, pero muele fino.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "bohn.de.kindness",
+      "theme": "kindness",
+      "work": "bohn.polyglot.1857.de",
+      "locator": "German Proverbs, G",
+      "original": "de",
+      "origin": [
+        "DE"
+      ],
+      "versions": {
+        "en": {
+          "text": "Kindness breaks no bones.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Güte bricht einem kein Bein.",
+          "source": "bohn.polyglot.1857.de"
+        },
+        "sv": {
+          "text": "Godhet bryter inga ben.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "La bonté ne casse la jambe à personne.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Gerumas kaulų nelaužo.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "La bondad no le rompe a nadie una pierna.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "bohn.de.honey",
+      "theme": "kindness",
+      "work": "bohn.polyglot.1857.de",
+      "locator": "German Proverbs, M",
+      "original": "de",
+      "origin": [
+        "DE"
+      ],
+      "versions": {
+        "en": {
+          "text": "A drop of honey catches more flies than a hogshead of vinegar.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Mit einem Tropfen Honig fängt man mehr Fliegen als mit einem Oxhoft Essig.",
+          "source": "bohn.polyglot.1857.de"
+        },
+        "sv": {
+          "text": "Med en droppe honung fångar man fler flugor än med ett fat ättika.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "On prend plus de mouches avec une goutte de miel qu’avec un tonneau de vinaigre.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Lašu medaus pagausi daugiau musių nei statine acto.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "Con una gota de miel se cazan más moscas que con un tonel de vinagre.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "bohn.de.mulberry",
+      "theme": "patience",
+      "work": "bohn.polyglot.1857.de",
+      "locator": "German Proverbs, M",
+      "original": "de",
+      "origin": [
+        "DE"
+      ],
+      "versions": {
+        "en": {
+          "text": "With patience and time the mulberry leaf becomes a silk gown.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Mit Geduld und Zeit wird’s Maulbeerblatt zum Atlas-Kleid.",
+          "source": "bohn.polyglot.1857.de"
+        },
+        "sv": {
+          "text": "Med tålamod och tid blir mullbärsbladet en sidenklänning.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Avec de la patience et du temps, la feuille de mûrier devient robe de satin.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Su kantrybe ir laiku šilkmedžio lapas tampa atlaso suknele.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "Con paciencia y tiempo, la hoja de morera se vuelve vestido de raso.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "bohn.de.morning",
+      "theme": "renewal",
+      "work": "bohn.polyglot.1857.de",
+      "locator": "German Proverbs, M",
+      "original": "de",
+      "origin": [
+        "DE"
+      ],
+      "versions": {
+        "en": {
+          "text": "The morning hour has gold in its mouth.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Morgenstunde hat Gold im Munde.",
+          "source": "bohn.polyglot.1857.de"
+        },
+        "sv": {
+          "text": "Morgonstund har guld i mund.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "L’heure du matin a de l’or dans la bouche.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Ryto valanda turi aukso burnoje.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "La hora de la mañana tiene oro en la boca.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "bohn.de.content",
+      "theme": "simplicity",
+      "work": "bohn.polyglot.1857.de",
+      "locator": "German Proverbs, R",
+      "original": "de",
+      "origin": [
+        "DE"
+      ],
+      "versions": {
+        "en": {
+          "text": "He is rich enough who is contented.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Reich ist genug, wer sich genügen läßt.",
+          "source": "bohn.polyglot.1857.de"
+        },
+        "sv": {
+          "text": "Rik nog är den som låter sig nöja.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Est assez riche celui qui sait se contenter.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Pakankamai turtingas tas, kuris moka pasitenkinti.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "Bastante rico es quien sabe contentarse.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "bohn.de.badbeginning",
+      "theme": "optimism",
+      "work": "bohn.polyglot.1857.de",
+      "locator": "German Proverbs, S",
+      "original": "de",
+      "origin": [
+        "DE"
+      ],
+      "versions": {
+        "en": {
+          "text": "A bad beginning may make a good ending.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Schlimmer Anfang bringt wohl gutes Ende.",
+          "source": "bohn.polyglot.1857.de"
+        },
+        "sv": {
+          "text": "En dålig början kan ge ett gott slut.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Un mauvais commencement peut bien amener une bonne fin.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Bloga pradžia gali atnešti gerą pabaigą.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "Un mal comienzo bien puede traer un buen final.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "bohn.de.vessels",
+      "theme": "humility",
+      "work": "bohn.polyglot.1857.de",
+      "locator": "German Proverbs, V",
+      "original": "de",
+      "origin": [
+        "DE"
+      ],
+      "versions": {
+        "en": {
+          "text": "Full vessels give the least sound.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Volle Fässer klingen nicht.",
+          "source": "bohn.polyglot.1857.de"
+        },
+        "sv": {
+          "text": "Fulla tunnor klingar inte.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Les tonneaux pleins ne résonnent pas.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Pilnos statinės neskamba.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "Los toneles llenos no suenan.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "bohn.de.truth",
+      "theme": "clarity",
+      "work": "bohn.polyglot.1857.de",
+      "locator": "German Proverbs, W",
+      "original": "de",
+      "origin": [
+        "DE"
+      ],
+      "versions": {
+        "en": {
+          "text": "Truth gives a short answer, lies go round about.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Wahrheit giebt kurzen Bescheid, Lüge macht viel Redens.",
+          "source": "bohn.polyglot.1857.de"
+        },
+        "sv": {
+          "text": "Sanningen ger kort besked, lögnen gör många ord.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "La vérité répond brièvement, le mensonge fait beaucoup de discours.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Tiesa atsako trumpai, melas daug kalba.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "La verdad responde breve; la mentira habla mucho.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "bohn.de.wise",
+      "theme": "learning",
+      "work": "bohn.polyglot.1857.de",
+      "locator": "German Proverbs, W",
+      "original": "de",
+      "origin": [
+        "DE"
+      ],
+      "versions": {
+        "en": {
+          "text": "A wise man, a strong man.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Weiser Mann, starker Mann.",
+          "source": "bohn.polyglot.1857.de"
+        },
+        "sv": {
+          "text": "Vis man, stark man.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Homme sage, homme fort.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Išmintingas žmogus – stiprus žmogus.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "Hombre sabio, hombre fuerte.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "bohn.de.need",
+      "theme": "hope",
+      "work": "bohn.polyglot.1857.de",
+      "locator": "German Proverbs, W",
+      "original": "de",
+      "origin": [
+        "DE"
+      ],
+      "versions": {
+        "en": {
+          "text": "When need is greatest, help is nearest.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Wenn die Noth am größten, ist die Hilf’ am nächsten.",
+          "source": "bohn.polyglot.1857.de"
+        },
+        "sv": {
+          "text": "När nöden är som störst är hjälpen som närmast.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Quand la détresse est la plus grande, l’aide est la plus proche.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Kai vargas didžiausias, pagalba arčiausiai.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "Cuando la necesidad es mayor, la ayuda está más cerca.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "bohn.de.ladder",
+      "theme": "growth",
+      "work": "bohn.polyglot.1857.de",
+      "locator": "German Proverbs, W",
+      "original": "de",
+      "origin": [
+        "DE"
+      ],
+      "versions": {
+        "en": {
+          "text": "He who would climb the ladder must begin at the bottom.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Wer die Leiter hinauf will, muß bei der untersten Sproße anfangen.",
+          "source": "bohn.polyglot.1857.de"
+        },
+        "sv": {
+          "text": "Den som vill uppför stegen måste börja på det nedersta steget.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Qui veut monter à l’échelle doit commencer par le premier échelon.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Kas nori lipti kopėčiomis, turi pradėti nuo žemiausio skersinio.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "Quien quiera subir la escalera debe empezar por el peldaño más bajo.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "bohn.de.receive",
+      "theme": "gratitude",
+      "work": "bohn.polyglot.1857.de",
+      "locator": "German Proverbs, W",
+      "original": "de",
+      "origin": [
+        "DE"
+      ],
+      "versions": {
+        "en": {
+          "text": "Who receives, should thank; who gives, should be silent.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Wer empfing, der rede; wer gab, der schweige.",
+          "source": "bohn.polyglot.1857.de"
+        },
+        "sv": {
+          "text": "Den som fått må tala; den som gett må tiga.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Que celui qui a reçu parle ; que celui qui a donné se taise.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Kas gavo, tegul kalba; kas davė, tegul tyli.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "Quien recibió, que hable; quien dio, que calle.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "bohn.de.bear",
+      "theme": "resilience",
+      "work": "bohn.polyglot.1857.de",
+      "locator": "German Proverbs, W",
+      "original": "de",
+      "origin": [
+        "DE"
+      ],
+      "versions": {
+        "en": {
+          "text": "Who would win, must learn to bear.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Wer gewinnen will, lerne vertragen.",
+          "source": "bohn.polyglot.1857.de"
+        },
+        "sv": {
+          "text": "Den som vill vinna må lära sig tåla.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Qui veut gagner doit apprendre à supporter.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Kas nori laimėti, tegul išmoksta ištverti.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "Quien quiera ganar, que aprenda a soportar.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "bohn.de.goodmorning",
+      "theme": "belonging",
+      "work": "bohn.polyglot.1857.de",
+      "locator": "German Proverbs, W",
+      "original": "de",
+      "origin": [
+        "DE"
+      ],
+      "versions": {
+        "en": {
+          "text": "He who has good neighbours, gets a good morning.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Wer gute Nachbarn hat, bekommt ’nen guten Morgen.",
+          "source": "bohn.polyglot.1857.de"
+        },
+        "sv": {
+          "text": "Den som har goda grannar får ett gott morgon.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Qui a de bons voisins reçoit un bonjour.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Kas turi gerų kaimynų, sulaukia gero ryto.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "Quien tiene buenos vecinos recibe un buenos días.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "bohn.de.helped",
+      "theme": "trust",
+      "work": "bohn.polyglot.1857.de",
+      "locator": "German Proverbs, W",
+      "original": "de",
+      "origin": [
+        "DE"
+      ],
+      "versions": {
+        "en": {
+          "text": "It is easy to help him, who is willing to be helped.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Wer sich helfen lassen will, dem ist gut zu helfen.",
+          "source": "bohn.polyglot.1857.de"
+        },
+        "sv": {
+          "text": "Den som vill låta sig hjälpas är lätt att hjälpa.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Celui qui veut bien se laisser aider est facile à aider.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Tam, kas nori, kad jam padėtų, lengva padėti.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "A quien se deja ayudar es fácil ayudarle.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "bohn.de.wrath",
+      "theme": "forgiveness",
+      "work": "bohn.polyglot.1857.de",
+      "locator": "German Proverbs, Z",
+      "original": "de",
+      "origin": [
+        "DE"
+      ],
+      "versions": {
+        "en": {
+          "text": "The end of wrath is the beginning of repentance.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Zornes Ausgang, der Reue Anfang.",
+          "source": "bohn.polyglot.1857.de"
+        },
+        "sv": {
+          "text": "Vredens slut är ångerns början.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "La fin de la colère est le commencement du repentir.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Pykčio pabaiga – atgailos pradžia.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "El fin de la ira es el principio del arrepentimiento.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "bohn.de.tooold",
+      "theme": "learning",
+      "work": "bohn.polyglot.1857.de",
+      "locator": "German Proverbs, Z",
+      "original": "de",
+      "origin": [
+        "DE"
+      ],
+      "versions": {
+        "en": {
+          "text": "No one is too old to learn.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Zum Lernen ist Niemand zu alt.",
+          "source": "bohn.polyglot.1857.de"
+        },
+        "sv": {
+          "text": "Ingen är för gammal för att lära sig.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Personne n’est trop vieux pour apprendre.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Mokytis niekas nėra per senas.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "Nadie es demasiado viejo para aprender.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "bohn.de.many",
+      "theme": "connection",
+      "work": "bohn.polyglot.1857.de",
+      "locator": "German Proverbs, V",
+      "original": "de",
+      "origin": [
+        "DE"
+      ],
+      "versions": {
+        "en": {
+          "text": "Many can help one.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Viele können Einem helfen.",
+          "source": "bohn.polyglot.1857.de"
+        },
+        "sv": {
+          "text": "Många kan hjälpa en.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Beaucoup peuvent en aider un seul.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Daugelis gali padėti vienam.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "Muchos pueden ayudar a uno.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "bohn.es.grateful",
+      "theme": "gratitude",
+      "work": "bohn.polyglot.1857.es",
+      "locator": "Spanish Proverbs, A",
+      "original": "es",
+      "origin": [
+        "ES"
+      ],
+      "versions": {
+        "en": {
+          "text": "To the grateful man give more than he asks.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Dem Dankbaren mehr, als er erbeten hat.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Åt den tacksamme mer än han bett om.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Au reconnaissant, plus qu’il n’a demandé.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Dėkingam – daugiau, nei prašė.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "Al agradecido, mas de lo pedido.",
+          "source": "bohn.polyglot.1857.es"
+        }
+      }
+    },
+    {
+      "id": "bohn.es.bold",
+      "theme": "courage",
+      "work": "bohn.polyglot.1857.es",
+      "locator": "Spanish Proverbs, A",
+      "original": "es",
+      "origin": [
+        "ES"
+      ],
+      "versions": {
+        "en": {
+          "text": "To the bold man fortune gives her hand.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Dem kühnen Menschen reicht das Glück die Hand.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Åt den djärve räcker lyckan handen.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "À l’homme audacieux, la fortune tend la main.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Drąsiam žmogui laimė ištiesia ranką.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "Al hombre osado, la fortuna le da la mano.",
+          "source": "bohn.polyglot.1857.es"
+        }
+      }
+    },
+    {
+      "id": "bohn.es.rich",
+      "theme": "friendship",
+      "work": "bohn.polyglot.1857.es",
+      "locator": "Spanish Proverbs, A",
+      "original": "es",
+      "origin": [
+        "ES"
+      ],
+      "versions": {
+        "en": {
+          "text": "They are rich who have friends.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Reich sind die, die Freunde haben.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "De är rika som har vänner.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Ceux-là sont riches qui ont des amis.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Turtingi tie, kurie turi draugų.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "Aquellos son ricos que tienen amigos.",
+          "source": "bohn.polyglot.1857.es"
+        }
+      }
+    },
+    {
+      "id": "bohn.es.early",
+      "theme": "renewal",
+      "work": "bohn.polyglot.1857.es",
+      "locator": "Spanish Proverbs, A",
+      "original": "es",
+      "origin": [
+        "ES"
+      ],
+      "versions": {
+        "en": {
+          "text": "God helps the early riser.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Wer früh aufsteht, dem hilft Gott.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Den som går upp tidigt hjälper Gud.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Qui se lève tôt, Dieu l’aide.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Kas anksti keliasi, tam Dievas padeda.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "A quien madruga, Dios le ayuda.",
+          "source": "bohn.polyglot.1857.es"
+        }
+      }
+    },
+    {
+      "id": "bohn.es.three",
+      "theme": "connection",
+      "work": "bohn.polyglot.1857.es",
+      "locator": "Spanish Proverbs, A",
+      "original": "es",
+      "origin": [
+        "ES"
+      ],
+      "versions": {
+        "en": {
+          "text": "Three who help each other are as good as six.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Drei, die einander helfen, tragen so viel wie sechs.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Tre som hjälper varandra bär som sex.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Trois qui s’entraident portent le poids de six.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Trys, padėdami vienas kitam, pakelia tiek, kiek šeši.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "Ayudándose tres, para peso de seis.",
+          "source": "bohn.polyglot.1857.es"
+        }
+      }
+    },
+    {
+      "id": "bohn.es.knows",
+      "theme": "humility",
+      "work": "bohn.polyglot.1857.es",
+      "locator": "Spanish Proverbs, B",
+      "original": "es",
+      "origin": [
+        "ES"
+      ],
+      "versions": {
+        "en": {
+          "text": "The wise knows that he does not know; the ignoramus thinks he knows.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Der Weise weiß wohl, dass er nicht weiß; der Tor meint, er wisse.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Den vise vet att han inte vet; dåren tror att han vet.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Le sage sait bien qu’il ne sait pas ; le sot croit savoir.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Išminčius gerai žino, kad nežino; kvailys mano, kad žino.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "Bien sabe el sabio que no sabe, el nescio piensa que sabe.",
+          "source": "bohn.polyglot.1857.es"
+        }
+      }
+    },
+    {
+      "id": "bohn.es.heart",
+      "theme": "resilience",
+      "work": "bohn.polyglot.1857.es",
+      "locator": "Spanish Proverbs, B",
+      "original": "es",
+      "origin": [
+        "ES"
+      ],
+      "versions": {
+        "en": {
+          "text": "A good heart breaks bad fortune.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Ein gutes Herz bricht das Unglück.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Ett gott hjärta bryter otur.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Un bon cœur brise la mauvaise fortune.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Gera širdis palaužia nelaimę.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "Buen corazon quebranta mala ventura.",
+          "source": "bohn.polyglot.1857.es"
+        }
+      }
+    },
+    {
+      "id": "bohn.es.courtesy",
+      "theme": "kindness",
+      "work": "bohn.polyglot.1857.es",
+      "locator": "Spanish Proverbs, C",
+      "original": "es",
+      "origin": [
+        "ES"
+      ],
+      "versions": {
+        "en": {
+          "text": "Lip courtesy avails much and costs little.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Höflichkeit im Mund ist viel wert und kostet wenig.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Artighet i orden är värd mycket och kostar lite.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "La courtoisie en paroles vaut beaucoup et coûte peu.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Mandagus žodis daug vertas ir mažai kainuoja.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "Cortesía de boca mucho vale y poco cuesta.",
+          "source": "bohn.polyglot.1857.es"
+        }
+      }
+    },
+    {
+      "id": "bohn.es.hound",
+      "theme": "optimism",
+      "work": "bohn.polyglot.1857.es",
+      "locator": "Spanish Proverbs, E",
+      "original": "es",
+      "origin": [
+        "ES"
+      ],
+      "versions": {
+        "en": {
+          "text": "The well-bred hound, if he does not hunt to-day will hunt to-morrow.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Der Hund von guter Rasse jagt, wenn nicht heute, dann morgen.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Hunden av god ras jagar i morgon om han inte jagar i dag.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Le chien de bonne race, s’il ne chasse pas aujourd’hui, chassera demain.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Geros veislės šuo, jei nemedžioja šiandien, medžios rytoj.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "El can de buena raza, si hoy no caza, mañana caza.",
+          "source": "bohn.polyglot.1857.es"
+        }
+      }
+    },
+    {
+      "id": "bohn.es.grain",
+      "theme": "connection",
+      "work": "bohn.polyglot.1857.es",
+      "locator": "Spanish Proverbs, G",
+      "original": "es",
+      "origin": [
+        "ES"
+      ],
+      "versions": {
+        "en": {
+          "text": "A grain does not fill a sieve, but it helps its fellow.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Ein Korn füllt kein Sieb, aber es hilft seinem Gefährten.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Ett korn fyller inte ett såll, men det hjälper sin kamrat.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Un grain ne remplit pas le crible, mais il aide son compagnon.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Vienas grūdas rėčio nepripildo, bet padeda savo draugui.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "Grano no henche harnero, mas ayuda á su compañero.",
+          "source": "bohn.polyglot.1857.es"
+        }
+      }
+    },
+    {
+      "id": "bohn.es.self",
+      "theme": "compassion",
+      "work": "bohn.polyglot.1857.es",
+      "locator": "Spanish Proverbs, N",
+      "original": "es",
+      "origin": [
+        "ES"
+      ],
+      "versions": {
+        "en": {
+          "text": "You will not be loved if you care for none but yourself.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Du wirst nicht geliebt, wenn du nur für dich selbst sorgst.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Du blir inte älskad om du bara bryr dig om dig själv.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Tu ne seras pas aimé si tu ne prends soin que de toi.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Nebūsi mylimas, jei rūpiniesi tik savimi.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "No serás amado si de tí solo tienes cuidado.",
+          "source": "bohn.polyglot.1857.es"
+        }
+      }
+    },
+    {
+      "id": "bohn.es.light",
+      "theme": "hope",
+      "work": "bohn.polyglot.1857.es",
+      "locator": "Spanish Proverbs, Q",
+      "original": "es",
+      "origin": [
+        "ES"
+      ],
+      "versions": {
+        "en": {
+          "text": "When God gives light he gives it for all.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Wenn Gott den Tag anbrechen lässt, bricht er für alle an.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "När Gud låter dagen gry, gryr den för alla.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Quand Dieu fait lever le jour, il le fait lever pour tous.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Kai Dievas leidžia išaušti, išaušta visiems.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "Quando Dios amanece, para todos amanece.",
+          "source": "bohn.polyglot.1857.es"
+        }
+      }
+    },
+    {
+      "id": "bohn.es.remember",
+      "theme": "trust",
+      "work": "bohn.polyglot.1857.es",
+      "locator": "Spanish Proverbs, Q",
+      "original": "es",
+      "origin": [
+        "ES"
+      ],
+      "versions": {
+        "en": {
+          "text": "He who loves well is slow to forget.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Wer recht liebt, vergisst spät.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Den som älskar väl glömmer sent.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Qui aime bien oublie tard.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Kas myli iš tiesų, pamiršta negreit.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "Quien bien ama, tarde olvida.",
+          "source": "bohn.polyglot.1857.es"
+        }
+      }
+    },
+    {
+      "id": "bohn.es.give",
+      "theme": "generosity",
+      "work": "bohn.polyglot.1857.es",
+      "locator": "Spanish Proverbs, Q",
+      "original": "es",
+      "origin": [
+        "ES"
+      ],
+      "versions": {
+        "en": {
+          "text": "He who would take must give.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Wer nehmen will, muss auch geben.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Den som vill ta måste ge.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Qui veut prendre doit donner.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Kas nori imti, turi ir duoti.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "Quien quiere tomar, conviénele dar.",
+          "source": "bohn.polyglot.1857.es"
+        }
+      }
+    },
+    {
+      "id": "bohn.es.deeds",
+      "theme": "integrity",
+      "work": "bohn.polyglot.1857.es",
+      "locator": "Spanish Proverbs, S",
+      "original": "es",
+      "origin": [
+        "ES"
+      ],
+      "versions": {
+        "en": {
+          "text": "If you love me, John, your acts will tell me so.",
+          "source": "bohn.polyglot.1857"
+        },
+        "de": {
+          "text": "Wenn du mich wirklich liebst, Juan, werden deine Taten es mir sagen.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Om du verkligen älskar mig, Juan, kommer dina gärningar att säga mig det.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Si tu m’aimes vraiment, Juan, tes actes me le diront.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Jei tikrai mane myli, Chuanai, tavo darbai man tai pasakys.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "Si bien me quieres, Juan, tus obras me lo diran.",
+          "source": "bohn.polyglot.1857.es"
+        }
+      }
+    }
+  ]
 }

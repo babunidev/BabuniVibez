@@ -10,6 +10,10 @@ Since [D017](DECISIONS.md), every daily message is a real quotation. This page d
   - `{"text", "source"}`: wording taken from that source, which must be in that language.
   - `{"text", "ai", "from"}`: a marked AI translation, naming its model and the language of the verified wording it was translated from.
 
+## Countries (D018)
+
+Every quotation lists its `origin`: country codes from `content/countries.json` (193 UN member states and 2 observer states). `python3 tools/quotes.py coverage` shows which countries have quotations and which are still missing. The aim is at least one quotation from every country; gaps without a lawful source stay visible.
+
 ## Checks
 
 - `python3 tools/quotes.py check` checks structure offline: ids, themes, every language present, exactly one kind of provenance per version, the original language from a source when it is an app language.

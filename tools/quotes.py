@@ -7,6 +7,7 @@ Each quotation has a version in every app language. A version is either
 
   python3 tools/quotes.py check    structure only, offline (CI)
   python3 tools/quotes.py verify   also finds every sourced wording in its downloaded text
+  python3 tools/quotes.py coverage lists the countries (content/countries.json) with and without quotations
 Downloads are cached in ~/.cache/babunivibez/sources/.
 """
 import hashlib
@@ -21,6 +22,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 LOCALES = ('en', 'de', 'sv', 'fr', 'lt', 'es')
 CACHE = Path.home() / '.cache' / 'babunivibez' / 'sources'
+COUNTRIES = json.loads((ROOT / 'content' / 'countries.json').read_text(encoding='utf-8'))['countries']
 SOURCE_KEYS = ('id', 'author', 'title', 'tradition', 'edition', 'language', 'url', 'text_url', 'rights')
 
 
@@ -60,6 +62,9 @@ def check(sources, quotes, themes):
             errors.append(f'{where}: missing locator')
         if not isinstance(q.get('original'), str) or not q['original']:
             errors.append(f'{where}: missing original language')
+        origin = q.get('origin')
+        if not isinstance(origin, list) or not origin or not all(c in COUNTRIES for c in origin):
+            errors.append(f'{where}: origin must list country codes from content/countries.json')
         versions = q.get('versions') or {}
         if set(versions) != set(LOCALES):
             errors.append(f'{where}: versions must be exactly {LOCALES}, got {sorted(versions)}')
@@ -127,12 +132,28 @@ def verify(sources, quotes):
     return checked, errors
 
 
+def coverage(quotes):
+    counts = {c: 0 for c in COUNTRIES}
+    for q in quotes:
+        for c in q['origin']:
+            counts[c] += 1
+    covered = {c: n for c, n in counts.items() if n}
+    missing = sorted((c for c, n in counts.items() if not n), key=COUNTRIES.get)
+    lines = [f'{len(covered)} of {len(COUNTRIES)} countries have quotations:']
+    lines += [f'  {COUNTRIES[c]} ({c}): {n}' for c, n in sorted(covered.items(), key=lambda x: COUNTRIES[x[0]])]
+    lines.append(f'{len(missing)} without: ' + ', '.join(COUNTRIES[c] for c in missing))
+    return '\n'.join(lines)
+
+
 def main():
     sys.path.insert(0, str(ROOT / 'tools'))
     from prototype import ALL_THEMES
     command = sys.argv[1] if len(sys.argv) > 1 else 'check'
     sources, quotes = load()
     errors = check(sources, quotes, set(ALL_THEMES))
+    if command == 'coverage' and not errors:
+        print(coverage(quotes))
+        return
     if command == 'verify' and not errors:
         checked, errors = verify(sources, quotes)
         summary = f'{checked} sourced wordings found verbatim in {len({sources[v["source"]]["text_url"] for q in quotes for v in q["versions"].values() if "source" in v})} texts'

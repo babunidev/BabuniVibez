@@ -27,6 +27,7 @@ jobs:
       - name: Check full committed library and HTTP responses
         run: |
           python tools/quotes.py check
+          python tools/quotes.py coverage
           python tools/test_web_content.py
           node tools/test_web_engine.mjs
           node tools/test_web_worker.mjs

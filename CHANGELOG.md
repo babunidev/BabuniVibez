@@ -238,3 +238,6 @@ Claude Code (Claude Opus 5.5): new worker test passed locally and fails against 
 - Added 33 maxims of La Rochefoucauld: the French from the 1678 text (Gutenberg 14913) and the English from J. W. Willis Bund and J. Hain Friswell's 1871 translation (Gutenberg 9105), both checked word for word; German, Swedish, Lithuanian and Spanish are marked AI translations (Claude Opus 5.5) from the French. I chose maxims that make one think rather than the purely cynical ones.
 - Added 41 more aphorisms from Tagore's *Stray Birds* (1916).
 - 372 quotations in 39 themes; `verify` found all 470 sourced wordings. Content version 14.
+
+### Added — country of origin and coverage (D018, 2027-01-01)
+- Every quotation now records its `origin` (ISO country codes from the new `content/countries.json`, 195 countries); `tools/quotes.py check` requires it and `tools/quotes.py coverage` lists covered and missing countries. 16 of 195 countries are covered so far. The app and its data bundle are unchanged.
