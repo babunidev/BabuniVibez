@@ -21,7 +21,7 @@ Every quotation lists its `origin`: country codes from `content/countries.json` 
 ## Checks
 
 - `python3 tools/quotes.py check` checks structure offline: ids, themes, every language present, exactly one kind of provenance per version, the original language from a source when it is an app language.
-- `python3 tools/quotes.py verify` downloads each `text_url` once (cached in `~/.cache/babunivibez/sources/`) and finds every sourced wording in it word for word. Only typography is normalized: quote marks, dash styles, underscores for italics, spacing before punctuation and a trailing punctuation mark.
+- `python3 tools/quotes.py verify` downloads each `text_url` once (cached in `~/.cache/babunivibez/sources/`) and finds every sourced wording in it word for word. Only typography is normalized: quote marks (ignored, since old prints repeat them at every quoted line), dash styles, underscores for italics, spacing before punctuation, a trailing punctuation mark, old print forms (long s, a small e above a vowel for the umlaut) and words split by a hyphen at a line break.
 - `tools/export_web.py` writes `web/wisdom-data.mjs`; `tools/test_web_content.py` (CI) checks that the bundle matches the library and contains no generated-text structures.
 
 ## Daily choice
@@ -42,5 +42,6 @@ The birthday and the day are read symbolically as before ([ALGORITHM.md](ALGORIT
 | 2027-01-01 | 449 | 94 editions + calendar | Second world batch: 43 quotations from 32 African countries (Ptah-hotep, Augustine, Terence, Aristippus of Cyrene, the Kebra Nagast, Edward Blyden, and proverbs recorded among the Wolof, Akan, Ewe, Fulani, Hausa, Swahili, Ganda, Sotho, Tswana, Kalanga, Malagasy and others); 76 of 195 countries covered; content version 16 |
 | 2027-01-01 | 490 | 126 editions + calendar | Third world batch: 41 quotations from 35 European countries (Hávamál, Amiel and Maeterlinck in their French, Ebner-Eschenbach in her German, Daukantas in his Lithuanian, Shevchenko, Bjørnson, Carmen Sylva, the Triads of Ireland, Prešeren's Zdravljica, and proverbs collected by Bohn, Kelly, Christy, Dozon, Slaveykov, Hrubý, Záturecký and Karadžić); 105 of 195 countries covered; content version 17 |
 | 2027-01-01 | 525 | 148 editions + calendar | Fourth world batch: 35 quotations from 21 countries of the Americas (Hernández, Martí, Darío, Rodó, Bolívar, Bello, Nervo, Barrett, Miró, González Prada, Molina, Silva, Mera, Chavarría in their Spanish; Montgomery; Machado de Assis; Creole, Dominican, Jamaican and Bahamian proverbs); 126 of 195 countries covered; content version 18 |
+| 2027-01-01 | 558 | 181 editions + calendar | Gap batches: 33 quotations for 29 more countries (Qatar, the Emirates, Jordan, Yemen, Kazakhstan, Kyrgyzstan, Turkmenistan, Mongolia, Vietnam, Cambodia, Laos; Bosnia and Herzegovina, Moldova, Luxembourg, Liechtenstein, Andorra, Monaco, the Holy See; Suriname, Bolivia, Guatemala, Barbados, Saint Kitts and Nevis; Tonga, the Marshall Islands, Kiribati, the Solomon Islands, Tuvalu, Palau); 155 of 195 countries covered; content version 19 |
 
 Target: 1,000 quotations, with published public-domain translations used where they can be found and checked.

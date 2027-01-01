@@ -1,0 +1,524 @@
+{
+  "sources": [
+    {
+      "id": "mariner.tonga.1818",
+      "author": "Finau ʻUlukālala of Vavaʻu (recorded by William Mariner)",
+      "title": "An Account of the Natives of the Tonga Islands, volume I",
+      "tradition": "Pacific proverbs",
+      "edition": "John Martin from the account of William Mariner, second edition, 1818",
+      "language": "en",
+      "url": "https://archive.org/details/b21356865",
+      "text_url": "https://archive.org/download/b21356865/b21356865_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Sprichwörter des Pazifiks",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Ordspråk från Stilla havet",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Proverbes du Pacifique",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Ramiojo vandenyno patarlės",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Proverbios del Pacífico",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "erdland.sketches.1922",
+      "author": "Marshallese proverb (collected by August Erdland)",
+      "title": "South Sea Sketches",
+      "tradition": "Pacific proverbs",
+      "edition": "August Erdland, 1922",
+      "language": "en",
+      "url": "https://archive.org/details/southseasketches00erdl",
+      "text_url": "https://archive.org/download/southseasketches00erdl/southseasketches00erdl_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Sprichwörter des Pazifiks",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Ordspråk från Stilla havet",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Proverbes du Pacifique",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Ramiojo vandenyno patarlės",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Proverbios del Pacífico",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "stevenson.southseas.1896",
+      "author": "Sister of Tembinok’, king of Apemama (recorded by Robert Louis Stevenson)",
+      "title": "In the South Seas",
+      "tradition": "Pacific proverbs",
+      "edition": "Robert Louis Stevenson, 1896",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/464",
+      "text_url": "https://www.gutenberg.org/cache/epub/464/pg464.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Sprichwörter des Pazifiks",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Ordspråk från Stilla havet",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Proverbes du Pacifique",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Ramiojo vandenyno patarlės",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Proverbios del Pacífico",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "ivens.islandbuilders.1930",
+      "author": "Lau proverb of Malaita (collected by Walter G. Ivens)",
+      "title": "The Island Builders of the Pacific",
+      "tradition": "Pacific proverbs",
+      "edition": "Walter G. Ivens, 1930",
+      "language": "en",
+      "url": "https://archive.org/details/islandbuildersof0000walt",
+      "text_url": "https://archive.org/download/islandbuildersof0000walt/islandbuildersof0000walt_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Sprichwörter des Pazifiks",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Ordspråk från Stilla havet",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Proverbes du Pacifique",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Ramiojo vandenyno patarlės",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Proverbios del Pacífico",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "david.funafuti.1899",
+      "author": "Song of Funafuti (translated by Samuel Ella)",
+      "title": "Funafuti, or Three Months on a Coral Island",
+      "tradition": "Pacific proverbs",
+      "edition": "Mrs Edgeworth David, 1899",
+      "language": "en",
+      "url": "https://archive.org/details/funafutiorthree01davigoog",
+      "text_url": "https://archive.org/download/funafutiorthree01davigoog/funafutiorthree01davigoog_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Sprichwörter des Pazifiks",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Ordspråk från Stilla havet",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Proverbes du Pacifique",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Ramiojo vandenyno patarlės",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Proverbios del Pacífico",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "keate.pelew.1803",
+      "author": "Abba Thulle, king of Palau (recorded by George Keate)",
+      "title": "An Account of the Pelew Islands",
+      "tradition": "Pacific proverbs",
+      "edition": "George Keate, fifth edition, 1803",
+      "language": "en",
+      "url": "https://archive.org/details/b22013313",
+      "text_url": "https://archive.org/download/b22013313/b22013313_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Sprichwörter des Pazifiks",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Ordspråk från Stilla havet",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Proverbes du Pacifique",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Ramiojo vandenyno patarlės",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Proverbios del Pacífico",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "ibnkhallikan.deslane.1843",
+      "author": "Tawus ibn Kaisan of Yemen",
+      "title": "Ibn Khallikan’s Biographical Dictionary, volume I",
+      "tradition": "Arabian tradition",
+      "edition": "Translated by William Mac Guckin de Slane, 1843",
+      "language": "en",
+      "url": "https://archive.org/details/WafayatAlAyantheObituariesOfEminentMenByIbnKhallikan",
+      "text_url": "https://archive.org/download/WafayatAlAyantheObituariesOfEminentMenByIbnKhallikan/Vol1Of4WafayatAl-ayantheObituariesOfEminentMenByIbnKhallikan_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Arabische Überlieferung",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Arabisk tradition",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Tradition arabe",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Arabų tradicija",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Tradición árabe",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "id": "david.funafuti.gently",
+      "theme": "patience",
+      "work": "david.funafuti.1899",
+      "locator": "Song, p. 72",
+      "original": "tvl",
+      "origin": [
+        "TV"
+      ],
+      "versions": {
+        "en": {
+          "text": "Wait and paddle slowly, good, good, is your canoe; but wait awhile, paddle gently.",
+          "source": "david.funafuti.1899"
+        },
+        "de": {
+          "text": "Warte und paddle langsam, gut, gut ist dein Kanu; doch warte eine Weile, paddle sacht.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Vänta och paddla långsamt, bra, bra är din kanot; men vänta en stund, paddla varsamt.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Attends et pagaie lentement, bon, bon est ton canot ; mais attends un peu, pagaie doucement.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Palauk ir irkluok lėtai, gera, gera tavo kanoja; bet palauk valandėlę, irkluok švelniai.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Espera y rema despacio, buena, buena es tu canoa; pero espera un rato, rema suavemente.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "erdland.marshall.heart",
+      "theme": "understanding",
+      "work": "erdland.sketches.1922",
+      "locator": "Chapter X, Proverbs, p. 48",
+      "original": "mh",
+      "origin": [
+        "MH"
+      ],
+      "versions": {
+        "en": {
+          "text": "We fathom the ocean, but man’s heart we can not sound.",
+          "source": "erdland.sketches.1922"
+        },
+        "de": {
+          "text": "Den Ozean ergründen wir, doch das Herz des Menschen können wir nicht ausloten.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Havet lodar vi, men människans hjärta kan vi inte pejla.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Nous sondons l’océan, mais le cœur de l’homme, nous ne pouvons le sonder.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Vandenyno gelmę išmatuojame, o žmogaus širdies išmatuoti negalime.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Sondeamos el océano, pero el corazón del hombre no lo podemos sondear.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "ivens.lau.stories",
+      "theme": "understanding",
+      "work": "ivens.islandbuilders.1930",
+      "locator": "Miscellaneous, proverbs, p. 280",
+      "original": "llu",
+      "origin": [
+        "SB"
+      ],
+      "versions": {
+        "en": {
+          "text": "There are always ten stories about a fight; the tenth and last is the one to believe.",
+          "source": "ivens.islandbuilders.1930"
+        },
+        "de": {
+          "text": "Über einen Kampf gibt es immer zehn Geschichten; die zehnte und letzte ist die, der man glauben soll.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Om ett slagsmål finns det alltid tio berättelser; den tionde och sista är den man ska tro på.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Il y a toujours dix récits d’une bagarre ; le dixième et dernier est celui qu’il faut croire.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Apie muštynes visada būna dešimt pasakojimų; dešimtuoju, paskutiniu, ir reikia tikėti.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Sobre una pelea siempre hay diez relatos; el décimo y último es el que hay que creer.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "keate.abbathulle.death",
+      "theme": "acceptance",
+      "work": "keate.pelew.1803",
+      "locator": "November 1783, p. 169",
+      "original": "pau",
+      "origin": [
+        "PW"
+      ],
+      "versions": {
+        "en": {
+          "text": "I know that death is to all men inevitable, and whether my son meets this event at Pelew, or elsewhere, is immaterial.",
+          "source": "keate.pelew.1803"
+        },
+        "de": {
+          "text": "Ich weiß, dass der Tod allen Menschen unausweichlich ist, und ob mein Sohn ihm in Palau oder anderswo begegnet, ist gleichgültig.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Jag vet att döden är oundviklig för alla människor, och om min son möter den på Palau eller någon annanstans spelar ingen roll.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Je sais que la mort est inévitable pour tous les hommes, et que mon fils la rencontre à Palau ou ailleurs importe peu.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Žinau, kad mirtis neišvengiama visiems žmonėms, ir nesvarbu, ar mano sūnų ji ištiks Palau, ar kur kitur.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Sé que la muerte es inevitable para todos los hombres, y que mi hijo la encuentre en Palau o en otra parte es indiferente.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "mariner.finau.peace",
+      "theme": "peace",
+      "work": "mariner.tonga.1818",
+      "locator": "Volume I, pp. 398–399",
+      "original": "to",
+      "origin": [
+        "TO"
+      ],
+      "versions": {
+        "en": {
+          "text": "What madness! is not life already too short? Is it not a noble characteristic in a man to remain happy and peaceful in his station?",
+          "source": "mariner.tonga.1818"
+        },
+        "de": {
+          "text": "Welch ein Wahnsinn! Ist das Leben nicht schon zu kurz? Ist es nicht ein edler Zug an einem Menschen, in seinem Stand glücklich und friedlich zu bleiben?",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Vilket vansinne! Är inte livet redan för kort? Är det inte ett ädelt drag hos en människa att förbli lycklig och fridfull i sin ställning?",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Quelle folie ! la vie n’est-elle pas déjà trop courte ? N’est-ce pas un noble trait chez un homme que de rester heureux et paisible dans sa condition ?",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Kokia beprotybė! Argi gyvenimas ir taip nėra per trumpas? Argi ne kilnus žmogaus bruožas – likti laimingam ir ramiam savo padėtyje?",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "¡Qué locura! ¿No es ya la vida demasiado corta? ¿No es un rasgo noble en un hombre permanecer feliz y en paz en su condición?",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "stevenson.apemama.money",
+      "theme": "compassion",
+      "work": "stevenson.southseas.1896",
+      "locator": "Part IV, The Gilberts: Apemama",
+      "original": "gil",
+      "origin": [
+        "KI"
+      ],
+      "versions": {
+        "en": {
+          "text": "Money will not heal the sick,",
+          "source": "stevenson.southseas.1896"
+        },
+        "de": {
+          "text": "Geld heilt die Kranken nicht.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Pengar botar inte de sjuka.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "L’argent ne guérit pas les malades.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Pinigai ligonių nepagydo.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "El dinero no cura a los enfermos.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "tawus.government",
+      "theme": "integrity",
+      "work": "ibnkhallikan.deslane.1843",
+      "locator": "Volume I, life of Tawus",
+      "original": "ar",
+      "origin": [
+        "YE"
+      ],
+      "versions": {
+        "en": {
+          "text": "If you wish your government to be good in every way, confide the places of authority to virtuous men",
+          "source": "ibnkhallikan.deslane.1843"
+        },
+        "de": {
+          "text": "Wenn du willst, dass deine Regierung in jeder Hinsicht gut sei, vertraue die Ämter tugendhaften Männern an.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Om du vill att ditt styre ska vara gott i alla avseenden, anförtro ämbetena åt dygdiga män.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Si tu veux que ton gouvernement soit bon en tout point, confie les charges à des hommes vertueux.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Jei nori, kad tavo valdymas būtų geras visais atžvilgiais, patikėk valdžios vietas doriems žmonėms.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Si quieres que tu gobierno sea bueno en todo, confía los cargos de autoridad a hombres virtuosos.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    }
+  ]
+}

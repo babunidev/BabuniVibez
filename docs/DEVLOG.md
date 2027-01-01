@@ -222,3 +222,7 @@ The reflections BabuniVibez wrote under each quotation felt soulless to me, and 
 ## 2027-01-01 — Proverbs in their own words
 
 The first CI run of the quotation library stopped at packaging, because the release tool still expected the old records; Claude Code (Claude Opus 5.5) fixed it. It also added 64 proverbs from Henry G. Bohn's 1857 collection of foreign proverbs, where each French, German or Spanish saying stands next to its English translation, so two languages of each come straight from the book. The German keeps Bohn's old spelling, such as "Thür" and "Noth". The other four languages are marked AI translations.
+
+## 2027-01-01 — Filling the map
+
+Claude Code (Claude Opus 5.5) sent research agents back to the countries without quotations and added what could be checked word for word: 33 quotations for 29 more countries, so 155 of 195 are covered. Several good finds had to go because the scans garble exactly the chosen words (Oman, San Marino, Dumoutier's hurricane); they stay on the list for the next round. Forty countries are still missing, most of them in Africa, the Caribbean and the Pacific, where little was written down and published before 1931 by people who died long enough ago.

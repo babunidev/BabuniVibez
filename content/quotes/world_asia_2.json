@@ -1,0 +1,935 @@
+{
+  "sources": [
+    {
+      "id": "palgrave.arabia.1865",
+      "author": "Mohammed bin Thani, chief of Doha (recorded by W. G. Palgrave)",
+      "title": "Narrative of a Year’s Journey through Central and Eastern Arabia, volume II",
+      "tradition": "Arabian tradition",
+      "edition": "William Gifford Palgrave, 1865",
+      "language": "en",
+      "url": "https://archive.org/details/b29352988_0002",
+      "text_url": "https://archive.org/download/b29352988_0002/b29352988_0002_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Arabische Überlieferung",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Arabisk tradition",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Tradition arabe",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Arabų tradicija",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Tradición árabe",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "ferrand.ibnmajid.1928",
+      "author": "Ahmad ibn Majid",
+      "title": "Instructions nautiques et routiers arabes et portugais, tome III",
+      "tradition": "Arabian tradition",
+      "edition": "Traduit par Gabriel Ferrand, 1928",
+      "language": "fr",
+      "url": "https://archive.org/details/instructionsnaut03ferruoft",
+      "text_url": "https://archive.org/download/instructionsnaut03ferruoft/instructionsnaut03ferruoft_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Arabische Überlieferung",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Arabisk tradition",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Tradition arabe",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Arabų tradicija",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Tradición árabe",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "spoer.nimr.1923",
+      "author": "Nimr ibn ʻAdwan",
+      "title": "Five Poems by Nimr ibn ʻAdwan",
+      "tradition": "Arabian tradition",
+      "edition": "Translated by H. H. Spoer, Journal of the American Oriental Society 43, 1923",
+      "language": "en",
+      "url": "https://archive.org/details/sim_journal-of-the-american-oriental-society_1923-08_43_3",
+      "text_url": "https://archive.org/download/sim_journal-of-the-american-oriental-society_1923-08_43_3/sim_journal-of-the-american-oriental-society_1923-08_43_3_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Arabische Überlieferung",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Arabisk tradition",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Tradition arabe",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Arabų tradicija",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Tradición árabe",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "vambery.turkenvolk.1885",
+      "author": "Kazakh proverb (recorded by Hermann Vámbéry)",
+      "title": "Das Türkenvolk",
+      "tradition": "Central Asian tradition",
+      "edition": "Hermann Vámbéry, 1885",
+      "language": "de",
+      "url": "https://archive.org/details/dastrkenvolkin00vmuoft",
+      "text_url": "https://archive.org/download/dastrkenvolkin00vmuoft/dastrkenvolkin00vmuoft_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Zentralasiatische Überlieferung",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Centralasiatisk tradition",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Tradition d’Asie centrale",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Centrinės Azijos tradicija",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Tradición de Asia central",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "radloff.proben.3.1870",
+      "author": "Kazakh song (collected by Wilhelm Radloff)",
+      "title": "Proben der Volkslitteratur der türkischen Stämme Süd-Sibiriens, III. Theil",
+      "tradition": "Central Asian tradition",
+      "edition": "Übersetzt von Wilhelm Radloff, 1870",
+      "language": "de",
+      "url": "https://archive.org/details/probendervolksl01radlgoog",
+      "text_url": "https://archive.org/download/probendervolksl01radlgoog/probendervolksl01radlgoog_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Zentralasiatische Überlieferung",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Centralasiatisk tradition",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Tradition d’Asie centrale",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Centrinės Azijos tradicija",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Tradición de Asia central",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "radloff.proben.5.1885",
+      "author": "Manas (Kyrgyz epic, collected by Wilhelm Radloff)",
+      "title": "Proben der Volkslitteratur der nördlichen türkischen Stämme, V. Theil",
+      "tradition": "Central Asian tradition",
+      "edition": "Übersetzt von Wilhelm Radloff, 1885",
+      "language": "de",
+      "url": "https://archive.org/details/probendervolksl07radlgoog",
+      "text_url": "https://archive.org/download/probendervolksl07radlgoog/probendervolksl07radlgoog_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Zentralasiatische Überlieferung",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Centralasiatisk tradition",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Tradition d’Asie centrale",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Centrinės Azijos tradicija",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Tradición de Asia central",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "vambery.machdumkuli.1879",
+      "author": "Magtymguly",
+      "title": "Die Sprache der Turkomanen und der Diwan Machdumkuli’s",
+      "tradition": "Central Asian tradition",
+      "edition": "Übersetzt von Hermann Vámbéry, Zeitschrift der Deutschen Morgenländischen Gesellschaft 33, 1879",
+      "language": "de",
+      "url": "https://archive.org/details/zeitschriftderde0033gesc",
+      "text_url": "https://archive.org/download/zeitschriftderde0033gesc/zeitschriftderde0033gesc_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Zentralasiatische Überlieferung",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Centralasiatisk tradition",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Tradition d’Asie centrale",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Centrinės Azijos tradicija",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Tradición de Asia central",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "ohsson.mongols.1834",
+      "author": "Genghis Khan",
+      "title": "Histoire des Mongols, tome I",
+      "tradition": "Mongol tradition",
+      "edition": "C. d’Ohsson, 1834",
+      "language": "fr",
+      "url": "https://archive.org/details/histoiredesmongo01ohss",
+      "text_url": "https://archive.org/download/histoiredesmongo01ohss/histoiredesmongo01ohss_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Mongolische Überlieferung",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Mongolisk tradition",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Tradition mongole",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Mongolų tradicija",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Tradición mongola",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "cadiere.annamite.1915",
+      "author": "Vietnamese proverb (recorded by Léopold Cadière)",
+      "title": "Anthropologie populaire annamite",
+      "tradition": "Southeast Asian proverbs",
+      "edition": "Bulletin de l’École française d’Extrême-Orient XV, 1915",
+      "language": "fr",
+      "url": "https://archive.org/details/dli.ministry.10707",
+      "text_url": "https://archive.org/download/dli.ministry.10707/32048_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Sprichwörter Südostasiens",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Sydostasiatiska ordspråk",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Proverbes d’Asie du Sud-Est",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Pietryčių Azijos patarlės",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Proverbios del Sudeste Asiático",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "pannetier.cambodge.1915",
+      "author": "Cambodian proverb (collected by Adrien Pannetier)",
+      "title": "Sentences et proverbes cambodgiens",
+      "tradition": "Southeast Asian proverbs",
+      "edition": "Bulletin de l’École française d’Extrême-Orient XV, 1915",
+      "language": "fr",
+      "url": "https://archive.org/details/in.ernet.dli.2015.56486",
+      "text_url": "https://archive.org/download/in.ernet.dli.2015.56486/2015.56486.Bulletin-De-Lecole-Francaise-Dextreme-Orient-Tome15_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Sprichwörter Südostasiens",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Sydostasiatiska ordspråk",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Proverbes d’Asie du Sud-Est",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Pietryčių Azijos patarlės",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Proverbios del Sudeste Asiático",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "pannetier.cambodge.1915.b",
+      "author": "Cambodian proverb (collected by Adrien Pannetier)",
+      "title": "Sentences et proverbes cambodgiens",
+      "tradition": "Southeast Asian proverbs",
+      "edition": "Bulletin de l’École française d’Extrême-Orient XV, 1915",
+      "language": "fr",
+      "url": "https://archive.org/details/dli.ministry.10707",
+      "text_url": "https://archive.org/download/dli.ministry.10707/32048_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Sprichwörter Südostasiens",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Sydostasiatiska ordspråk",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Proverbes d’Asie du Sud-Est",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Pietryčių Azijos patarlės",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Proverbios del Sudeste Asiático",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "finot.laos.1917",
+      "author": "Lao maxim (recorded by Louis Finot)",
+      "title": "Recherches sur la littérature laotienne",
+      "tradition": "Southeast Asian proverbs",
+      "edition": "Bulletin de l’École française d’Extrême-Orient XVII, 1917",
+      "language": "fr",
+      "url": "https://archive.org/details/in.gov.ignca.32050",
+      "text_url": "https://archive.org/download/in.gov.ignca.32050/32050_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Sprichwörter Südostasiens",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Sydostasiatiska ordspråk",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Proverbes d’Asie du Sud-Est",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Pietryčių Azijos patarlės",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Proverbios del Sudeste Asiático",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "id": "cadiere.speak",
+      "theme": "simplicity",
+      "work": "cadiere.annamite.1915",
+      "locator": "Anthropologie populaire annamite",
+      "original": "vi",
+      "origin": [
+        "VN"
+      ],
+      "versions": {
+        "en": {
+          "text": "Speaking well is better than speaking much.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "de": {
+          "text": "Gut reden ist besser als viel reden.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Att tala väl är bättre än att tala mycket.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Parler bien vaut mieux que beaucoup parler",
+          "source": "cadiere.annamite.1915"
+        },
+        "lt": {
+          "text": "Gerai kalbėti geriau nei daug kalbėti.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Hablar bien vale más que hablar mucho.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "finot.lotus",
+      "theme": "self_respect",
+      "work": "finot.laos.1917",
+      "locator": "Suphasit, Luang Prabang manuscripts",
+      "original": "lo",
+      "origin": [
+        "LA"
+      ],
+      "versions": {
+        "en": {
+          "text": "However much lotuses are born in the mud, the fish caress them and dwell among them as friends.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "de": {
+          "text": "Mögen die Lotusblumen auch im Schlamm geboren werden: die Fische liebkosen sie und verweilen als Freunde unter ihnen.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Hur mycket lotusblommorna än föds i dyn, smeker fiskarna dem och dröjer bland dem som vänner.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Les lotus ont beau naitre dans la boue: les poissons les caressent et séjournent parmi eux en amis.",
+          "source": "finot.laos.1917"
+        },
+        "lt": {
+          "text": "Nors lotosai gimsta purve, žuvys juos glamonėja ir gyvena tarp jų kaip draugai.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Por mucho que los lotos nazcan en el barro, los peces los acarician y moran entre ellos como amigos.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "ibnmajid.learn",
+      "theme": "learning",
+      "work": "ferrand.ibnmajid.1928",
+      "locator": "Tome III, “Le mu‘allim”",
+      "original": "ar",
+      "origin": [
+        "AE"
+      ],
+      "versions": {
+        "en": {
+          "text": "Know, O you who wish to learn, that the sailor must know many things. Understand them.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "de": {
+          "text": "Wisse, o du, der du lernen willst, dass der Seefahrer vieles wissen muss. Begreife es.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Vet, du som vill lära dig, att sjömannen måste veta många ting. Förstå dem.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Sache, ô toi qui veux t'instruire, que le marin doit savoir beaucoup de choses. Comprends-les.",
+          "source": "ferrand.ibnmajid.1928"
+        },
+        "lt": {
+          "text": "Žinok, tu, kuris nori mokytis, kad jūreivis turi žinoti daug dalykų. Suprask juos.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Sabe, oh tú que quieres instruirte, que el marino debe saber muchas cosas. Compréndelas.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "machdumkuli.intent",
+      "theme": "kindness",
+      "work": "vambery.machdumkuli.1879",
+      "locator": "Diwan",
+      "original": "tk",
+      "origin": [
+        "TM"
+      ],
+      "versions": {
+        "en": {
+          "text": "Even if you cannot do any good,\nthe good intention you hold within is still praiseworthy.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "de": {
+          "text": "Wenn du auch nichts Gutes thun kannst, So ist doch die gute Absicht, die du im Innern hegst, löblich.",
+          "source": "vambery.machdumkuli.1879"
+        },
+        "sv": {
+          "text": "Även om du inte kan göra något gott\när den goda avsikt du bär inom dig ändå lovvärd.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Même si tu ne peux faire aucun bien,\nla bonne intention que tu nourris en toi est pourtant louable.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Net jei negali padaryti nieko gero,\ngeras ketinimas, kurį puoselėji viduje, vis tiek girtinas.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "Aunque no puedas hacer ningún bien,\nla buena intención que guardas dentro es, aun así, loable.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "machdumkuli.roses",
+      "theme": "patience",
+      "work": "vambery.machdumkuli.1879",
+      "locator": "Diwan",
+      "original": "tk",
+      "origin": [
+        "TM"
+      ],
+      "versions": {
+        "en": {
+          "text": "Give yourself over to God’s ruling and ordering,\nfor patience brings roses, though not so quickly.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "de": {
+          "text": "Ueberlasse dich Gottes Schalten und Walten, Denn Geduld bringt Rosen, wenngleich nicht so schnell.",
+          "source": "vambery.machdumkuli.1879"
+        },
+        "sv": {
+          "text": "Överlämna dig åt Guds styre och skick,\nty tålamod bär rosor, fast inte så snabbt.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Abandonne-toi à la volonté et à la conduite de Dieu,\ncar la patience apporte des roses, quoique pas si vite.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Atsiduok Dievo valdžiai ir tvarkai,\nnes kantrybė atneša rožių, nors ir ne taip greitai.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "Entrégate al gobierno y disposición de Dios,\npues la paciencia trae rosas, aunque no tan deprisa.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "nimr.praised",
+      "theme": "acceptance",
+      "work": "spoer.nimr.1923",
+      "locator": "Five Poems by Nimr ibn ʻAdwan",
+      "original": "ar",
+      "origin": [
+        "JO"
+      ],
+      "versions": {
+        "en": {
+          "text": "Praised be He who has done so to us, be He praised! Neither well-being has remained with us, nor has evil continued.",
+          "source": "spoer.nimr.1923"
+        },
+        "de": {
+          "text": "Gepriesen sei Er, der uns so getan hat, Er sei gepriesen! Weder ist das Wohlergehen bei uns geblieben, noch hat das Übel angedauert.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Prisad vare Han som har gjort så med oss, Han vare prisad! Varken har välgången stannat hos oss eller det onda bestått.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Loué soit Celui qui nous a fait ainsi, qu’Il soit loué ! Ni le bien-être n’est resté avec nous, ni le mal n’a duré.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Tebūna pagirtas Tas, kuris mums taip padarė, tebūna Jis pagirtas! Nei gerovė pas mus neišliko, nei blogis nepasiliko.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "¡Alabado sea Aquel que nos ha hecho así, alabado sea! Ni el bienestar se ha quedado con nosotros, ni el mal ha perdurado.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "ohsson.genghis.ten",
+      "theme": "purpose",
+      "work": "ohsson.mongols.1834",
+      "locator": "Livre I, chapitre X",
+      "original": "xng",
+      "origin": [
+        "MN"
+      ],
+      "versions": {
+        "en": {
+          "text": "He said that whoever commanded his ten men well deserved to be entrusted with a thousand.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "de": {
+          "text": "Er sagte, wer seine zehn Männer gut führe, verdiene, dass man ihm tausend anvertraue.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Han sade att den som väl förde befäl över sina tio man förtjänade att anförtros tusen.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Il disait que celui qui commandait bien ses dix hommes, méritait qu'on lui en confiât mille.",
+          "source": "ohsson.mongols.1834"
+        },
+        "lt": {
+          "text": "Jis sakė, kad tas, kas gerai vadovauja savo dešimčiai vyrų, nusipelno, kad jam patikėtų tūkstantį.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Decía que quien mandaba bien a sus diez hombres merecía que se le confiaran mil.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "palgrave.pearl",
+      "theme": "simplicity",
+      "work": "palgrave.arabia.1865",
+      "locator": "Volume II, chapter XIV, Bahreyn and Katar",
+      "original": "ar",
+      "origin": [
+        "QA"
+      ],
+      "versions": {
+        "en": {
+          "text": "We are all from the highest to the lowest slaves of one master, Pearl",
+          "source": "palgrave.arabia.1865"
+        },
+        "de": {
+          "text": "Wir alle, vom Höchsten bis zum Niedrigsten, sind Sklaven eines einzigen Herrn: der Perle.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Vi är alla, från den högste till den lägste, slavar under en enda herre: Pärlan.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Nous sommes tous, du plus haut au plus bas, esclaves d’un seul maître : la Perle.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Mes visi, nuo aukščiausio iki žemiausio, esame vieno šeimininko vergai – Perlo.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Todos, desde el más alto hasta el más bajo, somos esclavos de un solo amo: la Perla.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "pannetier.effort",
+      "theme": "perseverance",
+      "work": "pannetier.cambodge.1915.b",
+      "locator": "No. 15",
+      "original": "km",
+      "origin": [
+        "KH"
+      ],
+      "versions": {
+        "en": {
+          "text": "You want to eat: take vegetables; you want to enjoy: take pains.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "de": {
+          "text": "Willst du essen, nimm Gemüse; willst du genießen, gib dir Mühe.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Vill du äta, ta grönsaker; vill du njuta, gör dig besvär.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Tu veux manger, prends des légumes : tu veux jouir, prends de la peine.",
+          "source": "pannetier.cambodge.1915.b"
+        },
+        "lt": {
+          "text": "Nori valgyti – imk daržovių; nori džiaugtis – pasistenk.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "¿Quieres comer?, toma verduras; ¿quieres gozar?, toma trabajo.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "pannetier.fingers",
+      "theme": "perseverance",
+      "work": "pannetier.cambodge.1915",
+      "locator": "No. 38",
+      "original": "km",
+      "origin": [
+        "KH"
+      ],
+      "versions": {
+        "en": {
+          "text": "Busy fingers, full belly.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "de": {
+          "text": "Fleißige Finger, voller Bauch.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Flitiga fingrar, full mage.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Doigts actifs, ventre plein.",
+          "source": "pannetier.cambodge.1915"
+        },
+        "lt": {
+          "text": "Darbštūs pirštai – pilnas pilvas.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Dedos activos, vientre lleno.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "radloff.kazakh.patience",
+      "theme": "patience",
+      "work": "radloff.proben.3.1870",
+      "locator": "Bos Dshigit",
+      "original": "kk",
+      "origin": [
+        "KZ"
+      ],
+      "versions": {
+        "en": {
+          "text": "Without patience nothing is completed,\nbefore its time your wish is not fulfilled,\nby lamenting your grief does not fade,\ntherefore you must be patient.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "de": {
+          "text": "Ohne Geduld wird nichts vollendet, Vor der Zeit erfüllt sich nicht deine Bitte, Durch das Jammern schwindet nicht deine Trauer, Daher musst du dich gedulden.",
+          "source": "radloff.proben.3.1870"
+        },
+        "sv": {
+          "text": "Utan tålamod fullbordas ingenting,\nföre sin tid uppfylls inte din bön,\ngenom klagan försvinner inte din sorg,\ndärför måste du ha tålamod.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Sans patience rien ne s’achève,\navant le temps ta prière ne s’exauce pas,\nen te lamentant ton chagrin ne s’efface pas,\naussi dois-tu patienter.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Be kantrybės niekas neužbaigiama,\nprieš laiką tavo prašymas neišsipildo,\ndejuojant tavo sielvartas neišnyksta,\ntodėl turi būti kantrus.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "Sin paciencia nada se completa,\nantes de su tiempo no se cumple tu ruego,\ncon lamentos no se desvanece tu pena,\npor eso debes tener paciencia.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "radloff.manas.friends",
+      "theme": "friendship",
+      "work": "radloff.proben.5.1885",
+      "locator": "Manas, line 1908",
+      "original": "ky",
+      "origin": [
+        "KG"
+      ],
+      "versions": {
+        "en": {
+          "text": "Friends have one soul!",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "de": {
+          "text": "Freunde haben eine Seele!",
+          "source": "radloff.proben.5.1885"
+        },
+        "sv": {
+          "text": "Vänner har en själ!",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Les amis ont une seule âme !",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Draugai turi vieną sielą!",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "¡Los amigos tienen una sola alma!",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "vambery.kazakh.gift",
+      "theme": "generosity",
+      "work": "vambery.turkenvolk.1885",
+      "locator": "Chapter II, Central Asian Turks",
+      "original": "kk",
+      "origin": [
+        "KZ"
+      ],
+      "versions": {
+        "en": {
+          "text": "Instead of a promise as big as a mountain,\nrather give a gift as big as a finger.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "de": {
+          "text": "Anstatt ein Versprechen, so gross wie ein Berg, zu geben, Gib lieber eine Gabe, so gross wie ein Finger.",
+          "source": "vambery.turkenvolk.1885"
+        },
+        "sv": {
+          "text": "I stället för ett löfte, stort som ett berg,\nge hellre en gåva, stor som ett finger.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Au lieu d’une promesse grande comme une montagne,\ndonne plutôt un présent grand comme un doigt.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Užuot davęs pažadą didumo kaip kalnas,\ngeriau duok dovaną didumo kaip pirštas.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "En lugar de una promesa tan grande como una montaña,\nda mejor un regalo tan grande como un dedo.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    }
+  ]
+}

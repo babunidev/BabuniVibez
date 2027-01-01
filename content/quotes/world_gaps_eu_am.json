@@ -1,0 +1,937 @@
+{
+  "sources": [
+    {
+      "id": "krauss.sudslaven.1885",
+      "author": "Herzegovinian proverb (collected by Friedrich S. Krauss)",
+      "title": "Sitte und Brauch der Südslaven",
+      "tradition": "European tradition",
+      "edition": "Friedrich S. Krauss, 1885",
+      "language": "de",
+      "url": "https://archive.org/details/sitteundbrauchde00krau",
+      "text_url": "https://archive.org/download/sitteundbrauchde00krau/sitteundbrauchde00krau_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Europäische Überlieferung",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Europeisk tradition",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Tradition européenne",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Europos tradicija",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Tradición europea",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "kantemir.moldau.1771",
+      "author": "Dimitrie Cantemir, Prince of Moldavia",
+      "title": "Beschreibung der Moldau",
+      "tradition": "European tradition",
+      "edition": "German translation, 1771",
+      "language": "de",
+      "url": "https://archive.org/details/11428968bsb",
+      "text_url": "https://archive.org/download/11428968bsb/11428968bsb_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Europäische Überlieferung",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Europeisk tradition",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Tradition européenne",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Europos tradicija",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Tradición europea",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "gangler.lexicon.1847",
+      "author": "Luxembourgish proverb (collected by J.-F. Gangler)",
+      "title": "Lexicon der Luxemburger Umgangssprache",
+      "tradition": "European tradition",
+      "edition": "J.-F. Gangler, 1847",
+      "language": "fr",
+      "url": "https://archive.org/details/bub_gb_SNhIAAAAcAAJ",
+      "text_url": "https://archive.org/download/bub_gb_SNhIAAAAcAAJ/bub_gb_SNhIAAAAcAAJ_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Europäische Überlieferung",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Europeisk tradition",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Tradition européenne",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Europos tradicija",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Tradición europea",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "kaiser.liechtenstein.1847",
+      "author": "Peter Kaiser",
+      "title": "Geschichte des Fürstenthums Liechtenstein",
+      "tradition": "European tradition",
+      "edition": "Peter Kaiser, 1847",
+      "language": "de",
+      "url": "https://archive.org/details/10019871bsb",
+      "text_url": "https://archive.org/download/10019871bsb/10019871bsb_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Europäische Überlieferung",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Europeisk tradition",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Tradition européenne",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Europos tradicija",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Tradición europea",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "eyre.pyrenees.1865",
+      "author": "Saying of the Andorrans (recorded by Mary Eyre)",
+      "title": "Over the Pyrenees into Spain",
+      "tradition": "European tradition",
+      "edition": "Mary Eyre, 1865",
+      "language": "en",
+      "url": "https://archive.org/details/overpyreneesinto00eyre",
+      "text_url": "https://archive.org/download/overpyreneesinto00eyre/overpyreneesinto00eyre_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Europäische Überlieferung",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Europeisk tradition",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Tradition européenne",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Europos tradicija",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Tradición europea",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "albert.navigateur.1889",
+      "author": "Albert I, Prince of Monaco",
+      "title": "La Carrière d’un navigateur",
+      "tradition": "European tradition",
+      "edition": "Revue des Deux Mondes, tome 93, 1889; Wikisource transcription",
+      "language": "fr",
+      "url": "https://fr.wikisource.org/wiki/La_Carri%C3%A8re_d%E2%80%99un_navigateur,_premier_%C3%A9quipage",
+      "text_url": "https://fr.wikisource.org/w/index.php?title=Page:Revue_des_Deux_Mondes_-_1889_-_tome_93.djvu/776&action=raw",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Europäische Überlieferung",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Europeisk tradition",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Tradition européenne",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Europos tradicija",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Tradición europea",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "leo13.encyclicals.1903",
+      "author": "Pope Leo XIII",
+      "title": "The Great Encyclical Letters of Pope Leo XIII",
+      "tradition": "Christian tradition",
+      "edition": "Benziger Brothers, 1903",
+      "language": "en",
+      "url": "https://archive.org/details/greatencyclicall00cathuoft",
+      "text_url": "https://archive.org/download/greatencyclicall00cathuoft/greatencyclicall00cathuoft_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Christliche Überlieferung",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Kristen tradition",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Tradition chrétienne",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Krikščioniškoji tradicija",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Tradición cristiana",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "duringsfeld.sprichwort.1863",
+      "author": "Sranan proverb (collected by Ida and Otto von Düringsfeld)",
+      "title": "Das Sprichwort als Kosmopolit, erster Band",
+      "tradition": "Caribbean proverbs",
+      "edition": "Ida und Otto von Reinsberg-Düringsfeld, 1863",
+      "language": "de",
+      "url": "https://archive.org/details/10576025bsb",
+      "text_url": "https://archive.org/download/10576025bsb/10576025bsb_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Karibische Sprichwörter",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Karibiska ordspråk",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Proverbes des Caraïbes",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Karibų patarlės",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Proverbios del Caribe",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "zamudio.poetas.1908",
+      "author": "Adela Zamudio",
+      "title": "Poetas bolivianos",
+      "tradition": "Latin American literature",
+      "edition": "Paris, 1908",
+      "language": "es",
+      "url": "https://archive.org/details/poetasboliviano00finogoog",
+      "text_url": "https://archive.org/download/poetasboliviano00finogoog/poetasboliviano00finogoog_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Lateinamerikanische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Latinamerikansk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature latino-américaine",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Lotynų Amerikos literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura latinoamericana",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "popolvuh.brasseur.1861",
+      "author": "Popol Vuh",
+      "title": "Popol Vuh: le livre sacré et les mythes de l’antiquité américaine",
+      "tradition": "Maya literature",
+      "edition": "Traduit par Charles Étienne Brasseur de Bourbourg, 1861",
+      "language": "fr",
+      "url": "https://archive.org/details/popolvuhlelivres00bras",
+      "text_url": "https://archive.org/download/popolvuhlelivres00bras/popolvuhlelivres00bras_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Maya-Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Mayalitteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature maya",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Majų literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura maya",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "chapman.barbadoes.1833",
+      "author": "M. J. Chapman",
+      "title": "Barbadoes, and Other Poems",
+      "tradition": "Caribbean poetry",
+      "edition": "1833",
+      "language": "en",
+      "url": "https://archive.org/details/barbadoesotherpo00chap",
+      "text_url": "https://archive.org/download/barbadoesotherpo00chap/barbadoesotherpo00chap_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Karibische Dichtung",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Karibisk poesi",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Poésie des Caraïbes",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Karibų poezija",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Poesía del Caribe",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "hamilton.federalist.1787",
+      "author": "Alexander Hamilton",
+      "title": "The Federalist, No. 1",
+      "tradition": "American political thought",
+      "edition": "1787",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/1404",
+      "text_url": "https://www.gutenberg.org/cache/epub/1404/pg1404.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Amerikanisches politisches Denken",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Amerikanskt politiskt tänkande",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Pensée politique américaine",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Amerikos politinė mintis",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Pensamiento político estadounidense",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "id": "albert.genius",
+      "theme": "curiosity",
+      "work": "albert.navigateur.1889",
+      "locator": "Revue des Deux Mondes 1889, p. 776",
+      "original": "fr",
+      "origin": [
+        "MC"
+      ],
+      "versions": {
+        "en": {
+          "text": "To want to halt human genius at one point, launched towards unknown limits, is to obey a chimera that leads nowhere.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "de": {
+          "text": "Den menschlichen Geist, der unbekannten Grenzen entgegenstrebt, an einem Punkt aufhalten zu wollen, heißt einem Hirngespinst folgen, das zu nichts führt.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Att vilja hejda den mänskliga snillet på en punkt, när det är på väg mot okända gränser, är att lyda en chimär som inte leder någonstans.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Vouloir arrêter sur un point le génie humain lancé vers des limites inconnues, c’est obéir à une chimère qui ne conduit à rien.",
+          "source": "albert.navigateur.1889"
+        },
+        "lt": {
+          "text": "Norėti sustabdyti žmogaus genijų viename taške, kai jis veržiasi link nežinomų ribų, reiškia paklusti chimerai, kuri niekur neveda.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Querer detener en un punto el genio humano, lanzado hacia límites desconocidos, es obedecer a una quimera que no conduce a nada.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "chapman.beauty",
+      "theme": "wonder",
+      "work": "chapman.barbadoes.1833",
+      "locator": "“Barbadoes”, p. 52",
+      "original": "en",
+      "origin": [
+        "BB"
+      ],
+      "versions": {
+        "en": {
+          "text": "Beauty is love! each creature in its kind\nSees fair proportion with its being twined;\nAnd pants for fellowship with what it sees,\nAnd yields to its o'ermastering sympathies.",
+          "source": "chapman.barbadoes.1833"
+        },
+        "de": {
+          "text": "Schönheit ist Liebe! Jedes Geschöpf in seiner Art\nsieht schönes Ebenmaß mit seinem Wesen verflochten;\nund sehnt sich nach Gemeinschaft mit dem, was es sieht,\nund gibt sich seinen übermächtigen Neigungen hin.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Skönhet är kärlek! Varje varelse på sitt sätt\nser skön proportion sammanflätad med sitt väsen;\noch längtar efter gemenskap med det den ser,\noch ger efter för sina övermäktiga sympatier.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "La beauté est amour ! chaque créature en son genre\nvoit la belle proportion mêlée à son être ;\net aspire à s’unir à ce qu’elle voit,\net cède à ses sympathies souveraines.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Grožis – tai meilė! Kiekvienas kūrinys savaip\nmato darnias proporcijas, susipynusias su jo esybe;\nir trokšta bendrystės su tuo, ką mato,\nir pasiduoda savo galingoms simpatijoms.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "¡La belleza es amor! Cada criatura a su manera\nve la bella proporción entrelazada con su ser;\ny anhela comunión con lo que ve,\ny se rinde a sus simpatías avasalladoras.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "duringsfeld.sranan.meet",
+      "theme": "connection",
+      "work": "duringsfeld.sprichwort.1863",
+      "locator": "Volume I, Negro-English",
+      "original": "srn",
+      "origin": [
+        "SR"
+      ],
+      "versions": {
+        "en": {
+          "text": "Mountain and mountain do not come together, but person and person do come together.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "de": {
+          "text": "Berg und Berg kommen nicht zusammen, aber Mensch und Mensch kommen zusammen.",
+          "source": "duringsfeld.sprichwort.1863"
+        },
+        "sv": {
+          "text": "Berg och berg möts inte, men människa och människa möts.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Montagne et montagne ne se rencontrent pas, mais homme et homme se rencontrent.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Kalnas su kalnu nesusitinka, o žmogus su žmogumi susitinka.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "Monte y monte no se juntan, pero hombre y hombre sí se juntan.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "eyre.andorra.dance",
+      "theme": "joy",
+      "work": "eyre.pyrenees.1865",
+      "locator": "Pp. 118–119",
+      "original": "ca",
+      "origin": [
+        "AD"
+      ],
+      "versions": {
+        "en": {
+          "text": "Our wives danced, and they were virtuous; our daughters shall dance also.",
+          "source": "eyre.pyrenees.1865"
+        },
+        "de": {
+          "text": "Unsere Frauen tanzten, und sie waren tugendhaft; auch unsere Töchter sollen tanzen.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Våra hustrur dansade, och de var dygdiga; våra döttrar ska också dansa.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Nos femmes dansaient, et elles étaient vertueuses ; nos filles danseront aussi.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Mūsų žmonos šoko, ir jos buvo doros; šoks ir mūsų dukterys.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Nuestras mujeres bailaron, y eran virtuosas; nuestras hijas bailarán también.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "gangler.drop",
+      "theme": "perseverance",
+      "work": "gangler.lexicon.1847",
+      "locator": "Entry “Dröps”",
+      "original": "lb",
+      "origin": [
+        "LU"
+      ],
+      "versions": {
+        "en": {
+          "text": "The drop of water hollows the stone.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "de": {
+          "text": "Der Wassertropfen höhlt den Stein.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Vattendroppen urholkar stenen.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "la goutte d'eau cave la pierre.",
+          "source": "gangler.lexicon.1847"
+        },
+        "lt": {
+          "text": "Vandens lašas pratašo akmenį.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "La gota de agua horada la piedra.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "gangler.mountains",
+      "theme": "connection",
+      "work": "gangler.lexicon.1847",
+      "locator": "Entry “Biereg”",
+      "original": "lb",
+      "origin": [
+        "LU"
+      ],
+      "versions": {
+        "en": {
+          "text": "Mountains do not meet, but people meet.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "de": {
+          "text": "Die Berge begegnen sich nicht, aber die Menschen begegnen sich.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Bergen möts inte, men människorna möts.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "les montagnes ne se rencontrent pas, mais les hommes se rencontrent",
+          "source": "gangler.lexicon.1847"
+        },
+        "lt": {
+          "text": "Kalnai nesusitinka, bet žmonės susitinka.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Las montañas no se encuentran, pero los hombres sí se encuentran.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "hamilton.federalist.bias",
+      "theme": "humility",
+      "work": "hamilton.federalist.1787",
+      "locator": "Federalist No. 1",
+      "original": "en",
+      "origin": [
+        "KN",
+        "US"
+      ],
+      "versions": {
+        "en": {
+          "text": "So numerous indeed and so powerful are the causes which serve to give a false bias to the judgment, that we, upon many occasions, see wise and good men on the wrong as well as on the right side of questions of the first magnitude to society.",
+          "source": "hamilton.federalist.1787"
+        },
+        "de": {
+          "text": "So zahlreich und so mächtig sind die Ursachen, die dem Urteil eine falsche Neigung geben, dass wir bei vielen Gelegenheiten weise und gute Menschen auf der falschen wie auf der richtigen Seite von Fragen sehen, die für die Gesellschaft von höchster Bedeutung sind.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Så talrika och så mäktiga är de orsaker som ger omdömet en falsk slagsida, att vi vid många tillfällen ser visa och goda människor på den felaktiga såväl som på den riktiga sidan i frågor av största vikt för samhället.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Si nombreuses et si puissantes sont les causes qui faussent le jugement que nous voyons, en bien des occasions, des hommes sages et bons du mauvais comme du bon côté de questions de la plus haute importance pour la société.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Tokios gausios ir galingos yra priežastys, iškreipiančios sprendimą, kad daugeliu atvejų matome išmintingus ir gerus žmones tiek klaidingoje, tiek teisingoje pusėje, sprendžiant visuomenei svarbiausius klausimus.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Tan numerosas y tan poderosas son las causas que tuercen el juicio que, en muchas ocasiones, vemos a hombres sabios y buenos tanto del lado equivocado como del acertado en cuestiones de primera importancia para la sociedad.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "kaiser.poor",
+      "theme": "compassion",
+      "work": "kaiser.liechtenstein.1847",
+      "locator": "Summary of the old Vaduz and Schellenberg law",
+      "original": "de",
+      "origin": [
+        "LI"
+      ],
+      "versions": {
+        "en": {
+          "text": "Every community is urged to take care of the poor and the infirm and to provide for them fittingly, and all are called upon, as their Christian duty, to carry out such a work pleasing to God.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "de": {
+          "text": "Der Armen und Bresthaften sich anzunehmen und sie geziemend zu versorgen, wird jeder Gemeinde empfohlen und alle werden aufgefordert bei Christenpflicht, solchem gottgefälligen Werke nachzukommen.",
+          "source": "kaiser.liechtenstein.1847"
+        },
+        "sv": {
+          "text": "Varje kommun uppmanas att ta sig an de fattiga och sjuka och sörja för dem på tillbörligt sätt, och alla uppmanas, som sin kristna plikt, att utföra ett sådant Gud välbehagligt verk.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Il est recommandé à chaque commune de prendre soin des pauvres et des infirmes et de pourvoir convenablement à leurs besoins, et tous sont invités, par devoir chrétien, à accomplir cette œuvre agréable à Dieu.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Kiekvienai bendruomenei rekomenduojama rūpintis vargšais ir ligoniais bei deramai juos aprūpinti, ir visi raginami, kaip krikščioniška pareiga, atlikti tokį Dievui patinkantį darbą.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "Se encarga a cada comunidad acoger a los pobres y enfermos y proveer a ellos como es debido, y se exhorta a todos, por deber cristiano, a cumplir esta obra grata a Dios.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "kantemir.guest",
+      "theme": "kindness",
+      "work": "kantemir.moldau.1771",
+      "locator": "Description of Moldavia, on hospitality",
+      "original": "la",
+      "origin": [
+        "MD",
+        "RO"
+      ],
+      "versions": {
+        "en": {
+          "text": "They receive the newcomer with a cheerful face, as if he were their brother or kinsman.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "de": {
+          "text": "Den Ankömmling nehmen sie mit fröhlichem Gesichte auf, als wenn er ihr Bruder oder Verwandter wäre.",
+          "source": "kantemir.moldau.1771"
+        },
+        "sv": {
+          "text": "Främlingen tar de emot med glatt ansikte, som om han vore deras bror eller släkting.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Ils accueillent le nouveau venu d’un visage joyeux, comme s’il était leur frère ou leur parent.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Atvykėlį jie priima linksmu veidu, tarsi jis būtų jų brolis ar giminaitis.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "Reciben al recién llegado con rostro alegre, como si fuera su hermano o pariente.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "krauss.herzegovina.guest",
+      "theme": "generosity",
+      "work": "krauss.sudslaven.1885",
+      "locator": "Chapter on hospitality, p. 651",
+      "original": "sh",
+      "origin": [
+        "BA"
+      ],
+      "versions": {
+        "en": {
+          "text": "As long as he stays in my house, he is the same as I am.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "de": {
+          "text": "So lange als er in meinem Hause weilt, ist er dasselbe, was ich bin.",
+          "source": "krauss.sudslaven.1885"
+        },
+        "sv": {
+          "text": "Så länge han stannar i mitt hus är han densamme som jag.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Tant qu’il demeure dans ma maison, il est ce que je suis.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Kol jis gyvena mano namuose, jis yra tas pats, kas ir aš.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "Mientras permanece en mi casa, es lo mismo que yo.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "leo13.help",
+      "theme": "connection",
+      "work": "leo13.encyclicals.1903",
+      "locator": "“Christian Democracy” (Graves de communi, 1901)",
+      "original": "la",
+      "origin": [
+        "VA"
+      ],
+      "versions": {
+        "en": {
+          "text": "No one is so rich that he does not need another's help; no one so poor as not to be useful in some way to his fellow man ; and the disposition to ask assistance from others with confidence, and to grant it with kindness is part of our very nature.",
+          "source": "leo13.encyclicals.1903"
+        },
+        "de": {
+          "text": "Niemand ist so reich, dass er nicht der Hilfe eines anderen bedürfte; niemand so arm, dass er seinem Mitmenschen nicht auf irgendeine Weise nützlich sein könnte; und die Neigung, andere vertrauensvoll um Hilfe zu bitten und sie gütig zu gewähren, gehört zu unserer Natur.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Ingen är så rik att han inte behöver en annans hjälp; ingen så fattig att han inte på något sätt kan vara till nytta för sin medmänniska; och benägenheten att med tillit be andra om hjälp och att med vänlighet ge den hör till vår natur.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Nul n’est si riche qu’il n’ait besoin de l’aide d’autrui ; nul n’est si pauvre qu’il ne puisse être utile de quelque manière à son semblable ; et la disposition à demander avec confiance l’assistance des autres et à l’accorder avec bonté fait partie de notre nature même.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Niekas nėra toks turtingas, kad jam nereikėtų kito pagalbos; niekas nėra toks vargšas, kad negalėtų kaip nors būti naudingas savo artimui; ir polinkis su pasitikėjimu prašyti kitų pagalbos bei maloniai ją teikti yra pačios mūsų prigimties dalis.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Nadie es tan rico que no necesite la ayuda de otro; nadie tan pobre que no pueda ser útil de algún modo a su prójimo; y la disposición a pedir ayuda a los demás con confianza y a concederla con bondad forma parte de nuestra misma naturaleza.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "popolvuh.thanks",
+      "theme": "gratitude",
+      "work": "popolvuh.brasseur.1861",
+      "locator": "Third part, p. 201",
+      "original": "quc",
+      "origin": [
+        "GT"
+      ],
+      "versions": {
+        "en": {
+          "text": "We have received existence, we have received a mouth, a face; we speak, we hear, we think, we walk: we feel and we know equally well what is far and what is near.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "de": {
+          "text": "Wir haben das Dasein empfangen, wir haben einen Mund, ein Gesicht empfangen, wir sprechen, wir hören, wir denken, wir gehen: Wir fühlen und erkennen gleich gut, was fern ist und was nahe ist.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Vi har fått tillvaron, vi har fått en mun, ett ansikte, vi talar, vi hör, vi tänker, vi går: vi känner och vet lika väl det som är fjärran och det som är nära.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Nous avons reçu l'existence, nous avons reçu une bouche, un visage, nous parlons, nous entendons, nous pensons, nous marchons : nous sentons et nous connaissons également bien ce qui est loin et ce qui est rapproché.",
+          "source": "popolvuh.brasseur.1861"
+        },
+        "lt": {
+          "text": "Gavome būtį, gavome burną, veidą, mes kalbame, girdime, mąstome, vaikštome: jaučiame ir vienodai gerai pažįstame tai, kas toli, ir tai, kas arti.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Hemos recibido la existencia, hemos recibido una boca, un rostro, hablamos, oímos, pensamos, caminamos: sentimos y conocemos igualmente bien lo que está lejos y lo que está cerca.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "zamudio.wait",
+      "theme": "patience",
+      "work": "zamudio.poetas.1908",
+      "locator": "Adela Zamudio, “Peregrinando”",
+      "original": "es",
+      "origin": [
+        "BO"
+      ],
+      "versions": {
+        "en": {
+          "text": "Wait, wait:\ndo not judge the story of your life\nbefore you reach the final page.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "de": {
+          "text": "Warte, warte:\nUrteile nicht über die Geschichte deines Lebens,\nbevor du die letzte Seite erreicht hast.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "sv": {
+          "text": "Vänta, vänta:\ndöm inte ditt livs historia\ninnan du har nått den sista sidan.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "fr": {
+          "text": "Attends, attends :\nne juge pas l’histoire de ta vie\navant d’en atteindre la dernière page.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "lt": {
+          "text": "Palauk, palauk:\nnevertink savo gyvenimo istorijos,\nkol nepasiekei paskutinio puslapio.",
+          "ai": "Claude Opus 5.5",
+          "from": "es"
+        },
+        "es": {
+          "text": "Espera, espera:\nNo juzgues de la historia de tu vida\nSin llegar á la página postrera.",
+          "source": "zamudio.poetas.1908"
+        }
+      }
+    }
+  ]
+}

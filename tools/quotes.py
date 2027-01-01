@@ -105,8 +105,11 @@ def check(sources, quotes, themes):
 
 def normalize(text):
     text = unicodedata.normalize('NFKC', html.unescape(text)).replace('\u00ad', '')
+    # Old German print: a small e above a vowel (oͤ) is the umlaut (ö); NFKC already turns ſ into s.
+    text = unicodedata.normalize('NFC', re.sub(r'([aouAOU])\u0364', '\\1\u0308', text))
     # Typography only: quote marks, dash styles, italics underscores and spacing may differ from the edition.
-    text = re.sub(r'[\u2018\u2019\u201a\u201b\u2032`´\u201c\u201d\u201e\u201f\u00ab\u00bb\u2033"]', "'", text)
+    # Quote marks are dropped altogether: old prints repeat them at the start of every quoted line.
+    text = re.sub(r"[\u2018\u2019\u201a\u201b\u2032`´\u201c\u201d\u201e\u201f\u00ab\u00bb\u2033\u2039\u203a\"']", '', text)
     text = re.sub(r'\s*(?:[\u2012-\u2015]|--+)\s*', ' - ', text)
     text = re.sub(r'[\u2010\u2011\u2212]', '-', text)
     text = text.replace('_', '')
@@ -153,7 +156,7 @@ def verify(sources, quotes):
             url = sources[v['source']]['text_url']
             if url not in texts:
                 texts[url] = fetch(url)
-            wording = normalize(v['text']).strip(" .,;:!?'-")
+            wording = normalize(v['text']).strip(" .,;:!?-")
             checked += 1
             if wording not in texts[url]:
                 errors.append(f'{q["file"]}:{q["id"]}.{loc}: not found verbatim in {url}: {v["text"][:80]}')
