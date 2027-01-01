@@ -1,5 +1,5 @@
 import data from './wisdom-data.mjs';
-import {WisdomLibrary,civilDate,validProfile,newSeed,translate,formatQuote} from './engine.mjs';
+import {WisdomLibrary,civilDate,validProfile,newSeed,translate} from './engine.mjs';
 
 const $ = id => document.getElementById(id);
 const key = 'babunivibez.profile.v1';
@@ -84,7 +84,7 @@ function showWelcome(isEdit=false) {
   edit=isEdit; current=null; renderedDay='';
   $('daily').classList.remove('fading'); $('daily').removeAttribute('aria-busy');
   $('today').textContent=''; $('message').textContent='';
-  showField('reflection','');
+  showField('byline','');showField('ai-note','');
   $('details-body').replaceChildren();
   if($('details').open)$('details').close();
   $('details').classList.remove('closing');
@@ -112,8 +112,9 @@ async function renderDaily(note='') {
     if(document.documentElement.lang!==locale)applyLanguage();
     current=message; renderedDay=day;
     $('today').textContent=new Intl.DateTimeFormat(locale,{dateStyle:'full'}).format(new Date());
-    $('message').textContent=message.quote?formatQuote(message.quote,locale):message.text;
-    showField('reflection',message.reflection);
+    $('message').textContent=message.text;
+    showField('byline',byline(message));
+    showField('ai-note',message.ai?t('AI translation'):'');
     box.hidden=false; box.classList.remove('fading'); box.removeAttribute('aria-busy'); status(note);
     if(reminder?.on)stashNotes();
     prepareCard(message);
@@ -124,21 +125,29 @@ async function renderDaily(note='') {
     }
   } finally { clearTimeout(slow); }
 }
-function showDetails(title,sources,locator='') {
+// Source texts may carry their own translations (tradition, edition, rights) in the library.
+const field=(s,key)=>s.i18n?.[locale]?.[key]??t(s[key]);
+const byline=message=>'— '+field(message.source,'author');
+function showDetails(title,sources,message=null) {
   $('details-title').textContent=t(title);
   $('details-body').replaceChildren();
   for(const s of sources){
     const article=document.createElement('article');
     const heading=document.createElement('h3');
-    heading.textContent=t(s.title);
+    heading.textContent=field(s,'title');
     article.append(heading);
-    for(const text of [t(s.author),t(s.tradition),t(s.edition),t(current?.source && s.id!==current.source.id?'':locator),t(s.rights),s.url, ...(t(s.title)!==s.title?[t('Original source title')+': '+s.title]:[])]){
+    const here=message&&s.id===message.source.id;
+    for(const text of [field(s,'author'),field(s,'tradition'),field(s,'edition'),here?message.locator:'',field(s,'rights'),s.url,
+      ...(field(s,'title')!==s.title?[t('Original source title')+': '+s.title]:[])]){
       if(!text)continue;
       const p=document.createElement('p'); p.textContent=text; article.append(p);
     }
-    if(current?.translatedQuote && title==='Source' && current.source?.id===s.id){
-      const p=document.createElement('p');p.textContent=t('Translated from the recorded English edition by BabuniVibez / ChatGPT.');article.append(p);
-      const original=document.createElement('p');original.textContent=t('Recorded source wording')+': ';const wording=document.createElement('span');wording.lang='en';wording.textContent=data.texts.find(r=>r.id===current.ids[0]).text;original.append(wording);article.append(original);
+    if(here&&message.wording&&message.wording.id!==s.id){
+      const p=document.createElement('p');p.textContent=t('Translation used')+': '+[field(message.wording,'author'),field(message.wording,'edition'),message.wording.url].filter(Boolean).join(' · ');article.append(p);
+    }
+    if(here&&message.ai){
+      const p=document.createElement('p');p.textContent=t('AI translation ({model}) of this wording:').replace('{model}',message.ai)+' ';
+      const wording=document.createElement('span');wording.lang=message.from.locale;wording.textContent=message.from.text;p.append(wording);article.append(p);
     }
     $('details-body').append(article);
   }
@@ -173,9 +182,7 @@ function notes(write){
   });
 }
 function notificationText(message){
-  if(!message.quote)return message.text;
-  // Quotes: only the original words and their author; the reflection stays in the app.
-  return formatQuote(message.quote,locale)+(message.source?' — '+t(message.source.author):'');
+  return message.text+' '+byline(message);
 }
 async function stashNotes(){
   if(!profile||!pushSupported())return;
@@ -325,11 +332,7 @@ $('erase').addEventListener('click',()=>{
 // plus an image card in the app's look where the share target accepts images.
 const APP_URL='https://vibez.babuni.dev/';
 let card=null, cardToken=0;
-function attribution(message){
-  if(!message.source)return '';
-  return (message.quote?'\n— ':'\n'+t('Inspired by')+' ')+t(message.source.author)+
-    (message.translatedQuote?'\n'+t('Translated from the recorded English edition by BabuniVibez / ChatGPT.'):'');
-}
+const attribution=message=>'\n'+byline(message)+(message.ai?'\n'+t('AI translation'):'');
 const shareText=message=>message.text+attribution(message)+'\n\n'+t('Your own daily thought:')+' '+APP_URL;
 function wrapLines(ctx,text,width){
   const lines=[];
@@ -356,25 +359,19 @@ function drawCard(message){
   ctx.save();ctx.translate(W/2,270);ctx.strokeStyle='#506246';ctx.lineWidth=9;ctx.lineCap='round';
   for(let i=0;i<4;i++){ctx.rotate(Math.PI/4);ctx.beginPath();ctx.moveTo(-50,0);ctx.lineTo(50,0);ctx.stroke();}
   ctx.restore();
-  const main=message.quote?formatQuote(message.quote,locale):message.text;
-  const byline=message.quote&&message.source?'— '+t(message.source.author):'';
-  const reflection=message.quote?message.reflection||'':'';
+  const main=message.text, author=byline(message), note=message.ai?t('AI translation'):'';
   let size=66, layout;
   for(;size>=30;size-=2){
     ctx.font=`${size}px ${serif}`; const lines=wrapLines(ctx,main,860);
-    ctx.font=`${Math.round(size*.62)}px ${serif}`; const extra=reflection?wrapLines(ctx,reflection,820):[];
-    const height=lines.length*size*1.42+(byline?size*1.1:0)+(extra.length?size*.6+extra.length*size*.62*1.5:0);
-    layout={lines,extra,height};
+    const height=lines.length*size*1.42+size*1.1+(note?size*.8:0);
+    layout={lines,height};
     if(height<=720)break;
   }
   let y=400+(720-layout.height)/2+size;
   ctx.fillStyle='#30372b';ctx.font=`${size}px ${serif}`;
   for(const line of layout.lines){ctx.fillText(line,W/2,y);y+=size*1.42;}
-  if(byline){ctx.fillStyle='#59614f';ctx.font=`${Math.round(size*.5)}px ${sans}`;ctx.fillText(byline,W/2,y-size*.3);y+=size*1.1;}
-  if(layout.extra.length){
-    y+=size*.6-size*.62*.5; ctx.fillStyle='#30372b';ctx.font=`${Math.round(size*.62)}px ${serif}`;
-    for(const line of layout.extra){ctx.fillText(line,W/2,y);y+=size*.62*1.5;}
-  }
+  ctx.fillStyle='#59614f';ctx.font=`${Math.round(size*.5)}px ${sans}`;ctx.fillText(author,W/2,y-size*.3);y+=size*1.1;
+  if(note){ctx.font=`${Math.round(size*.4)}px ${sans}`;ctx.fillText(note,W/2,y-size*.5);}
   ctx.fillStyle='#30372b';ctx.font=`600 36px ${sans}`;ctx.fillText('BabuniVibez',W/2,1190);
   ctx.fillStyle='#59614f';ctx.font=`30px ${sans}`;ctx.fillText(t('Your own daily thought:')+' vibez.babuni.dev',W/2,1240);
   return new Promise(resolve=>canvas.toBlob(blob=>resolve(blob?new File([blob],'babunivibez.png',{type:'image/png'}):null),'image/png'));
@@ -397,11 +394,11 @@ $('share').addEventListener('click',async()=>{
     status('Share unavailable. Message and link copied.');
   }catch{status('Clipboard unavailable. You can select and copy the message.');}
 });
-const HOW_IT_WORKS=['Every day, BabuniVibez chooses one message for you from its own library of 1,000 texts in 40 themes: original reflections, sayings and short passages from works of many cultures.',
+const HOW_IT_WORKS=['Every day, BabuniVibez chooses one quotation for you from its library: real words from literature, philosophy and the sayings of many cultures, sorted by theme.',
     "Your birthday is read symbolically: weekday, month, Western zodiac sign, Chinese zodiac animal and element, and a numerology number. Each points to a few themes, such as patience or courage. Today's date is read the same way.",
     "Themes that match your birthday or today's date become more likely, but every theme stays possible.",
     "Then chance decides, but reproducibly: your birthday, today's date and a random number created once on this device always lead to the same message on the same day. Tomorrow brings a new one, and two people with the same birthday still get different messages.",
-    'Sometimes the message is a quotation with a short reflection, sometimes a complete text, and sometimes it is woven from two or three short pieces.',
+    'Every quotation is taken word for word from a recorded public-domain edition, with its source. Where no published translation into your language is used, the quotation is translated by AI and marked as such.',
     'Everything is calculated on your device; your birthday never leaves it. Every language shows the same message.',
     'The traditions are symbolic inspiration, not predictions or a personality test. You can find every source under “About & sources”.'];
 function paragraphs(texts){
@@ -419,7 +416,7 @@ function showHelp(){
 // About & sources: what the app is and how it chooses, then every source.
 function showAbout(){
   showDetails('About & sources',data.sources);
-  const about=paragraphs(['BabuniVibez gives you one quiet, positive thought every day. It brings together wisdom from many cultures, from philosophy and poetry to sayings and calendar traditions, and chooses a message that fits your birthday and the day.',
+  const about=paragraphs(['BabuniVibez gives you one quiet, positive quotation every day: words from literature, philosophy and the sayings of many cultures, chosen to fit your birthday and the day.',
     'It is a Babuni project: an installable web app without an account, advertising or tracking, which works offline once installed.']);
   about.prepend(heading('BabuniVibez'));
   // Inside this dialog the pointer to “About & sources” is left out; the sources follow directly.
@@ -431,11 +428,7 @@ function showAbout(){
 $('help').addEventListener('click',showHelp);
 $('source').addEventListener('click',()=>{
   if(!current)return;
-  // Original messages and compositions have provenance too. Preserve every selected source.
-  const entries=current.ids.map(id=>data.texts.find(r=>r.id===id)).filter(Boolean);
-  const sources=[...new Set(entries.map(r=>r.source_id))].map(id=>data.sources.find(s=>s.id===id)).filter(Boolean);
-  if(current.source)showDetails('Source',[current.source,...sources.filter(s=>s.id!==current.source.id)],current.locator);
-  else showDetails('Source',sources,entries.length===1?entries[0].locator:'');
+  showDetails('Source',[current.source],current);
 });
 $('credits').addEventListener('click',showAbout);
 document.querySelectorAll('dialog .close').forEach(button=>button.addEventListener('click',()=>closeDialog(button.closest('dialog'))));

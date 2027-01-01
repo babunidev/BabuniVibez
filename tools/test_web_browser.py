@@ -203,9 +203,15 @@ def run(executable, engine='chromium'):
                 assert page.locator('#today').bounding_box()['y'] < page.locator('#daily .sun').bounding_box()['y']
                 assert page.locator('#share').get_attribute('aria-label') == 'Share'
                 expect(page.locator('#source')).to_be_visible()
+                # Only the quotation and its author; no reflection or composed text (D017).
+                assert page.locator('#reflection').count() == 0
+                assert page.locator('#byline').inner_text().startswith('— ')
                 page.locator('#source').click()
                 expect(page.locator('#details')).to_be_visible()
-                assert page.locator('#details-body article').count() > 0
+                assert page.locator('#details-body article').count() == 1
+                # A marked AI translation shows its model and the verified wording it was made from.
+                ai = page.locator('#ai-note').is_visible()
+                assert ('AI translation (' in page.locator('#details-body').inner_text()) == ai
                 page.locator('#details .close').click()
                 page.locator('#settings-button').click()
                 expect(page.locator('#settings-header')).to_be_visible()
@@ -250,6 +256,9 @@ def run(executable, engine='chromium'):
                 assert page.locator('html').get_attribute('lang') == 'de'
                 german = page.locator('#message').inner_text()
                 assert german.strip() and german != initial
+                assert page.locator('#byline').inner_text().startswith('— ')
+                if page.locator('#ai-note').is_visible():
+                    expect(page.locator('#ai-note')).to_have_text('KI-Übersetzung')
                 assert page.locator('#translation-note').count() == 0
                 page.reload(wait_until='load')
                 expect(page.locator('#message')).to_have_text(german)

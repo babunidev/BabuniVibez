@@ -1,0 +1,2489 @@
+{
+ "sources": [
+  {
+   "id": "bacon.essays.1625",
+   "author": "Francis Bacon",
+   "title": "Essays",
+   "tradition": "Renaissance philosophy",
+   "edition": "1625 text",
+   "language": "en",
+   "url": "https://www.gutenberg.org/ebooks/575",
+   "text_url": "https://www.gutenberg.org/cache/epub/575/pg575.txt",
+   "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+   "i18n": {
+    "de": {
+     "tradition": "Philosophie der Renaissance",
+     "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+    },
+    "sv": {
+     "tradition": "Renässansens filosofi",
+     "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+    },
+    "fr": {
+     "tradition": "Philosophie de la Renaissance",
+     "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+    },
+    "lt": {
+     "tradition": "Renesanso filosofija",
+     "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+    },
+    "es": {
+     "tradition": "Filosofía del Renacimiento",
+     "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+    }
+   }
+  },
+  {
+   "id": "confucius.lyall.1909",
+   "author": "Confucius",
+   "title": "The Sayings of Confucius",
+   "tradition": "Confucianism",
+   "edition": "Translated by Leonard A. Lyall, 1909",
+   "language": "en",
+   "url": "https://www.gutenberg.org/ebooks/24055",
+   "text_url": "https://www.gutenberg.org/cache/epub/24055/pg24055.txt",
+   "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+   "i18n": {
+    "de": {
+     "tradition": "Konfuzianismus",
+     "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben).",
+     "author": "Konfuzius"
+    },
+    "sv": {
+     "tradition": "Konfucianism",
+     "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan).",
+     "author": "Konfucius"
+    },
+    "fr": {
+     "tradition": "Confucianisme",
+     "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans).",
+     "author": "Confucius"
+    },
+    "lt": {
+     "tradition": "Konfucianizmas",
+     "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų).",
+     "author": "Konfucijus"
+    },
+    "es": {
+     "tradition": "Confucianismo",
+     "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años).",
+     "author": "Confucio"
+    }
+   }
+  },
+  {
+   "id": "dhammapada.muller.1881",
+   "author": "Dhammapada (traditional Buddhist verses)",
+   "title": "The Dhammapada",
+   "tradition": "Buddhism",
+   "edition": "Translated by F. Max Müller, 1881",
+   "language": "en",
+   "url": "https://www.gutenberg.org/ebooks/2017",
+   "text_url": "https://www.gutenberg.org/cache/epub/2017/pg2017.txt",
+   "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+   "i18n": {
+    "de": {
+     "tradition": "Buddhismus",
+     "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben).",
+     "author": "Dhammapada (überlieferte buddhistische Verse)"
+    },
+    "sv": {
+     "tradition": "Buddhism",
+     "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan).",
+     "author": "Dhammapada (traditionella buddhistiska verser)"
+    },
+    "fr": {
+     "tradition": "Bouddhisme",
+     "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans).",
+     "author": "Dhammapada (versets bouddhiques traditionnels)"
+    },
+    "lt": {
+     "tradition": "Budizmas",
+     "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų).",
+     "author": "Dhammapada (tradiciniai budistų posmai)"
+    },
+    "es": {
+     "tradition": "Budismo",
+     "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años).",
+     "author": "Dhammapada (versos budistas tradicionales)"
+    }
+   }
+  },
+  {
+   "id": "emerson.essays.1841",
+   "author": "Ralph Waldo Emerson",
+   "title": "Essays: First Series",
+   "tradition": "American transcendentalism",
+   "edition": "1841 text",
+   "language": "en",
+   "url": "https://www.gutenberg.org/ebooks/16643",
+   "text_url": "https://www.gutenberg.org/cache/epub/16643/pg16643.txt",
+   "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+   "i18n": {
+    "de": {
+     "tradition": "Amerikanischer Transzendentalismus",
+     "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+    },
+    "sv": {
+     "tradition": "Amerikansk transcendentalism",
+     "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+    },
+    "fr": {
+     "tradition": "Transcendantalisme américain",
+     "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+    },
+    "lt": {
+     "tradition": "Amerikiečių transcendentalizmas",
+     "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+    },
+    "es": {
+     "tradition": "Trascendentalismo estadounidense",
+     "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+    }
+   }
+  },
+  {
+   "id": "epictetus.carter.1758",
+   "author": "Epictetus",
+   "title": "The Enchiridion",
+   "tradition": "Stoicism",
+   "edition": "Translated by Elizabeth Carter, 1758",
+   "language": "en",
+   "url": "https://classics.mit.edu/Epictetus/epicench.html",
+   "text_url": "https://classics.mit.edu/Epictetus/epicench.html",
+   "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+   "i18n": {
+    "de": {
+     "tradition": "Stoa",
+     "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben).",
+     "author": "Epiktet"
+    },
+    "sv": {
+     "tradition": "Stoicism",
+     "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan).",
+     "author": "Epiktetos"
+    },
+    "fr": {
+     "tradition": "Stoïcisme",
+     "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans).",
+     "author": "Épictète"
+    },
+    "lt": {
+     "tradition": "Stoicizmas",
+     "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų).",
+     "author": "Epiktetas"
+    },
+    "es": {
+     "tradition": "Estoicismo",
+     "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años).",
+     "author": "Epicteto"
+    }
+   }
+  },
+  {
+   "id": "gita.arnold.1885",
+   "author": "Bhagavad Gita (traditional text)",
+   "title": "The Song Celestial",
+   "tradition": "Hindu traditions",
+   "edition": "Translated by Edwin Arnold, 1885",
+   "language": "en",
+   "url": "https://en.wikisource.org/wiki/The_Bhagavad_Gita_(Arnold_translation)/Chapter_2",
+   "text_url": "https://en.wikisource.org/wiki/The_Bhagavad_Gita_(Arnold_translation)/Chapter_2",
+   "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+   "i18n": {
+    "de": {
+     "tradition": "Hinduistische Traditionen",
+     "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben).",
+     "author": "Bhagavad Gita (überlieferter Text)"
+    },
+    "sv": {
+     "tradition": "Hinduiska traditioner",
+     "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan).",
+     "author": "Bhagavad Gita (traditionell text)"
+    },
+    "fr": {
+     "tradition": "Traditions hindoues",
+     "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans).",
+     "author": "Bhagavad-Gita (texte traditionnel)"
+    },
+    "lt": {
+     "tradition": "Hinduizmo tradicijos",
+     "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų).",
+     "author": "Bhagavadgyta (tradicinis tekstas)"
+    },
+    "es": {
+     "tradition": "Tradiciones hindúes",
+     "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años).",
+     "author": "Bhagavad Gita (texto tradicional)"
+    }
+   }
+  },
+  {
+   "id": "laozi.legge.1891",
+   "author": "Laozi (traditional attribution)",
+   "title": "Tao Teh King",
+   "tradition": "Taoism",
+   "edition": "Translated by James Legge, 1891",
+   "language": "en",
+   "url": "https://www.gutenberg.org/ebooks/216",
+   "text_url": "https://www.gutenberg.org/cache/epub/216/pg216.txt",
+   "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+   "i18n": {
+    "de": {
+     "tradition": "Daoismus",
+     "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben).",
+     "author": "Laozi (überlieferte Zuschreibung)"
+    },
+    "sv": {
+     "tradition": "Taoism",
+     "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan).",
+     "author": "Laozi (traditionell tillskrivning)"
+    },
+    "fr": {
+     "tradition": "Taoïsme",
+     "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans).",
+     "author": "Laozi (attribution traditionnelle)"
+    },
+    "lt": {
+     "tradition": "Daoizmas",
+     "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų).",
+     "author": "Laozi (tradicinė atribucija)"
+    },
+    "es": {
+     "tradition": "Taoísmo",
+     "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años).",
+     "author": "Laozi (atribución tradicional)"
+    }
+   }
+  },
+  {
+   "id": "marcus.long.1862",
+   "author": "Marcus Aurelius",
+   "title": "Meditations",
+   "tradition": "Stoicism",
+   "edition": "Translated by George Long, 1862",
+   "language": "en",
+   "url": "https://www.gutenberg.org/ebooks/15877",
+   "text_url": "https://www.gutenberg.org/cache/epub/15877/pg15877.txt",
+   "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+   "i18n": {
+    "de": {
+     "tradition": "Stoa",
+     "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben).",
+     "author": "Marc Aurel"
+    },
+    "sv": {
+     "tradition": "Stoicism",
+     "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan).",
+     "author": "Marcus Aurelius"
+    },
+    "fr": {
+     "tradition": "Stoïcisme",
+     "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans).",
+     "author": "Marc Aurèle"
+    },
+    "lt": {
+     "tradition": "Stoicizmas",
+     "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų).",
+     "author": "Markas Aurelijus"
+    },
+    "es": {
+     "tradition": "Estoicismo",
+     "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años).",
+     "author": "Marco Aurelio"
+    }
+   }
+  },
+  {
+   "id": "montaigne.essais.1595",
+   "author": "Michel de Montaigne",
+   "title": "Essais",
+   "tradition": "French Renaissance philosophy",
+   "edition": "Text of the 1595 edition, Firmin-Didot edition by General Michaud, 1907",
+   "language": "fr",
+   "url": "https://www.gutenberg.org/ebooks/48529",
+   "text_url": "https://www.gutenberg.org/cache/epub/48529/pg48529.txt",
+   "rights": "The 1595 text is public domain everywhere.",
+   "i18n": {
+    "de": {
+     "tradition": "Französische Philosophie der Renaissance",
+     "rights": "Der Text von 1595 ist überall gemeinfrei."
+    },
+    "sv": {
+     "tradition": "Fransk renässansfilosofi",
+     "rights": "Texten från 1595 är allmän egendom överallt."
+    },
+    "fr": {
+     "tradition": "Philosophie française de la Renaissance",
+     "rights": "Le texte de 1595 est partout dans le domaine public."
+    },
+    "lt": {
+     "tradition": "Prancūzų Renesanso filosofija",
+     "rights": "1595 m. tekstas visur yra viešasis domenas.",
+     "author": "Mišelis de Montenis"
+    },
+    "es": {
+     "tradition": "Filosofía francesa del Renacimiento",
+     "rights": "El texto de 1595 es de dominio público en todo el mundo.",
+     "author": "Michel de Montaigne"
+    }
+   }
+  },
+  {
+   "id": "montaigne.cotton.1877",
+   "author": "Michel de Montaigne",
+   "title": "Essays",
+   "tradition": "French Renaissance philosophy",
+   "edition": "Translated by Charles Cotton, edited by W. C. Hazlitt, 1877",
+   "language": "en",
+   "url": "https://www.gutenberg.org/ebooks/3586",
+   "text_url": "https://www.gutenberg.org/cache/epub/3586/pg3586.txt",
+   "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+   "i18n": {
+    "de": {
+     "tradition": "Französische Philosophie der Renaissance",
+     "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+    },
+    "sv": {
+     "tradition": "Fransk renässansfilosofi",
+     "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+    },
+    "fr": {
+     "tradition": "Philosophie française de la Renaissance",
+     "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+    },
+    "lt": {
+     "tradition": "Prancūzų Renesanso filosofija",
+     "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų).",
+     "author": "Mišelis de Montenis"
+    },
+    "es": {
+     "tradition": "Filosofía francesa del Renacimiento",
+     "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+    }
+   }
+  },
+  {
+   "id": "okakura.tea.1906",
+   "author": "Kakuzo Okakura",
+   "title": "The Book of Tea",
+   "tradition": "Japanese aesthetics and tea culture",
+   "edition": "1906, written in English",
+   "language": "en",
+   "url": "https://www.gutenberg.org/ebooks/769",
+   "text_url": "https://www.gutenberg.org/cache/epub/769/pg769.txt",
+   "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+   "i18n": {
+    "de": {
+     "tradition": "Japanische Ästhetik und Teekultur",
+     "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+    },
+    "sv": {
+     "tradition": "Japansk estetik och tekultur",
+     "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+    },
+    "fr": {
+     "tradition": "Esthétique japonaise et culture du thé",
+     "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+    },
+    "lt": {
+     "tradition": "Japonų estetika ir arbatos kultūra",
+     "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+    },
+    "es": {
+     "tradition": "Estética japonesa y cultura del té",
+     "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+    }
+   }
+  },
+  {
+   "id": "proverbs.asv.1901",
+   "author": "Book of Proverbs",
+   "title": "American Standard Version",
+   "tradition": "Jewish and Christian scriptural wisdom",
+   "edition": "1901 edition",
+   "language": "en",
+   "url": "https://www.biblicalrecord.com/asv/proverbs/15/",
+   "text_url": "https://www.biblicalrecord.com/asv/proverbs/15/",
+   "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+   "i18n": {
+    "de": {
+     "tradition": "Jüdische und christliche Weisheitsliteratur",
+     "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben).",
+     "author": "Buch der Sprichwörter"
+    },
+    "sv": {
+     "tradition": "Judisk och kristen vishetslitteratur",
+     "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan).",
+     "author": "Ordspråksboken"
+    },
+    "fr": {
+     "tradition": "Sagesse biblique juive et chrétienne",
+     "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans).",
+     "author": "Livre des Proverbes"
+    },
+    "lt": {
+     "tradition": "Žydų ir krikščionių Šventojo Rašto išmintis",
+     "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų).",
+     "author": "Patarlių knyga"
+    },
+    "es": {
+     "tradition": "Sabiduría bíblica judía y cristiana",
+     "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años).",
+     "author": "Libro de los Proverbios"
+    }
+   }
+  },
+  {
+   "id": "quran.pickthall.1930",
+   "author": "Quran",
+   "title": "The Meaning of the Glorious Koran",
+   "tradition": "Islam",
+   "edition": "Translated by Marmaduke Pickthall, 1930",
+   "language": "en",
+   "url": "https://corpus.quran.com/translation.jsp?chapter=94&verse=5",
+   "text_url": "https://corpus.quran.com/translation.jsp?chapter=94&verse=5",
+   "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+   "i18n": {
+    "de": {
+     "tradition": "Islam",
+     "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben).",
+     "author": "Koran"
+    },
+    "sv": {
+     "tradition": "Islam",
+     "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan).",
+     "author": "Koranen"
+    },
+    "fr": {
+     "tradition": "Islam",
+     "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans).",
+     "author": "Coran"
+    },
+    "lt": {
+     "tradition": "Islamas",
+     "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų).",
+     "author": "Koranas"
+    },
+    "es": {
+     "tradition": "Islam",
+     "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años).",
+     "author": "Corán"
+    }
+   }
+  },
+  {
+   "id": "tagore.gitanjali.1912",
+   "author": "Rabindranath Tagore",
+   "title": "Gitanjali",
+   "tradition": "Bengali literature",
+   "edition": "1912 English rendering by the author",
+   "language": "en",
+   "url": "https://www.gutenberg.org/ebooks/7164",
+   "text_url": "https://www.gutenberg.org/cache/epub/7164/pg7164.txt",
+   "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+   "i18n": {
+    "de": {
+     "tradition": "Bengalische Literatur",
+     "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+    },
+    "sv": {
+     "tradition": "Bengalisk litteratur",
+     "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+    },
+    "fr": {
+     "tradition": "Littérature bengalie",
+     "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+    },
+    "lt": {
+     "tradition": "Bengalų literatūra",
+     "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų).",
+     "author": "Rabindranatas Tagorė"
+    },
+    "es": {
+     "tradition": "Literatura bengalí",
+     "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+    }
+   }
+  },
+  {
+   "id": "tagore.sadhana.1913",
+   "author": "Rabindranath Tagore",
+   "title": "Sadhana: The Realisation of Life",
+   "tradition": "Bengali literature",
+   "edition": "1913, written in English",
+   "language": "en",
+   "url": "https://www.gutenberg.org/ebooks/6842",
+   "text_url": "https://www.gutenberg.org/cache/epub/6842/pg6842.txt",
+   "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+   "i18n": {
+    "de": {
+     "tradition": "Bengalische Literatur",
+     "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+    },
+    "sv": {
+     "tradition": "Bengalisk litteratur",
+     "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+    },
+    "fr": {
+     "tradition": "Littérature bengalie",
+     "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+    },
+    "lt": {
+     "tradition": "Bengalų literatūra",
+     "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų).",
+     "author": "Rabindranatas Tagorė"
+    },
+    "es": {
+     "tradition": "Literatura bengalí",
+     "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+    }
+   }
+  },
+  {
+   "id": "thoreau.walden.1854",
+   "author": "Henry David Thoreau",
+   "title": "Walden",
+   "tradition": "American transcendentalism",
+   "edition": "1854 text",
+   "language": "en",
+   "url": "https://www.gutenberg.org/ebooks/205",
+   "text_url": "https://www.gutenberg.org/cache/epub/205/pg205.txt",
+   "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+   "i18n": {
+    "de": {
+     "tradition": "Amerikanischer Transzendentalismus",
+     "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+    },
+    "sv": {
+     "tradition": "Amerikansk transcendentalism",
+     "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+    },
+    "fr": {
+     "tradition": "Transcendantalisme américain",
+     "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+    },
+    "lt": {
+     "tradition": "Amerikiečių transcendentalizmas",
+     "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+    },
+    "es": {
+     "tradition": "Trascendentalismo estadounidense",
+     "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+    }
+   }
+  },
+  {
+   "id": "gibran.prophet.1923",
+   "author": "Kahlil Gibran",
+   "title": "The Prophet",
+   "tradition": "Lebanese-American literature",
+   "edition": "1923, written in English",
+   "language": "en",
+   "url": "https://www.gutenberg.org/ebooks/58585",
+   "text_url": "https://www.gutenberg.org/cache/epub/58585/pg58585.txt",
+   "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+   "i18n": {
+    "de": {
+     "tradition": "Libanesisch-amerikanische Literatur",
+     "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+    },
+    "sv": {
+     "tradition": "Libanesisk-amerikansk litteratur",
+     "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+    },
+    "fr": {
+     "tradition": "Littérature libano-américaine",
+     "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+    },
+    "lt": {
+     "tradition": "Libano ir Amerikos literatūra",
+     "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų).",
+     "author": "Kahlilis Gibranas"
+    },
+    "es": {
+     "tradition": "Literatura libanesa-estadounidense",
+     "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años).",
+     "author": "Khalil Gibran"
+    }
+   }
+  },
+  {
+   "id": "mill.liberty.1859",
+   "author": "John Stuart Mill",
+   "title": "On Liberty",
+   "tradition": "British philosophy",
+   "edition": "1859 text",
+   "language": "en",
+   "url": "https://www.gutenberg.org/ebooks/34901",
+   "text_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+   "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+   "i18n": {
+    "de": {
+     "tradition": "Britische Philosophie",
+     "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+    },
+    "sv": {
+     "tradition": "Brittisk filosofi",
+     "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+    },
+    "fr": {
+     "tradition": "Philosophie britannique",
+     "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+    },
+    "lt": {
+     "tradition": "Britų filosofija",
+     "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+    },
+    "es": {
+     "tradition": "Filosofía británica",
+     "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+    }
+   }
+  },
+  {
+   "id": "kelly.proverbs",
+   "author": "Traditional saying (collected by Walter K. Kelly)",
+   "title": "Proverbs of All Nations",
+   "tradition": "European proverbs",
+   "edition": "Nineteenth-century edition",
+   "language": "en",
+   "url": "https://www.gutenberg.org/ebooks/63190",
+   "text_url": "https://www.gutenberg.org/cache/epub/63190/pg63190.txt",
+   "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+   "i18n": {
+    "de": {
+     "tradition": "Europäische Sprichwörter",
+     "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben).",
+     "author": "Sprichwort (gesammelt von Walter K. Kelly)"
+    },
+    "sv": {
+     "tradition": "Europeiska ordspråk",
+     "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan).",
+     "author": "Ordspråk (samlat av Walter K. Kelly)"
+    },
+    "fr": {
+     "tradition": "Proverbes européens",
+     "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans).",
+     "author": "Proverbe (recueilli par Walter K. Kelly)"
+    },
+    "lt": {
+     "tradition": "Europos patarlės",
+     "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų).",
+     "author": "Patarlė (užrašė Walter K. Kelly)"
+    },
+    "es": {
+     "tradition": "Refranes europeos",
+     "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años).",
+     "author": "Refrán (recogido por Walter K. Kelly)"
+    }
+   }
+  },
+  {
+   "id": "franklin.wealth.1810",
+   "author": "Benjamin Franklin (recorded maxims)",
+   "title": "Franklin's Way to Wealth; or, Poor Richard Improved",
+   "tradition": "American proverbs",
+   "edition": "1810 edition",
+   "language": "en",
+   "url": "https://www.gutenberg.org/ebooks/43855",
+   "text_url": "https://www.gutenberg.org/cache/epub/43855/pg43855.txt",
+   "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+   "i18n": {
+    "de": {
+     "tradition": "Amerikanische Sprichwörter",
+     "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben).",
+     "author": "Benjamin Franklin (überlieferte Maximen)"
+    },
+    "sv": {
+     "tradition": "Amerikanska ordspråk",
+     "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan).",
+     "author": "Benjamin Franklin (upptecknade maximer)"
+    },
+    "fr": {
+     "tradition": "Proverbes américains",
+     "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans).",
+     "author": "Benjamin Franklin (maximes recueillies)"
+    },
+    "lt": {
+     "tradition": "Amerikiečių patarlės",
+     "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų).",
+     "author": "Benjaminas Franklinas (užrašytos maksimos)"
+    },
+    "es": {
+     "tradition": "Refranes estadounidenses",
+     "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años).",
+     "author": "Benjamin Franklin (máximas recogidas)"
+    }
+   }
+  },
+  {
+   "id": "atlantic.1863",
+   "author": "Traditional sayings (recorded in The Atlantic Monthly)",
+   "title": "The Atlantic Monthly, Volume 11, No. 64",
+   "tradition": "English proverbs",
+   "edition": "February 1863 issue",
+   "language": "en",
+   "url": "https://www.gutenberg.org/ebooks/12785",
+   "text_url": "https://www.gutenberg.org/cache/epub/12785/pg12785.txt",
+   "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+   "i18n": {
+    "de": {
+     "tradition": "Englische Sprichwörter",
+     "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben).",
+     "author": "Sprichwort (aufgezeichnet in The Atlantic Monthly)"
+    },
+    "sv": {
+     "tradition": "Engelska ordspråk",
+     "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan).",
+     "author": "Ordspråk (upptecknat i The Atlantic Monthly)"
+    },
+    "fr": {
+     "tradition": "Proverbes anglais",
+     "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans).",
+     "author": "Proverbe (recueilli dans The Atlantic Monthly)"
+    },
+    "lt": {
+     "tradition": "Anglų patarlės",
+     "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų).",
+     "author": "Patarlė (užrašyta The Atlantic Monthly)"
+    },
+    "es": {
+     "tradition": "Refranes ingleses",
+     "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años).",
+     "author": "Refrán (recogido en The Atlantic Monthly)"
+    }
+   }
+  },
+  {
+   "id": "hulme.lore.1902",
+   "author": "Traditional sayings (collected by F. Edward Hulme)",
+   "title": "Proverb Lore",
+   "tradition": "English proverbs",
+   "edition": "1902 edition",
+   "language": "en",
+   "url": "https://www.gutenberg.org/ebooks/34176",
+   "text_url": "https://www.gutenberg.org/cache/epub/34176/pg34176.txt",
+   "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+   "i18n": {
+    "de": {
+     "tradition": "Englische Sprichwörter",
+     "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben).",
+     "author": "Sprichwort (gesammelt von F. Edward Hulme)"
+    },
+    "sv": {
+     "tradition": "Engelska ordspråk",
+     "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan).",
+     "author": "Ordspråk (samlat av F. Edward Hulme)"
+    },
+    "fr": {
+     "tradition": "Proverbes anglais",
+     "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans).",
+     "author": "Proverbe (recueilli par F. Edward Hulme)"
+    },
+    "lt": {
+     "tradition": "Anglų patarlės",
+     "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų).",
+     "author": "Patarlė (užrašė F. Edward Hulme)"
+    },
+    "es": {
+     "tradition": "Refranes ingleses",
+     "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años).",
+     "author": "Refrán (recogido por F. Edward Hulme)"
+    }
+   }
+  },
+  {
+   "id": "wright.burton.1906",
+   "author": "Yoruba saying (reported by Thomas Wright)",
+   "title": "The Life of Sir Richard Burton",
+   "tradition": "Yoruba proverbs",
+   "edition": "1906 edition",
+   "language": "en",
+   "url": "https://www.gutenberg.org/ebooks/4315",
+   "text_url": "https://www.gutenberg.org/cache/epub/4315/pg4315.txt",
+   "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+   "i18n": {
+    "de": {
+     "tradition": "Sprichwörter der Yoruba",
+     "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben).",
+     "author": "Sprichwort der Yoruba (überliefert von Thomas Wright)"
+    },
+    "sv": {
+     "tradition": "Yorubiska ordspråk",
+     "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan).",
+     "author": "Yorubiskt ordspråk (återgivet av Thomas Wright)"
+    },
+    "fr": {
+     "tradition": "Proverbes yorubas",
+     "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans).",
+     "author": "Proverbe yoruba (rapporté par Thomas Wright)"
+    },
+    "lt": {
+     "tradition": "Jorubų patarlės",
+     "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų).",
+     "author": "Jorubų patarlė (užrašė Thomas Wright)"
+    },
+    "es": {
+     "tradition": "Refranes yorubas",
+     "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años).",
+     "author": "Refrán yoruba (recogido por Thomas Wright)"
+    }
+   }
+  },
+  {
+   "id": "bohn.polyglot.1857",
+   "author": "Traditional saying (collected by Henry G. Bohn)",
+   "title": "A Polyglot of Foreign Proverbs",
+   "tradition": "European proverbs",
+   "edition": "1857 edition",
+   "language": "en",
+   "url": "https://www.gutenberg.org/ebooks/51090",
+   "text_url": "https://www.gutenberg.org/cache/epub/51090/pg51090.txt",
+   "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+   "i18n": {
+    "de": {
+     "tradition": "Europäische Sprichwörter",
+     "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben).",
+     "author": "Sprichwort (gesammelt von Henry G. Bohn)"
+    },
+    "sv": {
+     "tradition": "Europeiska ordspråk",
+     "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan).",
+     "author": "Ordspråk (samlat av Henry G. Bohn)"
+    },
+    "fr": {
+     "tradition": "Proverbes européens",
+     "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans).",
+     "author": "Proverbe (recueilli par Henry G. Bohn)"
+    },
+    "lt": {
+     "tradition": "Europos patarlės",
+     "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų).",
+     "author": "Patarlė (užrašė Henry G. Bohn)"
+    },
+    "es": {
+     "tradition": "Refranes europeos",
+     "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años).",
+     "author": "Refrán (recogido por Henry G. Bohn)"
+    }
+   }
+  },
+  {
+   "id": "dennys.china.1876",
+   "author": "Chinese saying (recorded by N. B. Dennys)",
+   "title": "The Folk-Lore of China",
+   "tradition": "Chinese proverbs",
+   "edition": "1876 edition",
+   "language": "en",
+   "url": "https://www.gutenberg.org/ebooks/76198",
+   "text_url": "https://www.gutenberg.org/cache/epub/76198/pg76198.txt",
+   "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+   "i18n": {
+    "de": {
+     "tradition": "Chinesische Sprichwörter",
+     "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben).",
+     "author": "Chinesisches Sprichwort (aufgezeichnet von N. B. Dennys)"
+    },
+    "sv": {
+     "tradition": "Kinesiska ordspråk",
+     "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan).",
+     "author": "Kinesiskt ordspråk (upptecknat av N. B. Dennys)"
+    },
+    "fr": {
+     "tradition": "Proverbes chinois",
+     "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans).",
+     "author": "Proverbe chinois (recueilli par N. B. Dennys)"
+    },
+    "lt": {
+     "tradition": "Kinų patarlės",
+     "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų).",
+     "author": "Kinų patarlė (užrašė N. B. Dennys)"
+    },
+    "es": {
+     "tradition": "Refranes chinos",
+     "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años).",
+     "author": "Refrán chino (recogido por N. B. Dennys)"
+    }
+   }
+  },
+  {
+   "id": "preston.dictionary",
+   "author": "Traditional saying (collected by Thomas Preston)",
+   "title": "A Dictionary of English Proverbs and Proverbial Phrases",
+   "tradition": "English proverbs",
+   "edition": "1880 edition",
+   "language": "en",
+   "url": "https://www.gutenberg.org/ebooks/39281",
+   "text_url": "https://www.gutenberg.org/cache/epub/39281/pg39281.txt",
+   "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+   "i18n": {
+    "de": {
+     "tradition": "Englische Sprichwörter",
+     "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben).",
+     "author": "Sprichwort (gesammelt von Thomas Preston)"
+    },
+    "sv": {
+     "tradition": "Engelska ordspråk",
+     "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan).",
+     "author": "Ordspråk (samlat av Thomas Preston)"
+    },
+    "fr": {
+     "tradition": "Proverbes anglais",
+     "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans).",
+     "author": "Proverbe (recueilli par Thomas Preston)"
+    },
+    "lt": {
+     "tradition": "Anglų patarlės",
+     "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų).",
+     "author": "Patarlė (užrašė Thomas Preston)"
+    },
+    "es": {
+     "tradition": "Refranes ingleses",
+     "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años).",
+     "author": "Refrán (recogido por Thomas Preston)"
+    }
+   }
+  },
+  {
+   "id": "appleton.dumpy.1903",
+   "author": "Traditional saying (recorded by Honor C. Appleton)",
+   "title": "Dumpy Proverbs",
+   "tradition": "English proverbs",
+   "edition": "1903 edition",
+   "language": "en",
+   "url": "https://www.gutenberg.org/ebooks/24610",
+   "text_url": "https://www.gutenberg.org/cache/epub/24610/pg24610.txt",
+   "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+   "i18n": {
+    "de": {
+     "tradition": "Englische Sprichwörter",
+     "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben).",
+     "author": "Sprichwort (aufgezeichnet von Honor C. Appleton)"
+    },
+    "sv": {
+     "tradition": "Engelska ordspråk",
+     "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan).",
+     "author": "Ordspråk (upptecknat av Honor C. Appleton)"
+    },
+    "fr": {
+     "tradition": "Proverbes anglais",
+     "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans).",
+     "author": "Proverbe (recueilli par Honor C. Appleton)"
+    },
+    "lt": {
+     "tradition": "Anglų patarlės",
+     "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų).",
+     "author": "Patarlė (užrašė Honor C. Appleton)"
+    },
+    "es": {
+     "tradition": "Refranes ingleses",
+     "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años).",
+     "author": "Refrán (recogido por Honor C. Appleton)"
+    }
+   }
+  },
+  {
+   "id": "kabir.tagore.1915",
+   "author": "Kabir",
+   "title": "Songs of Kabir",
+   "tradition": "North Indian Bhakti poetry",
+   "edition": "Translated by Rabindranath Tagore, 1915",
+   "language": "en",
+   "url": "https://www.gutenberg.org/ebooks/6519",
+   "text_url": "https://www.gutenberg.org/cache/epub/6519/pg6519.txt",
+   "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+   "i18n": {
+    "de": {
+     "tradition": "Nordindische Bhakti-Dichtung",
+     "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+    },
+    "sv": {
+     "tradition": "Nordindisk bhaktipoesi",
+     "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+    },
+    "fr": {
+     "tradition": "Poésie bhakti de l’Inde du Nord",
+     "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+    },
+    "lt": {
+     "tradition": "Šiaurės Indijos bhakti poezija",
+     "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų).",
+     "author": "Kabyras"
+    },
+    "es": {
+     "tradition": "Poesía bhakti del norte de la India",
+     "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+    }
+   }
+  },
+  {
+   "id": "nitobe.bushido.1905",
+   "author": "Inazo Nitobe",
+   "title": "Bushido, the Soul of Japan",
+   "tradition": "Japanese ethical literature",
+   "edition": "1905 revised edition, written in English",
+   "language": "en",
+   "url": "https://www.gutenberg.org/ebooks/12096",
+   "text_url": "https://www.gutenberg.org/cache/epub/12096/pg12096.txt",
+   "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+   "i18n": {
+    "de": {
+     "tradition": "Japanische ethische Literatur",
+     "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+    },
+    "sv": {
+     "tradition": "Japansk etisk litteratur",
+     "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+    },
+    "fr": {
+     "tradition": "Littérature éthique japonaise",
+     "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+    },
+    "lt": {
+     "tradition": "Japonų etikos literatūra",
+     "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+    },
+    "es": {
+     "tradition": "Literatura ética japonesa",
+     "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+    }
+   }
+  },
+  {
+   "id": "schreiner.farm.1883",
+   "author": "Olive Schreiner",
+   "title": "The Story of an African Farm",
+   "tradition": "South African literature",
+   "edition": "1883 novel",
+   "language": "en",
+   "url": "https://www.gutenberg.org/ebooks/1441",
+   "text_url": "https://www.gutenberg.org/cache/epub/1441/pg1441.txt",
+   "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+   "i18n": {
+    "de": {
+     "tradition": "Südafrikanische Literatur",
+     "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+    },
+    "sv": {
+     "tradition": "Sydafrikansk litteratur",
+     "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+    },
+    "fr": {
+     "tradition": "Littérature sud-africaine",
+     "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+    },
+    "lt": {
+     "tradition": "Pietų Afrikos literatūra",
+     "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+    },
+    "es": {
+     "tradition": "Literatura sudafricana",
+     "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+    }
+   }
+  },
+  {
+   "id": "washington.slavery.1901",
+   "author": "Booker T. Washington",
+   "title": "Up from Slavery",
+   "tradition": "African American autobiography",
+   "edition": "1901 text",
+   "language": "en",
+   "url": "https://www.gutenberg.org/ebooks/2376",
+   "text_url": "https://www.gutenberg.org/cache/epub/2376/pg2376.txt",
+   "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+   "i18n": {
+    "de": {
+     "tradition": "Afroamerikanische Autobiografie",
+     "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+    },
+    "sv": {
+     "tradition": "Afroamerikansk självbiografi",
+     "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+    },
+    "fr": {
+     "tradition": "Autobiographie afro-américaine",
+     "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+    },
+    "lt": {
+     "tradition": "Afroamerikiečių autobiografija",
+     "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+    },
+    "es": {
+     "tradition": "Autobiografía afroamericana",
+     "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+    }
+   }
+  }
+ ],
+ "quotes": [
+  {
+   "id": "bacon.studies",
+   "theme": "learning",
+   "work": "bacon.essays.1625",
+   "locator": "Of Studies",
+   "original": "en",
+   "versions": {
+    "en": {
+     "text": "Studies serve for delight, for ornament, and for ability.",
+     "source": "bacon.essays.1625"
+    },
+    "de": {
+     "text": "Studien dienen der Freude, der Zierde und der Befähigung.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "sv": {
+     "text": "Studier tjänar till glädje, till prydnad och till förmåga.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "fr": {
+     "text": "Les études servent au plaisir, à l’ornement et à la compétence.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "lt": {
+     "text": "Mokslai tarnauja džiaugsmui, papuošimui ir gebėjimams.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "es": {
+     "text": "Los estudios sirven para el deleite, para el adorno y para la capacidad.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    }
+   }
+  },
+  {
+   "id": "confucius.learn",
+   "theme": "learning",
+   "work": "confucius.lyall.1909",
+   "locator": "Book I, opening saying",
+   "original": "zh",
+   "versions": {
+    "en": {
+     "text": "To learn and then do, is not that a pleasure?",
+     "source": "confucius.lyall.1909"
+    },
+    "de": {
+     "text": "Lernen und es dann tun – ist das nicht eine Freude?",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "sv": {
+     "text": "Att lära sig och sedan göra – är inte det en glädje?",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "fr": {
+     "text": "Apprendre, puis agir : n’est-ce pas un plaisir ?",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "lt": {
+     "text": "Išmokti ir paskui daryti – argi tai ne džiaugsmas?",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "es": {
+     "text": "Aprender y luego hacer, ¿no es eso un placer?",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    }
+   }
+  },
+  {
+   "id": "dhammapada.5",
+   "theme": "compassion",
+   "work": "dhammapada.muller.1881",
+   "locator": "Verse 5",
+   "original": "pi",
+   "versions": {
+    "en": {
+     "text": "For hatred does not cease by hatred at any time: hatred ceases by love, this is an old rule.",
+     "source": "dhammapada.muller.1881"
+    },
+    "de": {
+     "text": "Denn Hass hört niemals durch Hass auf: Hass hört durch Liebe auf, das ist ein altes Gesetz.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "sv": {
+     "text": "Ty hat upphör aldrig genom hat: hat upphör genom kärlek, detta är en gammal lag.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "fr": {
+     "text": "Car jamais la haine ne cesse par la haine : la haine cesse par l’amour, c’est une règle ancienne.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "lt": {
+     "text": "Nes neapykanta niekada nesiliauja dėl neapykantos: neapykanta liaujasi dėl meilės – tai senas dėsnis.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "es": {
+     "text": "Pues el odio nunca cesa con el odio: el odio cesa con el amor; esta es una regla antigua.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    }
+   }
+  },
+  {
+   "id": "emerson.trust",
+   "theme": "confidence",
+   "work": "emerson.essays.1841",
+   "locator": "Self-Reliance",
+   "original": "en",
+   "versions": {
+    "en": {
+     "text": "Trust thyself.",
+     "source": "emerson.essays.1841"
+    },
+    "de": {
+     "text": "Vertraue dir selbst.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "sv": {
+     "text": "Lita på dig själv.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "fr": {
+     "text": "Fais-toi confiance.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "lt": {
+     "text": "Pasitikėk savimi.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "es": {
+     "text": "Confía en ti mismo.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    }
+   }
+  },
+  {
+   "id": "epictetus.control",
+   "theme": "acceptance",
+   "work": "epictetus.carter.1758",
+   "locator": "Section 1",
+   "original": "grc",
+   "versions": {
+    "en": {
+     "text": "Some things are in our control and others not.",
+     "source": "epictetus.carter.1758"
+    },
+    "de": {
+     "text": "Manches steht in unserer Macht, anderes nicht.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "sv": {
+     "text": "Somt står i vår makt och annat inte.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "fr": {
+     "text": "Certaines choses dépendent de nous, d’autres non.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "lt": {
+     "text": "Vieni dalykai priklauso nuo mūsų, kiti – ne.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "es": {
+     "text": "Algunas cosas dependen de nosotros y otras no.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    }
+   }
+  },
+  {
+   "id": "gita.2.47",
+   "theme": "purpose",
+   "work": "gita.arnold.1885",
+   "locator": "Chapter II (2.47)",
+   "original": "sa",
+   "versions": {
+    "en": {
+     "text": "Let right deeds be Thy motive, not the fruit which comes from them.",
+     "source": "gita.arnold.1885"
+    },
+    "de": {
+     "text": "Lass rechtes Handeln dein Beweggrund sein, nicht die Frucht, die daraus erwächst.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "sv": {
+     "text": "Låt rätta gärningar vara ditt motiv, inte den frukt som kommer av dem.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "fr": {
+     "text": "Que les actions justes soient ton mobile, et non le fruit qui en découle.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "lt": {
+     "text": "Tegul tavo paskata būna teisingi darbai, o ne jų vaisiai.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "es": {
+     "text": "Que las acciones rectas sean tu motivo, no el fruto que de ellas proviene.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    }
+   }
+  },
+  {
+   "id": "laozi.64",
+   "theme": "perseverance",
+   "work": "laozi.legge.1891",
+   "locator": "Chapter 64",
+   "original": "zh",
+   "versions": {
+    "en": {
+     "text": "The journey of a thousand li commenced with a single step.",
+     "source": "laozi.legge.1891"
+    },
+    "de": {
+     "text": "Die Reise von tausend Li begann mit einem einzigen Schritt.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "sv": {
+     "text": "Resan på tusen li började med ett enda steg.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "fr": {
+     "text": "Le voyage de mille li a commencé par un seul pas.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "lt": {
+     "text": "Tūkstančio li kelionė prasidėjo vienu žingsniu.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "es": {
+     "text": "El viaje de mil li comenzó con un solo paso.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    }
+   }
+  },
+  {
+   "id": "laozi.33",
+   "theme": "clarity",
+   "work": "laozi.legge.1891",
+   "locator": "Chapter 33",
+   "original": "zh",
+   "versions": {
+    "en": {
+     "text": "He who knows other men is discerning; he who knows himself is intelligent.",
+     "source": "laozi.legge.1891"
+    },
+    "de": {
+     "text": "Wer andere Menschen kennt, ist scharfsinnig; wer sich selbst kennt, ist weise.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "sv": {
+     "text": "Den som känner andra människor är skarpsynt; den som känner sig själv är klok.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "fr": {
+     "text": "Celui qui connaît les autres est perspicace ; celui qui se connaît lui-même est intelligent.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "lt": {
+     "text": "Kas pažįsta kitus žmones, yra įžvalgus; kas pažįsta save, yra išmintingas.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "es": {
+     "text": "Quien conoce a los demás es perspicaz; quien se conoce a sí mismo es inteligente.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    }
+   }
+  },
+  {
+   "id": "marcus.4",
+   "theme": "change",
+   "work": "marcus.long.1862",
+   "locator": "Book IV",
+   "original": "grc",
+   "versions": {
+    "en": {
+     "text": "The universe is transformation: life is opinion.",
+     "source": "marcus.long.1862"
+    },
+    "de": {
+     "text": "Das Weltall ist Verwandlung, das Leben ist Auffassung.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "sv": {
+     "text": "Universum är förvandling; livet är uppfattning.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "fr": {
+     "text": "L’univers est transformation ; la vie est opinion.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "lt": {
+     "text": "Visata – tai virsmas; gyvenimas – tai nuomonė.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "es": {
+     "text": "El universo es transformación; la vida es opinión.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    }
+   }
+  },
+  {
+   "id": "montaigne.solitude",
+   "theme": "self_respect",
+   "work": "montaigne.essais.1595",
+   "locator": "Book I, chapter 39, De la solitude",
+   "original": "fr",
+   "versions": {
+    "en": {
+     "text": "The greatest thing in the world is for a man to know that he is his own.",
+     "source": "montaigne.cotton.1877"
+    },
+    "de": {
+     "text": "Das Größte auf der Welt ist, sich selbst zu gehören.",
+     "ai": "Claude Opus 5.5",
+     "from": "fr"
+    },
+    "sv": {
+     "text": "Det största i världen är att veta att man tillhör sig själv.",
+     "ai": "Claude Opus 5.5",
+     "from": "fr"
+    },
+    "fr": {
+     "text": "La plus grande chose du monde c'est de sçauoir estre à soy.",
+     "source": "montaigne.essais.1595"
+    },
+    "lt": {
+     "text": "Didžiausias dalykas pasaulyje – mokėti priklausyti sau pačiam.",
+     "ai": "Claude Opus 5.5",
+     "from": "fr"
+    },
+    "es": {
+     "text": "La cosa más grande del mundo es saber pertenecerse a uno mismo.",
+     "ai": "Claude Opus 5.5",
+     "from": "fr"
+    }
+   }
+  },
+  {
+   "id": "okakura.teaism",
+   "theme": "wonder",
+   "work": "okakura.tea.1906",
+   "locator": "I. The Cup of Humanity",
+   "original": "en",
+   "versions": {
+    "en": {
+     "text": "Teaism is a cult founded on the adoration of the beautiful among the sordid facts of everyday existence.",
+     "source": "okakura.tea.1906"
+    },
+    "de": {
+     "text": "Der Teeismus ist ein Kult, gegründet auf die Verehrung des Schönen inmitten der schmutzigen Tatsachen des alltäglichen Daseins.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "sv": {
+     "text": "Teismen är en kult grundad på dyrkan av det sköna mitt bland vardagstillvarons smutsiga fakta.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "fr": {
+     "text": "Le théisme est un culte fondé sur l’adoration du beau parmi les sordides réalités de l’existence quotidienne.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "lt": {
+     "text": "Arbatizmas – tai kultas, grįstas grožio garbinimu tarp niūrių kasdienio gyvenimo faktų.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "es": {
+     "text": "El teísmo es un culto fundado en la adoración de lo bello entre los sórdidos hechos de la existencia cotidiana.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    }
+   }
+  },
+  {
+   "id": "proverbs.15.1",
+   "theme": "kindness",
+   "work": "proverbs.asv.1901",
+   "locator": "Proverbs 15:1",
+   "original": "he",
+   "versions": {
+    "en": {
+     "text": "A soft answer turneth away wrath; But a grievous word stirreth up anger.",
+     "source": "proverbs.asv.1901"
+    },
+    "de": {
+     "text": "Eine sanfte Antwort wendet den Grimm ab; ein kränkendes Wort aber erregt Zorn.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "sv": {
+     "text": "Ett mjukt svar stillar vrede, men ett sårande ord väcker harm.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "fr": {
+     "text": "Une réponse douce détourne la fureur ; mais une parole blessante excite la colère.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "lt": {
+     "text": "Švelnus atsakymas nuramina įtūžį, o įžeidus žodis sukelia pyktį.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "es": {
+     "text": "La respuesta suave aparta el furor; pero la palabra hiriente despierta la ira.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    }
+   }
+  },
+  {
+   "id": "quran.94.5",
+   "theme": "hope",
+   "work": "quran.pickthall.1930",
+   "locator": "94:5",
+   "original": "ar",
+   "versions": {
+    "en": {
+     "text": "But lo! with hardship goeth ease.",
+     "source": "quran.pickthall.1930"
+    },
+    "de": {
+     "text": "Doch siehe, mit der Drangsal geht die Erleichterung.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "sv": {
+     "text": "Men se, med svårigheten går lättnaden.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "fr": {
+     "text": "Mais voici : avec la difficulté vient l’aisance.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "lt": {
+     "text": "Bet štai: su sunkumu ateina palengvėjimas.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "es": {
+     "text": "Pero he aquí que con la dificultad viene el alivio.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    }
+   }
+  },
+  {
+   "id": "tagore.gitanjali.69",
+   "theme": "connection",
+   "work": "tagore.gitanjali.1912",
+   "locator": "Poem 69",
+   "original": "en",
+   "versions": {
+    "en": {
+     "text": "The same stream of life that runs through my veins night and day runs through the world and dances in rhythmic measures.",
+     "source": "tagore.gitanjali.1912"
+    },
+    "de": {
+     "text": "Derselbe Strom des Lebens, der Tag und Nacht durch meine Adern fließt, fließt durch die Welt und tanzt in rhythmischem Maß.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "sv": {
+     "text": "Samma livets ström som natt och dag flyter genom mina ådror flyter genom världen och dansar i rytmiska takter.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "fr": {
+     "text": "Le même fleuve de vie qui coule nuit et jour dans mes veines coule à travers le monde et danse en mesures rythmées.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "lt": {
+     "text": "Ta pati gyvenimo srovė, kuri dieną naktį teka mano gyslomis, teka per pasaulį ir šoka ritmingu taktu.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "es": {
+     "text": "La misma corriente de vida que corre noche y día por mis venas corre por el mundo y danza con medida rítmica.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    }
+   }
+  },
+  {
+   "id": "tagore.sadhana.notes",
+   "theme": "harmony",
+   "work": "tagore.sadhana.1913",
+   "locator": "Passage beginning “This world-song”",
+   "original": "en",
+   "versions": {
+    "en": {
+     "text": "No one of its notes is final, yet each reflects the infinite.",
+     "source": "tagore.sadhana.1913"
+    },
+    "de": {
+     "text": "Keiner seiner Töne ist der letzte, und doch spiegelt jeder das Unendliche.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "sv": {
+     "text": "Ingen av dess toner är den sista, ändå speglar var och en det oändliga.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "fr": {
+     "text": "Aucune de ses notes n’est la dernière, et pourtant chacune reflète l’infini.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "lt": {
+     "text": "Nė viena jos nata nėra galutinė, tačiau kiekviena atspindi begalybę.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "es": {
+     "text": "Ninguna de sus notas es definitiva y, sin embargo, cada una refleja lo infinito.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    }
+   }
+  },
+  {
+   "id": "thoreau.simplify",
+   "theme": "simplicity",
+   "work": "thoreau.walden.1854",
+   "locator": "Where I Lived, and What I Lived For",
+   "original": "en",
+   "versions": {
+    "en": {
+     "text": "Simplify, simplify.",
+     "source": "thoreau.walden.1854"
+    },
+    "de": {
+     "text": "Vereinfache, vereinfache.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "sv": {
+     "text": "Förenkla, förenkla.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "fr": {
+     "text": "Simplifie, simplifie.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "lt": {
+     "text": "Paprastink, paprastink.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "es": {
+     "text": "Simplifica, simplifica.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    }
+   }
+  },
+  {
+   "id": "gibran.marriage",
+   "theme": "freedom",
+   "work": "gibran.prophet.1923",
+   "locator": "On Marriage",
+   "original": "en",
+   "versions": {
+    "en": {
+     "text": "Love one another, but make not a bond of love.",
+     "source": "gibran.prophet.1923"
+    },
+    "de": {
+     "text": "Liebt einander, doch macht aus der Liebe keine Fessel.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "sv": {
+     "text": "Älska varandra, men gör inte kärleken till en boja.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "fr": {
+     "text": "Aimez-vous l’un l’autre, mais ne faites pas de l’amour une entrave.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "lt": {
+     "text": "Mylėkite vienas kitą, bet nepaverskite meilės pančiais.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "es": {
+     "text": "Amaos el uno al otro, pero no hagáis del amor una atadura.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    }
+   }
+  },
+  {
+   "id": "gibran.work",
+   "theme": "purpose",
+   "work": "gibran.prophet.1923",
+   "locator": "On Work",
+   "original": "en",
+   "versions": {
+    "en": {
+     "text": "Work is love made visible.",
+     "source": "gibran.prophet.1923"
+    },
+    "de": {
+     "text": "Arbeit ist sichtbar gewordene Liebe.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "sv": {
+     "text": "Arbete är kärlek som blivit synlig.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "fr": {
+     "text": "Le travail est l’amour rendu visible.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "lt": {
+     "text": "Darbas – tai regima tapusi meilė.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "es": {
+     "text": "El trabajo es el amor hecho visible.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    }
+   }
+  },
+  {
+   "id": "mill.side",
+   "theme": "understanding",
+   "work": "mill.liberty.1859",
+   "locator": "Chapter II, Of the Liberty of Thought and Discussion",
+   "original": "en",
+   "versions": {
+    "en": {
+     "text": "He who knows only his own side of the case, knows little of that.",
+     "source": "mill.liberty.1859"
+    },
+    "de": {
+     "text": "Wer nur seine eigene Seite der Sache kennt, weiß auch davon wenig.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "sv": {
+     "text": "Den som bara känner sin egen sida av saken vet lite även om den.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "fr": {
+     "text": "Celui qui ne connaît que sa propre version de l’affaire n’en connaît pas grand-chose.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "lt": {
+     "text": "Kas žino tik savo bylos pusę, ir apie ją žino mažai.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "es": {
+     "text": "Quien solo conoce su propia versión del asunto sabe poco incluso de ella.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    }
+   }
+  },
+  {
+   "id": "okakura.littleness",
+   "theme": "humility",
+   "work": "okakura.tea.1906",
+   "locator": "I. The Cup of Humanity",
+   "original": "en",
+   "versions": {
+    "en": {
+     "text": "Those who cannot feel the littleness of great things in themselves are apt to overlook the greatness of little things in others.",
+     "source": "okakura.tea.1906"
+    },
+    "de": {
+     "text": "Wer die Kleinheit großer Dinge in sich selbst nicht fühlen kann, übersieht leicht die Größe kleiner Dinge in anderen.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "sv": {
+     "text": "Den som inte kan känna de stora tingens litenhet hos sig själv förbiser lätt de små tingens storhet hos andra.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "fr": {
+     "text": "Ceux qui ne savent pas sentir en eux-mêmes la petitesse des grandes choses sont enclins à négliger chez les autres la grandeur des petites.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "lt": {
+     "text": "Kas negali pajusti didelių dalykų menkumo savyje, linkęs nepastebėti mažų dalykų didybės kituose.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "es": {
+     "text": "Quienes no pueden sentir la pequeñez de las grandes cosas en sí mismos tienden a pasar por alto la grandeza de las pequeñas cosas en los demás.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    }
+   }
+  },
+  {
+   "id": "proverb.beginning",
+   "theme": "purpose",
+   "work": "kelly.proverbs",
+   "locator": "Beginning and End",
+   "original": "en",
+   "versions": {
+    "en": {
+     "text": "A good beginning makes a good ending.",
+     "source": "kelly.proverbs"
+    },
+    "de": {
+     "text": "Ein guter Anfang macht ein gutes Ende.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "sv": {
+     "text": "En god början ger ett gott slut.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "fr": {
+     "text": "Un bon commencement fait une bonne fin.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "lt": {
+     "text": "Gera pradžia – gera pabaiga.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "es": {
+     "text": "Un buen comienzo hace un buen final.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    }
+   }
+  },
+  {
+   "id": "proverb.drops",
+   "theme": "patience",
+   "work": "franklin.wealth.1810",
+   "locator": "Passage beginning “It is true, there is much to be done”",
+   "original": "en",
+   "versions": {
+    "en": {
+     "text": "Constant dropping wears away stones.",
+     "source": "franklin.wealth.1810"
+    },
+    "de": {
+     "text": "Steter Tropfen höhlt den Stein.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "sv": {
+     "text": "Droppen urholkar stenen.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "fr": {
+     "text": "Goutte à goutte, l’eau creuse la pierre.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "lt": {
+     "text": "Lašas po lašo ir akmenį pratašo.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "es": {
+     "text": "La gota constante horada la piedra.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    }
+   }
+  },
+  {
+   "id": "proverb.oaks",
+   "theme": "perseverance",
+   "work": "franklin.wealth.1810",
+   "locator": "Passage beginning “It is true, there is much to be done”",
+   "original": "en",
+   "versions": {
+    "en": {
+     "text": "Little strokes fell great oaks.",
+     "source": "franklin.wealth.1810"
+    },
+    "de": {
+     "text": "Kleine Schläge fällen große Eichen.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "sv": {
+     "text": "Små hugg fäller stora ekar.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "fr": {
+     "text": "De petits coups abattent de grands chênes.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "lt": {
+     "text": "Maži kirčiai nuverčia didelius ąžuolus.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "es": {
+     "text": "Pequeños golpes derriban grandes robles.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    }
+   }
+  },
+  {
+   "id": "proverb.friend",
+   "theme": "friendship",
+   "work": "atlantic.1863",
+   "locator": "Passage beginning “Notice a few examples of this sort”",
+   "original": "en",
+   "versions": {
+    "en": {
+     "text": "A friend in need is a friend indeed.",
+     "source": "atlantic.1863"
+    },
+    "de": {
+     "text": "Ein Freund in der Not ist ein wahrer Freund.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "sv": {
+     "text": "En vän i nöden är en sann vän.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "fr": {
+     "text": "C’est dans le besoin qu’on reconnaît le véritable ami.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "lt": {
+     "text": "Draugas nelaimėje – tikras draugas.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "es": {
+     "text": "El amigo en la necesidad es el amigo de verdad.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    }
+   }
+  },
+  {
+   "id": "proverb.invention",
+   "theme": "creativity",
+   "work": "atlantic.1863",
+   "locator": "Passage beginning “Proverbs, then, are results of observation”",
+   "original": "en",
+   "versions": {
+    "en": {
+     "text": "Necessity is the mother of invention.",
+     "source": "atlantic.1863"
+    },
+    "de": {
+     "text": "Not ist die Mutter der Erfindung.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "sv": {
+     "text": "Nöden är uppfinningarnas moder.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "fr": {
+     "text": "La nécessité est la mère de l’invention.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "lt": {
+     "text": "Būtinybė – išradimų motina.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "es": {
+     "text": "La necesidad es la madre de la invención.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    }
+   }
+  },
+  {
+   "id": "proverb.hands",
+   "theme": "connection",
+   "work": "hulme.lore.1902",
+   "locator": "Passage beginning “A proverb still in common use”",
+   "original": "en",
+   "versions": {
+    "en": {
+     "text": "Many hands make light work.",
+     "source": "hulme.lore.1902"
+    },
+    "de": {
+     "text": "Viele Hände machen der Arbeit schnell ein Ende.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "sv": {
+     "text": "Många händer gör arbetet lätt.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "fr": {
+     "text": "Plusieurs mains rendent le travail léger.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "lt": {
+     "text": "Daug rankų – lengvas darbas.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "es": {
+     "text": "Muchas manos aligeran el trabajo.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    }
+   }
+  },
+  {
+   "id": "proverb.mickle",
+   "theme": "growth",
+   "work": "hulme.lore.1902",
+   "locator": "Passage beginning “Very familiar examples are these”",
+   "original": "en",
+   "versions": {
+    "en": {
+     "text": "Many a little makes a mickle.",
+     "source": "hulme.lore.1902"
+    },
+    "de": {
+     "text": "Viele Wenig machen ein Viel.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "sv": {
+     "text": "Många bäckar små gör en stor å.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "fr": {
+     "text": "Les petits ruisseaux font les grandes rivières.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "lt": {
+     "text": "Iš mažo daug pasidaro.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "es": {
+     "text": "Muchos pocos hacen un mucho.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    }
+   }
+  },
+  {
+   "id": "proverb.kola",
+   "theme": "kindness",
+   "work": "wright.burton.1906",
+   "locator": "Passage on Burton's collection of West African proverbs (Yoruba country)",
+   "original": "yo",
+   "versions": {
+    "en": {
+     "text": "Anger draweth arrows from the quiver: good words draw kolas from the bag.",
+     "source": "wright.burton.1906"
+    },
+    "de": {
+     "text": "Zorn zieht Pfeile aus dem Köcher, gute Worte ziehen Kolanüsse aus dem Beutel.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "sv": {
+     "text": "Vrede drar pilar ur kogret; goda ord drar kolanötter ur påsen.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "fr": {
+     "text": "La colère tire des flèches du carquois ; les bonnes paroles tirent des noix de kola du sac.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "lt": {
+     "text": "Pyktis traukia strėles iš strėlinės, o geri žodžiai – kolos riešutus iš krepšio.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "es": {
+     "text": "La ira saca flechas del carcaj; las buenas palabras sacan nueces de cola de la bolsa.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    }
+   }
+  },
+  {
+   "id": "proverb.late",
+   "theme": "renewal",
+   "work": "bohn.polyglot.1857",
+   "locator": "English translation entry: Better late than never",
+   "original": "en",
+   "versions": {
+    "en": {
+     "text": "Better late than never.",
+     "source": "bohn.polyglot.1857"
+    },
+    "de": {
+     "text": "Besser spät als nie.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "sv": {
+     "text": "Bättre sent än aldrig.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "fr": {
+     "text": "Mieux vaut tard que jamais.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "lt": {
+     "text": "Geriau vėliau negu niekada.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "es": {
+     "text": "Más vale tarde que nunca.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    }
+   }
+  },
+  {
+   "id": "proverb.nets",
+   "theme": "balance",
+   "work": "dennys.china.1876",
+   "locator": "Passage comparing “There’s a time for all things” with a Chinese proverb",
+   "original": "zh",
+   "versions": {
+    "en": {
+     "text": "There’s a time to fish and a time to dry nets.",
+     "source": "dennys.china.1876"
+    },
+    "de": {
+     "text": "Es gibt eine Zeit zum Fischen und eine Zeit, die Netze zu trocknen.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "sv": {
+     "text": "Det finns en tid att fiska och en tid att torka näten.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "fr": {
+     "text": "Il y a un temps pour pêcher et un temps pour faire sécher les filets.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "lt": {
+     "text": "Yra laikas žvejoti ir laikas džiovinti tinklus.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "es": {
+     "text": "Hay un tiempo para pescar y un tiempo para secar las redes.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    }
+   }
+  },
+  {
+   "id": "proverb.practice",
+   "theme": "learning",
+   "work": "preston.dictionary",
+   "locator": "Dictionary entry: Practice",
+   "original": "en",
+   "versions": {
+    "en": {
+     "text": "Practice makes perfect.",
+     "source": "preston.dictionary"
+    },
+    "de": {
+     "text": "Übung macht den Meister.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "sv": {
+     "text": "Övning ger färdighet.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "fr": {
+     "text": "C’est en forgeant qu’on devient forgeron.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "lt": {
+     "text": "Įgūdis ateina su praktika.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "es": {
+     "text": "La práctica hace al maestro.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    }
+   }
+  },
+  {
+   "id": "proverb.stitch",
+   "theme": "perseverance",
+   "work": "appleton.dumpy.1903",
+   "locator": "Proverb heading",
+   "original": "en",
+   "versions": {
+    "en": {
+     "text": "A stitch in time saves nine.",
+     "source": "appleton.dumpy.1903"
+    },
+    "de": {
+     "text": "Ein Stich zur rechten Zeit erspart neun.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "sv": {
+     "text": "Ett stygn i tid sparar nio.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "fr": {
+     "text": "Un point à temps en épargne neuf.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "lt": {
+     "text": "Laiku dygsnis sutaupo devynis.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "es": {
+     "text": "Una puntada a tiempo ahorra nueve.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    }
+   }
+  },
+  {
+   "id": "kabir.river",
+   "theme": "connection",
+   "work": "kabir.tagore.1915",
+   "locator": "Song beginning “Between the poles of the conscious and the unconscious” (line “The river and its waves”)",
+   "original": "hi",
+   "versions": {
+    "en": {
+     "text": "The river and its waves are one surf.",
+     "source": "kabir.tagore.1915"
+    },
+    "de": {
+     "text": "Der Fluss und seine Wellen sind eine einzige Brandung.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "sv": {
+     "text": "Floden och dess vågor är en enda bränning.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "fr": {
+     "text": "Le fleuve et ses vagues ne sont qu’un seul flot.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "lt": {
+     "text": "Upė ir jos bangos – viena banga.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "es": {
+     "text": "El río y sus olas son una sola marea.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    }
+   }
+  },
+  {
+   "id": "nitobe.politeness",
+   "theme": "kindness",
+   "work": "nitobe.bushido.1905",
+   "locator": "Chapter VI, Politeness",
+   "original": "en",
+   "versions": {
+    "en": {
+     "text": "In its highest form, politeness almost approaches love.",
+     "source": "nitobe.bushido.1905"
+    },
+    "de": {
+     "text": "In ihrer höchsten Form kommt die Höflichkeit der Liebe beinahe gleich.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "sv": {
+     "text": "I sin högsta form närmar sig hövligheten nästan kärleken.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "fr": {
+     "text": "Dans sa forme la plus haute, la politesse approche presque de l’amour.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "lt": {
+     "text": "Aukščiausia savo forma mandagumas beveik prilygsta meilei.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "es": {
+     "text": "En su forma más elevada, la cortesía casi se acerca al amor.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    }
+   }
+  },
+  {
+   "id": "schreiner.time",
+   "theme": "rest",
+   "work": "schreiner.farm.1883",
+   "locator": "Waldo's account of his journey",
+   "original": "en",
+   "versions": {
+    "en": {
+     "text": "I have worked at the old farm from the sun’s rising till its setting, but I have had time to think, and time to feel.",
+     "source": "schreiner.farm.1883"
+    },
+    "de": {
+     "text": "Ich habe auf der alten Farm vom Sonnenaufgang bis zum Sonnenuntergang gearbeitet, aber ich hatte Zeit zu denken und Zeit zu fühlen.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "sv": {
+     "text": "Jag har arbetat på den gamla gården från soluppgång till solnedgång, men jag har haft tid att tänka och tid att känna.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "fr": {
+     "text": "J’ai travaillé à la vieille ferme du lever au coucher du soleil, mais j’ai eu le temps de penser et le temps de ressentir.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "lt": {
+     "text": "Senajame ūkyje dirbau nuo saulėtekio iki saulėlydžio, bet turėjau laiko mąstyti ir laiko jausti.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "es": {
+     "text": "He trabajado en la vieja granja desde que sale el sol hasta que se pone, pero he tenido tiempo para pensar y tiempo para sentir.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    }
+   }
+  },
+  {
+   "id": "washington.happiest",
+   "theme": "generosity",
+   "work": "washington.slavery.1901",
+   "locator": "Chapter XVI",
+   "original": "en",
+   "versions": {
+    "en": {
+     "text": "Those who are happiest are those who do the most for others.",
+     "source": "washington.slavery.1901"
+    },
+    "de": {
+     "text": "Am glücklichsten sind diejenigen, die am meisten für andere tun.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "sv": {
+     "text": "De lyckligaste är de som gör mest för andra.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "fr": {
+     "text": "Les plus heureux sont ceux qui font le plus pour les autres.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "lt": {
+     "text": "Laimingiausi yra tie, kurie daugiausia daro kitiems.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    },
+    "es": {
+     "text": "Los más felices son quienes más hacen por los demás.",
+     "ai": "Claude Opus 5.5",
+     "from": "en"
+    }
+   }
+  }
+ ]
+}

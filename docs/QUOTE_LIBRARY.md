@@ -1,0 +1,29 @@
+# Quotation library
+
+Since [D017](DECISIONS.md), every daily message is a real quotation. This page describes how the library is stored, checked and chosen from.
+
+## Files
+
+- `content/quotes/*.json`: one file per batch, each with `sources` and `quotes`.
+- A **source** records id, author, title, tradition, edition, language, `url` (the edition's page), `text_url` (the plain text used for checking) and rights. An optional `i18n` object holds translated author names, traditions, editions and rights per language.
+- A **quotation** records id, theme (one of the 40 themes), work (its source), locator, original language and a version for each app language (`en de sv fr lt es`).
+  - `{"text", "source"}`: wording taken from that source, which must be in that language.
+  - `{"text", "ai", "from"}`: a marked AI translation, naming its model and the language of the verified wording it was translated from.
+
+## Checks
+
+- `python3 tools/quotes.py check` checks structure offline: ids, themes, every language present, exactly one kind of provenance per version, the original language from a source when it is an app language.
+- `python3 tools/quotes.py verify` downloads each `text_url` once (cached in `~/.cache/babunivibez/sources/`) and finds every sourced wording in it word for word. Only typography is normalized: quote marks, dash styles, underscores for italics, spacing before punctuation and a trailing punctuation mark.
+- `tools/export_web.py` writes `web/wisdom-data.mjs`; `tools/test_web_content.py` (CI) checks that the bundle matches the library and contains no generated-text structures.
+
+## Daily choice
+
+The birthday and the day are read symbolically as before ([ALGORITHM.md](ALGORITHM.md)). Among the themes that have quotations, each theme weighs 2, plus 4 if it belongs to the birthday and 3 if it belongs to the day. One theme is drawn with the seeded SHA-256 draw, then one quotation of that theme. The language only chooses which version is shown, so every language shows the same quotation. `tools/library.py` is the Python reference; `tools/test_web_engine.mjs` checks that it agrees with `web/engine.mjs`.
+
+## Status
+
+| Date | Quotations | Sources | Note |
+| --- | --- | --- | --- |
+| 2027-01-01 | 103 | 32 editions + calendar | 36 rechecked earlier quotations, 67 from Tagore's *Stray Birds*; non-original languages are marked AI translations by Claude Opus 5.5 |
+
+Target: 1,000 quotations, with published public-domain translations used where they can be found and checked.

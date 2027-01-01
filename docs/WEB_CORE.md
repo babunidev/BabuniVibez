@@ -36,3 +36,7 @@ The historical W1 limitations above are partly superseded: [manifest and offline
 ## Daily reminder (D015)
 
 Since D015 the core makes same-origin requests only for the opt-in reminder: `GET /api/push/key`, then `PUT`/`DELETE /api/push/subscription` with the push subscription, time and time zone. The page CSP allows `connect-src 'self'`. Daily messages are still calculated locally; the next 60 days' notification texts are kept in IndexedDB for the service worker.
+
+## Since D017 (2027-01-01)
+
+The engine chooses only quotations now: one weighted theme, then one quotation of it (rules version 4, content version 10, schema 3). The 25/60/15 mode mix described above is gone. See [QUOTE_LIBRARY.md](QUOTE_LIBRARY.md).

@@ -4,7 +4,7 @@ A little wisdom for every day, personally woven for you.
 
 With BabuniVibez, my aim is to bring the world's philosophical, cultural and symbolic traditions together in one quiet daily message. A birthday is enough to begin. My first release will be an installable web app distributed from babuni.dev, with the entire wisdom library and daily calculation available offline after initial installation. No account or personal-data upload is needed. Native apps are deferred until the project has funding.
 
-**Creative:** Babuni · **Status (2026-12-03):** first public beta deployed; content v9 contains 1,000 entries per language in English, German, Swedish, French, Lithuanian and Spanish in source. Spanish release verification and deployment remain pending.
+**Creative:** Babuni · **Status (2027-01-01):** public beta at vibez.babuni.dev in English, German, Swedish, French, Lithuanian and Spanish. Since D017 every daily message is a real quotation with its source; the library holds 103 checked quotations on the way to 1,000 ([quotation library](docs/QUOTE_LIBRARY.md)).
 
 ## Project documentation
 
@@ -27,7 +27,8 @@ With BabuniVibez, my aim is to bring the world's philosophical, cultural and sym
 | [Web core](docs/WEB_CORE.md) | Local web prototype and development instructions |
 | [PWA plan](docs/PWA_PLAN.md) | First release architecture, installation and security |
 | [Mobile prototype](docs/MOBILE_PROTOTYPE.md) | Deferred Flutter source and bundled data |
-| [Direct library](docs/DIRECT_LIBRARY.md) | Active build and message engine |
+| [Quotation library](docs/QUOTE_LIBRARY.md) | Active library, checks and daily choice (D017) |
+| [Direct library](docs/DIRECT_LIBRARY.md) | Earlier generated library, removed in D017 |
 | [Content compiler](docs/CONTENT_COMPILER.md) | Historical review-gated compiler (superseded) |
 | [Rule review](docs/RULE_REVIEW.md) | Source candidates, typed rule contracts and template validation |
 | [Content standard](docs/CONTENT_STANDARD.md) | Provenance, rights and editorial review |

@@ -1,0 +1,150 @@
+"""Quotation library (D017): load, check and verify content/quotes/*.json.
+
+Every daily message is a quotation taken word for word from a recorded, public-domain edition.
+Each quotation has a version in every app language. A version is either
+  {"text": ..., "source": <source id>}   wording found verbatim in that source's text_url, or
+  {"text": ..., "ai": <model>, "from": <locale>}   a marked AI translation of a verified version.
+
+  python3 tools/quotes.py check    structure only, offline (CI)
+  python3 tools/quotes.py verify   also finds every sourced wording in its downloaded text
+Downloads are cached in ~/.cache/babunivibez/sources/.
+"""
+import hashlib
+import html
+import json
+import re
+import sys
+import unicodedata
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+LOCALES = ('en', 'de', 'sv', 'fr', 'lt', 'es')
+CACHE = Path.home() / '.cache' / 'babunivibez' / 'sources'
+SOURCE_KEYS = ('id', 'author', 'title', 'tradition', 'edition', 'language', 'url', 'text_url', 'rights')
+
+
+def load():
+    sources, quotes = {}, []
+    for path in sorted((ROOT / 'content' / 'quotes').glob('*.json')):
+        data = json.loads(path.read_text(encoding='utf-8'))
+        for s in data['sources']:
+            if s['id'] in sources:
+                raise ValueError(f'{path.name}: duplicate source {s["id"]}')
+            sources[s['id']] = s
+        quotes.extend(dict(q, file=path.name) for q in data['quotes'])
+    return sources, quotes
+
+
+def check(sources, quotes, themes):
+    errors = []
+    for s in sources.values():
+        missing = [k for k in SOURCE_KEYS if not isinstance(s.get(k), str) or not s[k].strip()]
+        if missing:
+            errors.append(f'source {s.get("id")}: missing {missing}')
+        for loc, fields in (s.get('i18n') or {}).items():
+            if loc not in LOCALES[1:] or not set(fields) <= {'author', 'title', 'tradition', 'edition', 'rights'} or \
+                    not all(isinstance(v, str) and v.strip() for v in fields.values()):
+                errors.append(f'source {s.get("id")}: invalid i18n for {loc}')
+    seen = set()
+    for q in quotes:
+        where = f'{q.get("file")}:{q.get("id")}'
+        if q.get('id') in seen:
+            errors.append(f'{where}: duplicate id')
+        seen.add(q.get('id'))
+        if q.get('theme') not in themes:
+            errors.append(f'{where}: unknown theme {q.get("theme")}')
+        if q.get('work') not in sources:
+            errors.append(f'{where}: unknown work {q.get("work")}')
+        if not isinstance(q.get('locator'), str) or not q['locator'].strip():
+            errors.append(f'{where}: missing locator')
+        if not isinstance(q.get('original'), str) or not q['original']:
+            errors.append(f'{where}: missing original language')
+        versions = q.get('versions') or {}
+        if set(versions) != set(LOCALES):
+            errors.append(f'{where}: versions must be exactly {LOCALES}, got {sorted(versions)}')
+            continue
+        sourced = {loc for loc, v in versions.items() if 'source' in v}
+        if not sourced:
+            errors.append(f'{where}: no verified wording')
+        if q.get('original') in LOCALES and q['original'] not in sourced:
+            errors.append(f'{where}: original {q["original"]} wording must come from a source')
+        for loc, v in versions.items():
+            if not isinstance(v.get('text'), str) or not v['text'].strip():
+                errors.append(f'{where}.{loc}: empty text')
+            if ('source' in v) == ('ai' in v):
+                errors.append(f'{where}.{loc}: needs exactly one of source or ai')
+            elif 'source' in v:
+                s = sources.get(v['source'])
+                if not s:
+                    errors.append(f'{where}.{loc}: unknown source {v["source"]}')
+                elif s.get('language') != loc:
+                    errors.append(f'{where}.{loc}: source {s["id"]} is in {s.get("language")}')
+            elif not v.get('ai') or v.get('from') not in sourced:
+                errors.append(f'{where}.{loc}: AI translation must name its model and a verified "from" version')
+    return errors
+
+
+def normalize(text):
+    text = unicodedata.normalize('NFKC', html.unescape(text)).replace('\u00ad', '')
+    # Typography only: quote marks, dash styles, italics underscores and spacing may differ from the edition.
+    text = re.sub(r'[\u2018\u2019\u201a\u201b\u2032`´\u201c\u201d\u201e\u201f\u00ab\u00bb\u2033"]', "'", text)
+    text = re.sub(r'\s*(?:[\u2012-\u2015]|--+)\s*', ' - ', text)
+    text = re.sub(r'[\u2010\u2011\u2212]', '-', text)
+    text = text.replace('_', '')
+    text = re.sub(r'\s+([,;:.!?])', r'\1', text)
+    return re.sub(r'\s+', ' ', text).strip().casefold()
+
+
+def fetch(url):
+    CACHE.mkdir(parents=True, exist_ok=True)
+    path = CACHE / (hashlib.sha256(url.encode()).hexdigest()[:24] + '.txt')
+    if not path.exists():
+        request = urllib.request.Request(url, headers={'User-Agent': 'BabuniVibez source check'})
+        with urllib.request.urlopen(request, timeout=60) as response:
+            raw = response.read()
+        text = raw.decode('utf-8', errors='replace')
+        if '<html' in text[:2000].lower():
+            text = re.sub(r'(?is)<(script|style)\b.*?</\1>', ' ', text)
+            text = re.sub(r'(?s)<[^>]+>', ' ', text)
+        path.write_text(text, encoding='utf-8')
+    return normalize(path.read_text(encoding='utf-8'))
+
+
+def verify(sources, quotes):
+    texts, errors, checked = {}, [], 0
+    for q in quotes:
+        for loc, v in q['versions'].items():
+            if 'source' not in v:
+                continue
+            url = sources[v['source']]['text_url']
+            if url not in texts:
+                texts[url] = fetch(url)
+            wording = normalize(v['text']).strip(" .,;:!?'-")
+            checked += 1
+            if wording not in texts[url]:
+                errors.append(f'{q["file"]}:{q["id"]}.{loc}: not found verbatim in {url}: {v["text"][:80]}')
+    return checked, errors
+
+
+def main():
+    sys.path.insert(0, str(ROOT / 'tools'))
+    from prototype import ALL_THEMES
+    command = sys.argv[1] if len(sys.argv) > 1 else 'check'
+    sources, quotes = load()
+    errors = check(sources, quotes, set(ALL_THEMES))
+    if command == 'verify' and not errors:
+        checked, errors = verify(sources, quotes)
+        summary = f'{checked} sourced wordings found verbatim in {len({sources[v["source"]]["text_url"] for q in quotes for v in q["versions"].values() if "source" in v})} texts'
+    else:
+        summary = 'structure'
+    for error in errors:
+        print('FAIL', error)
+    if errors:
+        sys.exit(1)
+    ai = sum('ai' in v for q in quotes for v in q['versions'].values())
+    print(f'PASS: {len(quotes)} quotations, {len(sources)} sources, {ai} marked AI translations; {summary}')
+
+
+if __name__ == '__main__':
+    main()

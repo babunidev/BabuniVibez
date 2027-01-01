@@ -54,3 +54,7 @@ The [source register](../knowledge/source_candidates.json) records five referenc
 ## Current direct-use library
 
 The active builder includes 40 themes, 120 original complete messages, 160 fragments, 10 templates, 9 historical quote excerpts, 18 original source-inspired reflections and 201 Chinese New Year dates. No individual content approval is required.
+
+## Since D017 (2027-01-01)
+
+The generated content described above (prototype JSON, expansion file, world_wisdom collections, translation map) was removed. The library now holds only real quotations; see [QUOTE_LIBRARY.md](QUOTE_LIBRARY.md).
