@@ -1208,35 +1208,35 @@
       "id": "confucius.learn",
       "theme": "learning",
       "work": "confucius.lyall.1909",
-      "locator": "Book I, opening saying",
+      "locator": "Book I, 1",
       "original": "zh",
       "versions": {
         "en": {
-          "text": "To learn and then do, is not that a pleasure?",
+          "text": "To learn and then do, is not that a pleasure? When friends come from afar do we not rejoice? To live unknown and not fret, is not that to be a gentleman?",
           "source": "confucius.lyall.1909"
         },
         "de": {
-          "text": "Lernen und es dann tun – ist das nicht eine Freude?",
+          "text": "Zu lernen und dann zu handeln – ist das nicht eine Freude? Wenn Freunde von fern kommen, freuen wir uns nicht? Unbekannt zu leben und sich nicht zu grämen – heißt das nicht, ein Edler zu sein?",
           "ai": "Claude Opus 5.5",
           "from": "en"
         },
         "sv": {
-          "text": "Att lära sig och sedan göra – är inte det en glädje?",
+          "text": "Att lära och sedan handla – är inte det en glädje? När vänner kommer långt bortifrån, gläds vi inte då? Att leva okänd utan att gräma sig – är inte det att vara en ädling?",
           "ai": "Claude Opus 5.5",
           "from": "en"
         },
         "fr": {
-          "text": "Apprendre, puis agir : n’est-ce pas un plaisir ?",
+          "text": "Apprendre puis agir, n’est-ce pas un plaisir ? Quand des amis viennent de loin, ne nous réjouissons-nous pas ? Vivre inconnu sans s’en affliger, n’est-ce pas être un homme de bien ?",
           "ai": "Claude Opus 5.5",
           "from": "en"
         },
         "lt": {
-          "text": "Išmokti ir paskui daryti – argi tai ne džiaugsmas?",
+          "text": "Mokytis ir paskui veikti – argi tai ne džiaugsmas? Kai draugai atvyksta iš toli, argi nesidžiaugiame? Gyventi nežinomam ir nesisielvartauti – argi tai ne būti kilniu žmogumi?",
           "ai": "Claude Opus 5.5",
           "from": "en"
         },
         "es": {
-          "text": "Aprender y luego hacer, ¿no es eso un placer?",
+          "text": "Aprender y luego obrar, ¿no es eso un placer? Cuando los amigos vienen de lejos, ¿no nos alegramos? Vivir desconocido y no inquietarse, ¿no es eso ser un caballero?",
           "ai": "Claude Opus 5.5",
           "from": "en"
         }

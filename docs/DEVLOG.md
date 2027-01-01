@@ -1,5 +1,9 @@
 # Development journal
 
+## 2027-01-01 — Epictetus and Confucius
+
+Two more voices that speak in short, complete sayings: Epictetus in Hastings Crossley's *Golden Sayings* and Confucius in Lyall's translation, where "love" and "gentleman" stand for the old Chinese virtues and are kept as Lyall wrote them. The library now holds 298 quotations. Goethe's maxims are waiting until a checkable German text can stand beside Saunders's English, so that German readers get Goethe's own words. Claude Code (Claude Opus 5.5) selected the sayings, made the marked translations and ran the checks.
+
 ## 2027-01-01 — The Dhammapada, Marcus Aurelius and Laozi
 
 The library grew from 168 to 239 quotations with three of the oldest books of daily wisdom, each quoted as whole verses or whole sentences: the *Dhammapada* in Müller's translation, Marcus Aurelius in Long's and the *Tao Te Ching* in Legge's, with their brackets and old forms kept. Checking every earlier quotation against its surrounding text showed five more that had been cut mid-sentence, among them Emerson's "Trust thyself", which continues "every heart vibrates to that iron string"; they are now complete. Claude Code (Claude Opus 5.5) selected the passages, made the marked translations and ran the checks; all sourced wordings were found word for word.

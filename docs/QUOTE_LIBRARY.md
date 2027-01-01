@@ -28,5 +28,6 @@ The birthday and the day are read symbolically as before ([ALGORITHM.md](ALGORIT
 | 2027-01-01 | 167 | 35 editions + calendar | 64 French, German and Spanish proverbs from Bohn's *Polyglot of Foreign Proverbs* (1857): original and English wording both from the edition (the German in its 1857 spelling), the other four languages marked AI translations from the original |
 | 2027-01-01 | 168 | 36 editions + calendar | Aristotle restored with the whole sentence from D. P. Chase's 1847 *Nicomachean Ethics* (Book II); content version 11. Whole sentences, no explanations ([CONTENT_STANDARD.md](CONTENT_STANDARD.md)) |
 | 2027-01-01 | 239 | 36 editions + calendar | 31 verses of the *Dhammapada* (Müller 1881), 28 passages of Marcus Aurelius (Long 1862) and 12 of the *Tao Te Ching* (Legge 1891), each a whole verse or whole sentences; five earlier quotations that had been cut mid-sentence (Emerson, Gibran, Kabir, Booker T. Washington, Laozi 64) completed; content version 12 |
+| 2027-01-01 | 298 | 37 editions + calendar | 28 sayings and fragments of Epictetus (*The Golden Sayings*, Hastings Crossley 1909) and 31 sayings of Confucius (Lyall 1909); the opening saying of the *Analects* completed; content version 13 |
 
 Target: 1,000 quotations, with published public-domain translations used where they can be found and checked.

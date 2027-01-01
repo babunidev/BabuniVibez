@@ -228,3 +228,8 @@ Claude Code (Claude Opus 5.5): new worker test passed locally and fails against 
 - Added 71 quotations: 31 verses of the *Dhammapada* (F. Max Müller, 1881), 28 passages of Marcus Aurelius's *Meditations* (George Long, 1862; book and section recorded) and 12 passages of the *Tao Te Ching* (James Legge, 1891). Each is a whole verse or whole sentences, with the translator's brackets kept; the other five languages are marked AI translations (Claude Opus 5.5) from the English.
 - Completed five earlier quotations that had been cut mid-sentence: Emerson ("Trust thyself: every heart vibrates to that iron string.", now checked against the plain 1841 text, Gutenberg 2944), Gibran on marriage, Kabir's river (Poem XIV), Booker T. Washington and Laozi chapter 64.
 - 239 quotations in 39 themes; `verify` found all 304 sourced wordings word for word. Content version 12, so today's message changes once.
+
+### Added — Epictetus and Confucius (2027-01-01)
+- Added 59 quotations: 28 sayings and fragments from *The Golden Sayings of Epictetus* (Hastings Crossley, 1909; new source) and 31 sayings of the Master from *The Sayings of Confucius* (Leonard A. Lyall, 1909), each whole, with the book's numbering as locator; the other five languages are marked AI translations (Claude Opus 5.5) from the English.
+- The opening saying of the *Analects* now has all three of its sentences instead of the first only.
+- 298 quotations in 39 themes; `verify` found all 363 sourced wordings word for word. Content version 13.

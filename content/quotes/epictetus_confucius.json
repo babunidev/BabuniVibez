@@ -1,0 +1,2291 @@
+{
+  "sources": [
+    {
+      "id": "epictetus.crossley.1909",
+      "author": "Epictetus",
+      "title": "The Golden Sayings of Epictetus",
+      "tradition": "Stoicism",
+      "edition": "Translated by Hastings Crossley, 1909",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/871",
+      "text_url": "https://www.gutenberg.org/cache/epub/871/pg871.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Stoa",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben).",
+          "author": "Epiktet",
+          "edition": "Übersetzung von Hastings Crossley, 1909"
+        },
+        "sv": {
+          "tradition": "Stoicism",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan).",
+          "author": "Epiktetos",
+          "edition": "Översättning av Hastings Crossley, 1909"
+        },
+        "fr": {
+          "tradition": "Stoïcisme",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans).",
+          "author": "Épictète",
+          "edition": "Traduction de Hastings Crossley, 1909"
+        },
+        "lt": {
+          "tradition": "Stoicizmas",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų).",
+          "author": "Epiktetas",
+          "edition": "Hastingso Crossley vertimas, 1909 m."
+        },
+        "es": {
+          "tradition": "Estoicismo",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años).",
+          "author": "Epicteto",
+          "edition": "Traducción de Hastings Crossley, 1909"
+        }
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "id": "epictetus.gs.iii",
+      "theme": "joy",
+      "work": "epictetus.crossley.1909",
+      "locator": "Golden Sayings, III",
+      "original": "grc",
+      "versions": {
+        "en": {
+          "text": "Try to enjoy the great festival of life with other men.",
+          "source": "epictetus.crossley.1909"
+        },
+        "de": {
+          "text": "Versuche, das große Fest des Lebens mit anderen Menschen zu genießen.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Försök att njuta av livets stora fest tillsammans med andra människor.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Essaie de jouir de la grande fête de la vie avec les autres hommes.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Stenkis džiaugtis didžiąja gyvenimo švente kartu su kitais žmonėmis.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Procura disfrutar de la gran fiesta de la vida con los demás hombres.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "epictetus.gs.xxvii",
+      "theme": "gratitude",
+      "work": "epictetus.crossley.1909",
+      "locator": "Golden Sayings, XXVII",
+      "original": "grc",
+      "versions": {
+        "en": {
+          "text": "Have this thought ever present with thee, when thou losest any outward thing, what thou gainest in its stead; and if this be the more precious, say not, I have suffered loss.",
+          "source": "epictetus.crossley.1909"
+        },
+        "de": {
+          "text": "Habe stets diesen Gedanken gegenwärtig, wenn du irgendein äußeres Ding verlierst: was du an seiner Stelle gewinnst; und wenn dies das Kostbarere ist, so sage nicht: Ich habe Verlust erlitten.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Ha alltid denna tanke närvarande när du förlorar något yttre ting: vad du vinner i dess ställe; och om detta är det dyrbarare, säg då inte: Jag har lidit förlust.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Aie toujours présente cette pensée, quand tu perds quelque chose d’extérieur : ce que tu gagnes à sa place ; et si cela est plus précieux, ne dis pas : J’ai subi une perte.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Visada turėk omenyje šią mintį, kai netenki kokio nors išorinio daikto: ką laimi vietoj jo; ir jei tai brangiau, nesakyk: Patyriau nuostolį.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Ten siempre presente este pensamiento, cuando pierdas alguna cosa externa: lo que ganas en su lugar; y si esto es más precioso, no digas: He sufrido una pérdida.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "epictetus.gs.xxx",
+      "theme": "perseverance",
+      "work": "epictetus.crossley.1909",
+      "locator": "Golden Sayings, XXX",
+      "original": "grc",
+      "versions": {
+        "en": {
+          "text": "You must know that it is no easy thing for a principle to become a man’s own, unless each day he maintain it and hear it maintained, as well as work it out in life.",
+          "source": "epictetus.crossley.1909"
+        },
+        "de": {
+          "text": "Du musst wissen, dass es nicht leicht ist, dass ein Grundsatz einem Menschen zu eigen wird, wenn er ihn nicht jeden Tag vertritt und vertreten hört und ihn auch im Leben verwirklicht.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Du måste veta att det inte är lätt för en princip att bli en människas egen, om hon inte varje dag hävdar den och hör den hävdas, och även omsätter den i livet.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Sache qu’il n’est pas facile qu’un principe devienne le bien propre d’un homme, à moins que chaque jour il ne le soutienne et ne l’entende soutenir, et ne le mette aussi en œuvre dans la vie.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Turi žinoti, kad nelengva principui tapti žmogaus nuosavybe, jei jis kasdien jo negina ir negirdi jo ginamo, taip pat neįgyvendina jo gyvenime.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Debes saber que no es cosa fácil que un principio se haga propio de un hombre, a menos que cada día lo sostenga y lo oiga sostener, y además lo ponga en práctica en la vida.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "epictetus.gs.l",
+      "theme": "kindness",
+      "work": "epictetus.crossley.1909",
+      "locator": "Golden Sayings, L",
+      "original": "grc",
+      "versions": {
+        "en": {
+          "text": "Wouldst thou have men speak good of thee? speak good of them. And when thou hast learned to speak good of them, try to do good unto them, and thus thou wilt reap in return their speaking good of thee.",
+          "source": "epictetus.crossley.1909"
+        },
+        "de": {
+          "text": "Willst du, dass die Menschen gut von dir sprechen? Sprich gut von ihnen. Und wenn du gelernt hast, gut von ihnen zu sprechen, versuche, ihnen Gutes zu tun, und so wirst du zum Lohn ernten, dass sie gut von dir sprechen.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Vill du att människor ska tala gott om dig? Tala gott om dem. Och när du har lärt dig att tala gott om dem, försök att göra dem gott, och så skall du i gengäld skörda att de talar gott om dig.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Veux-tu que les hommes disent du bien de toi ? Dis du bien d’eux. Et quand tu auras appris à dire du bien d’eux, essaie de leur faire du bien, et ainsi tu récolteras en retour le bien qu’ils diront de toi.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Nori, kad žmonės gerai apie tave kalbėtų? Kalbėk gerai apie juos. O kai išmoksi gerai apie juos kalbėti, stenkis jiems daryti gera, ir taip atgausi, kad jie gerai kalbės apie tave.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "¿Quieres que los hombres hablen bien de ti? Habla bien de ellos. Y cuando hayas aprendido a hablar bien de ellos, procura hacerles bien, y así cosecharás a cambio que ellos hablen bien de ti.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "epictetus.gs.lxiii",
+      "theme": "compassion",
+      "work": "epictetus.crossley.1909",
+      "locator": "Golden Sayings, LXIII",
+      "original": "grc",
+      "versions": {
+        "en": {
+          "text": "A guide, on finding a man who has lost his way, brings him back to the right path—he does not mock and jeer at him and then take himself off. You also must show the unlearned man the truth, and you will see that he will follow. But so long as you do not show it him, you should not mock, but rather feel your own incapacity.",
+          "source": "epictetus.crossley.1909"
+        },
+        "de": {
+          "text": "Ein Führer, der einen Menschen findet, der sich verirrt hat, bringt ihn auf den rechten Weg zurück – er verspottet und verhöhnt ihn nicht und geht dann davon. Auch du musst dem Unwissenden die Wahrheit zeigen, und du wirst sehen, dass er folgt. Solange du sie ihm aber nicht zeigst, sollst du nicht spotten, sondern eher dein eigenes Unvermögen fühlen.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "En vägvisare som finner en människa som har gått vilse för henne tillbaka till rätt väg – han hånar och gycklar inte med henne och går sedan sin väg. Också du måste visa den olärde sanningen, och du skall se att han följer. Men så länge du inte visar honom den, bör du inte håna, utan snarare känna din egen oförmåga.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Un guide, trouvant un homme qui s’est égaré, le ramène sur le bon chemin – il ne se moque pas de lui, ne le raille pas pour ensuite s’en aller. Toi aussi, tu dois montrer la vérité à l’ignorant, et tu verras qu’il suivra. Mais tant que tu ne la lui montres pas, tu ne dois pas te moquer, mais plutôt sentir ta propre incapacité.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Vedlys, radęs paklydusį žmogų, grąžina jį į teisingą kelią – jis nesišaipo ir netyčioja iš jo, o paskui nenueina. Tu taip pat turi parodyti nemokšai tiesą, ir pamatysi, kad jis paseks. Bet kol jos jam neparodai, neturėtum šaipytis, o verčiau pajusti savo paties negalią.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Un guía, al encontrar a un hombre que ha perdido el camino, lo devuelve al sendero recto: no se burla de él ni lo escarnece para luego marcharse. Tú también debes mostrar la verdad al ignorante, y verás que te sigue. Pero mientras no se la muestres, no debes burlarte, sino más bien sentir tu propia incapacidad.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "epictetus.gs.lxxii",
+      "theme": "humility",
+      "work": "epictetus.crossley.1909",
+      "locator": "Golden Sayings, LXXII",
+      "original": "grc",
+      "versions": {
+        "en": {
+          "text": "If a man would pursue Philosophy, his first task is to throw away conceit. For it is impossible for a man to begin to learn what he has a conceit that he already knows.",
+          "source": "epictetus.crossley.1909"
+        },
+        "de": {
+          "text": "Will ein Mensch der Philosophie nachgehen, so ist seine erste Aufgabe, den Dünkel abzuwerfen. Denn es ist unmöglich, dass ein Mensch zu lernen beginnt, was er schon zu wissen wähnt.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Vill en människa ägna sig åt filosofi, är hennes första uppgift att kasta bort inbilskheten. Ty det är omöjligt för en människa att börja lära sig det som hon inbillar sig redan veta.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Si un homme veut s’adonner à la philosophie, sa première tâche est de rejeter la présomption. Car il est impossible à un homme de commencer à apprendre ce qu’il s’imagine déjà savoir.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Jei žmogus nori siekti filosofijos, pirmoji jo užduotis – atsikratyti pasipūtimo. Nes neįmanoma pradėti mokytis to, ką žmogus įsivaizduoja jau žinąs.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Si un hombre quiere dedicarse a la Filosofía, su primera tarea es desechar la presunción. Porque es imposible que un hombre empiece a aprender lo que presume que ya sabe.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "epictetus.gs.lxxxiii",
+      "theme": "freedom",
+      "work": "epictetus.crossley.1909",
+      "locator": "Golden Sayings, LXXXIII",
+      "original": "grc",
+      "versions": {
+        "en": {
+          "text": "No man can rob us of our Will—no man can lord it over that!",
+          "source": "epictetus.crossley.1909"
+        },
+        "de": {
+          "text": "Niemand kann uns unseren Willen rauben – niemand kann sich zum Herrn über ihn machen!",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Ingen kan beröva oss vår vilja – ingen kan härska över den!",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Nul ne peut nous ravir notre Volonté – nul ne peut s’en rendre maître !",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Niekas negali atimti iš mūsų Valios – niekas negali jai viešpatauti!",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "¡Nadie puede robarnos la Voluntad; nadie puede enseñorearse de ella!",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "epictetus.gs.lxxxvii",
+      "theme": "growth",
+      "work": "epictetus.crossley.1909",
+      "locator": "Golden Sayings, LXXXVII",
+      "original": "grc",
+      "versions": {
+        "en": {
+          "text": "The husbandman deals with land; physicians and trainers with the body; the wise man with his own Mind.",
+          "source": "epictetus.crossley.1909"
+        },
+        "de": {
+          "text": "Der Landmann befasst sich mit dem Boden, Ärzte und Lehrer der Leibesübungen mit dem Körper, der Weise mit seinem eigenen Geist.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Bonden har med jorden att göra; läkare och tränare med kroppen; den vise med sitt eget sinne.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Le laboureur s’occupe de la terre ; les médecins et les maîtres de gymnastique, du corps ; le sage, de son propre Esprit.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Žemdirbys rūpinasi žeme; gydytojai ir treneriai – kūnu; išmintingasis – savo paties Protu.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "El labrador se ocupa de la tierra; los médicos y los entrenadores, del cuerpo; el sabio, de su propia Mente.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "epictetus.gs.xcvi",
+      "theme": "forgiveness",
+      "work": "epictetus.crossley.1909",
+      "locator": "Golden Sayings, XCVI",
+      "original": "grc",
+      "versions": {
+        "en": {
+          "text": "Pittacus wronged by one whom he had it in his power to punish, let him go free, saying, Forgiveness is better than revenge. The one shows native gentleness, the other savagery.",
+          "source": "epictetus.crossley.1909"
+        },
+        "de": {
+          "text": "Pittakos, gekränkt von einem, den er hätte bestrafen können, ließ ihn frei und sagte: Vergebung ist besser als Rache. Die eine zeigt angeborene Sanftmut, die andere Rohheit.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Pittakos, förorättad av en som han hade makt att straffa, lät honom gå fri och sade: Förlåtelse är bättre än hämnd. Den ena visar medfödd mildhet, den andra vildhet.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Pittacos, offensé par un homme qu’il avait le pouvoir de punir, le laissa aller libre en disant : Le pardon vaut mieux que la vengeance. L’un montre une douceur native, l’autre la sauvagerie.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Pitakas, nuskriaustas žmogaus, kurį galėjo nubausti, paleido jį laisvą sakydamas: Atleidimas geriau už kerštą. Vienas rodo įgimtą švelnumą, kitas – žiaurumą.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Pítaco, agraviado por uno a quien tenía en su poder castigar, lo dejó ir libre diciendo: El perdón es mejor que la venganza. El uno muestra mansedumbre innata; la otra, salvajismo.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "epictetus.gs.xcvii",
+      "theme": "integrity",
+      "work": "epictetus.crossley.1909",
+      "locator": "Golden Sayings, XCVII",
+      "original": "grc",
+      "versions": {
+        "en": {
+          "text": "“My brother ought not to have treated me thus.” True: but he must see to that. However he may treat me, I must deal rightly by him. This is what lies with me, what none can hinder.",
+          "source": "epictetus.crossley.1909"
+        },
+        "de": {
+          "text": "„Mein Bruder hätte mich nicht so behandeln dürfen.“ Wahr: Aber darum muss er sich kümmern. Wie er mich auch behandeln mag, ich muss recht an ihm handeln. Das liegt bei mir, das kann niemand verhindern.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "”Min bror borde inte ha behandlat mig så.” Sant: men det får han själv stå för. Hur han än behandlar mig, måste jag handla rätt mot honom. Detta ligger hos mig, detta kan ingen hindra.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "« Mon frère n’aurait pas dû me traiter ainsi. » C’est vrai : mais c’est à lui d’y veiller. Quelle que soit la façon dont il me traite, je dois agir justement envers lui. Voilà ce qui dépend de moi, ce que nul ne peut empêcher.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "„Mano brolis neturėjo taip su manimi elgtis.“ Tiesa: bet tai jo reikalas. Kad ir kaip jis su manimi elgtųsi, aš turiu elgtis su juo teisingai. Tai priklauso nuo manęs, to niekas negali sutrukdyti.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "«Mi hermano no debió tratarme así». Cierto: pero eso es cosa suya. Me trate como me trate, yo debo obrar rectamente con él. Esto es lo que depende de mí, lo que nadie puede impedir.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "epictetus.gs.cv",
+      "theme": "learning",
+      "work": "epictetus.crossley.1909",
+      "locator": "Golden Sayings, CV",
+      "original": "grc",
+      "versions": {
+        "en": {
+          "text": "He that hath no musical instruction is a child in Music; he that hath no letters is a child in Learning; he that is untaught is a child in Life.",
+          "source": "epictetus.crossley.1909"
+        },
+        "de": {
+          "text": "Wer keinen Musikunterricht hat, ist ein Kind in der Musik; wer keine Bildung in den Wissenschaften hat, ist ein Kind im Lernen; wer ungelehrt ist, ist ein Kind im Leben.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Den som saknar undervisning i musik är ett barn i musiken; den som saknar bokliga kunskaper är ett barn i lärdomen; den som är oundervisad är ett barn i livet.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Celui qui n’a reçu aucune instruction musicale est un enfant en Musique ; celui qui n’a pas de lettres est un enfant en Savoir ; celui qui n’a pas été instruit est un enfant dans la Vie.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Kas neturi muzikinio lavinimo, tas vaikas Muzikoje; kas neturi raštų žinių, tas vaikas Moksle; kas nepamokytas, tas vaikas Gyvenime.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "El que no tiene instrucción musical es un niño en la Música; el que no tiene letras es un niño en el Saber; el que no ha sido enseñado es un niño en la Vida.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "epictetus.gs.cxxvii",
+      "theme": "joy",
+      "work": "epictetus.crossley.1909",
+      "locator": "Golden Sayings, CXXVII",
+      "original": "grc",
+      "versions": {
+        "en": {
+          "text": "It befits thee not to be unhappy by reason of any, but rather to be happy by reason of all men, and especially by reason of God, who formed us to this end.",
+          "source": "epictetus.crossley.1909"
+        },
+        "de": {
+          "text": "Es ziemt dir nicht, unglücklich zu sein wegen irgendeines Menschen, sondern vielmehr glücklich zu sein wegen aller Menschen, und besonders wegen Gottes, der uns zu diesem Zweck gebildet hat.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Det anstår dig inte att vara olycklig för någons skull, utan snarare att vara lycklig för alla människors skull, och särskilt för Guds skull, som har format oss till detta.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Il ne te convient pas d’être malheureux à cause de quiconque, mais plutôt d’être heureux à cause de tous les hommes, et surtout à cause de Dieu, qui nous a formés pour cette fin.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Tau nedera būti nelaimingam dėl ko nors, o verčiau būti laimingam dėl visų žmonių, ypač dėl Dievo, kuris mus tam sukūrė.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "No te corresponde ser desdichado por causa de nadie, sino más bien ser feliz por causa de todos los hombres, y en especial por causa de Dios, que nos formó para este fin.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "epictetus.gs.cxxix",
+      "theme": "confidence",
+      "work": "epictetus.crossley.1909",
+      "locator": "Golden Sayings, CXXIX",
+      "original": "grc",
+      "versions": {
+        "en": {
+          "text": "I am by Nature made for my own good; not for my own evil.",
+          "source": "epictetus.crossley.1909"
+        },
+        "de": {
+          "text": "Ich bin von Natur zu meinem eigenen Guten geschaffen, nicht zu meinem eigenen Übel.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Jag är av naturen skapad för mitt eget goda, inte för mitt eget onda.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Je suis fait par la Nature pour mon propre bien, non pour mon propre mal.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Aš Gamtos sukurtas savo paties labui, ne savo paties blogiui.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Por Naturaleza estoy hecho para mi propio bien, no para mi propio mal.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "epictetus.gs.cxliii",
+      "theme": "integrity",
+      "work": "epictetus.crossley.1909",
+      "locator": "Golden Sayings, CXLIII",
+      "original": "grc",
+      "versions": {
+        "en": {
+          "text": "Asked how a man should best grieve his enemy, Epictetus replied, “By setting himself to live the noblest life himself.”",
+          "source": "epictetus.crossley.1909"
+        },
+        "de": {
+          "text": "Gefragt, wie ein Mensch seinen Feind am besten kränken könne, antwortete Epiktet: „Indem er sich selbst daranmacht, das edelste Leben zu führen.“",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Tillfrågad hur en människa bäst kan gräma sin fiende svarade Epiktetos: ”Genom att själv föresätta sig att leva det ädlaste livet.”",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Comme on lui demandait comment un homme pouvait le mieux affliger son ennemi, Épictète répondit : « En s’appliquant lui-même à mener la vie la plus noble. »",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Paklaustas, kaip žmogus geriausiai galėtų įskaudinti savo priešą, Epiktetas atsakė: „Pats pasiryždamas gyventi kilniausią gyvenimą.“",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Preguntado cómo podría un hombre afligir mejor a su enemigo, Epicteto respondió: «Proponiéndose él mismo vivir la vida más noble».",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "epictetus.gs.cxlix",
+      "theme": "understanding",
+      "work": "epictetus.crossley.1909",
+      "locator": "Golden Sayings, CXLIX",
+      "original": "grc",
+      "versions": {
+        "en": {
+          "text": "If you seek Truth, you will not seek to gain a victory by every possible means; and when you have found Truth, you need not fear being defeated.",
+          "source": "epictetus.crossley.1909"
+        },
+        "de": {
+          "text": "Wenn du die Wahrheit suchst, wirst du nicht mit allen Mitteln einen Sieg erringen wollen; und wenn du die Wahrheit gefunden hast, brauchst du nicht zu fürchten, besiegt zu werden.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Om du söker sanningen, kommer du inte att söka vinna seger med alla tänkbara medel; och när du har funnit sanningen, behöver du inte frukta att bli besegrad.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Si tu cherches la Vérité, tu ne chercheras pas à remporter la victoire par tous les moyens ; et quand tu auras trouvé la Vérité, tu n’auras pas à craindre d’être vaincu.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Jei ieškai Tiesos, nesieksi pergalės visomis įmanomomis priemonėmis; o kai Tiesą surasi, nereikės bijoti pralaimėti.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Si buscas la Verdad, no buscarás obtener la victoria por todos los medios posibles; y cuando hayas hallado la Verdad, no necesitarás temer ser vencido.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "epictetus.gs.cliii",
+      "theme": "growth",
+      "work": "epictetus.crossley.1909",
+      "locator": "Golden Sayings, CLIII",
+      "original": "grc",
+      "versions": {
+        "en": {
+          "text": "But what says Socrates?—“One man finds pleasure in improving his land, another his horses. My pleasure lies in seeing that I myself grow better day by day.”",
+          "source": "epictetus.crossley.1909"
+        },
+        "de": {
+          "text": "Aber was sagt Sokrates? – „Der eine findet Freude daran, sein Land zu verbessern, ein anderer seine Pferde. Meine Freude liegt darin zu sehen, dass ich selbst Tag für Tag besser werde.“",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Men vad säger Sokrates? – ”En människa finner nöje i att förbättra sin jord, en annan sina hästar. Mitt nöje ligger i att se att jag själv blir bättre dag för dag.”",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Mais que dit Socrate ? – « L’un trouve son plaisir à améliorer sa terre, un autre ses chevaux. Mon plaisir est de voir que je deviens moi-même meilleur de jour en jour. »",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Bet ką sako Sokratas? – „Vienas randa malonumą gerindamas savo žemę, kitas – savo žirgus. Mano malonumas – matyti, kad aš pats diena iš dienos tampu geresnis.“",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Pero ¿qué dice Sócrates? —«Uno halla placer en mejorar su tierra, otro sus caballos. Mi placer está en ver que yo mismo me hago mejor día a día».",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "epictetus.gs.clxxiv",
+      "theme": "compassion",
+      "work": "epictetus.crossley.1909",
+      "locator": "Golden Sayings, CLXXIV",
+      "original": "grc",
+      "versions": {
+        "en": {
+          "text": "Everything has two handles, one by which it may be borne, the other by which it may not. If your brother sin against you lay not hold of it by the handle of injustice, for by that it may not be borne: but rather by this, that he is your brother, the comrade of your youth; and thus you will lay hold on it so that it may be borne.",
+          "source": "epictetus.crossley.1909"
+        },
+        "de": {
+          "text": "Jedes Ding hat zwei Henkel, einen, an dem es sich tragen lässt, und einen, an dem es sich nicht tragen lässt. Wenn dein Bruder sich gegen dich vergeht, so fasse es nicht am Henkel des Unrechts, denn daran lässt es sich nicht tragen; sondern vielmehr an diesem: dass er dein Bruder ist, der Gefährte deiner Jugend; so wirst du es so fassen, dass es sich tragen lässt.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Varje ting har två handtag, ett som det kan bäras i och ett som det inte kan bäras i. Om din bror syndar mot dig, fatta det inte i orättens handtag, ty i det kan det inte bäras; utan hellre i detta: att han är din bror, din ungdoms kamrat; så skall du fatta det så att det kan bäras.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Toute chose a deux anses, l’une par laquelle on peut la porter, l’autre par laquelle on ne le peut pas. Si ton frère pèche contre toi, ne la saisis pas par l’anse de l’injustice, car par celle-là on ne peut la porter ; mais plutôt par celle-ci : qu’il est ton frère, le compagnon de ta jeunesse ; et ainsi tu la saisiras de manière à pouvoir la porter.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Kiekvienas daiktas turi dvi rankenas: vieną, už kurios jį galima nešti, ir kitą, už kurios negalima. Jei tavo brolis nusideda tau, neimk už neteisybės rankenos, nes už jos to nepanešiosi; verčiau imk už šios: kad jis tavo brolis, tavo jaunystės draugas; ir taip paimsi taip, kad galėsi panešti.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Toda cosa tiene dos asas: una por la que puede llevarse y otra por la que no. Si tu hermano peca contra ti, no la tomes por el asa de la injusticia, porque por ella no puede llevarse; sino más bien por esta: que es tu hermano, el compañero de tu juventud; y así la tomarás de modo que pueda llevarse.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "epictetus.gs.clxxviii",
+      "theme": "balance",
+      "work": "epictetus.crossley.1909",
+      "locator": "Golden Sayings, CLXXVIII",
+      "original": "grc",
+      "versions": {
+        "en": {
+          "text": "At feasts, remember that you are entertaining two guests, body and soul. What you give to the body, you presently lose; what you give to the soul, you keep for ever.",
+          "source": "epictetus.crossley.1909"
+        },
+        "de": {
+          "text": "Denke bei Festmählern daran, dass du zwei Gäste bewirtest, Leib und Seele. Was du dem Leib gibst, verlierst du bald; was du der Seele gibst, behältst du für immer.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Kom vid gästabud ihåg att du har två gäster, kropp och själ. Det du ger åt kroppen förlorar du snart; det du ger åt själen behåller du för alltid.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Dans les festins, souviens-toi que tu reçois deux hôtes, le corps et l’âme. Ce que tu donnes au corps, tu le perds bientôt ; ce que tu donnes à l’âme, tu le gardes pour toujours.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Puotose atmink, kad vaišini du svečius – kūną ir sielą. Ką duodi kūnui, netrukus prarandi; ką duodi sielai, išlaikai amžinai.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "En los banquetes, recuerda que agasajas a dos huéspedes, el cuerpo y el alma. Lo que das al cuerpo, pronto lo pierdes; lo que das al alma, lo guardas para siempre.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "epictetus.gs.clxxxii",
+      "theme": "simplicity",
+      "work": "epictetus.crossley.1909",
+      "locator": "Golden Sayings, CLXXXII",
+      "original": "grc",
+      "versions": {
+        "en": {
+          "text": "Asked, Who is the rich man? Epictetus replied, “He who is content.”",
+          "source": "epictetus.crossley.1909"
+        },
+        "de": {
+          "text": "Gefragt: Wer ist der Reiche?, antwortete Epiktet: „Wer zufrieden ist.“",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Tillfrågad: Vem är den rike? svarade Epiktetos: ”Den som är nöjd.”",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "À la question : Qui est l’homme riche ? Épictète répondit : « Celui qui est content. »",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Paklaustas: Kas yra turtingas žmogus?, Epiktetas atsakė: „Tas, kuris patenkintas.“",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Preguntado: ¿Quién es el hombre rico?, Epicteto respondió: «El que está contento».",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "epictetus.fr.ii",
+      "theme": "peace",
+      "work": "epictetus.crossley.1909",
+      "locator": "Fragments, II",
+      "original": "grc",
+      "versions": {
+        "en": {
+          "text": "The soul that companies with Virtue is like an ever-flowing source. It is a pure, clear, and wholesome draught; sweet, rich, and generous of its store; that injures not, neither destroys.",
+          "source": "epictetus.crossley.1909"
+        },
+        "de": {
+          "text": "Die Seele, die mit der Tugend Umgang pflegt, gleicht einer immer fließenden Quelle. Sie ist ein reiner, klarer und heilsamer Trunk; süß, reich und freigebig mit ihrem Vorrat; sie schadet nicht und zerstört nicht.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Den själ som umgås med dygden är lik en ständigt flödande källa. Den är en ren, klar och hälsosam dryck; söt, rik och frikostig med sitt förråd; den skadar inte och förstör inte.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "L’âme qui fréquente la Vertu est semblable à une source toujours jaillissante. C’est un breuvage pur, limpide et salutaire ; doux, riche et généreux de ses réserves ; qui ne blesse pas et ne détruit pas.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Siela, kuri bičiuliaujasi su Dorybe, panaši į nesenkantį šaltinį. Ji – tyras, skaidrus ir sveikas gėrimas; saldus, sodrus ir dosnus savo atsargomis; nekenkiantis ir nenaikinantis.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "El alma que hace compañía a la Virtud es como una fuente que mana siempre. Es un trago puro, claro y saludable; dulce, rico y generoso de su caudal; que no daña ni destruye.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "epictetus.fr.vi",
+      "theme": "connection",
+      "work": "epictetus.crossley.1909",
+      "locator": "Fragments, VI",
+      "original": "grc",
+      "versions": {
+        "en": {
+          "text": "Nature hath given men one tongue but two ears, that we may hear from others twice as much as we speak.",
+          "source": "epictetus.crossley.1909"
+        },
+        "de": {
+          "text": "Die Natur hat den Menschen eine Zunge, aber zwei Ohren gegeben, damit wir von anderen doppelt so viel hören, wie wir sprechen.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Naturen har gett människorna en tunga men två öron, för att vi ska höra dubbelt så mycket från andra som vi talar.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "La Nature a donné aux hommes une seule langue mais deux oreilles, afin que nous entendions des autres deux fois plus que nous ne parlons.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Gamta davė žmonėms vieną liežuvį, bet dvi ausis, kad iš kitų girdėtume dvigubai daugiau, nei kalbame.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "La Naturaleza ha dado a los hombres una lengua pero dos oídos, para que oigamos de los demás el doble de lo que hablamos.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "epictetus.fr.xi",
+      "theme": "joy",
+      "work": "epictetus.crossley.1909",
+      "locator": "Fragments, XI",
+      "original": "grc",
+      "versions": {
+        "en": {
+          "text": "Of pleasures, those which occur most rarely give the most delight.",
+          "source": "epictetus.crossley.1909"
+        },
+        "de": {
+          "text": "Von den Freuden bereiten jene das meiste Vergnügen, die am seltensten vorkommen.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Av nöjena ger de som förekommer mest sällan den största glädjen.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Parmi les plaisirs, ceux qui arrivent le plus rarement donnent le plus de délice.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Iš malonumų daugiausia džiaugsmo teikia tie, kurie pasitaiko rečiausiai.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "De los placeres, los que ocurren más rara vez son los que más deleitan.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "epictetus.fr.xv",
+      "theme": "freedom",
+      "work": "epictetus.crossley.1909",
+      "locator": "Fragments, XV",
+      "original": "grc",
+      "versions": {
+        "en": {
+          "text": "No man is free who is not master of himself.",
+          "source": "epictetus.crossley.1909"
+        },
+        "de": {
+          "text": "Niemand ist frei, der nicht Herr über sich selbst ist.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Ingen är fri som inte är herre över sig själv.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Nul n’est libre s’il n’est maître de lui-même.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Niekas nėra laisvas, kas nėra pats sau šeimininkas.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Nadie es libre si no es dueño de sí mismo.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "epictetus.fr.xvi",
+      "theme": "hope",
+      "work": "epictetus.crossley.1909",
+      "locator": "Fragments, XVI",
+      "original": "grc",
+      "versions": {
+        "en": {
+          "text": "A ship should not ride on a single anchor, nor life on a single hope.",
+          "source": "epictetus.crossley.1909"
+        },
+        "de": {
+          "text": "Ein Schiff sollte nicht an einem einzigen Anker liegen, noch das Leben an einer einzigen Hoffnung.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Ett skepp bör inte ligga för ett enda ankare, inte heller livet på ett enda hopp.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Un navire ne doit pas reposer sur une seule ancre, ni la vie sur un seul espoir.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Laivas neturėtų laikytis ant vieno inkaro, nei gyvenimas – ant vienos vilties.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Un barco no debe fondear con una sola ancla, ni la vida con una sola esperanza.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "epictetus.fr.xvii",
+      "theme": "simplicity",
+      "work": "epictetus.crossley.1909",
+      "locator": "Fragments, XVII",
+      "original": "grc",
+      "versions": {
+        "en": {
+          "text": "Fortify thyself with contentment: that is an impregnable stronghold.",
+          "source": "epictetus.crossley.1909"
+        },
+        "de": {
+          "text": "Befestige dich mit Zufriedenheit: Sie ist eine uneinnehmbare Burg.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Befäst dig med förnöjsamhet: den är en ointaglig borg.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Fortifie-toi de contentement : c’est une forteresse imprenable.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Sustiprink save pasitenkinimu: tai neįveikiama tvirtovė.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Fortifícate con el contento: es una fortaleza inexpugnable.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "epictetus.fr.xx",
+      "theme": "purpose",
+      "work": "epictetus.crossley.1909",
+      "locator": "Fragments, XX",
+      "original": "grc",
+      "versions": {
+        "en": {
+          "text": "Choose the life that is noblest, for custom can make it sweet to thee.",
+          "source": "epictetus.crossley.1909"
+        },
+        "de": {
+          "text": "Wähle das edelste Leben, denn die Gewohnheit kann es dir süß machen.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Välj det ädlaste livet, ty vanan kan göra det ljuvt för dig.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Choisis la vie la plus noble, car l’habitude peut te la rendre douce.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Rinkis kilniausią gyvenimą, nes įprotis gali padaryti jį tau saldų.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Elige la vida más noble, porque la costumbre puede hacértela dulce.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "epictetus.fr.xxii",
+      "theme": "generosity",
+      "work": "epictetus.crossley.1909",
+      "locator": "Fragments, XXII",
+      "original": "grc",
+      "versions": {
+        "en": {
+          "text": "Even as the Sun doth not wait for prayers and incantations to rise, but shines forth and is welcomed by all: so thou also wait not for clapping of hands and shouts and praise to do thy duty; nay, do good of thine own accord, and thou wilt be loved like the Sun.",
+          "source": "epictetus.crossley.1909"
+        },
+        "de": {
+          "text": "Wie die Sonne nicht auf Gebete und Beschwörungen wartet, um aufzugehen, sondern hervorleuchtet und von allen willkommen geheißen wird, so warte auch du nicht auf Händeklatschen, Zurufe und Lob, um deine Pflicht zu tun; tue vielmehr aus eigenem Antrieb Gutes, und du wirst geliebt werden wie die Sonne.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Liksom solen inte väntar på böner och besvärjelser för att gå upp, utan lyser fram och välkomnas av alla, så vänta inte heller du på handklappningar, rop och beröm för att göra din plikt; nej, gör gott av egen drift, och du skall bli älskad som solen.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "De même que le Soleil n’attend pas les prières et les incantations pour se lever, mais resplendit et est accueilli par tous, ainsi toi non plus n’attends pas les applaudissements, les acclamations et les louanges pour faire ton devoir ; fais plutôt le bien de ton propre mouvement, et tu seras aimé comme le Soleil.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Kaip Saulė nelaukia maldų ir užkeikimų, kad patekėtų, bet sušvinta ir yra visų sutinkama, taip ir tu nelauk plojimų, šūksnių ir pagyrų, kad atliktum savo pareigą; ne, daryk gera savo noru, ir būsi mylimas kaip Saulė.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Así como el Sol no espera plegarias ni conjuros para salir, sino que resplandece y es acogido por todos, así tampoco tú esperes aplausos, aclamaciones ni alabanzas para cumplir tu deber; antes bien, haz el bien por propia iniciativa, y serás amado como el Sol.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "epictetus.fr.xxiii",
+      "theme": "connection",
+      "work": "epictetus.crossley.1909",
+      "locator": "Fragments, XXIII",
+      "original": "grc",
+      "versions": {
+        "en": {
+          "text": "Let no man think that he is loved by any who loveth none.",
+          "source": "epictetus.crossley.1909"
+        },
+        "de": {
+          "text": "Niemand glaube, dass er von irgendwem geliebt werde, wenn er selbst niemanden liebt.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Ingen må tro att han är älskad av någon, om han själv inte älskar någon.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Que nul ne pense être aimé de quiconque s’il n’aime personne.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Tegul niekas nemano, kad jį kas nors myli, jei jis pats nieko nemyli.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Que nadie piense que es amado por alguien si él no ama a nadie.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "confucius.ii.15",
+      "theme": "learning",
+      "work": "confucius.lyall.1909",
+      "locator": "Book II, 15",
+      "original": "zh",
+      "versions": {
+        "en": {
+          "text": "Learning without thought is naught; thought without learning is dangerous.",
+          "source": "confucius.lyall.1909"
+        },
+        "de": {
+          "text": "Lernen ohne Denken ist nichtig; Denken ohne Lernen ist gefährlich.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Lärdom utan eftertanke är intet; eftertanke utan lärdom är farlig.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Apprendre sans réfléchir est vain ; réfléchir sans apprendre est dangereux.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Mokymasis be mąstymo – niekas; mąstymas be mokymosi – pavojingas.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Aprender sin pensar es vano; pensar sin aprender es peligroso.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "confucius.iv.1",
+      "theme": "belonging",
+      "work": "confucius.lyall.1909",
+      "locator": "Book IV, 1",
+      "original": "zh",
+      "versions": {
+        "en": {
+          "text": "Love makes a spot beautiful: who chooses not to dwell in love, has he got wisdom?",
+          "source": "confucius.lyall.1909"
+        },
+        "de": {
+          "text": "Die Liebe macht einen Ort schön: Wer nicht in der Liebe wohnen will, hat der Weisheit?",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Kärleken gör en plats vacker: den som inte väljer att bo i kärleken, har han visdom?",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "L’amour rend un lieu beau : celui qui ne choisit pas de demeurer dans l’amour, a-t-il la sagesse ?",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Meilė padaro vietą gražią: kas nesirenka gyventi meilėje, argi jis išmintingas?",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "El amor hace hermoso un lugar: quien no elige morar en el amor, ¿tiene sabiduría?",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "confucius.iv.2",
+      "theme": "peace",
+      "work": "confucius.lyall.1909",
+      "locator": "Book IV, 2",
+      "original": "zh",
+      "versions": {
+        "en": {
+          "text": "Loveless men cannot bear need long, they cannot bear fortune long. Loving men find peace in love, the wise find profit in it.",
+          "source": "confucius.lyall.1909"
+        },
+        "de": {
+          "text": "Lieblose Menschen können Not nicht lange ertragen, sie können Glück nicht lange ertragen. Liebende Menschen finden Frieden in der Liebe, die Weisen finden Gewinn in ihr.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Kärlekslösa människor kan inte länge bära nöd, de kan inte länge bära lycka. Kärleksfulla människor finner frid i kärleken, de visa finner vinning i den.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Les hommes sans amour ne peuvent supporter longtemps le besoin, ils ne peuvent supporter longtemps la fortune. Les hommes aimants trouvent la paix dans l’amour, les sages y trouvent leur profit.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Nemylintys žmonės negali ilgai pakelti stokos, negali ilgai pakelti sėkmės. Mylintys žmonės randa meilėje ramybę, išmintingieji – naudą.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Los hombres sin amor no pueden soportar mucho tiempo la necesidad, ni mucho tiempo la fortuna. Los hombres que aman hallan paz en el amor; los sabios hallan en él provecho.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "confucius.iv.4",
+      "theme": "kindness",
+      "work": "confucius.lyall.1909",
+      "locator": "Book IV, 4",
+      "original": "zh",
+      "versions": {
+        "en": {
+          "text": "A will set on love is free from evil.",
+          "source": "confucius.lyall.1909"
+        },
+        "de": {
+          "text": "Ein Wille, der auf die Liebe gerichtet ist, ist frei vom Bösen.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "En vilja som är inriktad på kärlek är fri från ont.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Une volonté tournée vers l’amour est libre du mal.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Valia, nukreipta į meilę, laisva nuo blogio.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Una voluntad puesta en el amor está libre del mal.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "confucius.iv.8",
+      "theme": "purpose",
+      "work": "confucius.lyall.1909",
+      "locator": "Book IV, 8",
+      "original": "zh",
+      "versions": {
+        "en": {
+          "text": "To learn the Way at daybreak and die at eve were enough.",
+          "source": "confucius.lyall.1909"
+        },
+        "de": {
+          "text": "Am Morgen den Weg zu erkennen und am Abend zu sterben, das wäre genug.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Att lära känna Vägen i gryningen och dö om kvällen vore nog.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Apprendre la Voie à l’aube et mourir le soir, ce serait assez.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Pažinti Kelią auštant ir mirti vakare – būtų gana.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Aprender el Camino al alba y morir al anochecer sería suficiente.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "confucius.iv.24",
+      "theme": "integrity",
+      "work": "confucius.lyall.1909",
+      "locator": "Book IV, 24",
+      "original": "zh",
+      "versions": {
+        "en": {
+          "text": "A gentleman wishes to be slow to speak and quick to do.",
+          "source": "confucius.lyall.1909"
+        },
+        "de": {
+          "text": "Ein Edler wünscht, langsam im Reden und rasch im Handeln zu sein.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "En ädling vill vara sen att tala och snabb att handla.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "L’homme de bien souhaite être lent à parler et prompt à agir.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Kilnus žmogus nori būti lėtas kalbėti ir greitas veikti.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Un caballero desea ser lento para hablar y rápido para obrar.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "confucius.iv.25",
+      "theme": "friendship",
+      "work": "confucius.lyall.1909",
+      "locator": "Book IV, 25",
+      "original": "zh",
+      "versions": {
+        "en": {
+          "text": "A great soul is never friendless: he has always neighbours.",
+          "source": "confucius.lyall.1909"
+        },
+        "de": {
+          "text": "Eine große Seele ist nie ohne Freunde: Sie hat immer Nachbarn.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "En stor själ är aldrig utan vänner: han har alltid grannar.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Une grande âme n’est jamais sans amis : elle a toujours des voisins.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Didi siela niekada nebūna be draugų: ji visada turi kaimynų.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Un alma grande nunca está sin amigos: siempre tiene vecinos.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "confucius.vi.18",
+      "theme": "joy",
+      "work": "confucius.lyall.1909",
+      "locator": "Book VI, 18",
+      "original": "zh",
+      "versions": {
+        "en": {
+          "text": "He that knows is below him that loves, and he that loves below him that delights therein.",
+          "source": "confucius.lyall.1909"
+        },
+        "de": {
+          "text": "Wer weiß, steht unter dem, der liebt, und wer liebt, unter dem, der sich daran erfreut.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Den som vet står under den som älskar, och den som älskar under den som gläds däråt.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Celui qui sait est au-dessous de celui qui aime, et celui qui aime au-dessous de celui qui s’en réjouit.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Kas žino, yra žemiau to, kuris myli, o kas myli – žemiau to, kuris tuo džiaugiasi.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "El que sabe está por debajo del que ama, y el que ama por debajo del que se deleita en ello.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "confucius.vi.21",
+      "theme": "wonder",
+      "work": "confucius.lyall.1909",
+      "locator": "Book VI, 21",
+      "original": "zh",
+      "versions": {
+        "en": {
+          "text": "Wisdom delights in water; love delights in hills. Wisdom is stirring; love is quiet. Wisdom is merry; love grows old.",
+          "source": "confucius.lyall.1909"
+        },
+        "de": {
+          "text": "Die Weisheit erfreut sich am Wasser; die Liebe erfreut sich an den Bergen. Die Weisheit ist bewegt; die Liebe ist still. Die Weisheit ist fröhlich; die Liebe wird alt.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Visheten gläds åt vattnet; kärleken gläds åt bergen. Visheten är rörlig; kärleken är stilla. Visheten är glad; kärleken blir gammal.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "La sagesse se plaît à l’eau ; l’amour se plaît aux collines. La sagesse est mouvante ; l’amour est paisible. La sagesse est joyeuse ; l’amour vieillit.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Išmintis džiaugiasi vandeniu; meilė džiaugiasi kalvomis. Išmintis judri; meilė rami. Išmintis linksma; meilė sensta.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "La sabiduría se deleita en el agua; el amor se deleita en las colinas. La sabiduría es inquieta; el amor es sereno. La sabiduría es alegre; el amor envejece.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "confucius.vii.2",
+      "theme": "learning",
+      "work": "confucius.lyall.1909",
+      "locator": "Book VII, 2",
+      "original": "zh",
+      "versions": {
+        "en": {
+          "text": "To think things over in silence, to learn and be always hungry, to teach and never weary; is any of these mine?",
+          "source": "confucius.lyall.1909"
+        },
+        "de": {
+          "text": "Die Dinge in der Stille zu überdenken, zu lernen und immer hungrig zu sein, zu lehren und nie zu ermüden – ist irgendetwas davon mein?",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Att tänka igenom tingen i tystnad, att lära och alltid vara hungrig, att undervisa och aldrig tröttna – är något av detta mitt?",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Méditer les choses en silence, apprendre et avoir toujours faim, enseigner sans jamais se lasser : est-ce que l’une de ces choses est mienne ?",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Apmąstyti dalykus tyloje, mokytis ir visada būti išalkusiam, mokyti ir niekada nepavargti – ar kas nors iš to yra mano?",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Meditar las cosas en silencio, aprender y estar siempre hambriento, enseñar y nunca cansarse: ¿es mía alguna de estas cosas?",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "confucius.vii.6",
+      "theme": "balance",
+      "work": "confucius.lyall.1909",
+      "locator": "Book VII, 6",
+      "original": "zh",
+      "versions": {
+        "en": {
+          "text": "Keep thy will on the Way, lean on mind, rest in love, move in art.",
+          "source": "confucius.lyall.1909"
+        },
+        "de": {
+          "text": "Halte deinen Willen auf den Weg gerichtet, stütze dich auf den Geist, ruhe in der Liebe, bewege dich in der Kunst.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Håll din vilja på Vägen, stöd dig på sinnet, vila i kärleken, rör dig i konsten.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Garde ta volonté sur la Voie, appuie-toi sur l’esprit, repose dans l’amour, meus-toi dans l’art.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Laikyk savo valią Kelyje, remkis protu, ilsėkis meilėje, judėk mene.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Mantén tu voluntad en el Camino, apóyate en la mente, descansa en el amor, muévete en el arte.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "confucius.vii.11",
+      "theme": "purpose",
+      "work": "confucius.lyall.1909",
+      "locator": "Book VII, 11",
+      "original": "zh",
+      "versions": {
+        "en": {
+          "text": "If shouldering a whip were a sure road to riches I should turn carter; but since there is no sure road, I tread the path I love.",
+          "source": "confucius.lyall.1909"
+        },
+        "de": {
+          "text": "Wenn das Schultern einer Peitsche ein sicherer Weg zum Reichtum wäre, würde ich Fuhrmann werden; da es aber keinen sicheren Weg gibt, gehe ich den Pfad, den ich liebe.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Om att bära en piska på axeln vore en säker väg till rikedom, skulle jag bli forman; men eftersom det inte finns någon säker väg, går jag den stig jag älskar.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Si porter un fouet sur l’épaule était un chemin sûr vers la richesse, je me ferais charretier ; mais puisqu’il n’y a pas de chemin sûr, je suis le sentier que j’aime.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Jei botagas ant peties būtų tikras kelias į turtus, tapčiau vežiku; bet kadangi tikro kelio nėra, einu taku, kurį myliu.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Si cargar un látigo al hombro fuera un camino seguro hacia la riqueza, me haría carretero; pero como no hay camino seguro, sigo la senda que amo.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "confucius.vii.21",
+      "theme": "learning",
+      "work": "confucius.lyall.1909",
+      "locator": "Book VII, 21",
+      "original": "zh",
+      "versions": {
+        "en": {
+          "text": "Walking three together I am sure of teachers. I pick out the good and follow it; I see the bad and shun it.",
+          "source": "confucius.lyall.1909"
+        },
+        "de": {
+          "text": "Wenn wir zu dritt gehen, bin ich sicher, Lehrer zu haben. Ich wähle das Gute aus und folge ihm; ich sehe das Schlechte und meide es.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "När vi går tre tillsammans är jag säker på att ha lärare. Jag väljer ut det goda och följer det; jag ser det dåliga och undviker det.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Quand nous marchons à trois, je suis sûr d’avoir des maîtres. Je choisis le bien et le suis ; je vois le mal et l’évite.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Einant trise, esu tikras, kad turiu mokytojų. Atsirenku gera ir juo seku; matau bloga ir jo vengiu.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Caminando tres juntos, estoy seguro de tener maestros. Escojo lo bueno y lo sigo; veo lo malo y lo evito.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "confucius.vii.29",
+      "theme": "hope",
+      "work": "confucius.lyall.1909",
+      "locator": "Book VII, 29",
+      "original": "zh",
+      "versions": {
+        "en": {
+          "text": "Is love so far a thing? I long for love, and lo! love is come.",
+          "source": "confucius.lyall.1909"
+        },
+        "de": {
+          "text": "Ist die Liebe etwas so Fernes? Ich sehne mich nach Liebe, und siehe! die Liebe ist gekommen.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Är kärleken något så avlägset? Jag längtar efter kärlek, och se! kärleken har kommit.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "L’amour est-il chose si lointaine ? Je désire l’amour, et voici ! l’amour est venu.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Argi meilė toks tolimas dalykas? Trokštu meilės, ir štai! meilė atėjo.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "¿Es el amor algo tan lejano? Anhelo el amor, y ¡he aquí! el amor ha llegado.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "confucius.vii.36",
+      "theme": "peace",
+      "work": "confucius.lyall.1909",
+      "locator": "Book VII, 36",
+      "original": "zh",
+      "versions": {
+        "en": {
+          "text": "A gentleman is calm and spacious; the small man is always fretting.",
+          "source": "confucius.lyall.1909"
+        },
+        "de": {
+          "text": "Ein Edler ist ruhig und weit; der kleine Mensch ist immer voller Unruhe.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "En ädling är lugn och vidsynt; den lilla människan oroar sig ständigt.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "L’homme de bien est calme et vaste ; l’homme petit se tourmente sans cesse.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Kilnus žmogus ramus ir platus; menkas žmogus nuolat nerimsta.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "El caballero es sereno y amplio; el hombre pequeño siempre se inquieta.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "confucius.viii.17",
+      "theme": "curiosity",
+      "work": "confucius.lyall.1909",
+      "locator": "Book VIII, 17",
+      "original": "zh",
+      "versions": {
+        "en": {
+          "text": "Learn as though the time were short, like one that fears to lose.",
+          "source": "confucius.lyall.1909"
+        },
+        "de": {
+          "text": "Lerne, als wäre die Zeit knapp, wie einer, der zu verlieren fürchtet.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Lär som om tiden vore kort, som den som fruktar att förlora.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Apprends comme si le temps était court, comme quelqu’un qui craint de perdre.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Mokykis taip, tarsi laiko būtų maža, kaip tas, kuris bijo prarasti.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Aprende como si el tiempo fuera corto, como quien teme perder.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "confucius.ix.24",
+      "theme": "growth",
+      "work": "confucius.lyall.1909",
+      "locator": "Book IX, 24",
+      "original": "zh",
+      "versions": {
+        "en": {
+          "text": "Put faithfulness and truth first; have no friends unlike thyself; be not ashamed to mend thy faults.",
+          "source": "confucius.lyall.1909"
+        },
+        "de": {
+          "text": "Stelle Treue und Wahrhaftigkeit an die erste Stelle; habe keine Freunde, die dir unähnlich sind; schäme dich nicht, deine Fehler zu bessern.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Sätt trohet och sanning främst; ha inga vänner som är olika dig; skäms inte för att bättra dina fel.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Mets la fidélité et la vérité au premier rang ; n’aie pas d’amis qui ne te ressemblent ; n’aie pas honte de corriger tes fautes.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Ištikimybę ir tiesą statyk pirmiausia; neturėk draugų, nepanašių į save; nesigėdyk taisyti savo klaidų.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Pon primero la fidelidad y la verdad; no tengas amigos distintos de ti; no te avergüences de enmendar tus faltas.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "confucius.ix.28",
+      "theme": "courage",
+      "work": "confucius.lyall.1909",
+      "locator": "Book IX, 28",
+      "original": "zh",
+      "versions": {
+        "en": {
+          "text": "Wisdom has no doubts; love does not fret; the bold have no fears.",
+          "source": "confucius.lyall.1909"
+        },
+        "de": {
+          "text": "Die Weisheit hat keine Zweifel; die Liebe grämt sich nicht; die Kühnen haben keine Furcht.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Visheten har inga tvivel; kärleken oroar sig inte; de djärva har ingen fruktan.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "La sagesse n’a pas de doutes ; l’amour ne se tourmente pas ; les hardis n’ont pas de craintes.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Išmintis neturi abejonių; meilė nesisielvartauja; drąsieji neturi baimių.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "La sabiduría no tiene dudas; el amor no se inquieta; los audaces no tienen miedo.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "confucius.xii.16",
+      "theme": "kindness",
+      "work": "confucius.lyall.1909",
+      "locator": "Book XII, 16",
+      "original": "zh",
+      "versions": {
+        "en": {
+          "text": "A gentleman shapes the good in man, he does not shape the bad in him. The small man does the contrary.",
+          "source": "confucius.lyall.1909"
+        },
+        "de": {
+          "text": "Ein Edler formt das Gute im Menschen, nicht das Schlechte in ihm. Der kleine Mensch tut das Gegenteil.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "En ädling formar det goda i människan, inte det onda i henne. Den lilla människan gör tvärtom.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "L’homme de bien façonne le bien chez l’homme, il ne façonne pas le mal en lui. L’homme petit fait le contraire.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Kilnus žmogus ugdo žmoguje gera, o ne bloga. Menkas žmogus daro priešingai.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "El caballero moldea lo bueno en el hombre, no moldea lo malo en él. El hombre pequeño hace lo contrario.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "confucius.xiii.26",
+      "theme": "humility",
+      "work": "confucius.lyall.1909",
+      "locator": "Book XIII, 26",
+      "original": "zh",
+      "versions": {
+        "en": {
+          "text": "A gentleman is high-minded, not proud; the small man is proud, but not high-minded.",
+          "source": "confucius.lyall.1909"
+        },
+        "de": {
+          "text": "Ein Edler ist hochgesinnt, nicht hochmütig; der kleine Mensch ist hochmütig, aber nicht hochgesinnt.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "En ädling är högsint, inte högmodig; den lilla människan är högmodig, men inte högsint.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "L’homme de bien a l’âme haute sans être orgueilleux ; l’homme petit est orgueilleux sans avoir l’âme haute.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Kilnus žmogus aukštos dvasios, bet ne išdidus; menkas žmogus išdidus, bet ne aukštos dvasios.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "El caballero es de ánimo elevado, no orgulloso; el hombre pequeño es orgulloso, pero no de ánimo elevado.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "confucius.xiii.27",
+      "theme": "simplicity",
+      "work": "confucius.lyall.1909",
+      "locator": "Book XIII, 27",
+      "original": "zh",
+      "versions": {
+        "en": {
+          "text": "Strength and courage, simplicity and modesty are akin to love.",
+          "source": "confucius.lyall.1909"
+        },
+        "de": {
+          "text": "Stärke und Mut, Schlichtheit und Bescheidenheit sind der Liebe verwandt.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Styrka och mod, enkelhet och blygsamhet är besläktade med kärleken.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "La force et le courage, la simplicité et la modestie sont parents de l’amour.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Stiprybė ir drąsa, paprastumas ir kuklumas giminingi meilei.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "La fuerza y el valor, la sencillez y la modestia son afines al amor.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "confucius.xiv.8",
+      "theme": "friendship",
+      "work": "confucius.lyall.1909",
+      "locator": "Book XIV, 8",
+      "original": "zh",
+      "versions": {
+        "en": {
+          "text": "Can he love thee that never tasks thee? Can he be faithful that never chides?",
+          "source": "confucius.lyall.1909"
+        },
+        "de": {
+          "text": "Kann der dich lieben, der dich nie fordert? Kann der treu sein, der nie tadelt?",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Kan den älska dig som aldrig ställer krav på dig? Kan den vara trofast som aldrig tillrättavisar?",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Peut-il t’aimer, celui qui ne te met jamais à l’épreuve ? Peut-il être fidèle, celui qui ne reprend jamais ?",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Ar gali tave mylėti tas, kuris niekada tau nieko nereikalauja? Ar gali būti ištikimas tas, kuris niekada nepabara?",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "¿Puede amarte quien nunca te exige? ¿Puede ser fiel quien nunca reprende?",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "confucius.xiv.25",
+      "theme": "learning",
+      "work": "confucius.lyall.1909",
+      "locator": "Book XIV, 25",
+      "original": "zh",
+      "versions": {
+        "en": {
+          "text": "The men of old learned for their own sake; to-day men learn for show.",
+          "source": "confucius.lyall.1909"
+        },
+        "de": {
+          "text": "Die Menschen vor alters lernten um ihrer selbst willen; heute lernen die Menschen, um zu glänzen.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Forna tiders människor lärde för sin egen skull; i dag lär människorna för syns skull.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Les hommes d’autrefois apprenaient pour eux-mêmes ; aujourd’hui les hommes apprennent pour paraître.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Senovės žmonės mokėsi dėl savęs; šiandien žmonės mokosi dėl akių.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Los hombres de antaño aprendían por sí mismos; hoy los hombres aprenden para lucirse.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "confucius.xiv.29",
+      "theme": "humility",
+      "work": "confucius.lyall.1909",
+      "locator": "Book XIV, 29",
+      "original": "zh",
+      "versions": {
+        "en": {
+          "text": "A gentleman is shamefast of speech: his deeds go further.",
+          "source": "confucius.lyall.1909"
+        },
+        "de": {
+          "text": "Ein Edler ist verschämt im Reden: Seine Taten reichen weiter.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "En ädling är blygsam i tal: hans gärningar når längre.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "L’homme de bien est réservé dans ses paroles : ses actes vont plus loin.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Kilnus žmogus drovus kalboje: jo darbai nueina toliau.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "El caballero es recatado al hablar: sus actos llegan más lejos.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "confucius.xv.20",
+      "theme": "self_respect",
+      "work": "confucius.lyall.1909",
+      "locator": "Book XV, 20",
+      "original": "zh",
+      "versions": {
+        "en": {
+          "text": "A gentleman asks of himself, the small man asks of others.",
+          "source": "confucius.lyall.1909"
+        },
+        "de": {
+          "text": "Ein Edler fordert von sich selbst, der kleine Mensch fordert von anderen.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "En ädling kräver av sig själv, den lilla människan kräver av andra.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "L’homme de bien exige de lui-même, l’homme petit exige des autres.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Kilnus žmogus reikalauja iš savęs, menkas žmogus reikalauja iš kitų.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "El caballero se exige a sí mismo; el hombre pequeño exige a los demás.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "confucius.xv.21",
+      "theme": "harmony",
+      "work": "confucius.lyall.1909",
+      "locator": "Book XV, 21",
+      "original": "zh",
+      "versions": {
+        "en": {
+          "text": "A gentleman is firm, not quarrelsome; a friend, not a partisan.",
+          "source": "confucius.lyall.1909"
+        },
+        "de": {
+          "text": "Ein Edler ist fest, nicht streitsüchtig; ein Freund, kein Parteigänger.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "En ädling är fast, inte grälsjuk; en vän, inte en partigängare.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "L’homme de bien est ferme, non querelleur ; un ami, non un partisan.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Kilnus žmogus tvirtas, bet ne vaidingas; draugas, bet ne šalininkas.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "El caballero es firme, no pendenciero; un amigo, no un partidario.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "confucius.xv.29",
+      "theme": "growth",
+      "work": "confucius.lyall.1909",
+      "locator": "Book XV, 29",
+      "original": "zh",
+      "versions": {
+        "en": {
+          "text": "The fault is to cleave to a fault.",
+          "source": "confucius.lyall.1909"
+        },
+        "de": {
+          "text": "Der Fehler ist, an einem Fehler festzuhalten.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Felet är att hålla fast vid ett fel.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "La faute, c’est de s’attacher à une faute.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Klaida – laikytis klaidos.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "La falta es aferrarse a una falta.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "confucius.xv.30",
+      "theme": "learning",
+      "work": "confucius.lyall.1909",
+      "locator": "Book XV, 30",
+      "original": "zh",
+      "versions": {
+        "en": {
+          "text": "I have spent whole days without food and whole nights without sleep, thinking, and gained nothing by it. Learning is better.",
+          "source": "confucius.lyall.1909"
+        },
+        "de": {
+          "text": "Ich habe ganze Tage ohne Nahrung und ganze Nächte ohne Schlaf mit Nachdenken verbracht und nichts dadurch gewonnen. Lernen ist besser.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Jag har tillbringat hela dagar utan mat och hela nätter utan sömn i tankar, och vunnit ingenting därpå. Att lära är bättre.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "J’ai passé des journées entières sans manger et des nuits entières sans dormir, à réfléchir, et je n’y ai rien gagné. Apprendre vaut mieux.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Esu praleidęs ištisas dienas be maisto ir ištisas naktis be miego mąstydamas, ir nieko tuo nelaimėjau. Mokytis geriau.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "He pasado días enteros sin comer y noches enteras sin dormir, pensando, y nada he ganado con ello. Aprender es mejor.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "confucius.xv.36",
+      "theme": "flexibility",
+      "work": "confucius.lyall.1909",
+      "locator": "Book XV, 36",
+      "original": "zh",
+      "versions": {
+        "en": {
+          "text": "A gentleman is consistent, not changeless.",
+          "source": "confucius.lyall.1909"
+        },
+        "de": {
+          "text": "Ein Edler ist beständig, nicht unveränderlich.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "En ädling är konsekvent, inte oföränderlig.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "L’homme de bien est constant, non immuable.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Kilnus žmogus nuoseklus, bet ne nekintantis.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "El caballero es constante, no inmutable.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "confucius.xv.38",
+      "theme": "belonging",
+      "work": "confucius.lyall.1909",
+      "locator": "Book XV, 38",
+      "original": "zh",
+      "versions": {
+        "en": {
+          "text": "Learning knows no rank.",
+          "source": "confucius.lyall.1909"
+        },
+        "de": {
+          "text": "Das Lernen kennt keinen Stand.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Lärdomen känner ingen rang.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Le savoir ne connaît pas de rang.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Mokymasis nepažįsta luomų.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "El saber no conoce rangos.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "confucius.xvii.3",
+      "theme": "change",
+      "work": "confucius.lyall.1909",
+      "locator": "Book XVII, 3",
+      "original": "zh",
+      "versions": {
+        "en": {
+          "text": "Only the wisest and stupidest of men never change.",
+          "source": "confucius.lyall.1909"
+        },
+        "de": {
+          "text": "Nur die Weisesten und die Dümmsten unter den Menschen ändern sich nie.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Bara de visaste och de dummaste av människor förändras aldrig.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Seuls les plus sages et les plus sots des hommes ne changent jamais.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Tik išmintingiausi ir kvailiausi žmonės niekada nesikeičia.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Solo los más sabios y los más necios de los hombres nunca cambian.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    }
+  ]
+}
