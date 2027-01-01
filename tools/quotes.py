@@ -7,6 +7,9 @@ Each quotation has a version in every app language. A version is either
 A quotation whose original language is not an app language may carry that verified original as
   "original_text": {"text": ..., "source": <source id in that language>}
 and its versions may then be AI translations "from" the original language.
+An obvious misprint or scan error in the edition may be corrected openly (D019):
+  "corrections": [{"printed": <as in the edition>, "reads": <as in the quotation>}]
+verify then looks for the wording with each reading put back as printed.
 
   python3 tools/quotes.py check    structure only, offline (CI)
   python3 tools/quotes.py verify   also finds every sourced wording in its downloaded text
@@ -87,6 +90,13 @@ def check(sources, quotes, themes):
             errors.append(f'{where}: no verified wording')
         if q.get('original') in LOCALES and q['original'] not in sourced:
             errors.append(f'{where}: original {q["original"]} wording must come from a source')
+        fixes = q.get('corrections')
+        if fixes is not None:
+            texts = [v.get('text') or '' for v in versions.values() if 'source' in v] + [(original or {}).get('text') or '']
+            if not isinstance(fixes, list) or not fixes or not all(
+                    isinstance(f, dict) and set(f) == {'printed', 'reads'} and all(isinstance(f[k], str) and f[k].strip() for k in f)
+                    and f['printed'] != f['reads'] and any(f['reads'] in t for t in texts) for f in fixes):
+                errors.append(f'{where}: corrections must be a list of {{"printed", "reads"}} whose reading occurs in a sourced wording')
         for loc, v in versions.items():
             if not isinstance(v.get('text'), str) or not v['text'].strip():
                 errors.append(f'{where}.{loc}: empty text')
@@ -156,7 +166,10 @@ def verify(sources, quotes):
             url = sources[v['source']]['text_url']
             if url not in texts:
                 texts[url] = fetch(url)
-            wording = normalize(v['text']).strip(" .,;:!?-")
+            text = v['text']
+            for fix in q.get('corrections') or []:  # D019: an obvious misprint or scan error, corrected openly
+                text = text.replace(fix['reads'], fix['printed'])
+            wording = normalize(text).strip(" .,;:!?-")
             checked += 1
             if wording not in texts[url]:
                 errors.append(f'{q["file"]}:{q["id"]}.{loc}: not found verbatim in {url}: {v["text"][:80]}')

@@ -153,3 +153,14 @@ Claude Code (Claude Opus 5.5) implemented it this way. All 960 generated records
 The library should cover the whole world: at least one quotation from every country. Whole sentences, no explanations, and the quotation should make one think (see CONTENT_STANDARD.md).
 
 Claude Code (Claude Opus 5.5) implemented it this way. `content/countries.json` lists the 195 countries (193 UN member states and the two observer states, ISO 3166-1 alpha-2). Every quotation has an `origin`: the modern countries where its author lived or where the recording edition says the saying comes from; for ancient authors the places they were born or taught (Epictetus: Türkiye and Greece). The origin is never guessed: a saying recorded only for a region or people spanning several countries gets exactly the countries the edition names or implies by that people's homeland. `python3 tools/quotes.py coverage` lists which countries have quotations and which do not. The field is content data only; the app does not show it. Countries for which no lawful, checkable source can be found stay listed as gaps rather than being filled with doubtful material. On 2027-01-01, 16 of 195 countries were covered.
+
+## D019 — Looser source rules for full world coverage — 2027-01-01
+
+**Decided by Babuni:** loosen the rules so that every country can be covered ("I would just take whatever we find"). **The limits below were proposed by Claude Code (Claude Opus 5.5)**, because a non-profit project with attribution still needs a lawful basis (AGENTS.md); there is no fair use for showing whole quotations as content, and the EU quotation right only covers quoting for discussion.
+
+1. **Traditional sayings from any source.** An anonymous traditional proverb or saying is not protected; only a modern translation or arrangement is. Its wording in the original language may come from any edition, modern ones included, with the source recorded; the app languages are marked AI translations.
+2. **Open corrections.** An obvious misprint or scan error may be corrected, recorded as `corrections` (`printed` / `reads`) so the check still compares with the edition.
+3. **Unknown death dates.** A person born before 1860, or who published before 1880, is treated as having died before 1956.
+4. **Weaker finds** are acceptable where a country has nothing better.
+
+Modern authors' own words and modern translations still need the author's death more than 70 years ago (and, for the US, publication before 1931) or a free licence.

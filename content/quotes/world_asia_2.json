@@ -395,9 +395,122 @@
           "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
         }
       }
+    },
+    {
+      "id": "badger.oman.1871",
+      "author": "Imam Ahmad bin Said (recorded by Salil ibn Razik)",
+      "title": "History of the Imams and Seyyids of ʻOman",
+      "tradition": "Arabian tradition",
+      "edition": "Translated by George Percy Badger, 1871",
+      "language": "en",
+      "url": "https://archive.org/details/historyofimmss44ibnr",
+      "text_url": "https://archive.org/download/historyofimmss44ibnr/historyofimmss44ibnr_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Arabische Überlieferung",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Arabisk tradition",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Tradition arabe",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Arabų tradicija",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Tradición árabe",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "dumoutier.annamites.1890",
+      "author": "Vietnamese folk song (collected by Gustave Dumoutier)",
+      "title": "Les chants et les traditions populaires des Annamites",
+      "tradition": "Southeast Asian proverbs",
+      "edition": "Gustave Dumoutier, 1890",
+      "language": "fr",
+      "url": "https://archive.org/details/leschantsetlestr00dumo",
+      "text_url": "https://archive.org/download/leschantsetlestr00dumo/leschantsetlestr00dumo_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Sprichwörter Südostasiens",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Sydostasiatiska ordspråk",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Proverbes d’Asie du Sud-Est",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Pietryčių Azijos patarlės",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Proverbios del Sudeste Asiático",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
     }
   ],
   "quotes": [
+    {
+      "id": "badger.oman.generous",
+      "theme": "gratitude",
+      "work": "badger.oman.1871",
+      "locator": "The Imam Ahmad bin Said",
+      "original": "ar",
+      "origin": [
+        "OM"
+      ],
+      "versions": {
+        "en": {
+          "text": "he who does so is not generous. The generous should recognize benefits received either from the animate or the inanimate.",
+          "source": "badger.oman.1871"
+        },
+        "de": {
+          "text": "wer das tut, ist nicht großmütig. Der Großmütige sollte empfangene Wohltaten anerkennen, ob sie von Lebendem oder Leblosem kommen.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "den som gör det är inte ädelmodig. Den ädelmodige bör erkänna mottagna välgärningar, vare sig de kommer från det levande eller det livlösa.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "celui qui le fait n’est pas généreux. L’homme généreux doit reconnaître les bienfaits reçus, qu’ils viennent de l’animé ou de l’inanimé.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "kas taip daro, tas nėra dosnus. Dosnusis turi pripažinti gautą gera, nesvarbu, ar jis atėjo iš gyvo, ar iš negyvo.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "quien lo hace no es generoso. El generoso debe reconocer los beneficios recibidos, vengan de lo animado o de lo inanimado.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      },
+      "corrections": [
+        {
+          "printed": "froin",
+          "reads": "from"
+        }
+      ]
+    },
     {
       "id": "cadiere.speak",
       "theme": "simplicity",
@@ -438,6 +551,53 @@
           "from": "fr"
         }
       }
+    },
+    {
+      "id": "dumoutier.roots",
+      "theme": "resilience",
+      "work": "dumoutier.annamites.1890",
+      "locator": "“Gloire aux guerriers”, chant lyrique",
+      "original": "vi",
+      "origin": [
+        "VN"
+      ],
+      "versions": {
+        "en": {
+          "text": "It is in the rage of the hurricane\nthat one recognizes the strength of a tree’s roots.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "de": {
+          "text": "Im Toben des Orkans\nerkennt man die Kraft der Wurzeln eines Baumes.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Det är i orkanens raseri\nsom man känner igen kraften i ett träds rötter.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "C’est pendant la rage de l’ouragan\nQue l’on reconnaît la puissance des racines d’un arbre.",
+          "source": "dumoutier.annamites.1890"
+        },
+        "lt": {
+          "text": "Būtent uragano siautulyje\natpažįstama medžio šaknų galia.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Es en la furia del huracán\ndonde se conoce la fuerza de las raíces de un árbol.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      },
+      "corrections": [
+        {
+          "printed": "[d’un",
+          "reads": "d’un"
+        }
+      ]
     },
     {
       "id": "finot.lotus",

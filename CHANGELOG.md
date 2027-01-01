@@ -262,6 +262,10 @@ Claude Code (Claude Opus 5.5): new worker test passed locally and fails against 
 - A quotation may now carry its verified original in a language the app does not show (`original_text`); its six versions are then marked AI translations of that original, and the source dialog shows the original wording.
 - 105 of 195 countries are covered. Content version 17.
 
+### Changed — looser source rules (D019, 2027-01-01)
+- Babuni loosened the source rules for full world coverage: traditional sayings may come from any edition in their original language, obvious scan errors may be corrected openly (`corrections`), people born before 1860 or published before 1880 count as having died before 1956, and weaker finds are acceptable where a country has nothing better.
+- Restored with corrections: Imam Ahmad bin Said (Oman), Saint Marinus (San Marino), a Vietnamese song (Dumoutier); 157 of 195 countries.
+
 ### Added — quotations for 29 more countries (D018, 2027-01-01)
 - 33 quotations, each checked word for word, for countries the library did not yet cover: Palgrave's record of the pearl merchants of Qatar, Ibn Majid in Ferrand's French, Nimr ibn ʻAdwan, Tawus of Yemen (Ibn Khallikan), Kazakh, Kyrgyz and Turkmen verse in Radloff's and Vámbéry's German, Genghis Khan in d'Ohsson's French, Vietnamese, Cambodian and Lao sayings in the French of the École française d'Extrême-Orient; Herzegovinian and Luxembourgish proverbs, Cantemir on Moldavia, Peter Kaiser on Liechtenstein, the Andorrans (Eyre), Albert I of Monaco, Leo XIII; a Sranan proverb, Adela Zamudio, the Popol Vuh (Brasseur), M. J. Chapman of Barbados, Alexander Hamilton of Nevis; Finau of Tonga (Mariner), Marshallese, Lau and Funafuti sayings, Kiribati (Stevenson) and Abba Thulle of Palau (Keate). Other languages are marked AI translations (Claude Opus 5.5).
 - `tools/quotes.py verify` now ignores quote marks and reads old print forms (long s, the small e above a vowel as an umlaut).

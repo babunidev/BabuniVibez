@@ -14,6 +14,10 @@ Since [D017](DECISIONS.md), every daily message is a real quotation. This page d
 
 When the verified wording exists only in a language the app does not show (for example Bulgarian, Czech or Belarusian), the quotation stores it as `original_text` (`{"text", "source"}`, the source in that language), and all six versions are marked AI translations `from` that original language. `verify` checks the original word for word like any other sourced wording, and the source dialog shows it under the AI note.
 
+## Corrections (D019)
+
+When the edition or its scan has an obvious misprint inside the chosen words ("froin" for "from"), the quotation shows the corrected wording and records each change as `corrections: [{"printed", "reads"}]`. `verify` puts the printed form back and still finds the wording in the edition word for word.
+
 ## Countries (D018)
 
 Every quotation lists its `origin`: country codes from `content/countries.json` (193 UN member states and 2 observer states). `python3 tools/quotes.py coverage` shows which countries have quotations and which are still missing. The aim is at least one quotation from every country; gaps without a lawful source stay visible.
@@ -43,5 +47,6 @@ The birthday and the day are read symbolically as before ([ALGORITHM.md](ALGORIT
 | 2027-01-01 | 490 | 126 editions + calendar | Third world batch: 41 quotations from 35 European countries (Hávamál, Amiel and Maeterlinck in their French, Ebner-Eschenbach in her German, Daukantas in his Lithuanian, Shevchenko, Bjørnson, Carmen Sylva, the Triads of Ireland, Prešeren's Zdravljica, and proverbs collected by Bohn, Kelly, Christy, Dozon, Slaveykov, Hrubý, Záturecký and Karadžić); 105 of 195 countries covered; content version 17 |
 | 2027-01-01 | 525 | 148 editions + calendar | Fourth world batch: 35 quotations from 21 countries of the Americas (Hernández, Martí, Darío, Rodó, Bolívar, Bello, Nervo, Barrett, Miró, González Prada, Molina, Silva, Mera, Chavarría in their Spanish; Montgomery; Machado de Assis; Creole, Dominican, Jamaican and Bahamian proverbs); 126 of 195 countries covered; content version 18 |
 | 2027-01-01 | 558 | 181 editions + calendar | Gap batches: 33 quotations for 29 more countries (Qatar, the Emirates, Jordan, Yemen, Kazakhstan, Kyrgyzstan, Turkmenistan, Mongolia, Vietnam, Cambodia, Laos; Bosnia and Herzegovina, Moldova, Luxembourg, Liechtenstein, Andorra, Monaco, the Holy See; Suriname, Bolivia, Guatemala, Barbados, Saint Kitts and Nevis; Tonga, the Marshall Islands, Kiribati, the Solomon Islands, Tuvalu, Palau); 155 of 195 countries covered; content version 19 |
+| 2027-01-01 | 561 | 184 editions + calendar | D019 open corrections: Imam Ahmad bin Said of Oman, Saint Marinus of San Marino and a Vietnamese song restored with their scan errors corrected; 157 of 195 countries covered; content version 20 |
 
 Target: 1,000 quotations, with published public-domain translations used where they can be found and checked.

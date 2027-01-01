@@ -226,3 +226,7 @@ The first CI run of the quotation library stopped at packaging, because the rele
 ## 2027-01-01 — Filling the map
 
 Claude Code (Claude Opus 5.5) sent research agents back to the countries without quotations and added what could be checked word for word: 33 quotations for 29 more countries, so 155 of 195 are covered. Several good finds had to go because the scans garble exactly the chosen words (Oman, San Marino, Dumoutier's hurricane); they stay on the list for the next round. Forty countries are still missing, most of them in Africa, the Caribbean and the Pacific, where little was written down and published before 1931 by people who died long enough ago.
+
+## 2027-01-01 — Looser rules, same honesty
+
+Babuni asked to loosen the rules and take whatever we find. Claude Code (Claude Opus 5.5) explained that fair use does not cover showing whole quotations as content and that the EU has no fair use, and proposed limits that stay lawful (D019): anonymous traditional sayings from any source in their own language, openly recorded corrections of scan errors, a birth-year rule for unknown death dates, and weaker finds. The first corrections brought Oman and San Marino into the library.

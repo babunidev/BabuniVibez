@@ -395,6 +395,39 @@
           "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
         }
       }
+    },
+    {
+      "id": "bent.sanmarino.1879",
+      "author": "Saint Marinus (recorded by J. Theodore Bent)",
+      "title": "A Freak of Freedom; or, The Republic of San Marino",
+      "tradition": "European tradition",
+      "edition": "J. Theodore Bent, 1879",
+      "language": "en",
+      "url": "https://archive.org/details/freakoffreedomor00bent",
+      "text_url": "https://archive.org/download/freakoffreedomor00bent/freakoffreedomor00bent_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Europäische Überlieferung",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Europeisk tradition",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Tradition européenne",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Europos tradicija",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Tradición europea",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
     }
   ],
   "quotes": [
@@ -438,6 +471,53 @@
           "from": "fr"
         }
       }
+    },
+    {
+      "id": "bent.marinus.free",
+      "theme": "freedom",
+      "work": "bent.sanmarino.1879",
+      "locator": "Chapter on Saint Marinus",
+      "original": "la",
+      "origin": [
+        "SM"
+      ],
+      "versions": {
+        "en": {
+          "text": "I leave you free from all men.",
+          "source": "bent.sanmarino.1879"
+        },
+        "de": {
+          "text": "Ich lasse euch frei von allen Menschen.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Jag lämnar er fria från alla människor.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Je vous laisse libres de tous les hommes.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Palieku jus laisvus nuo visų žmonių.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Os dejo libres de todos los hombres.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      },
+      "corrections": [
+        {
+          "printed": "you. free",
+          "reads": "you free"
+        }
+      ]
     },
     {
       "id": "chapman.beauty",
