@@ -215,3 +215,7 @@ Claude Code (Claude Opus 5.5): new worker test passed locally and fails against 
 - The daily choice weighs themes as before and then picks one quotation of the drawn theme; content version 10, rules version 4, schema 3, so today's message changes once for everyone. The screen shows the quotation, "— Author" and, where needed, a small "AI translation" note; the source dialog, share text, card and notification follow. Help and About texts rewritten in six languages; unused interface strings removed.
 - Removed the draft-text prototypes (`prototype.compile_fixture`, `build_database.py`, `export_mobile.py`, their tests) and the deferred native prototype's generated asset.
 - Tests rewritten for the new library: content bundle, engine determinism across six languages, agreement with the Python reference, worker, HTTP, release and Chromium browser flows passed locally; WebKit runs in CI.
+
+### Added — proverbs from Bohn's Polyglot (2027-01-01)
+- Added 64 French, German and Spanish proverbs from Henry G. Bohn's *A Polyglot of Foreign Proverbs* (1857), each with the original and Bohn's English wording from the edition; the other languages are marked AI translations (Claude Opus 5.5) from the original. The library now holds 167 quotations in 39 themes; `verify` found all 232 sourced wordings.
+- Fixed the release packager for the new data module (it still expected the removed text records) and its test; `release.json` now reports quotations, AI translations and themes.

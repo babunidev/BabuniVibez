@@ -21,11 +21,11 @@ class ReleaseTest(unittest.TestCase):
             p = self.web / name
             p.parent.mkdir(parents=True, exist_ok=True)
             p.write_bytes(b'fixture')
-        data = dict(metadata=[dict(key='content_version', value='4'),
-                              dict(key='rules_version', value='3')],
-                    texts=[{}], themes=[{}], sources=[{}])
+        data = dict(metadata=[dict(key='content_version', value='10'),
+                              dict(key='rules_version', value='4')],
+                    quotes=[dict(theme='hope', versions={'en': {'text': 'x', 'source': 's'}})], sources=[{}])
         (self.web / 'wisdom-data.mjs').write_text(
-            '// Generated from the canonical bundled library. Do not edit by hand.\n'
+            '// Generated from content/quotes by tools/export_web.py. Do not edit by hand.\n'
             'export default ' + json.dumps(data) + ';\n')
         (self.web / 'manifest.webmanifest').write_text(json.dumps({
             'scope': './', 'start_url': './',

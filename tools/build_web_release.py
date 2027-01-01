@@ -39,13 +39,13 @@ def read_release(root=ROOT):
     if not all(icon['src'].removeprefix('./') in actual for icon in manifest['icons']):
         raise ValueError('Unbundled manifest icon')
     data_module = assets['wisdom-data.mjs'].decode('utf-8')
-    prefix = '// Generated from the canonical bundled library. Do not edit by hand.\nexport default '
+    prefix = '// Generated from content/quotes by tools/export_web.py. Do not edit by hand.\nexport default '
     if not data_module.startswith(prefix) or not data_module.rstrip().endswith(';'):
         raise ValueError('Unexpected data module')
     data = json.loads(data_module[len(prefix):].rstrip()[:-1])
     metadata = {row['key']: row['value'] for row in data['metadata']}
-    if not data['texts'] or not data['themes']:
-        raise ValueError('Empty content library')
+    if not data['quotes'] or 'texts' in data:
+        raise ValueError('Empty or outdated content library')
     # This records the actual packaged source. It does not claim Python export parity.
     payload = {f'public/{name}': value for name, value in assets.items()}
     payload['LICENSE'] = (root / 'LICENSE').read_bytes()
@@ -54,9 +54,9 @@ def read_release(root=ROOT):
         'content_version': metadata['content_version'],
         'rules_version': metadata['rules_version'],
         'public_files': len(PUBLIC),
-        'texts': len(data['texts']),
-        'language_records': {'en': len(data['texts']), **{locale: len(entries) for locale, entries in data.get('translations', {}).items()}},
-        'themes': len(data['themes']),
+        'quotations': len(data['quotes']),
+        'ai_translations': sum('ai' in v for q in data['quotes'] for v in q['versions'].values()),
+        'themes': len({q['theme'] for q in data['quotes']}),
         'sources': len(data['sources']),
     }, sort_keys=True, indent=2) + '\n').encode('utf-8')
     payload['SHA256SUMS'] = ''.join(
