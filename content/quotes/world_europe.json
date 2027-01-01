@@ -1,0 +1,2791 @@
+{
+  "sources": [
+    {
+      "id": "bohn.polyglot.1857.pt",
+      "author": "Portuguese proverb (collected by Henry G. Bohn)",
+      "title": "A Polyglot of Foreign Proverbs",
+      "tradition": "European proverbs",
+      "edition": "Henry G. Bohn, 1857",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/51090",
+      "text_url": "https://www.gutenberg.org/cache/epub/51090/pg51090.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Europäische Sprichwörter",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Europeiska ordspråk",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Proverbes européens",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Europos patarlės",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Proverbios europeos",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "bohn.polyglot.1857.nl",
+      "author": "Dutch proverb (collected by Henry G. Bohn)",
+      "title": "A Polyglot of Foreign Proverbs",
+      "tradition": "European proverbs",
+      "edition": "Henry G. Bohn, 1857",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/51090",
+      "text_url": "https://www.gutenberg.org/cache/epub/51090/pg51090.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Europäische Sprichwörter",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Europeiska ordspråk",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Proverbes européens",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Europos patarlės",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Proverbios europeos",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "kelly.proverbs.da",
+      "author": "Danish proverb (collected by Walter K. Kelly)",
+      "title": "Proverbs of All Nations",
+      "tradition": "European proverbs",
+      "edition": "Walter K. Kelly, 1859",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/63190",
+      "text_url": "https://www.gutenberg.org/cache/epub/63190/pg63190.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Europäische Sprichwörter",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Europeiska ordspråk",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Proverbes européens",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Europos patarlės",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Proverbios europeos",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "kelly.proverbs.sv",
+      "author": "Swedish proverb (collected by Walter K. Kelly)",
+      "title": "Proverbs of All Nations",
+      "tradition": "European proverbs",
+      "edition": "Walter K. Kelly, 1859",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/63190",
+      "text_url": "https://www.gutenberg.org/cache/epub/63190/pg63190.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Europäische Sprichwörter",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Europeiska ordspråk",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Proverbes européens",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Europos patarlės",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Proverbios europeos",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "kelly.proverbs.sv.original",
+      "author": "Swedish proverb (collected by Walter K. Kelly)",
+      "title": "Proverbs of All Nations",
+      "tradition": "European proverbs",
+      "edition": "Walter K. Kelly, 1859, Swedish wording in the footnotes",
+      "language": "sv",
+      "url": "https://www.gutenberg.org/ebooks/63190",
+      "text_url": "https://www.gutenberg.org/cache/epub/63190/pg63190.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Europäische Sprichwörter",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Europeiska ordspråk",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Proverbes européens",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Europos patarlės",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Proverbios europeos",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "kelly.proverbs.ru",
+      "author": "Russian proverb (collected by Walter K. Kelly)",
+      "title": "Proverbs of All Nations",
+      "tradition": "European proverbs",
+      "edition": "Walter K. Kelly, 1859",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/63190",
+      "text_url": "https://www.gutenberg.org/cache/epub/63190/pg63190.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Europäische Sprichwörter",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Europeiska ordspråk",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Proverbes européens",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Europos patarlės",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Proverbios europeos",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "kelly.proverbs.sr",
+      "author": "Serbian proverb (collected by Walter K. Kelly)",
+      "title": "Proverbs of All Nations",
+      "tradition": "European proverbs",
+      "edition": "Walter K. Kelly, 1859",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/63190",
+      "text_url": "https://www.gutenberg.org/cache/epub/63190/pg63190.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Europäische Sprichwörter",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Europeiska ordspråk",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Proverbes européens",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Europos patarlės",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Proverbios europeos",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "kelly.proverbs.lv",
+      "author": "Latvian proverb (collected by Walter K. Kelly)",
+      "title": "Proverbs of All Nations",
+      "tradition": "European proverbs",
+      "edition": "Walter K. Kelly, 1859",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/63190",
+      "text_url": "https://www.gutenberg.org/cache/epub/63190/pg63190.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Europäische Sprichwörter",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Europeiska ordspråk",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Proverbes européens",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Europos patarlės",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Proverbios europeos",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "meyer.triads.1906",
+      "author": "The Triads of Ireland",
+      "title": "The Triads of Ireland",
+      "tradition": "Irish tradition",
+      "edition": "Edited and translated by Kuno Meyer, 1906",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/31672",
+      "text_url": "https://www.gutenberg.org/cache/epub/31672/pg31672.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Irische Überlieferung",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Irländsk tradition",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Tradition irlandaise",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Airių tradicija",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Tradición irlandesa",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "eliot.finnish.1890",
+      "author": "Finnish proverb (recorded by Charles Eliot)",
+      "title": "A Finnish Grammar",
+      "tradition": "European proverbs",
+      "edition": "Charles Eliot, 1890",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/59795",
+      "text_url": "https://www.gutenberg.org/cache/epub/59795/pg59795.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Europäische Sprichwörter",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Europeiska ordspråk",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Proverbes européens",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Europos patarlės",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Proverbios europeos",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "kirby.esthonia.1895",
+      "author": "Kalevipoeg (Estonian epic)",
+      "title": "The Hero of Esthonia",
+      "tradition": "Estonian epic",
+      "edition": "W. F. Kirby, 1895",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/19438",
+      "text_url": "https://www.gutenberg.org/cache/epub/19438/pg19438.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Estnisches Epos",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Estniskt epos",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Épopée estonienne",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Estų epas",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Epopeya estonia",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "edda.thorpe.1866",
+      "author": "Hávamál (The High One’s Lay)",
+      "title": "The Elder Edda of Saemund Sigfusson",
+      "tradition": "Norse poetry",
+      "edition": "Translated by Benjamin Thorpe (1866), Norrœna Society edition, 1906",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/14726",
+      "text_url": "https://www.gutenberg.org/cache/epub/14726/pg14726.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Nordische Dichtung",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Fornnordisk diktning",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Poésie nordique",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Skandinavų poezija",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Poesía nórdica",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "amiel.ward.1885",
+      "author": "Henri-Frédéric Amiel",
+      "title": "Amiel’s Journal",
+      "tradition": "Swiss literature",
+      "edition": "Translated by Mrs Humphry Ward, 1885",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/8545",
+      "text_url": "https://www.gutenberg.org/cache/epub/8545/pg8545.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Schweizer Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Schweizisk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature suisse",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Šveicarijos literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura suiza",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "amiel.fragments.fr",
+      "author": "Henri-Frédéric Amiel",
+      "title": "Fragments d’un journal intime, tome II",
+      "tradition": "Swiss literature",
+      "edition": "Edited by Edmond Scherer, Geneva, Georg (archive.org scan fragmentsdunjou03schegoog)",
+      "language": "fr",
+      "url": "https://archive.org/details/fragmentsdunjou03schegoog",
+      "text_url": "https://archive.org/download/fragmentsdunjou03schegoog/fragmentsdunjou03schegoog_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Schweizer Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Schweizisk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature suisse",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Šveicarijos literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura suiza",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "maeterlinck.sutro.1898",
+      "author": "Maurice Maeterlinck",
+      "title": "Wisdom and Destiny",
+      "tradition": "Belgian literature",
+      "edition": "Translated by Alfred Sutro, 1898",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/4349",
+      "text_url": "https://www.gutenberg.org/cache/epub/4349/pg4349.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Belgische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Belgisk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature belge",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Belgijos literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura belga",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "maeterlinck.sagesse.fr",
+      "author": "Maurice Maeterlinck",
+      "title": "La sagesse et la destinée",
+      "tradition": "Belgian literature",
+      "edition": "Édition de 1908",
+      "language": "fr",
+      "url": "https://www.gutenberg.org/ebooks/11178",
+      "text_url": "https://www.gutenberg.org/cache/epub/11178/pg11178.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Belgische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Belgisk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature belge",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Belgijos literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura belga",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "ebner.aphorismen.1893",
+      "author": "Marie von Ebner-Eschenbach",
+      "title": "Aphorismen",
+      "tradition": "Austrian literature",
+      "edition": "Gesammelte Schriften, erster Band, 1893",
+      "language": "de",
+      "url": "https://www.gutenberg.org/ebooks/77889",
+      "text_url": "https://www.gutenberg.org/cache/epub/77889/pg77889.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Österreichische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Österrikisk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature autrichienne",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Austrijos literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura austriaca",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "shevchenko.hunter.1922",
+      "author": "Taras Shevchenko",
+      "title": "The Kobzar of the Ukraine",
+      "tradition": "Ukrainian poetry",
+      "edition": "Translated by Alexander Jardine Hunter, 1922",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/68486",
+      "text_url": "https://www.gutenberg.org/cache/epub/68486/pg68486.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Ukrainische Dichtung",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Ukrainsk poesi",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Poésie ukrainienne",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Ukrainiečių poezija",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Poesía ucraniana",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "bjornson.palmer.1915",
+      "author": "Bjørnstjerne Bjørnson",
+      "title": "Poems and Songs",
+      "tradition": "Norwegian poetry",
+      "edition": "Translated by Arthur Hubbell Palmer, 1915",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/6619",
+      "text_url": "https://www.gutenberg.org/cache/epub/6619/pg6619.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Norwegische Dichtung",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Norsk poesi",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Poésie norvégienne",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Norvegų poezija",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Poesía noruega",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "carmensylva.pensees.1882",
+      "author": "Carmen Sylva (Elisabeth, Queen of Romania)",
+      "title": "Les pensées d’une reine",
+      "tradition": "Romanian literature",
+      "edition": "1882",
+      "language": "fr",
+      "url": "https://archive.org/details/bub_gb_fXwYAAAAYAAJ",
+      "text_url": "https://archive.org/stream/bub_gb_fXwYAAAAYAAJ/bub_gb_fXwYAAAAYAAJ_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Rumänische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Rumänsk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature roumaine",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Rumunijos literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura rumana",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "christy.proverbs.1888",
+      "author": "Traditional saying (collected by Robert Christy)",
+      "title": "Proverbs, Maxims and Phrases of All Ages",
+      "tradition": "European proverbs",
+      "edition": "Robert Christy, 1888",
+      "language": "en",
+      "url": "https://archive.org/details/proverbsmaximsph00chri2",
+      "text_url": "https://archive.org/download/proverbsmaximsph00chri2/proverbsmaximsph00chri2_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Europäische Sprichwörter",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Europeiska ordspråk",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Proverbes européens",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Europos patarlės",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Proverbios europeos",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "jackson.adriatic.1908",
+      "author": "Croatian proverb (recorded by F. Hamilton Jackson)",
+      "title": "The Shores of the Adriatic: The Austrian Side",
+      "tradition": "Slavic proverbs",
+      "edition": "F. Hamilton Jackson, 1908",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/30548",
+      "text_url": "https://www.gutenberg.org/cache/epub/30548/pg30548.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Slawische Sprichwörter",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Slaviska ordspråk",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Proverbes slaves",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Slavų patarlės",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Proverbios eslavos",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "dozon.albanais.1879",
+      "author": "Albanian proverb (collected by Auguste Dozon)",
+      "title": "Manuel de la langue chkipe ou albanaise",
+      "tradition": "Albanian proverbs",
+      "edition": "Auguste Dozon, 1879",
+      "language": "fr",
+      "url": "https://archive.org/details/manueldelalangue00dozouoft",
+      "text_url": "https://archive.org/download/manueldelalangue00dozouoft/manueldelalangue00dozouoft_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Albanische Sprichwörter",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Albanska ordspråk",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Proverbes albanais",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Albanų patarlės",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Proverbios albaneses",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "slaveykov.pritchi.1889",
+      "author": "Bulgarian proverb (collected by Petko Slaveykov)",
+      "title": "Български притчи или пословици и характерни думи",
+      "tradition": "Slavic proverbs",
+      "edition": "Petko Slaveykov, 1889–1897; Wikisource transcription",
+      "language": "bg",
+      "url": "https://bg.wikisource.org/wiki/%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8%20%D0%BF%D1%80%D0%B8%D1%82%D1%87%D0%B8%20%D0%B8%D0%BB%D0%B8%20%D0%BF%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D0%B8%20%D0%B8%20%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%BD%D0%B8%20%D0%B4%D1%83%D0%BC%D0%B8/%D0%A2",
+      "text_url": "https://bg.wikisource.org/w/index.php?title=%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8%20%D0%BF%D1%80%D0%B8%D1%82%D1%87%D0%B8%20%D0%B8%D0%BB%D0%B8%20%D0%BF%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D0%B8%20%D0%B8%20%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%BD%D0%B8%20%D0%B4%D1%83%D0%BC%D0%B8/%D0%A2&action=raw",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Slawische Sprichwörter",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Slaviska ordspråk",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Proverbes slaves",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Slavų patarlės",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Proverbios eslavos",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "slaveykov.pritchi.1889.d",
+      "author": "Bulgarian proverb (collected by Petko Slaveykov)",
+      "title": "Български притчи или пословици и характерни думи",
+      "tradition": "Slavic proverbs",
+      "edition": "Petko Slaveykov, 1889–1897; Wikisource transcription",
+      "language": "bg",
+      "url": "https://bg.wikisource.org/wiki/%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8%20%D0%BF%D1%80%D0%B8%D1%82%D1%87%D0%B8%20%D0%B8%D0%BB%D0%B8%20%D0%BF%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D0%B8%20%D0%B8%20%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%BD%D0%B8%20%D0%B4%D1%83%D0%BC%D0%B8/%D0%94",
+      "text_url": "https://bg.wikisource.org/w/index.php?title=%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8%20%D0%BF%D1%80%D0%B8%D1%82%D1%87%D0%B8%20%D0%B8%D0%BB%D0%B8%20%D0%BF%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D0%B8%20%D0%B8%20%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%BD%D0%B8%20%D0%B4%D1%83%D0%BC%D0%B8/%D0%94&action=raw",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Slawische Sprichwörter",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Slaviska ordspråk",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Proverbes slaves",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Slavų patarlės",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Proverbios eslavos",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "slaveykov.pritchi.1889.u",
+      "author": "Proverb of Kumanovo (collected by Petko Slaveykov)",
+      "title": "Български притчи или пословици и характерни думи",
+      "tradition": "Slavic proverbs",
+      "edition": "Petko Slaveykov, 1889–1897; Wikisource transcription",
+      "language": "bg",
+      "url": "https://bg.wikisource.org/wiki/%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8%20%D0%BF%D1%80%D0%B8%D1%82%D1%87%D0%B8%20%D0%B8%D0%BB%D0%B8%20%D0%BF%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D0%B8%20%D0%B8%20%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%BD%D0%B8%20%D0%B4%D1%83%D0%BC%D0%B8/%D0%A3",
+      "text_url": "https://bg.wikisource.org/w/index.php?title=%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8%20%D0%BF%D1%80%D0%B8%D1%82%D1%87%D0%B8%20%D0%B8%D0%BB%D0%B8%20%D0%BF%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D0%B8%20%D0%B8%20%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%BD%D0%B8%20%D0%B4%D1%83%D0%BC%D0%B8/%D0%A3&action=raw",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Slawische Sprichwörter",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Slaviska ordspråk",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Proverbes slaves",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Slavų patarlės",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Proverbios eslavos",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "preseren.zdravljica.1848",
+      "author": "France Prešeren",
+      "title": "Zdravljica",
+      "tradition": "Slovene poetry",
+      "edition": "Krajnska čbelica, 1848; Wikisource transcription",
+      "language": "sl",
+      "url": "https://sl.wikisource.org/wiki/Zdravljica_(razli%C4%8Dice)",
+      "text_url": "https://sl.wikisource.org/w/index.php?title=Zdravljica_(razli%C4%8Dice)&action=raw",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Slowenische Dichtung",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Slovensk poesi",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Poésie slovène",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Slovėnų poezija",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Poesía eslovena",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "hruby.prislovi.1880",
+      "author": "Czech proverb (collected by Karel Hrubý)",
+      "title": "Sbírka přísloví, pořekadel a průpovědí, kterých užívá náš lid rolnický",
+      "tradition": "Slavic proverbs",
+      "edition": "Karel Hrubý, 1880; Wikisource transcription",
+      "language": "cs",
+      "url": "https://cs.wikisource.org/wiki/Sb%C3%ADrka%20p%C5%99%C3%ADslov%C3%AD%2C%20po%C5%99ekadel%20a%20pr%C5%AFpov%C4%9Bd%C3%AD%2C%20kter%C3%BDch%20u%C5%BE%C3%ADv%C3%A1%20n%C3%A1%C5%A1%20lid%20rolnick%C3%BD/P%C5%99%C3%ADslov%C3%AD%20hospod%C3%A1%C5%99sk%C3%A1%20v%C5%AFbec",
+      "text_url": "https://cs.wikisource.org/w/index.php?title=Sb%C3%ADrka%20p%C5%99%C3%ADslov%C3%AD%2C%20po%C5%99ekadel%20a%20pr%C5%AFpov%C4%9Bd%C3%AD%2C%20kter%C3%BDch%20u%C5%BE%C3%ADv%C3%A1%20n%C3%A1%C5%A1%20lid%20rolnick%C3%BD/P%C5%99%C3%ADslov%C3%AD%20hospod%C3%A1%C5%99sk%C3%A1%20v%C5%AFbec&action=raw",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Slawische Sprichwörter",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Slaviska ordspråk",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Proverbes slaves",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Slavų patarlės",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Proverbios eslavos",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "zaturecky.prislovi.1896",
+      "author": "Slovak proverb (collected by Adolf Peter Záturecký)",
+      "title": "Slovenská přísloví, pořekadla a úsloví",
+      "tradition": "Slavic proverbs",
+      "edition": "Adolf Peter Záturecký, 1896",
+      "language": "sk",
+      "url": "https://archive.org/details/slovenskpslovpo00ztgoog",
+      "text_url": "https://archive.org/download/slovenskpslovpo00ztgoog/slovenskpslovpo00ztgoog_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Slawische Sprichwörter",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Slaviska ordspråk",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Proverbes slaves",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Slavų patarlės",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Proverbios eslavos",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "karadzic.poslovice.1849",
+      "author": "Montenegrin proverb (collected by Vuk Stefanović Karadžić)",
+      "title": "Српске народне пословице",
+      "tradition": "Slavic proverbs",
+      "edition": "Vuk Stefanović Karadžić, 1849",
+      "language": "sr",
+      "url": "https://archive.org/details/srpskenarodnepos00kara",
+      "text_url": "https://archive.org/download/srpskenarodnepos00kara/srpskenarodnepos00kara_djvu.txt",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Slawische Sprichwörter",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Slaviska ordspråk",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Proverbes slaves",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Slavų patarlės",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Proverbios eslavos",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "bahusevic.dudka.1922",
+      "author": "Francišak Bahuševič",
+      "title": "Дудка беларуская, прадмова",
+      "tradition": "Belarusian literature",
+      "edition": "Vilnia edition, 1922 (first published 1891)",
+      "language": "be",
+      "url": "https://be.wikisource.org/wiki/%D0%94%D1%83%D0%B4%D0%BA%D0%B0%20%D0%B1%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D0%BA%D0%B0%D1%8F%20%281922%2C%20%D0%92%D1%96%D0%BB%D1%8C%D0%BD%D1%8F%29/%D0%9F%D1%80%D0%B0%D0%B4%D0%BC%D0%BE%D0%B2%D0%B0",
+      "text_url": "https://be.wikisource.org/w/index.php?title=%D0%94%D1%83%D0%B4%D0%BA%D0%B0%20%D0%B1%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D0%BA%D0%B0%D1%8F%20%281922%2C%20%D0%92%D1%96%D0%BB%D1%8C%D0%BD%D1%8F%29/%D0%9F%D1%80%D0%B0%D0%B4%D0%BC%D0%BE%D0%B2%D0%B0&action=render",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Belarussische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Belarusisk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature biélorusse",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Baltarusių literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura bielorrusa",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    },
+    {
+      "id": "daukantas.budas.1845",
+      "author": "Simonas Daukantas",
+      "title": "Būdas senovės lietuvių, kalnėnų ir žemaičių",
+      "tradition": "Lithuanian literature",
+      "edition": "1845; Wikisource transcription in modernized spelling",
+      "language": "lt",
+      "url": "https://lt.wikisource.org/wiki/B%C5%ABdas_senov%C4%97s_lietuvi%C5%B3,_kaln%C4%97n%C5%B3_ir_%C5%BEemai%C4%8Di%C5%B3",
+      "text_url": "https://lt.wikisource.org/w/index.php?title=B%C5%ABdas_senov%C4%97s_lietuvi%C5%B3,_kaln%C4%97n%C5%B3_ir_%C5%BEemai%C4%8Di%C5%B3&action=raw",
+      "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
+      "i18n": {
+        "de": {
+          "tradition": "Litauische Literatur",
+          "rights": "Gemeinfrei in den USA (vor 1931 veröffentlicht) und in der EU (Autor und Übersetzer seit über 70 Jahren verstorben)."
+        },
+        "sv": {
+          "tradition": "Litauisk litteratur",
+          "rights": "Allmän egendom i USA (utgiven före 1931) och i EU (författare och översättare döda för mer än 70 år sedan)."
+        },
+        "fr": {
+          "tradition": "Littérature lituanienne",
+          "rights": "Domaine public aux États-Unis (publié avant 1931) et dans l’UE (auteur et traducteur morts depuis plus de 70 ans)."
+        },
+        "lt": {
+          "tradition": "Lietuvių literatūra",
+          "rights": "Viešasis domenas JAV (išleista iki 1931 m.) ir ES (autorius ir vertėjas mirę daugiau nei prieš 70 metų)."
+        },
+        "es": {
+          "tradition": "Literatura lituana",
+          "rights": "Dominio público en EE. UU. (publicado antes de 1931) y en la UE (autor y traductor fallecidos hace más de 70 años)."
+        }
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "id": "amiel.kind",
+      "theme": "kindness",
+      "work": "amiel.ward.1885",
+      "locator": "Journal, 16 December 1868",
+      "original": "fr",
+      "origin": [
+        "CH"
+      ],
+      "versions": {
+        "en": {
+          "text": "Life is short and we have never too much time for gladdening the hearts of those who are traveling the dark journey with us. Oh, be swift to love, make haste to be kind!",
+          "source": "amiel.ward.1885"
+        },
+        "de": {
+          "text": "Das Leben ist kurz, und wir haben nie zu viel Zeit, die Herzen derer zu erfreuen, die mit uns die dunkle Reise machen. Oh, sei schnell im Lieben, beeile dich, gütig zu sein!",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Livet är kort, och vi har aldrig för mycket tid att glädja hjärtana hos dem som gör den mörka resan med oss. O, var snabb att älska, skynda dig att vara god!",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "La vie est courte et l'on n'a jamais trop de temps pour réjouir le cœur de ceux qui font avec nous la sombre traversée. Hâtons-nous d'être bons.",
+          "source": "amiel.fragments.fr"
+        },
+        "lt": {
+          "text": "Gyvenimas trumpas, ir niekada neturime per daug laiko pradžiuginti širdis tų, kurie kartu su mumis keliauja tamsiu keliu. O, būk greitas mylėti, skubėk būti geras!",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "La vida es breve y nunca tenemos demasiado tiempo para alegrar el corazón de quienes hacen con nosotros la oscura travesía. ¡Oh, sé pronto en amar, apresúrate a ser bondadoso!",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "bahusevic.language",
+      "theme": "belonging",
+      "work": "bahusevic.dudka.1922",
+      "locator": "Preface",
+      "original": "be",
+      "origin": [
+        "BY"
+      ],
+      "original_text": {
+        "text": "Не пакідайце-ж мовы нашай беларускай, каб ня ўмерлі.",
+        "source": "bahusevic.dudka.1922"
+      },
+      "versions": {
+        "en": {
+          "text": "Do not abandon our Belarusian language, lest you die.",
+          "ai": "Claude Opus 5.5",
+          "from": "be"
+        },
+        "de": {
+          "text": "Gebt unsere belarussische Sprache nicht auf, damit ihr nicht sterbt.",
+          "ai": "Claude Opus 5.5",
+          "from": "be"
+        },
+        "sv": {
+          "text": "Överge inte vårt belarusiska språk, så att ni inte dör.",
+          "ai": "Claude Opus 5.5",
+          "from": "be"
+        },
+        "fr": {
+          "text": "N’abandonnez pas notre langue biélorusse, de peur de mourir.",
+          "ai": "Claude Opus 5.5",
+          "from": "be"
+        },
+        "lt": {
+          "text": "Neapleiskite mūsų baltarusių kalbos, kad nenumirtumėte.",
+          "ai": "Claude Opus 5.5",
+          "from": "be"
+        },
+        "es": {
+          "text": "No abandonéis nuestra lengua bielorrusa, para no morir.",
+          "ai": "Claude Opus 5.5",
+          "from": "be"
+        }
+      }
+    },
+    {
+      "id": "bjornson.spring",
+      "theme": "hope",
+      "work": "bjornson.palmer.1915",
+      "locator": "Øyvind’s song (from A Happy Boy), stanza 4",
+      "original": "no",
+      "origin": [
+        "NO"
+      ],
+      "versions": {
+        "en": {
+          "text": "Lift thy head and thy longing sing!\nNone shall conquer the growing spring;\nWhere there is life-making power,\nTime shall set free the flower.",
+          "source": "bjornson.palmer.1915"
+        },
+        "de": {
+          "text": "Heb dein Haupt und sing deine Sehnsucht!\nNiemand besiegt den wachsenden Frühling;\nwo lebenschaffende Kraft ist,\nwird die Zeit die Blume befreien.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Lyft ditt huvud och sjung din längtan!\nIngen ska besegra den växande våren;\ndär det finns livgivande kraft\nska tiden befria blomman.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Lève la tête et chante ton désir !\nNul ne vaincra le printemps qui grandit ;\noù est la force qui fait la vie,\nle temps libérera la fleur.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Pakelk galvą ir apdainuok savo ilgesį!\nNiekas nenugalės augančio pavasario;\nten, kur yra gyvybę kurianti jėga,\nlaikas išlaisvins žiedą.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "¡Alza la cabeza y canta tu anhelo!\nNadie vencerá a la primavera que crece;\ndonde hay fuerza que hace vida,\nel tiempo liberará la flor.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "bohn.nl.good",
+      "theme": "connection",
+      "work": "bohn.polyglot.1857.nl",
+      "locator": "Dutch proverbs, B",
+      "original": "nl",
+      "origin": [
+        "NL"
+      ],
+      "versions": {
+        "en": {
+          "text": "With the good we become good.",
+          "source": "bohn.polyglot.1857.nl"
+        },
+        "de": {
+          "text": "Mit den Guten wird man gut.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Med de goda blir man god.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Avec les bons, on devient bon.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Su gerais tampame geri.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Con los buenos nos hacemos buenos.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "bohn.nl.learned",
+      "theme": "humility",
+      "work": "bohn.polyglot.1857.nl",
+      "locator": "Dutch proverbs, D",
+      "original": "nl",
+      "origin": [
+        "NL"
+      ],
+      "versions": {
+        "en": {
+          "text": "The most learned are not the wisest.",
+          "source": "bohn.polyglot.1857.nl"
+        },
+        "de": {
+          "text": "Die Gelehrtesten sind nicht die Weisesten.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "De lärdaste är inte de visaste.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Les plus savants ne sont pas les plus sages.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Mokyčiausi nėra išmintingiausi.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Los más doctos no son los más sabios.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "bohn.pt.friends",
+      "theme": "friendship",
+      "work": "bohn.polyglot.1857.pt",
+      "locator": "Portuguese proverbs, A",
+      "original": "pt",
+      "origin": [
+        "PT"
+      ],
+      "versions": {
+        "en": {
+          "text": "They are rich who have friends.",
+          "source": "bohn.polyglot.1857.pt"
+        },
+        "de": {
+          "text": "Reich ist, wer Freunde hat.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Rika är de som har vänner.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Ils sont riches, ceux qui ont des amis.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Turtingi tie, kurie turi draugų.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Son ricos los que tienen amigos.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "bohn.pt.heart",
+      "theme": "courage",
+      "work": "bohn.polyglot.1857.pt",
+      "locator": "Portuguese proverbs, B",
+      "original": "pt",
+      "origin": [
+        "PT"
+      ],
+      "versions": {
+        "en": {
+          "text": "A stout heart breaks ill fortune.",
+          "source": "bohn.polyglot.1857.pt"
+        },
+        "de": {
+          "text": "Ein tapferes Herz bricht das Unglück.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Ett modigt hjärta bryter olyckan.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Un cœur vaillant brise la mauvaise fortune.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Drąsi širdis sulaužo nelaimę.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Un corazón valiente quebranta la mala ventura.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "carmensylva.goodness",
+      "theme": "kindness",
+      "work": "carmensylva.pensees.1882",
+      "locator": "Chapter X, aphorism XIX",
+      "original": "fr",
+      "origin": [
+        "RO"
+      ],
+      "versions": {
+        "en": {
+          "text": "The goodness of youth is angelic; the goodness of old age is divine.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "de": {
+          "text": "Die Güte der Jugend ist engelhaft; die Güte des Alters ist göttlich.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Ungdomens godhet är änglalik; ålderdomens godhet är gudomlig.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "La bonté de la jeunesse est angélique ; la bonté de la vieillesse est divine.",
+          "source": "carmensylva.pensees.1882"
+        },
+        "lt": {
+          "text": "Jaunystės gerumas angeliškas; senatvės gerumas dieviškas.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "La bondad de la juventud es angélica; la bondad de la vejez es divina.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "carmensylva.patience",
+      "theme": "patience",
+      "work": "carmensylva.pensees.1882",
+      "locator": "Chapter XI, La vertu",
+      "original": "fr",
+      "origin": [
+        "RO"
+      ],
+      "versions": {
+        "en": {
+          "text": "Patience is not passive; on the contrary, it is active, it is concentrated strength.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "de": {
+          "text": "Geduld ist nicht passiv; im Gegenteil, sie ist tätig, sie ist gesammelte Kraft.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Tålamod är inte passivt; tvärtom är det aktivt, det är koncentrerad kraft.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "La patience n'est pas passive ; au contraire, elle est active, elle est la force concentrée.",
+          "source": "carmensylva.pensees.1882"
+        },
+        "lt": {
+          "text": "Kantrybė nėra pasyvi; priešingai, ji veikli, ji – sutelkta jėga.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "La paciencia no es pasiva; al contrario, es activa, es la fuerza concentrada.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "christy.hu.goat",
+      "theme": "clarity",
+      "work": "christy.proverbs.1888",
+      "locator": "Subject (gardener/prudence section), no. 4 (Hungarian)",
+      "original": "hu",
+      "origin": [
+        "HU"
+      ],
+      "versions": {
+        "en": {
+          "text": "A prudent man does not make the goat his gardener.",
+          "source": "christy.proverbs.1888"
+        },
+        "de": {
+          "text": "Ein kluger Mann macht den Bock nicht zum Gärtner.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "En klok man gör inte bocken till trädgårdsmästare.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Un homme prudent ne fait pas de la chèvre son jardinier.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Protingas žmogus nepaskiria ožio sodininku.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Un hombre prudente no hace de la cabra su jardinero.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "christy.pl.guest",
+      "theme": "curiosity",
+      "work": "christy.proverbs.1888",
+      "locator": "Guest, 5 (Polish)",
+      "original": "pl",
+      "origin": [
+        "PL"
+      ],
+      "versions": {
+        "en": {
+          "text": "A guest sees more in an hour than the host in a year.",
+          "source": "christy.proverbs.1888"
+        },
+        "de": {
+          "text": "Ein Gast sieht in einer Stunde mehr als der Hausherr in einem Jahr.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "En gäst ser mer på en timme än värden på ett år.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Un hôte voit plus en une heure que le maître de maison en un an.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Svečias per valandą pamato daugiau nei šeimininkas per metus.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Un huésped ve más en una hora que el anfitrión en un año.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "daukantas.rich",
+      "theme": "simplicity",
+      "work": "daukantas.budas.1845",
+      "locator": "On the old Lithuanians’ way of life",
+      "original": "lt",
+      "origin": [
+        "LT"
+      ],
+      "versions": {
+        "en": {
+          "text": "Among them he was called rich who asked nothing of a stranger.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "de": {
+          "text": "Bei ihnen galt als reich, wer vom Fremden nichts verlangte.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "sv": {
+          "text": "Bland dem kallades den rik som inte begärde något av en främling.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "fr": {
+          "text": "Parmi eux, on appelait riche celui qui ne demandait rien à l’étranger.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        },
+        "lt": {
+          "text": "Tas tarp jų turtingu vadinos, kas nuo svetimo nieko nereikalavo.",
+          "source": "daukantas.budas.1845"
+        },
+        "es": {
+          "text": "Entre ellos se llamaba rico a quien nada pedía al extraño.",
+          "ai": "Claude Opus 5.5",
+          "from": "lt"
+        }
+      }
+    },
+    {
+      "id": "dozon.sq.experience",
+      "theme": "learning",
+      "work": "dozon.albanais.1879",
+      "locator": "Supplément, Quelques proverbes, 18",
+      "original": "sq",
+      "origin": [
+        "AL"
+      ],
+      "versions": {
+        "en": {
+          "text": "Ask the man of experience, and not the scholar.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "de": {
+          "text": "Frag den erfahrenen Mann und nicht den Gelehrten.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Fråga den erfarne mannen och inte den lärde.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "interroge l'homme d'expérience et non le savant.",
+          "source": "dozon.albanais.1879"
+        },
+        "lt": {
+          "text": "Klausk patyrusio žmogaus, o ne mokslininko.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Pregunta al hombre de experiencia y no al sabio.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "dozon.sq.patience",
+      "theme": "patience",
+      "work": "dozon.albanais.1879",
+      "locator": "Supplément, Quelques proverbes, 4 (Fyéri)",
+      "original": "sq",
+      "origin": [
+        "AL"
+      ],
+      "versions": {
+        "en": {
+          "text": "With patience one comes to the end of everything.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "de": {
+          "text": "Mit Geduld kommt man mit allem zu Ende.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Med tålamod når man slutet på allt.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "avec de la patience on vient à bout de tout",
+          "source": "dozon.albanais.1879"
+        },
+        "lt": {
+          "text": "Su kantrybe viską įveiksi.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Con paciencia se llega al cabo de todo.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "ebner.aphorismen.1",
+      "theme": "trust",
+      "work": "ebner.aphorismen.1893",
+      "locator": "Aphorismen, Erstes Hundert, 5",
+      "original": "de",
+      "origin": [
+        "AT"
+      ],
+      "versions": {
+        "en": {
+          "text": "Trust is courage, and faithfulness is strength.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "de": {
+          "text": "Vertrauen ist Muth, und Treue ist Kraft.",
+          "source": "ebner.aphorismen.1893"
+        },
+        "sv": {
+          "text": "Tillit är mod, och trohet är kraft.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "La confiance est courage, et la fidélité est force.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Pasitikėjimas yra drąsa, o ištikimybė – jėga.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "La confianza es valor, y la fidelidad es fuerza.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "ebner.aphorismen.2",
+      "theme": "patience",
+      "work": "ebner.aphorismen.1893",
+      "locator": "Aphorismen, Zweites Hundert, 15",
+      "original": "de",
+      "origin": [
+        "AT"
+      ],
+      "versions": {
+        "en": {
+          "text": "Whoever says patience says courage, endurance, strength.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "de": {
+          "text": "Wer Geduld sagt, sagt Muth, Ausdauer, Kraft.",
+          "source": "ebner.aphorismen.1893"
+        },
+        "sv": {
+          "text": "Den som säger tålamod säger mod, uthållighet, kraft.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "Qui dit patience dit courage, endurance, force.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Kas sako kantrybė, sako drąsa, ištvermė, jėga.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "Quien dice paciencia dice valor, constancia, fuerza.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "ebner.aphorismen.3",
+      "theme": "kindness",
+      "work": "ebner.aphorismen.1893",
+      "locator": "Aphorismen, Viertes Hundert, 63",
+      "original": "de",
+      "origin": [
+        "AT"
+      ],
+      "versions": {
+        "en": {
+          "text": "Good nature is an everyday quality, kindness the highest virtue.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "de": {
+          "text": "Gutmüthigkeit ist eine alltägliche Eigenschaft, Güte die höchste Tugend.",
+          "source": "ebner.aphorismen.1893"
+        },
+        "sv": {
+          "text": "Godmodighet är en vardaglig egenskap, godhet den högsta dygden.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "fr": {
+          "text": "La bonhomie est une qualité ordinaire, la bonté la plus haute vertu.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "lt": {
+          "text": "Geraširdiškumas – kasdienė savybė, gerumas – aukščiausia dorybė.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        },
+        "es": {
+          "text": "La bonachonería es una cualidad corriente; la bondad, la virtud más alta.",
+          "ai": "Claude Opus 5.5",
+          "from": "de"
+        }
+      }
+    },
+    {
+      "id": "edda.havamal.76",
+      "theme": "integrity",
+      "work": "edda.thorpe.1866",
+      "locator": "The High One's Lay, stanza 76",
+      "original": "non",
+      "origin": [
+        "IS",
+        "NO"
+      ],
+      "versions": {
+        "en": {
+          "text": "Cattle die, kindred die, we ourselves also die; but the fair fame never dies of him who has earned it.",
+          "source": "edda.thorpe.1866"
+        },
+        "de": {
+          "text": "Das Vieh stirbt, die Verwandten sterben, auch wir selbst sterben; doch der schöne Ruhm stirbt nie dem, der ihn verdient hat.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Boskap dör, fränder dör, själva dör vi också; men det fagra ryktet dör aldrig för den som har förtjänat det.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Le bétail meurt, les parents meurent, nous-mêmes aussi mourons ; mais la belle renommée ne meurt jamais pour qui l’a méritée.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Galvijai miršta, giminės miršta, ir mes patys mirštame; bet gražus vardas niekada nemiršta to, kuris jį užsitarnavo.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "El ganado muere, los parientes mueren, nosotros mismos también morimos; pero la buena fama nunca muere para quien la ha ganado.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "eliot.fi.young",
+      "theme": "learning",
+      "work": "eliot.finnish.1890",
+      "locator": "Syntax, the essive case",
+      "original": "fi",
+      "origin": [
+        "FI"
+      ],
+      "versions": {
+        "en": {
+          "text": "What one learns young one remembers when old",
+          "source": "eliot.finnish.1890"
+        },
+        "de": {
+          "text": "Was man jung lernt, daran erinnert man sich im Alter.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Vad man lär sig som ung minns man som gammal.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Ce qu’on apprend jeune, on s’en souvient vieux.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Ko išmoksti jaunas, prisimeni senas.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Lo que se aprende de joven se recuerda de viejo.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "hruby.book",
+      "theme": "learning",
+      "work": "hruby.prislovi.1880",
+      "locator": "Přísloví hospodářská vůbec",
+      "original": "cs",
+      "origin": [
+        "CZ"
+      ],
+      "original_text": {
+        "text": "Dobrá kniha jest dobrá rada v potřebě, a kdo se drží dobré rady, nedojde brzy vady.",
+        "source": "hruby.prislovi.1880"
+      },
+      "versions": {
+        "en": {
+          "text": "A good book is good counsel in need, and whoever holds to good counsel will not soon come to harm.",
+          "ai": "Claude Opus 5.5",
+          "from": "cs"
+        },
+        "de": {
+          "text": "Ein gutes Buch ist guter Rat in der Not, und wer sich an guten Rat hält, kommt nicht so bald zu Schaden.",
+          "ai": "Claude Opus 5.5",
+          "from": "cs"
+        },
+        "sv": {
+          "text": "En god bok är ett gott råd i nöden, och den som håller sig till gott råd råkar inte snart illa ut.",
+          "ai": "Claude Opus 5.5",
+          "from": "cs"
+        },
+        "fr": {
+          "text": "Un bon livre est un bon conseil dans le besoin, et qui s’en tient au bon conseil ne tombe pas de sitôt dans le malheur.",
+          "ai": "Claude Opus 5.5",
+          "from": "cs"
+        },
+        "lt": {
+          "text": "Gera knyga – geras patarimas bėdoje, o kas laikosi gero patarimo, tas greitai nepatirs žalos.",
+          "ai": "Claude Opus 5.5",
+          "from": "cs"
+        },
+        "es": {
+          "text": "Un buen libro es un buen consejo en la necesidad, y quien se atiene al buen consejo no sufrirá pronto daño.",
+          "ai": "Claude Opus 5.5",
+          "from": "cs"
+        }
+      }
+    },
+    {
+      "id": "hruby.work",
+      "theme": "perseverance",
+      "work": "hruby.prislovi.1880",
+      "locator": "Přísloví hospodářská vůbec",
+      "original": "cs",
+      "origin": [
+        "CZ"
+      ],
+      "original_text": {
+        "text": "Ustavičná práce vše přemáhá.",
+        "source": "hruby.prislovi.1880"
+      },
+      "versions": {
+        "en": {
+          "text": "Unceasing work overcomes everything.",
+          "ai": "Claude Opus 5.5",
+          "from": "cs"
+        },
+        "de": {
+          "text": "Unablässige Arbeit überwindet alles.",
+          "ai": "Claude Opus 5.5",
+          "from": "cs"
+        },
+        "sv": {
+          "text": "Oavbrutet arbete övervinner allt.",
+          "ai": "Claude Opus 5.5",
+          "from": "cs"
+        },
+        "fr": {
+          "text": "Un travail incessant vient à bout de tout.",
+          "ai": "Claude Opus 5.5",
+          "from": "cs"
+        },
+        "lt": {
+          "text": "Nepaliaujamas darbas viską įveikia.",
+          "ai": "Claude Opus 5.5",
+          "from": "cs"
+        },
+        "es": {
+          "text": "El trabajo incesante lo vence todo.",
+          "ai": "Claude Opus 5.5",
+          "from": "cs"
+        }
+      }
+    },
+    {
+      "id": "jackson.hr.sings",
+      "theme": "joy",
+      "work": "jackson.adriatic.1908",
+      "locator": "The races and their customs (Dalmatian)",
+      "original": "hr",
+      "origin": [
+        "HR"
+      ],
+      "versions": {
+        "en": {
+          "text": "He who sings thinks not of evil.",
+          "source": "jackson.adriatic.1908"
+        },
+        "de": {
+          "text": "Wer singt, denkt nicht an Böses.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Den som sjunger tänker inte på ont.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Qui chante ne pense pas au mal.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Kas dainuoja, negalvoja apie bloga.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Quien canta no piensa en el mal.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "jackson.hr.sun",
+      "theme": "integrity",
+      "work": "jackson.adriatic.1908",
+      "locator": "The races and their customs (Morlacchi)",
+      "original": "hr",
+      "origin": [
+        "HR"
+      ],
+      "versions": {
+        "en": {
+          "text": "You can't shut out the sun with the palm of your hand",
+          "source": "jackson.adriatic.1908"
+        },
+        "de": {
+          "text": "Mit der Handfläche kann man die Sonne nicht verdecken.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Man kan inte stänga ute solen med handflatan.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "On ne peut pas cacher le soleil avec la paume de la main.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Delnu saulės neuždengsi.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "No se puede tapar el sol con la palma de la mano.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "karadzic.montenegro.god",
+      "theme": "humility",
+      "work": "karadzic.poslovice.1849",
+      "locator": "Letter А, used in Montenegro",
+      "original": "sr",
+      "origin": [
+        "ME"
+      ],
+      "original_text": {
+        "text": "Ако је ко јачи, но и Бог је свачиј.",
+        "source": "karadzic.poslovice.1849"
+      },
+      "versions": {
+        "en": {
+          "text": "If someone is stronger, yet God belongs to everyone.",
+          "ai": "Claude Opus 5.5",
+          "from": "sr"
+        },
+        "de": {
+          "text": "Mag einer auch stärker sein, Gott gehört doch jedem.",
+          "ai": "Claude Opus 5.5",
+          "from": "sr"
+        },
+        "sv": {
+          "text": "Må någon vara starkare, så tillhör Gud ändå var och en.",
+          "ai": "Claude Opus 5.5",
+          "from": "sr"
+        },
+        "fr": {
+          "text": "Si quelqu’un est plus fort, Dieu n’en est pas moins à chacun.",
+          "ai": "Claude Opus 5.5",
+          "from": "sr"
+        },
+        "lt": {
+          "text": "Jei kas ir stipresnis, Dievas vis tiek yra kiekvieno.",
+          "ai": "Claude Opus 5.5",
+          "from": "sr"
+        },
+        "es": {
+          "text": "Aunque alguien sea más fuerte, Dios es de todos.",
+          "ai": "Claude Opus 5.5",
+          "from": "sr"
+        }
+      }
+    },
+    {
+      "id": "kelly.da.counsel",
+      "theme": "trust",
+      "work": "kelly.proverbs.da",
+      "locator": "Counsel, Danish proverb",
+      "original": "da",
+      "origin": [
+        "DK"
+      ],
+      "versions": {
+        "en": {
+          "text": "Take help of many, counsel of few",
+          "source": "kelly.proverbs.da"
+        },
+        "de": {
+          "text": "Nimm die Hilfe vieler, den Rat weniger.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Ta hjälp av många, råd av få.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Prends l’aide de beaucoup, le conseil de peu.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Imk pagalbą iš daugelio, patarimą – iš nedaugelio.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Toma ayuda de muchos y consejo de pocos.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "kelly.da.youth",
+      "theme": "learning",
+      "work": "kelly.proverbs.da",
+      "locator": "Youth and age, Danish proverb",
+      "original": "da",
+      "origin": [
+        "DK"
+      ],
+      "versions": {
+        "en": {
+          "text": "What youth learns, age does not forget",
+          "source": "kelly.proverbs.da"
+        },
+        "de": {
+          "text": "Was die Jugend lernt, vergisst das Alter nicht.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Vad ungdomen lär sig glömmer ålderdomen inte.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Ce que la jeunesse apprend, la vieillesse ne l’oublie pas.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Ko jaunystė išmoksta, senatvė nepamiršta.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Lo que la juventud aprende, la vejez no lo olvida.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "kelly.lv.truth",
+      "theme": "integrity",
+      "work": "kelly.proverbs.lv",
+      "locator": "Truth and lying, Latvian proverb",
+      "original": "lv",
+      "origin": [
+        "LV"
+      ],
+      "versions": {
+        "en": {
+          "text": "People praise truth, but invite lying to be their guest",
+          "source": "kelly.proverbs.lv"
+        },
+        "de": {
+          "text": "Die Leute loben die Wahrheit, laden aber die Lüge als Gast ein.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Folk prisar sanningen, men bjuder lögnen som gäst.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Les gens louent la vérité, mais invitent le mensonge à être leur hôte.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Žmonės giria tiesą, bet į svečius kviečiasi melą.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "La gente alaba la verdad, pero invita a la mentira a ser su huésped.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "kelly.ru.morning",
+      "theme": "patience",
+      "work": "kelly.proverbs.ru",
+      "locator": "Second thoughts are best, Russian proverb",
+      "original": "ru",
+      "origin": [
+        "RU"
+      ],
+      "versions": {
+        "en": {
+          "text": "The morning is wiser than the evening",
+          "source": "kelly.proverbs.ru"
+        },
+        "de": {
+          "text": "Der Morgen ist klüger als der Abend.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Morgonen är klokare än kvällen.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Le matin est plus sage que le soir.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Rytas protingesnis už vakarą.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "La mañana es más sabia que la noche.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "kelly.sr.joyous",
+      "theme": "joy",
+      "work": "kelly.proverbs.sr",
+      "locator": "Where the will is ready the feet are light, Serbian proverb",
+      "original": "sr",
+      "origin": [
+        "RS"
+      ],
+      "versions": {
+        "en": {
+          "text": "A joyous heart spins the hemp",
+          "source": "kelly.proverbs.sr"
+        },
+        "de": {
+          "text": "Ein fröhliches Herz spinnt den Hanf.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Ett glatt hjärta spinner hampan.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Un cœur joyeux file le chanvre.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Linksma širdis verpia kanapes.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Un corazón alegre hila el cáñamo.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "kelly.sv.silence",
+      "theme": "simplicity",
+      "work": "kelly.proverbs.sv",
+      "locator": "Speech is silvern, silence is golden, Swedish proverb",
+      "original": "sv",
+      "origin": [
+        "SE"
+      ],
+      "versions": {
+        "en": {
+          "text": "Better silence than ill speech",
+          "source": "kelly.proverbs.sv"
+        },
+        "de": {
+          "text": "Besser schweigen als übel reden.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Bättre tyga än illa tala.",
+          "source": "kelly.proverbs.sv.original"
+        },
+        "fr": {
+          "text": "Mieux vaut le silence qu’une mauvaise parole.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Geriau tylėti nei blogai kalbėti.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Mejor callar que hablar mal.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "kirby.kalevipoeg.word",
+      "theme": "integrity",
+      "work": "kirby.esthonia.1895",
+      "locator": "Kalevipoeg",
+      "original": "et",
+      "origin": [
+        "EE"
+      ],
+      "versions": {
+        "en": {
+          "text": "By the horns the ox we grapple,\nBy his word the man is fastened.",
+          "source": "kirby.esthonia.1895"
+        },
+        "de": {
+          "text": "Bei den Hörnern packen wir den Ochsen,\nan seinem Wort wird der Mann gebunden.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Vid hornen griper vi oxen,\nvid sitt ord blir mannen bunden.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Par les cornes nous saisissons le bœuf,\npar sa parole l’homme est lié.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Už ragų mes sugriebiame jautį,\nsavo žodžiu žmogus yra surištas.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Por los cuernos agarramos al buey,\npor su palabra queda atado el hombre.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "maeterlinck.happiness",
+      "theme": "joy",
+      "work": "maeterlinck.sutro.1898",
+      "locator": "Section 53",
+      "original": "fr",
+      "origin": [
+        "BE"
+      ],
+      "versions": {
+        "en": {
+          "text": "Happiness is a plant that thrives far more readily in moral than in intellectual life.",
+          "source": "maeterlinck.sutro.1898"
+        },
+        "de": {
+          "text": "Das Glück ist eine Pflanze, die im sittlichen Leben weit leichter gedeiht als im geistigen.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Lyckan är en växt som trivs mycket lättare i det moraliska än i det intellektuella livet.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Le bonheur est une plante de la vie morale bien plus qu'une plante de la vie intellectuelle.",
+          "source": "maeterlinck.sagesse.fr"
+        },
+        "lt": {
+          "text": "Laimė – augalas, kuris daug lengviau klesti dorovės nei intelekto gyvenime.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "La felicidad es una planta que prospera mucho más fácilmente en la vida moral que en la intelectual.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "meyer.triads.177",
+      "theme": "simplicity",
+      "work": "meyer.triads.1906",
+      "locator": "Triad 177",
+      "original": "ga",
+      "origin": [
+        "IE"
+      ],
+      "versions": {
+        "en": {
+          "text": "Three glories of speech: steadiness, wisdom, brevity.",
+          "source": "meyer.triads.1906"
+        },
+        "de": {
+          "text": "Drei Zierden der Rede: Beständigkeit, Weisheit, Kürze.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Talets tre härligheter: stadga, visdom, korthet.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Trois gloires de la parole : constance, sagesse, brièveté.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Trys kalbos šlovės: pastovumas, išmintis, trumpumas.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Tres glorias del habla: firmeza, sabiduría, brevedad.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "meyer.triads.194",
+      "theme": "learning",
+      "work": "meyer.triads.1906",
+      "locator": "Triad 194",
+      "original": "ga",
+      "origin": [
+        "IE"
+      ],
+      "versions": {
+        "en": {
+          "text": "Three things that make a fool wise: learning, steadiness, docility.",
+          "source": "meyer.triads.1906"
+        },
+        "de": {
+          "text": "Drei Dinge, die einen Toren weise machen: Lernen, Beständigkeit, Gelehrigkeit.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Tre ting som gör en dåre vis: lärdom, stadga, läraktighet.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Trois choses qui rendent sage un sot : l’étude, la constance, la docilité.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Trys dalykai, kurie kvailį padaro išmintingą: mokslas, pastovumas, paklusnumas mokytis.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Tres cosas que hacen sabio al necio: el estudio, la firmeza, la docilidad.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "preseren.zdravljica.7",
+      "theme": "peace",
+      "work": "preseren.zdravljica.1848",
+      "locator": "Stanza 7",
+      "original": "sl",
+      "origin": [
+        "SI"
+      ],
+      "original_text": {
+        "text": "Živé naj vsi naródi,\nKi hrepené dočákat dan,\nKi, kóder sónce hódi,\nPrepír iz svéta bó pregnán,\nKi roják\nProst bo vsák,\nNe vrág, le sósed bó meják!",
+        "source": "preseren.zdravljica.1848"
+      },
+      "versions": {
+        "en": {
+          "text": "Let all the nations live\nwho long to see the day\nwhen, wherever the sun goes,\nstrife will be banished from the world,\nwhen every countryman\nwill be free,\nand not a foe, but a neighbour shall be at the border!",
+          "ai": "Claude Opus 5.5",
+          "from": "sl"
+        },
+        "de": {
+          "text": "Es leben alle Völker,\ndie sich sehnen, den Tag zu erleben,\nda, wo immer die Sonne geht,\nder Streit aus der Welt verbannt sein wird,\nda jeder Landsmann\nfrei sein wird,\nund nicht ein Feind, sondern ein Nachbar an der Grenze steht!",
+          "ai": "Claude Opus 5.5",
+          "from": "sl"
+        },
+        "sv": {
+          "text": "Leve alla folk\nsom längtar efter att få se den dag\nda, var solen än går,\nsplit ska vara fördriven ur världen,\nda varje landsman\nska vara fri,\noch inte en fiende, utan en granne ska stå vid gränsen!",
+          "ai": "Claude Opus 5.5",
+          "from": "sl"
+        },
+        "fr": {
+          "text": "Vivent tous les peuples\nqui aspirent à voir le jour\noù, partout où passe le soleil,\nla discorde sera bannie du monde,\noù chaque compatriote\nsera libre,\net où non un ennemi, mais un voisin sera à la frontière !",
+          "ai": "Claude Opus 5.5",
+          "from": "sl"
+        },
+        "lt": {
+          "text": "Tegyvuoja visos tautos,\nkurios ilgisi sulaukti dienos,\nkai visur, kur tik eina saulė,\nvaidai bus išvyti iš pasaulio,\nkai kiekvienas tautietis\nbus laisvas\nir ne priešas, o kaimynas stovės prie sienos!",
+          "ai": "Claude Opus 5.5",
+          "from": "sl"
+        },
+        "es": {
+          "text": "¡Vivan todos los pueblos\nque anhelan ver el día\nen que, por doquier que pase el sol,\nla discordia será desterrada del mundo,\nen que cada compatriota\nserá libre,\ny no un enemigo, sino un vecino estará en la frontera!",
+          "ai": "Claude Opus 5.5",
+          "from": "sl"
+        }
+      }
+    },
+    {
+      "id": "shevchenko.learn",
+      "theme": "learning",
+      "work": "shevchenko.hunter.1922",
+      "locator": "“To the Dead, the Living and the Unborn”",
+      "original": "uk",
+      "origin": [
+        "UA"
+      ],
+      "versions": {
+        "en": {
+          "text": "To study then, my brothers,\nThink and read,\nLearn from the foreigner\nDespise not your own.",
+          "source": "shevchenko.hunter.1922"
+        },
+        "de": {
+          "text": "So lernt denn, meine Brüder,\ndenkt und lest,\nlernt vom Fremden,\nverachtet nicht das Eigene.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "sv": {
+          "text": "Studera då, mina bröder,\ntänk och läs,\nlär av främlingen,\nförakta inte ert eget.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "fr": {
+          "text": "Étudiez donc, mes frères,\npensez et lisez,\napprenez de l’étranger,\nne méprisez pas ce qui est à vous.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "lt": {
+          "text": "Tad mokykitės, mano broliai,\nmąstykite ir skaitykite,\nmokykitės iš svetimo,\nneniekinkite savo.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        },
+        "es": {
+          "text": "Estudiad, pues, hermanos míos,\npensad y leed,\naprended del extranjero,\nno despreciéis lo vuestro.",
+          "ai": "Claude Opus 5.5",
+          "from": "en"
+        }
+      }
+    },
+    {
+      "id": "slaveykov.goodword",
+      "theme": "kindness",
+      "work": "slaveykov.pritchi.1889.d",
+      "locator": "Letter Д",
+      "original": "bg",
+      "origin": [
+        "BG"
+      ],
+      "original_text": {
+        "text": "Добрата дума цена няма.",
+        "source": "slaveykov.pritchi.1889.d"
+      },
+      "versions": {
+        "en": {
+          "text": "A good word has no price.",
+          "ai": "Claude Opus 5.5",
+          "from": "bg"
+        },
+        "de": {
+          "text": "Ein gutes Wort hat keinen Preis.",
+          "ai": "Claude Opus 5.5",
+          "from": "bg"
+        },
+        "sv": {
+          "text": "Ett gott ord har inget pris.",
+          "ai": "Claude Opus 5.5",
+          "from": "bg"
+        },
+        "fr": {
+          "text": "Une bonne parole n’a pas de prix.",
+          "ai": "Claude Opus 5.5",
+          "from": "bg"
+        },
+        "lt": {
+          "text": "Geras žodis neturi kainos.",
+          "ai": "Claude Opus 5.5",
+          "from": "bg"
+        },
+        "es": {
+          "text": "Una buena palabra no tiene precio.",
+          "ai": "Claude Opus 5.5",
+          "from": "bg"
+        }
+      }
+    },
+    {
+      "id": "slaveykov.kumanovo.mind",
+      "theme": "understanding",
+      "work": "slaveykov.pritchi.1889.u",
+      "locator": "Letter У, Kumanovo",
+      "original": "bg",
+      "origin": [
+        "MK"
+      ],
+      "original_text": {
+        "text": "Ум царуе, ум робуе, юнак лозе копа.",
+        "source": "slaveykov.pritchi.1889.u"
+      },
+      "versions": {
+        "en": {
+          "text": "The mind rules, the mind serves; the brave man digs the vineyard.",
+          "ai": "Claude Opus 5.5",
+          "from": "bg"
+        },
+        "de": {
+          "text": "Der Verstand herrscht, der Verstand dient; der Held gräbt den Weinberg um.",
+          "ai": "Claude Opus 5.5",
+          "from": "bg"
+        },
+        "sv": {
+          "text": "Förståndet härskar, förståndet tjänar; hjälten gräver i vingården.",
+          "ai": "Claude Opus 5.5",
+          "from": "bg"
+        },
+        "fr": {
+          "text": "L’esprit règne, l’esprit sert ; le brave bêche la vigne.",
+          "ai": "Claude Opus 5.5",
+          "from": "bg"
+        },
+        "lt": {
+          "text": "Protas valdo, protas tarnauja; didvyris kasa vynuogyną.",
+          "ai": "Claude Opus 5.5",
+          "from": "bg"
+        },
+        "es": {
+          "text": "La mente reina, la mente sirve; el valiente cava la viña.",
+          "ai": "Claude Opus 5.5",
+          "from": "bg"
+        }
+      }
+    },
+    {
+      "id": "slaveykov.patience",
+      "theme": "patience",
+      "work": "slaveykov.pritchi.1889",
+      "locator": "Letter Т",
+      "original": "bg",
+      "origin": [
+        "BG"
+      ],
+      "original_text": {
+        "text": "Търпението преобърта черничевото дърво на коприна.",
+        "source": "slaveykov.pritchi.1889"
+      },
+      "versions": {
+        "en": {
+          "text": "Patience turns the mulberry tree into silk.",
+          "ai": "Claude Opus 5.5",
+          "from": "bg"
+        },
+        "de": {
+          "text": "Geduld verwandelt den Maulbeerbaum in Seide.",
+          "ai": "Claude Opus 5.5",
+          "from": "bg"
+        },
+        "sv": {
+          "text": "Tålamod förvandlar mullbärsträdet till siden.",
+          "ai": "Claude Opus 5.5",
+          "from": "bg"
+        },
+        "fr": {
+          "text": "La patience change le mûrier en soie.",
+          "ai": "Claude Opus 5.5",
+          "from": "bg"
+        },
+        "lt": {
+          "text": "Kantrybė šilkmedį paverčia šilku.",
+          "ai": "Claude Opus 5.5",
+          "from": "bg"
+        },
+        "es": {
+          "text": "La paciencia convierte la morera en seda.",
+          "ai": "Claude Opus 5.5",
+          "from": "bg"
+        }
+      }
+    },
+    {
+      "id": "zaturecky.goodword",
+      "theme": "kindness",
+      "work": "zaturecky.prislovi.1896",
+      "locator": "Slovo",
+      "original": "sk",
+      "origin": [
+        "SK"
+      ],
+      "original_text": {
+        "text": "Dobré slovo býva po sto rokoch nové.",
+        "source": "zaturecky.prislovi.1896"
+      },
+      "versions": {
+        "en": {
+          "text": "A good word is new even after a hundred years.",
+          "ai": "Claude Opus 5.5",
+          "from": "sk"
+        },
+        "de": {
+          "text": "Ein gutes Wort ist auch nach hundert Jahren neu.",
+          "ai": "Claude Opus 5.5",
+          "from": "sk"
+        },
+        "sv": {
+          "text": "Ett gott ord är nytt även efter hundra år.",
+          "ai": "Claude Opus 5.5",
+          "from": "sk"
+        },
+        "fr": {
+          "text": "Une bonne parole est neuve même après cent ans.",
+          "ai": "Claude Opus 5.5",
+          "from": "sk"
+        },
+        "lt": {
+          "text": "Geras žodis naujas ir po šimto metų.",
+          "ai": "Claude Opus 5.5",
+          "from": "sk"
+        },
+        "es": {
+          "text": "Una buena palabra es nueva aun al cabo de cien años.",
+          "ai": "Claude Opus 5.5",
+          "from": "sk"
+        }
+      }
+    },
+    {
+      "id": "zaturecky.wise",
+      "theme": "learning",
+      "work": "zaturecky.prislovi.1896",
+      "locator": "Rozum, múdry",
+      "original": "sk",
+      "origin": [
+        "SK"
+      ],
+      "original_text": {
+        "text": "Múdry sa nik nenarodil.",
+        "source": "zaturecky.prislovi.1896"
+      },
+      "versions": {
+        "en": {
+          "text": "No one was born wise.",
+          "ai": "Claude Opus 5.5",
+          "from": "sk"
+        },
+        "de": {
+          "text": "Niemand ist weise geboren worden.",
+          "ai": "Claude Opus 5.5",
+          "from": "sk"
+        },
+        "sv": {
+          "text": "Ingen föddes vis.",
+          "ai": "Claude Opus 5.5",
+          "from": "sk"
+        },
+        "fr": {
+          "text": "Personne n’est né sage.",
+          "ai": "Claude Opus 5.5",
+          "from": "sk"
+        },
+        "lt": {
+          "text": "Niekas negimė išmintingas.",
+          "ai": "Claude Opus 5.5",
+          "from": "sk"
+        },
+        "es": {
+          "text": "Nadie nació sabio.",
+          "ai": "Claude Opus 5.5",
+          "from": "sk"
+        }
+      }
+    }
+  ]
+}

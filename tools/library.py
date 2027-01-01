@@ -9,7 +9,7 @@ from datetime import date
 from prototype import ROOT, THEMES, ALL_THEMES, RELATED, WEST, ANIMALS, ELEMENTS, Draw, digest
 from quotes import LOCALES, load, check
 
-CONTENT_VERSION = '16'
+CONTENT_VERSION = '17'
 RULES_VERSION = '4'
 SCHEMA_VERSION = '3'
 
@@ -21,7 +21,8 @@ def build():
     if errors:
         raise ValueError('invalid quotation library: ' + '; '.join(errors[:5]))
     calendar = json.loads((ROOT/'knowledge/chinese_new_year.json').read_text(encoding='utf-8'))
-    used = {q['work'] for q in quotes} | {v['source'] for q in quotes for v in q['versions'].values() if 'source' in v}
+    used = {q['work'] for q in quotes} | {v['source'] for q in quotes for v in q['versions'].values() if 'source' in v} | \
+        {q['original_text']['source'] for q in quotes if q.get('original_text')}
     return {
         'metadata': [{'key': 'schema_version', 'value': SCHEMA_VERSION},
                      {'key': 'content_version', 'value': CONTENT_VERSION},
@@ -31,7 +32,7 @@ def build():
             'id': calendar['source'], 'author': 'ChineseZodiac.com', 'title': 'Chinese New Year dates',
             'tradition': 'Chinese lunisolar calendar', 'edition': '1901–2100 plus 1900 context', 'language': 'en',
             'url': calendar['reference'], 'rights': ' '.join(calendar[k] for k in ('attribution', 'license', 'adaptation'))}],
-        'quotes': [{k: q[k] for k in ('id', 'theme', 'work', 'locator', 'original', 'versions')}
+        'quotes': [{k: q[k] for k in ('id', 'theme', 'work', 'locator', 'original', 'original_text', 'versions') if k in q}
                    for q in sorted(quotes, key=lambda q: q['id'])],
         'chinese_new_year': [{'year': int(y), 'month_day': d} for y, d in sorted(calendar['dates'].items())],
         'symbolism': dict(base_themes=THEMES, all_themes=ALL_THEMES, related=RELATED,

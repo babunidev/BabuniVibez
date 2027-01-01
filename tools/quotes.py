@@ -4,6 +4,9 @@ Every daily message is a quotation taken word for word from a recorded, public-d
 Each quotation has a version in every app language. A version is either
   {"text": ..., "source": <source id>}   wording found verbatim in that source's text_url, or
   {"text": ..., "ai": <model>, "from": <locale>}   a marked AI translation of a verified version.
+A quotation whose original language is not an app language may carry that verified original as
+  "original_text": {"text": ..., "source": <source id in that language>}
+and its versions may then be AI translations "from" the original language.
 
   python3 tools/quotes.py check    structure only, offline (CI)
   python3 tools/quotes.py verify   also finds every sourced wording in its downloaded text
@@ -72,6 +75,14 @@ def check(sources, quotes, themes):
             errors.append(f'{where}: versions must be exactly {LOCALES}, got {sorted(versions)}')
             continue
         sourced = {loc for loc, v in versions.items() if 'source' in v}
+        original = q.get('original_text')
+        if original is not None:
+            s = sources.get(original.get('source')) if isinstance(original, dict) else None
+            if q.get('original') in LOCALES or not s or s.get('language') != q.get('original') or \
+                    not isinstance(original.get('text'), str) or not original['text'].strip():
+                errors.append(f'{where}: original_text needs text and a source in the original language {q.get("original")}')
+            else:
+                sourced = sourced | {q['original']}
         if not sourced:
             errors.append(f'{where}: no verified wording')
         if q.get('original') in LOCALES and q['original'] not in sourced:
@@ -131,7 +142,10 @@ def fetch(url):
 def verify(sources, quotes):
     texts, errors, checked = {}, [], 0
     for q in quotes:
-        for loc, v in q['versions'].items():
+        items = list(q['versions'].items())
+        if q.get('original_text'):
+            items.append((q['original'], q['original_text']))
+        for loc, v in items:
             if 'source' not in v:
                 continue
             url = sources[v['source']]['text_url']
@@ -168,7 +182,7 @@ def main():
         return
     if command == 'verify' and not errors:
         checked, errors = verify(sources, quotes)
-        summary = f'{checked} sourced wordings found verbatim in {len({sources[v["source"]]["text_url"] for q in quotes for v in q["versions"].values() if "source" in v})} texts'
+        summary = f'{checked} sourced wordings found verbatim in {len({sources[v["source"]]["text_url"] for q in quotes for v in [*q["versions"].values(), q.get("original_text") or {}] if "source" in v})} texts'
     else:
         summary = 'structure'
     for error in errors:

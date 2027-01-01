@@ -256,3 +256,8 @@ Claude Code (Claude Opus 5.5): new worker test passed locally and fails against 
 
 ### Changed — source checks (2027-01-01)
 - `tools/quotes.py verify` retries a download when an archive answers with a server error, and also accepts a wording when the scan splits one of its words across a line break with a hyphen.
+
+### Added — quotations from Europe (D018, 2027-01-01)
+- 41 quotations from 35 European countries, each checked word for word in a public-domain edition: the Hávamál (Thorpe), Amiel (French and Mrs Humphry Ward's English), Maeterlinck (French and Sutro's English), Marie von Ebner-Eschenbach (German), Simonas Daukantas (Lithuanian), Taras Shevchenko (Hunter), Bjørnstjerne Bjørnson (Palmer), Carmen Sylva (French), the Triads of Ireland (Kuno Meyer), Prešeren's Zdravljica (Slovene), Bahuševič (Belarusian), and proverbs collected by Bohn, Kelly (with the Swedish original), Eliot, Kirby, Christy, Jackson, Dozon, Slaveykov, Hrubý, Záturecký and Karadžić. Other languages are marked AI translations (Claude Opus 5.5).
+- A quotation may now carry its verified original in a language the app does not show (`original_text`); its six versions are then marked AI translations of that original, and the source dialog shows the original wording.
+- 105 of 195 countries are covered. Content version 17.

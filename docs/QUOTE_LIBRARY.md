@@ -10,6 +10,10 @@ Since [D017](DECISIONS.md), every daily message is a real quotation. This page d
   - `{"text", "source"}`: wording taken from that source, which must be in that language.
   - `{"text", "ai", "from"}`: a marked AI translation, naming its model and the language of the verified wording it was translated from.
 
+## Originals in other languages
+
+When the verified wording exists only in a language the app does not show (for example Bulgarian, Czech or Belarusian), the quotation stores it as `original_text` (`{"text", "source"}`, the source in that language), and all six versions are marked AI translations `from` that original language. `verify` checks the original word for word like any other sourced wording, and the source dialog shows it under the AI note.
+
 ## Countries (D018)
 
 Every quotation lists its `origin`: country codes from `content/countries.json` (193 UN member states and 2 observer states). `python3 tools/quotes.py coverage` shows which countries have quotations and which are still missing. The aim is at least one quotation from every country; gaps without a lawful source stay visible.
@@ -36,5 +40,6 @@ The birthday and the day are read symbolically as before ([ALGORITHM.md](ALGORIT
 | 2027-01-01 | 372 | 39 editions + calendar | 33 maxims of La Rochefoucauld in the French of 1678 with Bund and Friswell's English (1871), the other four languages marked AI translations from the French; 41 more aphorisms from Tagore's *Stray Birds*; content version 14 |
 | 2027-01-01 | 406 | 65 editions + calendar | First world batch (D018): 34 quotations from 28 countries of Asia and the Pacific (Rumi, Khayyam, Rustaveli, Rizal in his Spanish, Adam Lindsay Gordon, Maori, Fijian, Samoan and Yap proverbs and more); the Dhammapada also counts for Nepal; 44 of 195 countries covered; content version 15 |
 | 2027-01-01 | 449 | 94 editions + calendar | Second world batch: 43 quotations from 32 African countries (Ptah-hotep, Augustine, Terence, Aristippus of Cyrene, the Kebra Nagast, Edward Blyden, and proverbs recorded among the Wolof, Akan, Ewe, Fulani, Hausa, Swahili, Ganda, Sotho, Tswana, Kalanga, Malagasy and others); 76 of 195 countries covered; content version 16 |
+| 2027-01-01 | 490 | 126 editions + calendar | Third world batch: 41 quotations from 35 European countries (Hávamál, Amiel and Maeterlinck in their French, Ebner-Eschenbach in her German, Daukantas in his Lithuanian, Shevchenko, Bjørnson, Carmen Sylva, the Triads of Ireland, Prešeren's Zdravljica, and proverbs collected by Bohn, Kelly, Christy, Dozon, Slaveykov, Hrubý, Záturecký and Karadžić); 105 of 195 countries covered; content version 17 |
 
 Target: 1,000 quotations, with published public-domain translations used where they can be found and checked.

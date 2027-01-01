@@ -74,10 +74,13 @@ export class WisdomLibrary {
     this.boundaries = new Map(data.chinese_new_year.map(r=>[r.year,r.month_day]));
     this.quotes = [...data.quotes].sort(byId);
     const known = new Set(this.symbolism.all_themes);
-    const ok = v => v && typeof v.text==='string' && v.text.trim() &&
-      (v.source ? this.sources.has(v.source) : typeof v.ai==='string' && v.ai && LOCALES.includes(v.from));
+    // An AI translation is made from a verified version, or from the verified original (original_text).
+    const verified = v => v && typeof v.text==='string' && v.text.trim() && this.sources.has(v.source);
+    const ok = (q,v) => v && typeof v.text==='string' && v.text.trim() &&
+      (v.source ? this.sources.has(v.source) : typeof v.ai==='string' && v.ai &&
+        (LOCALES.includes(v.from) || (v.from===q.original && verified(q.original_text))));
     if(!this.quotes.length || new Set(this.quotes.map(q=>q.id)).size!==this.quotes.length ||
-      this.quotes.some(q=>!known.has(q.theme)||!this.sources.has(q.work)||!LOCALES.every(l=>ok(q.versions?.[l]))))
+      this.quotes.some(q=>!known.has(q.theme)||!this.sources.has(q.work)||!LOCALES.every(l=>ok(q,q.versions?.[l]))))
       throw new Error('Invalid bundled library');
     this.themes = [...new Set(this.quotes.map(q=>q.theme))].sort();
     this.byTheme = new Map(this.themes.map(t=>[t,this.quotes.filter(q=>q.theme===t)]));
@@ -108,7 +111,7 @@ export class WisdomLibrary {
     return {id:q.id,theme:q.theme,locale,quote:v.text,text:formatQuote(v.text,locale),
       source:this.sources.get(q.work),locator:q.locator,
       wording:v.source?this.sources.get(v.source):null,ai:v.ai??null,
-      from:v.ai?{locale:v.from,text:q.versions[v.from].text}:null};
+      from:v.ai?{locale:v.from,text:(q.versions[v.from]??q.original_text).text}:null};
   }
   async selectDaily(birth, day, seed) {
     if(!validProfile({birth,seed},day)) throw new RangeError('Invalid profile');

@@ -18,6 +18,10 @@ def main():
     for q in quotes:
         assert q['theme'] in ALL_THEMES and q['work'] in sources and set(q['versions']) == set(LOCALES)
         sourced = {loc for loc, v in q['versions'].items() if 'source' in v}
+        if 'original_text' in q:  # a verified original in a language the app does not show
+            o = q['original_text']
+            assert q['original'] not in LOCALES and o['text'].strip() and sources[o['source']]['language'] == q['original'], q['id']
+            sourced.add(q['original'])
         assert sourced, q['id']
         for loc, v in q['versions'].items():
             assert v['text'].strip()
