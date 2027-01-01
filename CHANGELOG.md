@@ -233,3 +233,8 @@ Claude Code (Claude Opus 5.5): new worker test passed locally and fails against 
 - Added 59 quotations: 28 sayings and fragments from *The Golden Sayings of Epictetus* (Hastings Crossley, 1909; new source) and 31 sayings of the Master from *The Sayings of Confucius* (Leonard A. Lyall, 1909), each whole, with the book's numbering as locator; the other five languages are marked AI translations (Claude Opus 5.5) from the English.
 - The opening saying of the *Analects* now has all three of its sentences instead of the first only.
 - 298 quotations in 39 themes; `verify` found all 363 sourced wordings word for word. Content version 13.
+
+### Added — La Rochefoucauld and more Tagore (2027-01-01)
+- Added 33 maxims of La Rochefoucauld: the French from the 1678 text (Gutenberg 14913) and the English from J. W. Willis Bund and J. Hain Friswell's 1871 translation (Gutenberg 9105), both checked word for word; German, Swedish, Lithuanian and Spanish are marked AI translations (Claude Opus 5.5) from the French. I chose maxims that make one think rather than the purely cynical ones.
+- Added 41 more aphorisms from Tagore's *Stray Birds* (1916).
+- 372 quotations in 39 themes; `verify` found all 470 sourced wordings. Content version 14.

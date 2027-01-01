@@ -1,5 +1,9 @@
 # Development journal
 
+## 2027-01-01 — La Rochefoucauld in his own French
+
+French readers now get La Rochefoucauld's own words from 1678, and English readers the Victorian translation, both found word for word in their editions. I left out most of his sharper maxims about self-love: they are clever, but the daily quotation should leave room to think, not only to smile wryly. Tagore's *Stray Birds* gave another 41 aphorisms. Next, the library is to reach across the whole world, with at least a few sayings from every country where a lawful source exists. Claude Code (Claude Opus 5.5) selected, translated and checked the entries.
+
 ## 2027-01-01 — Epictetus and Confucius
 
 Two more voices that speak in short, complete sayings: Epictetus in Hastings Crossley's *Golden Sayings* and Confucius in Lyall's translation, where "love" and "gentleman" stand for the old Chinese virtues and are kept as Lyall wrote them. The library now holds 298 quotations. Goethe's maxims are waiting until a checkable German text can stand beside Saunders's English, so that German readers get Goethe's own words. Claude Code (Claude Opus 5.5) selected the sayings, made the marked translations and ran the checks.

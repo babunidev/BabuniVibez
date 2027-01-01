@@ -1,0 +1,1300 @@
+{
+  "sources": [
+    {
+      "id": "larochefoucauld.maximes.1678",
+      "author": "François de La Rochefoucauld",
+      "title": "Réflexions ou sentences et maximes morales",
+      "tradition": "French moralists",
+      "edition": "Text of the fifth edition, 1678",
+      "language": "fr",
+      "url": "https://www.gutenberg.org/ebooks/14913",
+      "text_url": "https://www.gutenberg.org/cache/epub/14913/pg14913.txt",
+      "rights": "The 1678 text is public domain everywhere.",
+      "i18n": {
+        "de": {
+          "tradition": "Französische Moralisten",
+          "rights": "Der Text von 1678 ist überall gemeinfrei."
+        },
+        "sv": {
+          "tradition": "Franska moralister",
+          "rights": "Texten från 1678 är allmän egendom överallt."
+        },
+        "fr": {
+          "tradition": "Moralistes français",
+          "rights": "Le texte de 1678 est partout dans le domaine public."
+        },
+        "lt": {
+          "tradition": "Prancūzų moralistai",
+          "rights": "1678 m. tekstas visur yra viešasis domenas.",
+          "author": "Fransua de La Rošfuko"
+        },
+        "es": {
+          "tradition": "Moralistas franceses",
+          "rights": "El texto de 1678 es de dominio público en todo el mundo."
+        }
+      }
+    },
+    {
+      "id": "larochefoucauld.friswell.1871",
+      "author": "François de La Rochefoucauld",
+      "title": "Reflections; or Sentences and Moral Maxims",
+      "tradition": "French moralists",
+      "edition": "Translated by J. W. Willis Bund and J. Hain Friswell, 1871",
+      "language": "en",
+      "url": "https://www.gutenberg.org/ebooks/9105",
+      "text_url": "https://www.gutenberg.org/cache/epub/9105/pg9105.txt",
+      "rights": "Published 1871; public domain in the US and the EU (the translators died in 1878 and 1928).",
+      "i18n": {
+        "de": {
+          "tradition": "Französische Moralisten",
+          "rights": "Veröffentlicht 1871; gemeinfrei in den USA und in der EU (die Übersetzer starben 1878 und 1928).",
+          "edition": "Übersetzung von J. W. Willis Bund und J. Hain Friswell, 1871"
+        },
+        "sv": {
+          "tradition": "Franska moralister",
+          "rights": "Utgiven 1871; allmän egendom i USA och i EU (översättarna dog 1878 och 1928).",
+          "edition": "Översättning av J. W. Willis Bund och J. Hain Friswell, 1871"
+        },
+        "fr": {
+          "tradition": "Moralistes français",
+          "rights": "Publié en 1871 ; domaine public aux États-Unis et dans l’UE (les traducteurs sont morts en 1878 et 1928).",
+          "edition": "Traduction de J. W. Willis Bund et J. Hain Friswell, 1871"
+        },
+        "lt": {
+          "tradition": "Prancūzų moralistai",
+          "rights": "Išleista 1871 m.; viešasis domenas JAV ir ES (vertėjai mirė 1878 ir 1928 m.).",
+          "edition": "J. W. Willis Bund ir J. Hain Friswell vertimas, 1871 m.",
+          "author": "Fransua de La Rošfuko"
+        },
+        "es": {
+          "tradition": "Moralistas franceses",
+          "rights": "Publicado en 1871; dominio público en EE. UU. y en la UE (los traductores murieron en 1878 y 1928).",
+          "edition": "Traducción de J. W. Willis Bund y J. Hain Friswell, 1871"
+        }
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "id": "larochefoucauld.25",
+      "theme": "humility",
+      "work": "larochefoucauld.maximes.1678",
+      "locator": "Maxim 25",
+      "original": "fr",
+      "versions": {
+        "en": {
+          "text": "We need greater virtues to sustain good than evil fortune.",
+          "source": "larochefoucauld.friswell.1871"
+        },
+        "de": {
+          "text": "Es braucht größere Tugenden, um das Glück zu ertragen als das Unglück.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Det krävs större dygder för att bära medgång än motgång.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Il faut de plus grandes vertus pour soutenir la bonne fortune que la mauvaise.",
+          "source": "larochefoucauld.maximes.1678"
+        },
+        "lt": {
+          "text": "Reikia didesnių dorybių sėkmei pakelti nei nesėkmei.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Se necesitan mayores virtudes para sostener la buena fortuna que la mala.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "larochefoucauld.48",
+      "theme": "joy",
+      "work": "larochefoucauld.maximes.1678",
+      "locator": "Maxim 48",
+      "original": "fr",
+      "versions": {
+        "en": {
+          "text": "Happiness is in the taste, and not in the things themselves; we are happy from possessing what we like, not from possessing what others like.",
+          "source": "larochefoucauld.friswell.1871"
+        },
+        "de": {
+          "text": "Die Glückseligkeit liegt im Geschmack und nicht in den Dingen; man ist glücklich, weil man hat, was man liebt, und nicht, weil man hat, was andere liebenswert finden.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Lyckan ligger i smaken och inte i tingen; man är lycklig genom att ha det man älskar, inte genom att ha det som andra finner älskvärt.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "La félicité est dans le goût et non pas dans les choses; et c'est par avoir ce qu'on aime qu'on est heureux, et non par avoir ce que les autres trouvent aimable.",
+          "source": "larochefoucauld.maximes.1678"
+        },
+        "lt": {
+          "text": "Laimė – skonyje, o ne daiktuose; esame laimingi turėdami tai, ką mylime, o ne tai, ką kiti laiko mielu.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "La felicidad está en el gusto y no en las cosas; uno es feliz por tener lo que ama, y no por tener lo que los demás encuentran amable.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "larochefoucauld.49",
+      "theme": "balance",
+      "work": "larochefoucauld.maximes.1678",
+      "locator": "Maxim 49",
+      "original": "fr",
+      "versions": {
+        "en": {
+          "text": "We are never so happy or so unhappy as we suppose.",
+          "source": "larochefoucauld.friswell.1871"
+        },
+        "de": {
+          "text": "Man ist nie so glücklich oder so unglücklich, wie man sich einbildet.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Man är aldrig så lycklig eller så olycklig som man inbillar sig.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "On n'est jamais si heureux ni si malheureux qu'on s'imagine.",
+          "source": "larochefoucauld.maximes.1678"
+        },
+        "lt": {
+          "text": "Niekada nesame tokie laimingi ar tokie nelaimingi, kaip įsivaizduojame.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Nunca se es tan feliz ni tan desdichado como uno se imagina.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "larochefoucauld.61",
+      "theme": "optimism",
+      "work": "larochefoucauld.maximes.1678",
+      "locator": "Maxim 61",
+      "original": "fr",
+      "versions": {
+        "en": {
+          "text": "The happiness or unhappiness of men depends no less upon their dispositions than their fortunes.",
+          "source": "larochefoucauld.friswell.1871"
+        },
+        "de": {
+          "text": "Glück und Unglück der Menschen hängen nicht weniger von ihrer Gemütsart ab als vom Schicksal.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Människornas lycka och olycka beror inte mindre på deras sinnelag än på ödet.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Le bonheur et le malheur des hommes ne dépend pas moins de leur humeur que de la fortune.",
+          "source": "larochefoucauld.maximes.1678"
+        },
+        "lt": {
+          "text": "Žmonių laimė ir nelaimė priklauso ne mažiau nuo jų būdo nei nuo likimo.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "La dicha y la desdicha de los hombres no dependen menos de su humor que de la fortuna.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "larochefoucauld.67",
+      "theme": "balance",
+      "work": "larochefoucauld.maximes.1678",
+      "locator": "Maxim 67",
+      "original": "fr",
+      "versions": {
+        "en": {
+          "text": "What grace is to the body good sense is to the mind.",
+          "source": "larochefoucauld.friswell.1871"
+        },
+        "de": {
+          "text": "Die Anmut ist dem Körper, was der gesunde Verstand dem Geist ist.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Behag är för kroppen vad sunt förnuft är för anden.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "La bonne grâce est au corps ce que le bon sens est à l'esprit.",
+          "source": "larochefoucauld.maximes.1678"
+        },
+        "lt": {
+          "text": "Grakštumas kūnui yra tas pats, kas sveikas protas dvasiai.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "La gracia es al cuerpo lo que el buen sentido es al espíritu.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "larochefoucauld.70",
+      "theme": "connection",
+      "work": "larochefoucauld.maximes.1678",
+      "locator": "Maxim 70",
+      "original": "fr",
+      "versions": {
+        "en": {
+          "text": "There is no disguise which can long hide love where it exists, nor feign it where it does not.",
+          "source": "larochefoucauld.friswell.1871"
+        },
+        "de": {
+          "text": "Keine Verkleidung kann die Liebe lange verbergen, wo sie ist, noch sie vortäuschen, wo sie nicht ist.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Ingen förklädnad kan länge dölja kärleken där den finns eller låtsa den där den inte finns.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Il n'y a point de déguisement qui puisse longtemps cacher l'amour où il est, ni le feindre où il n'est pas.",
+          "source": "larochefoucauld.maximes.1678"
+        },
+        "lt": {
+          "text": "Jokia kaukė negali ilgai paslėpti meilės ten, kur ji yra, nei apsimesti ją ten, kur jos nėra.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "No hay disfraz que pueda ocultar por mucho tiempo el amor donde lo hay, ni fingirlo donde no lo hay.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "larochefoucauld.132",
+      "theme": "humility",
+      "work": "larochefoucauld.maximes.1678",
+      "locator": "Maxim 132",
+      "original": "fr",
+      "versions": {
+        "en": {
+          "text": "It is far easier to be wise for others than to be so for oneself.",
+          "source": "larochefoucauld.friswell.1871"
+        },
+        "de": {
+          "text": "Es ist leichter, für andere weise zu sein als für sich selbst.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Det är lättare att vara vis för andra än för sig själv.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Il est plus aisé d'être sage pour les autres que de l'être pour soi-même.",
+          "source": "larochefoucauld.maximes.1678"
+        },
+        "lt": {
+          "text": "Lengviau būti išmintingam kitiems nei sau pačiam.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Es más fácil ser sabio para los demás que para uno mismo.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "larochefoucauld.142",
+      "theme": "simplicity",
+      "work": "larochefoucauld.maximes.1678",
+      "locator": "Maxim 142",
+      "original": "fr",
+      "versions": {
+        "en": {
+          "text": "As it is the mark of great minds to say many things in a few words, so it is that of little minds to use many words to say nothing.",
+          "source": "larochefoucauld.friswell.1871"
+        },
+        "de": {
+          "text": "Wie es das Kennzeichen großer Geister ist, mit wenigen Worten viele Dinge verstehen zu lassen, so haben die kleinen Geister dagegen die Gabe, viel zu reden und nichts zu sagen.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Liksom det är de stora andarnas kännetecken att med få ord låta förstå många ting, så har de små andarna tvärtom gåvan att tala mycket och inte säga något.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Comme c'est le caractère des grands esprits de faire entendre en peu de paroles beaucoup de choses, les petits esprits au contraire ont le don de beaucoup parler, et de ne rien dire.",
+          "source": "larochefoucauld.maximes.1678"
+        },
+        "lt": {
+          "text": "Kaip didžių dvasių bruožas – keliais žodžiais leisti suprasti daug dalykų, taip mažos dvasios, priešingai, turi dovaną daug kalbėti ir nieko nepasakyti.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Así como es propio de los grandes espíritus dar a entender muchas cosas con pocas palabras, los espíritus pequeños, por el contrario, tienen el don de hablar mucho y no decir nada.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "larochefoucauld.147",
+      "theme": "growth",
+      "work": "larochefoucauld.maximes.1678",
+      "locator": "Maxim 147",
+      "original": "fr",
+      "versions": {
+        "en": {
+          "text": "Few are sufficiently wise to prefer censure which is useful to praise which is treacherous.",
+          "source": "larochefoucauld.friswell.1871"
+        },
+        "de": {
+          "text": "Wenige Menschen sind weise genug, den Tadel, der ihnen nützt, dem Lob vorzuziehen, das sie verrät.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Få människor är visa nog att föredra det klander som gagnar dem framför det beröm som sviker dem.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Peu de gens sont assez sages pour préférer le blâme qui leur est utile à la louange qui les trahit.",
+          "source": "larochefoucauld.maximes.1678"
+        },
+        "lt": {
+          "text": "Nedaug žmonių pakankamai išmintingi, kad pirmenybę teiktų naudingam peikimui, o ne juos išduodančiam pagyrimui.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Pocas personas son lo bastante sabias para preferir la censura que les es útil a la alabanza que las traiciona.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "larochefoucauld.150",
+      "theme": "confidence",
+      "work": "larochefoucauld.maximes.1678",
+      "locator": "Maxim 150",
+      "original": "fr",
+      "versions": {
+        "en": {
+          "text": "The desire which urges us to deserve praise strengthens our good qualities, and praise given to wit, valour, and beauty, tends to increase them.",
+          "source": "larochefoucauld.friswell.1871"
+        },
+        "de": {
+          "text": "Der Wunsch, das Lob zu verdienen, das man uns spendet, stärkt unsere Tugend; und das Lob, das man dem Geist, der Tapferkeit und der Schönheit zollt, trägt dazu bei, sie zu mehren.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Önskan att förtjäna det beröm vi får stärker vår dygd; och det beröm som ges åt anden, tapperheten och skönheten bidrar till att öka dem.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Le désir de mériter les louanges qu'on nous donne fortifie notre vertu; et celles que l'on donne à l'esprit, à la valeur, et à la beauté contribuent à les augmenter.",
+          "source": "larochefoucauld.maximes.1678"
+        },
+        "lt": {
+          "text": "Troškimas nusipelnyti mums teikiamų pagyrų stiprina mūsų dorybę; o pagyros, teikiamos protui, narsai ir grožiui, padeda jiems augti.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "El deseo de merecer las alabanzas que nos dan fortalece nuestra virtud; y las que se dan al ingenio, al valor y a la belleza contribuyen a aumentarlos.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "larochefoucauld.153",
+      "theme": "purpose",
+      "work": "larochefoucauld.maximes.1678",
+      "locator": "Maxim 153",
+      "original": "fr",
+      "versions": {
+        "en": {
+          "text": "Nature makes merit but fortune sets it to work.",
+          "source": "larochefoucauld.friswell.1871"
+        },
+        "de": {
+          "text": "Die Natur schafft das Verdienst, und das Schicksal setzt es ins Werk.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Naturen skapar förtjänsten, och ödet sätter den i verket.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "La nature fait le mérite, et la fortune le met en oeuvre.",
+          "source": "larochefoucauld.maximes.1678"
+        },
+        "lt": {
+          "text": "Gamta sukuria nuopelną, o likimas paleidžia jį į darbą.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "La naturaleza hace el mérito, y la fortuna lo pone en obra.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "larochefoucauld.159",
+      "theme": "balance",
+      "work": "larochefoucauld.maximes.1678",
+      "locator": "Maxim 159",
+      "original": "fr",
+      "versions": {
+        "en": {
+          "text": "It is not enough to have great qualities, we should also have the management of them.",
+          "source": "larochefoucauld.friswell.1871"
+        },
+        "de": {
+          "text": "Es genügt nicht, große Eigenschaften zu haben; man muss auch mit ihnen hauszuhalten wissen.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Det räcker inte att ha stora egenskaper; man måste också hushålla med dem.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Ce n'est pas assez d'avoir de grandes qualités; il en faut avoir l'économie.",
+          "source": "larochefoucauld.maximes.1678"
+        },
+        "lt": {
+          "text": "Neužtenka turėti didžių savybių; reikia mokėti jas tvarkyti.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "No basta con tener grandes cualidades; hay que saber administrarlas.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "larochefoucauld.168",
+      "theme": "hope",
+      "work": "larochefoucauld.maximes.1678",
+      "locator": "Maxim 168",
+      "original": "fr",
+      "versions": {
+        "en": {
+          "text": "However deceitful hope may be, yet she carries us on pleasantly to the end of life.",
+          "source": "larochefoucauld.friswell.1871"
+        },
+        "de": {
+          "text": "Die Hoffnung, so trügerisch sie ist, dient wenigstens dazu, uns auf einem angenehmen Weg ans Ende des Lebens zu führen.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Hoppet, hur bedrägligt det än är, tjänar åtminstone till att föra oss på en behaglig väg till livets slut.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "L'espérance, toute trompeuse qu'elle est, sert au moins à nous mener à la fin de la vie par un chemin agréable.",
+          "source": "larochefoucauld.maximes.1678"
+        },
+        "lt": {
+          "text": "Viltis, kad ir kokia apgaulinga, bent jau padeda maloniu keliu nuvesti mus iki gyvenimo pabaigos.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "La esperanza, por engañosa que sea, sirve al menos para llevarnos al final de la vida por un camino agradable.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "larochefoucauld.203",
+      "theme": "humility",
+      "work": "larochefoucauld.maximes.1678",
+      "locator": "Maxim 203",
+      "original": "fr",
+      "versions": {
+        "en": {
+          "text": "He is really wise who is nettled at nothing.",
+          "source": "larochefoucauld.friswell.1871"
+        },
+        "de": {
+          "text": "Der wahre Ehrenmann ist der, der sich auf nichts etwas einbildet.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Den sanne hedersmannen är den som inte gör anspråk på något.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Le vrai honnête homme est celui qui ne se pique de rien.",
+          "source": "larochefoucauld.maximes.1678"
+        },
+        "lt": {
+          "text": "Tikras garbingas žmogus yra tas, kuris niekuo nesipuikuoja.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "El verdadero hombre de bien es aquel que no presume de nada.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "larochefoucauld.206",
+      "theme": "integrity",
+      "work": "larochefoucauld.maximes.1678",
+      "locator": "Maxim 206",
+      "original": "fr",
+      "versions": {
+        "en": {
+          "text": "He is a truly good man who desires always to bear the inspection of good men.",
+          "source": "larochefoucauld.friswell.1871"
+        },
+        "de": {
+          "text": "Wahrhaft ein Ehrenmann ist, wer stets den Blicken der Ehrenleute ausgesetzt sein will.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Den är i sanning en hedersman som alltid vill vara utsatt för de hederligas blickar.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "C'est être véritablement honnête homme que de vouloir être toujours exposé à la vue des honnêtes gens.",
+          "source": "larochefoucauld.maximes.1678"
+        },
+        "lt": {
+          "text": "Tikrai garbingas žmogus yra tas, kuris nori visada būti atviras garbingų žmonių žvilgsniams.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Es verdaderamente hombre de bien quien quiere estar siempre expuesto a la mirada de la gente de bien.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "larochefoucauld.210",
+      "theme": "acceptance",
+      "work": "larochefoucauld.maximes.1678",
+      "locator": "Maxim 210",
+      "original": "fr",
+      "versions": {
+        "en": {
+          "text": "In growing old we become more foolish--and more wise.",
+          "source": "larochefoucauld.friswell.1871"
+        },
+        "de": {
+          "text": "Im Alter wird man törichter und weiser.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Med åldern blir man galnare och visare.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "En vieillissant on devient plus fou, et plus sage.",
+          "source": "larochefoucauld.maximes.1678"
+        },
+        "lt": {
+          "text": "Sendamas žmogus tampa kvailesnis ir išmintingesnis.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Al envejecer uno se vuelve más loco y más sabio.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "larochefoucauld.229",
+      "theme": "forgiveness",
+      "work": "larochefoucauld.maximes.1678",
+      "locator": "Maxim 229",
+      "original": "fr",
+      "versions": {
+        "en": {
+          "text": "The good we have received from a man should make us excuse the wrong he does us.",
+          "source": "larochefoucauld.friswell.1871"
+        },
+        "de": {
+          "text": "Das Gute, das wir von jemandem empfangen haben, verlangt, dass wir auch das Üble, das er uns antut, mit Rücksicht behandeln.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Det goda vi har fått av någon kräver att vi visar hänsyn också mot det onda han gör oss.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Le bien que nous avons reçu de quelqu'un veut que nous respections le mal qu'il nous fait.",
+          "source": "larochefoucauld.maximes.1678"
+        },
+        "lt": {
+          "text": "Gėris, kurį iš ko nors gavome, reikalauja, kad atlaidžiai vertintume ir jo mums daromą blogį.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "El bien que hemos recibido de alguien exige que respetemos el mal que nos hace.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "larochefoucauld.230",
+      "theme": "connection",
+      "work": "larochefoucauld.maximes.1678",
+      "locator": "Maxim 230",
+      "original": "fr",
+      "versions": {
+        "en": {
+          "text": "Nothing is so infectious as example, and we never do great good or evil without producing the like. We imitate good actions by emulation, and bad ones by the evil of our nature, which shame imprisons until example liberates.",
+          "source": "larochefoucauld.friswell.1871"
+        },
+        "de": {
+          "text": "Nichts ist so ansteckend wie das Beispiel, und wir tun niemals großes Gutes oder großes Böses, ohne Ähnliches hervorzubringen. Wir ahmen die guten Taten aus Wetteifer nach und die schlechten aus der Bosheit unserer Natur, die die Scham gefangen hielt und die das Beispiel befreit.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Ingenting är så smittsamt som exemplet, och vi gör aldrig stort gott eller stort ont utan att det föder något liknande. Vi efterliknar de goda handlingarna av tävlan och de onda av vår naturs elakhet, som skammen höll fången och som exemplet släpper fri.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Rien n'est si contagieux que l'exemple, et nous ne faisons jamais de grands biens ni de grands maux qui n'en produisent de semblables. Nous imitons les bonnes actions par émulation, et les mauvaises par la malignité de notre nature que la honte retenait prisonnière, et que l'exemple met en liberté.",
+          "source": "larochefoucauld.maximes.1678"
+        },
+        "lt": {
+          "text": "Niekas nėra taip užkrečiama kaip pavyzdys, ir mes niekada nepadarome didelio gėrio ar didelio blogio, kurie nepagimdytų panašių. Gerus darbus mėgdžiojame iš lenktyniavimo, o blogus – iš savo prigimties piktumo, kurį gėda laikė įkalintą ir kurį pavyzdys išlaisvina.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Nada es tan contagioso como el ejemplo, y nunca hacemos grandes bienes ni grandes males que no produzcan otros semejantes. Imitamos las buenas acciones por emulación, y las malas por la malignidad de nuestra naturaleza, que la vergüenza tenía prisionera y que el ejemplo pone en libertad.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "larochefoucauld.250",
+      "theme": "simplicity",
+      "work": "larochefoucauld.maximes.1678",
+      "locator": "Maxim 250",
+      "original": "fr",
+      "versions": {
+        "en": {
+          "text": "True eloquence consists in saying all that should be, not all that could be said.",
+          "source": "larochefoucauld.friswell.1871"
+        },
+        "de": {
+          "text": "Die wahre Beredsamkeit besteht darin, alles zu sagen, was nötig ist, und nur das zu sagen, was nötig ist.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Den sanna vältaligheten består i att säga allt som behövs och inte mer än det som behövs.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "La véritable éloquence consiste à dire tout ce qu'il faut, et à ne dire que ce qu'il faut.",
+          "source": "larochefoucauld.maximes.1678"
+        },
+        "lt": {
+          "text": "Tikroji iškalba – pasakyti viską, ko reikia, ir tik tai, ko reikia.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "La verdadera elocuencia consiste en decir todo lo que hace falta, y no decir más que lo que hace falta.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "larochefoucauld.259",
+      "theme": "joy",
+      "work": "larochefoucauld.maximes.1678",
+      "locator": "Maxim 259",
+      "original": "fr",
+      "versions": {
+        "en": {
+          "text": "The pleasure of love is in loving, we are happier in the passion we feel than in that we inspire.",
+          "source": "larochefoucauld.friswell.1871"
+        },
+        "de": {
+          "text": "Die Freude der Liebe ist das Lieben; und man ist glücklicher durch die Leidenschaft, die man hat, als durch die, die man weckt.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Kärlekens glädje är att älska; och man är lyckligare genom den lidelse man känner än genom den man väcker.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Le plaisir de l'amour est d'aimer; et l'on est plus heureux par la passion que l'on a que par celle que l'on donne.",
+          "source": "larochefoucauld.maximes.1678"
+        },
+        "lt": {
+          "text": "Meilės malonumas – mylėti; ir žmogus laimingesnis dėl aistros, kurią jaučia, nei dėl tos, kurią sukelia.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "El placer del amor es amar; y se es más feliz por la pasión que se siente que por la que se inspira.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "larochefoucauld.276",
+      "theme": "connection",
+      "work": "larochefoucauld.maximes.1678",
+      "locator": "Maxim 276",
+      "original": "fr",
+      "versions": {
+        "en": {
+          "text": "Absence extinguishes small passions and increases great ones, as the wind will blow out a candle, and blow in a fire.",
+          "source": "larochefoucauld.friswell.1871"
+        },
+        "de": {
+          "text": "Die Abwesenheit mindert die mittelmäßigen Leidenschaften und steigert die großen, wie der Wind die Kerzen löscht und das Feuer entfacht.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Frånvaron minskar de medelmåttiga lidelserna och ökar de stora, liksom vinden släcker ljusen och tänder elden.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "L'absence diminue les médiocres passions, et augmente les grandes, comme le vent éteint les bougies et allume le feu.",
+          "source": "larochefoucauld.maximes.1678"
+        },
+        "lt": {
+          "text": "Nebuvimas mažina vidutiniškas aistras ir didina dideles, kaip vėjas užpučia žvakes ir įpučia ugnį.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "La ausencia disminuye las pasiones mediocres y aumenta las grandes, como el viento apaga las velas y aviva el fuego.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "larochefoucauld.291",
+      "theme": "patience",
+      "work": "larochefoucauld.maximes.1678",
+      "locator": "Maxim 291",
+      "original": "fr",
+      "versions": {
+        "en": {
+          "text": "Man's merit, like the crops, has its season.",
+          "source": "larochefoucauld.friswell.1871"
+        },
+        "de": {
+          "text": "Das Verdienst der Menschen hat seine Jahreszeit, so gut wie die Früchte.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Människornas förtjänst har sin årstid, liksom frukterna.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Le mérite des hommes a sa saison aussi bien que les fruits.",
+          "source": "larochefoucauld.maximes.1678"
+        },
+        "lt": {
+          "text": "Žmonių nuopelnai turi savo metą, kaip ir vaisiai.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "El mérito de los hombres tiene su estación, igual que los frutos.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "larochefoucauld.330",
+      "theme": "forgiveness",
+      "work": "larochefoucauld.maximes.1678",
+      "locator": "Maxim 330",
+      "original": "fr",
+      "versions": {
+        "en": {
+          "text": "We pardon in the degree that we love.",
+          "source": "larochefoucauld.friswell.1871"
+        },
+        "de": {
+          "text": "Man verzeiht, solange man liebt.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Man förlåter så länge man älskar.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "On pardonne tant que l'on aime.",
+          "source": "larochefoucauld.maximes.1678"
+        },
+        "lt": {
+          "text": "Atleidžiame tol, kol mylime.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Se perdona mientras se ama.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "larochefoucauld.342",
+      "theme": "belonging",
+      "work": "larochefoucauld.maximes.1678",
+      "locator": "Maxim 342",
+      "original": "fr",
+      "versions": {
+        "en": {
+          "text": "The accent of our native country dwells in the heart and mind as well as on the tongue.",
+          "source": "larochefoucauld.friswell.1871"
+        },
+        "de": {
+          "text": "Der Akzent des Landes, in dem man geboren ist, bleibt im Geist und im Herzen wie in der Sprache.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Accenten från det land där man är född stannar kvar i anden och i hjärtat, liksom i språket.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "L'accent du pays où l'on est né demeure dans l'esprit et dans le coeur, comme dans le langage.",
+          "source": "larochefoucauld.maximes.1678"
+        },
+        "lt": {
+          "text": "Gimtojo krašto akcentas išlieka prote ir širdyje, kaip ir kalboje.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "El acento del país donde uno ha nacido permanece en el espíritu y en el corazón, como en el lenguaje.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "larochefoucauld.357",
+      "theme": "resilience",
+      "work": "larochefoucauld.maximes.1678",
+      "locator": "Maxim 357",
+      "original": "fr",
+      "versions": {
+        "en": {
+          "text": "Little minds are too much wounded by little things; great minds see all and are not even hurt.",
+          "source": "larochefoucauld.friswell.1871"
+        },
+        "de": {
+          "text": "Die kleinen Geister werden von den kleinen Dingen zu sehr verletzt; die großen Geister sehen sie alle und werden von keinem verletzt.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "De små andarna såras för mycket av de små tingen; de stora andarna ser dem alla och såras inte av dem.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Les petits esprits sont trop blessés des petites choses; les grands esprits les voient toutes, et n'en sont point blessés.",
+          "source": "larochefoucauld.maximes.1678"
+        },
+        "lt": {
+          "text": "Mažas dvasias pernelyg žeidžia maži dalykai; didžios dvasios mato juos visus ir nėra jų sužeidžiamos.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Los espíritus pequeños se hieren demasiado con las cosas pequeñas; los grandes espíritus las ven todas y no se hieren con ellas.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "larochefoucauld.392",
+      "theme": "patience",
+      "work": "larochefoucauld.maximes.1678",
+      "locator": "Maxim 392",
+      "original": "fr",
+      "versions": {
+        "en": {
+          "text": "We should manage fortune like our health, enjoy it when it is good, be patient when it is bad, and never resort to strong remedies but in an extremity.",
+          "source": "larochefoucauld.friswell.1871"
+        },
+        "de": {
+          "text": "Man muss das Glück regieren wie die Gesundheit: es genießen, wenn es gut ist, Geduld haben, wenn es schlecht ist, und niemals zu starken Mitteln greifen, außer in äußerster Not.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Man bör styra lyckan som hälsan: njuta av den när den är god, ha tålamod när den är dålig och aldrig ta till starka botemedel utan yttersta nöd.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Il faut gouverner la fortune comme la santé: en jouir quand elle est bonne, prendre patience quand elle est mauvaise, et ne faire jamais de grands remèdes sans un extrême besoin.",
+          "source": "larochefoucauld.maximes.1678"
+        },
+        "lt": {
+          "text": "Likimą reikia valdyti kaip sveikatą: džiaugtis juo, kai geras, kantriai laukti, kai blogas, ir niekada nesiimti stiprių vaistų be kraštutinio reikalo.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Hay que gobernar la fortuna como la salud: gozarla cuando es buena, tener paciencia cuando es mala, y no recurrir nunca a grandes remedios sin extrema necesidad.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "larochefoucauld.410",
+      "theme": "friendship",
+      "work": "larochefoucauld.maximes.1678",
+      "locator": "Maxim 410",
+      "original": "fr",
+      "versions": {
+        "en": {
+          "text": "The greatest effort of friendship is not to show our faults to a friend, but to show him his own.",
+          "source": "larochefoucauld.friswell.1871"
+        },
+        "de": {
+          "text": "Die größte Leistung der Freundschaft ist nicht, einem Freund unsere Fehler zu zeigen; sondern ihn die seinen sehen zu lassen.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Vänskapens största ansträngning är inte att visa en vän våra fel; det är att låta honom se sina egna.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Le plus grand effort de l'amitié n'est pas de montrer nos défauts à un ami; c'est de lui faire voir les siens.",
+          "source": "larochefoucauld.maximes.1678"
+        },
+        "lt": {
+          "text": "Didžiausios draugystės pastangos – ne parodyti draugui savo trūkumus, o leisti jam pamatyti jo paties.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "El mayor esfuerzo de la amistad no es mostrar nuestros defectos a un amigo; es hacerle ver los suyos.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "larochefoucauld.432",
+      "theme": "generosity",
+      "work": "larochefoucauld.maximes.1678",
+      "locator": "Maxim 432",
+      "original": "fr",
+      "versions": {
+        "en": {
+          "text": "To praise good actions heartily is in some measure to take part in them.",
+          "source": "larochefoucauld.friswell.1871"
+        },
+        "de": {
+          "text": "Gute Taten von Herzen zu loben heißt gewissermaßen, an ihnen teilzuhaben.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Att helhjärtat berömma goda handlingar är på sätt och vis att ta del i dem.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "C'est en quelque sorte se donner part aux belles actions, que de les louer de bon coeur.",
+          "source": "larochefoucauld.maximes.1678"
+        },
+        "lt": {
+          "text": "Nuoširdžiai girti gražius darbus tam tikra prasme reiškia juose dalyvauti.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Alabar de buen corazón las bellas acciones es, en cierto modo, tomar parte en ellas.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "larochefoucauld.437",
+      "theme": "integrity",
+      "work": "larochefoucauld.maximes.1678",
+      "locator": "Maxim 437",
+      "original": "fr",
+      "versions": {
+        "en": {
+          "text": "We should not judge of a man's merit by his great abilities, but by the use he makes of them.",
+          "source": "larochefoucauld.friswell.1871"
+        },
+        "de": {
+          "text": "Man soll das Verdienst eines Menschen nicht nach seinen großen Eigenschaften beurteilen, sondern nach dem Gebrauch, den er von ihnen zu machen weiß.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Man bör inte bedöma en människas förtjänst efter hennes stora egenskaper, utan efter hur hon vet att bruka dem.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "On ne doit pas juger du mérite d'un homme par ses grandes qualités, mais par l'usage qu'il en sait faire.",
+          "source": "larochefoucauld.maximes.1678"
+        },
+        "lt": {
+          "text": "Žmogaus nuopelno nereikia vertinti pagal jo didžias savybes, o pagal tai, kaip jis moka jomis naudotis.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "No se debe juzgar el mérito de un hombre por sus grandes cualidades, sino por el uso que sabe hacer de ellas.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "larochefoucauld.453",
+      "theme": "presence",
+      "work": "larochefoucauld.maximes.1678",
+      "locator": "Maxim 453",
+      "original": "fr",
+      "versions": {
+        "en": {
+          "text": "In great matters we should not try so much to create opportunities as to utilise those that offer themselves.",
+          "source": "larochefoucauld.friswell.1871"
+        },
+        "de": {
+          "text": "In großen Angelegenheiten soll man sich weniger bemühen, Gelegenheiten zu schaffen, als die zu nutzen, die sich bieten.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "I stora angelägenheter bör man mindre sträva efter att skapa tillfällen än att ta vara på dem som erbjuds.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Dans les grandes affaires on doit moins s'appliquer à faire naître des occasions qu'à profiter de celles qui se présentent.",
+          "source": "larochefoucauld.maximes.1678"
+        },
+        "lt": {
+          "text": "Dideliuose reikaluose reikia mažiau stengtis sukurti progas nei pasinaudoti tomis, kurios pasitaiko.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "En los grandes asuntos hay que aplicarse menos a hacer nacer las ocasiones que a aprovechar las que se presentan.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "larochefoucauld.473",
+      "theme": "friendship",
+      "work": "larochefoucauld.maximes.1678",
+      "locator": "Maxim 473",
+      "original": "fr",
+      "versions": {
+        "en": {
+          "text": "However rare true love is, true friendship is rarer.",
+          "source": "larochefoucauld.friswell.1871"
+        },
+        "de": {
+          "text": "So selten die wahre Liebe ist, sie ist weniger selten als die wahre Freundschaft.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Hur sällsynt den sanna kärleken än är, är den mindre sällsynt än den sanna vänskapen.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Quelque rare que soit le véritable amour, il l'est encore moins que la véritable amitié.",
+          "source": "larochefoucauld.maximes.1678"
+        },
+        "lt": {
+          "text": "Kad ir kokia reta būtų tikroji meilė, ji ne tokia reta kaip tikroji draugystė.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Por raro que sea el verdadero amor, lo es menos que la verdadera amistad.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "larochefoucauld.479",
+      "theme": "courage",
+      "work": "larochefoucauld.maximes.1678",
+      "locator": "Maxim 479",
+      "original": "fr",
+      "versions": {
+        "en": {
+          "text": "It is only people who possess firmness who can possess true gentleness. In those who appear gentle it is generally only weakness, which is readily converted into harshness.",
+          "source": "larochefoucauld.friswell.1871"
+        },
+        "de": {
+          "text": "Nur Menschen, die Festigkeit besitzen, können wahre Sanftmut haben; die, die sanft erscheinen, haben gewöhnlich nur Schwäche, die sich leicht in Bitterkeit verwandelt.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Endast de som har fasthet kan ha sann mildhet; de som verkar milda har för det mesta bara svaghet, som lätt förvandlas till bitterhet.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Il n'y a que les personnes qui ont de la fermeté qui puissent avoir une véritable douceur; celles qui paraissent douces n'ont d'ordinaire que de la faiblesse, qui se convertit aisément en aigreur.",
+          "source": "larochefoucauld.maximes.1678"
+        },
+        "lt": {
+          "text": "Tik tvirti žmonės gali turėti tikrą švelnumą; tie, kurie atrodo švelnūs, paprastai turi tik silpnumą, kuris lengvai virsta kartėliu.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Solo las personas que tienen firmeza pueden tener una verdadera dulzura; las que parecen dulces no suelen tener más que debilidad, que se convierte fácilmente en acritud.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    },
+    {
+      "id": "larochefoucauld.502",
+      "theme": "integrity",
+      "work": "larochefoucauld.maximes.1678",
+      "locator": "Maxim 502",
+      "original": "fr",
+      "versions": {
+        "en": {
+          "text": "A little wit with good sense bores less in the long run than much wit with ill nature.",
+          "source": "larochefoucauld.friswell.1871"
+        },
+        "de": {
+          "text": "Wenig Geist mit Geradheit langweilt auf die Dauer weniger als viel Geist mit Verschrobenheit.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "sv": {
+          "text": "Lite kvickhet med rättrådighet tröttar på sikt mindre än mycket kvickhet med förvändhet.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "fr": {
+          "text": "Peu d'esprit avec de la droiture ennuie moins, à la longue, que beaucoup d'esprit avec du travers.",
+          "source": "larochefoucauld.maximes.1678"
+        },
+        "lt": {
+          "text": "Nedaug sąmojo su tiesumu ilgainiui nuobodina mažiau nei daug sąmojo su kreivumu.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        },
+        "es": {
+          "text": "Poco ingenio con rectitud aburre menos, a la larga, que mucho ingenio con torcimiento.",
+          "ai": "Claude Opus 5.5",
+          "from": "fr"
+        }
+      }
+    }
+  ]
+}
