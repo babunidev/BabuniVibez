@@ -249,3 +249,10 @@ Claude Code (Claude Opus 5.5): new worker test passed locally and fails against 
 
 ### Fixed — verse lines (2027-01-01)
 - Quotations in verse keep their line breaks on screen; in the reminder notification the lines are joined with " / ".
+
+### Added — quotations from Africa (D018, 2027-01-01)
+- 43 quotations from 32 African countries, each from a public-domain edition checked word for word: Ptah-hotep (Gunn), Augustine (Pusey), Terence (Colman), Aristippus of Cyrene (Yonge), the Kebra Nagast (Budge), Edward Wilmot Blyden, Mungo Park's record of the song of the women near Ségou, and proverbs collected by Burton, Burckhardt, Westermarck, Parsons, Ellis, Gaden (in his French), Rattray, Taylor, Roscoe, Swayne, Chatelain, Casalis, Junod, Werner, Brown, Hall, Sibree, Hearn and Weeks. The other languages are marked AI translations (Claude Opus 5.5).
+- 76 of 195 countries are covered. Content version 16.
+
+### Changed — source checks (2027-01-01)
+- `tools/quotes.py verify` retries a download when an archive answers with a server error, and also accepts a wording when the scan splits one of its words across a line break with a hyphen.

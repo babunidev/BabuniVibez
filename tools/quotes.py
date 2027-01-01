@@ -15,7 +15,9 @@ import html
 import json
 import re
 import sys
+import time
 import unicodedata
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -106,14 +108,24 @@ def fetch(url):
     path = CACHE / (hashlib.sha256(url.encode()).hexdigest()[:24] + '.txt')
     if not path.exists():
         request = urllib.request.Request(url, headers={'User-Agent': 'BabuniVibez source check'})
-        with urllib.request.urlopen(request, timeout=60) as response:
-            raw = response.read()
+        for attempt in range(4):  # archives sometimes answer 5xx for a moment
+            try:
+                with urllib.request.urlopen(request, timeout=90) as response:
+                    raw = response.read()
+                break
+            except urllib.error.HTTPError as error:
+                if error.code < 500 or attempt == 3:
+                    raise
+                time.sleep(10 * (attempt + 1))
         text = raw.decode('utf-8', errors='replace')
         if '<html' in text[:2000].lower():
             text = re.sub(r'(?is)<(script|style)\b.*?</\1>', ' ', text)
             text = re.sub(r'(?s)<[^>]+>', ' ', text)
         path.write_text(text, encoding='utf-8')
-    return normalize(path.read_text(encoding='utf-8'))
+    raw = path.read_text(encoding='utf-8')
+    # Scans break words across lines ("predeces-\nsors"); the rejoined text is checked as well.
+    joined = re.sub(r'(?<=[^\W\d_])-[ \t]*\r?\n\s*(?=[^\W\d_])', '', raw)
+    return normalize(raw) + ('\n' + normalize(joined) if joined != raw else '')
 
 
 def verify(sources, quotes):
