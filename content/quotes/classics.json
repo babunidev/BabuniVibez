@@ -116,8 +116,8 @@
       "tradition": "American transcendentalism",
       "edition": "1841 text",
       "language": "en",
-      "url": "https://www.gutenberg.org/ebooks/16643",
-      "text_url": "https://www.gutenberg.org/cache/epub/16643/pg16643.txt",
+      "url": "https://www.gutenberg.org/ebooks/2944",
+      "text_url": "https://www.gutenberg.org/cache/epub/2944/pg2944.txt",
       "rights": "Public domain in the US (published before 1931) and in the EU (author and translator died more than 70 years ago).",
       "i18n": {
         "de": {
@@ -1288,31 +1288,31 @@
       "original": "en",
       "versions": {
         "en": {
-          "text": "Trust thyself.",
+          "text": "Trust thyself: every heart vibrates to that iron string.",
           "source": "emerson.essays.1841"
         },
         "de": {
-          "text": "Vertraue dir selbst.",
+          "text": "Vertraue dir selbst: Jedes Herz schwingt mit dieser eisernen Saite.",
           "ai": "Claude Opus 5.5",
           "from": "en"
         },
         "sv": {
-          "text": "Lita på dig själv.",
+          "text": "Lita på dig själv: varje hjärta vibrerar till den järnsträngen.",
           "ai": "Claude Opus 5.5",
           "from": "en"
         },
         "fr": {
-          "text": "Fais-toi confiance.",
+          "text": "Fais-toi confiance : tout cœur vibre à cette corde de fer.",
           "ai": "Claude Opus 5.5",
           "from": "en"
         },
         "lt": {
-          "text": "Pasitikėk savimi.",
+          "text": "Pasitikėk savimi: kiekviena širdis virpa pagal tą geležinę stygą.",
           "ai": "Claude Opus 5.5",
           "from": "en"
         },
         "es": {
-          "text": "Confía en ti mismo.",
+          "text": "Confía en ti mismo: todo corazón vibra con esa cuerda de hierro.",
           "ai": "Claude Opus 5.5",
           "from": "en"
         }
@@ -1402,31 +1402,31 @@
       "original": "zh",
       "versions": {
         "en": {
-          "text": "The journey of a thousand li commenced with a single step.",
+          "text": "The tree which fills the arms grew from the tiniest sprout; the tower of nine storeys rose from a (small) heap of earth; the journey of a thousand li commenced with a single step.",
           "source": "laozi.legge.1891"
         },
         "de": {
-          "text": "Die Reise von tausend Li begann mit einem einzigen Schritt.",
+          "text": "Der Baum, der die Arme füllt, wuchs aus dem winzigsten Spross; der Turm von neun Stockwerken erhob sich aus einem (kleinen) Haufen Erde; die Reise von tausend Li begann mit einem einzigen Schritt.",
           "ai": "Claude Opus 5.5",
           "from": "en"
         },
         "sv": {
-          "text": "Resan på tusen li började med ett enda steg.",
+          "text": "Trädet som fyller famnen växte ur det minsta skott; tornet med nio våningar reste sig ur en (liten) hög jord; resan på tusen li började med ett enda steg.",
           "ai": "Claude Opus 5.5",
           "from": "en"
         },
         "fr": {
-          "text": "Le voyage de mille li a commencé par un seul pas.",
+          "text": "L’arbre qui remplit les bras est né de la plus petite pousse ; la tour de neuf étages s’est élevée d’un (petit) tas de terre ; le voyage de mille li a commencé par un seul pas.",
           "ai": "Claude Opus 5.5",
           "from": "en"
         },
         "lt": {
-          "text": "Tūkstančio li kelionė prasidėjo vienu žingsniu.",
+          "text": "Medis, kurio neapglėbsi, išaugo iš mažiausio daigelio; devynių aukštų bokštas iškilo iš (mažos) žemių krūvelės; tūkstančio li kelionė prasidėjo vienu žingsniu.",
           "ai": "Claude Opus 5.5",
           "from": "en"
         },
         "es": {
-          "text": "El viaje de mil li comenzó con un solo paso.",
+          "text": "El árbol que llena los brazos creció del más diminuto brote; la torre de nueve pisos se alzó de un (pequeño) montón de tierra; el viaje de mil li comenzó con un solo paso.",
           "ai": "Claude Opus 5.5",
           "from": "en"
         }
@@ -1781,31 +1781,31 @@
       "original": "en",
       "versions": {
         "en": {
-          "text": "Love one another, but make not a bond of love.",
+          "text": "Love one another, but make not a bond of love: Let it rather be a moving sea between the shores of your souls.",
           "source": "gibran.prophet.1923"
         },
         "de": {
-          "text": "Liebt einander, doch macht aus der Liebe keine Fessel.",
+          "text": "Liebt einander, doch macht aus der Liebe keine Fessel: Lasst sie vielmehr ein bewegtes Meer zwischen den Ufern eurer Seelen sein.",
           "ai": "Claude Opus 5.5",
           "from": "en"
         },
         "sv": {
-          "text": "Älska varandra, men gör inte kärleken till en boja.",
+          "text": "Älska varandra, men gör inte kärleken till en boja: låt den hellre vara ett rörligt hav mellan era själars stränder.",
           "ai": "Claude Opus 5.5",
           "from": "en"
         },
         "fr": {
-          "text": "Aimez-vous l’un l’autre, mais ne faites pas de l’amour une entrave.",
+          "text": "Aimez-vous l’un l’autre, mais ne faites pas de l’amour une entrave : qu’il soit plutôt une mer mouvante entre les rivages de vos âmes.",
           "ai": "Claude Opus 5.5",
           "from": "en"
         },
         "lt": {
-          "text": "Mylėkite vienas kitą, bet nepaverskite meilės pančiais.",
+          "text": "Mylėkite vienas kitą, bet nepaverskite meilės pančiais: tegul ji verčiau būna banguojanti jūra tarp jūsų sielų krantų.",
           "ai": "Claude Opus 5.5",
           "from": "en"
         },
         "es": {
-          "text": "Amaos el uno al otro, pero no hagáis del amor una atadura.",
+          "text": "Amaos el uno al otro, pero no hagáis del amor una atadura: que sea más bien un mar en movimiento entre las orillas de vuestras almas.",
           "ai": "Claude Opus 5.5",
           "from": "en"
         }
@@ -2385,35 +2385,35 @@
       "id": "kabir.river",
       "theme": "connection",
       "work": "kabir.tagore.1915",
-      "locator": "Song beginning “Between the poles of the conscious and the unconscious” (line “The river and its waves”)",
+      "locator": "Poem XIV",
       "original": "hi",
       "versions": {
         "en": {
-          "text": "The river and its waves are one surf.",
+          "text": "The river and its waves are one surf: where is the difference between the river and its waves? When the wave rises, it is the water; and when it falls, it is the same water again. Tell me, Sir, where is the distinction?",
           "source": "kabir.tagore.1915"
         },
         "de": {
-          "text": "Der Fluss und seine Wellen sind eine einzige Brandung.",
+          "text": "Der Fluss und seine Wellen sind eine einzige Brandung: Wo ist der Unterschied zwischen dem Fluss und seinen Wellen? Wenn die Welle sich hebt, ist sie Wasser; und wenn sie fällt, ist sie wieder dasselbe Wasser. Sag mir, Herr, wo ist der Unterschied?",
           "ai": "Claude Opus 5.5",
           "from": "en"
         },
         "sv": {
-          "text": "Floden och dess vågor är en enda bränning.",
+          "text": "Floden och dess vågor är en enda bränning: var är skillnaden mellan floden och dess vågor? När vågen reser sig är den vatten; och när den faller är den åter samma vatten. Säg mig, herre, var är åtskillnaden?",
           "ai": "Claude Opus 5.5",
           "from": "en"
         },
         "fr": {
-          "text": "Le fleuve et ses vagues ne sont qu’un seul flot.",
+          "text": "Le fleuve et ses vagues ne sont qu’un seul flot : où est la différence entre le fleuve et ses vagues ? Quand la vague s’élève, c’est l’eau ; et quand elle retombe, c’est de nouveau la même eau. Dites-moi, Seigneur, où est la distinction ?",
           "ai": "Claude Opus 5.5",
           "from": "en"
         },
         "lt": {
-          "text": "Upė ir jos bangos – viena banga.",
+          "text": "Upė ir jos bangos – viena banga: kur skirtumas tarp upės ir jos bangų? Kai banga kyla, ji yra vanduo; o kai krinta, ji vėl tas pats vanduo. Pasakyk man, pone, kur skirtumas?",
           "ai": "Claude Opus 5.5",
           "from": "en"
         },
         "es": {
-          "text": "El río y sus olas son una sola marea.",
+          "text": "El río y sus olas son una sola marea: ¿dónde está la diferencia entre el río y sus olas? Cuando la ola se alza, es el agua; y cuando cae, es de nuevo la misma agua. Dime, señor, ¿dónde está la distinción?",
           "ai": "Claude Opus 5.5",
           "from": "en"
         }
@@ -2503,31 +2503,31 @@
       "original": "en",
       "versions": {
         "en": {
-          "text": "Those who are happiest are those who do the most for others.",
+          "text": "Before the end of the year, I think I began learning that those who are happiest are those who do the most for others.",
           "source": "washington.slavery.1901"
         },
         "de": {
-          "text": "Am glücklichsten sind diejenigen, die am meisten für andere tun.",
+          "text": "Noch vor Ende des Jahres, glaube ich, begann ich zu lernen, dass diejenigen am glücklichsten sind, die am meisten für andere tun.",
           "ai": "Claude Opus 5.5",
           "from": "en"
         },
         "sv": {
-          "text": "De lyckligaste är de som gör mest för andra.",
+          "text": "Innan året var slut tror jag att jag började lära mig att de lyckligaste är de som gör mest för andra.",
           "ai": "Claude Opus 5.5",
           "from": "en"
         },
         "fr": {
-          "text": "Les plus heureux sont ceux qui font le plus pour les autres.",
+          "text": "Avant la fin de l’année, je crois que j’ai commencé à apprendre que les plus heureux sont ceux qui font le plus pour les autres.",
           "ai": "Claude Opus 5.5",
           "from": "en"
         },
         "lt": {
-          "text": "Laimingiausi yra tie, kurie daugiausia daro kitiems.",
+          "text": "Dar nepasibaigus metams, manau, pradėjau suprasti, kad laimingiausi yra tie, kurie daugiausia daro kitiems.",
           "ai": "Claude Opus 5.5",
           "from": "en"
         },
         "es": {
-          "text": "Los más felices son quienes más hacen por los demás.",
+          "text": "Antes de que terminara el año, creo que empecé a aprender que los más felices son quienes más hacen por los demás.",
           "ai": "Claude Opus 5.5",
           "from": "en"
         }

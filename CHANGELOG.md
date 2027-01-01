@@ -223,3 +223,8 @@ Claude Code (Claude Opus 5.5): new worker test passed locally and fails against 
 ### Changed — Aristotle back, as a whole sentence (2027-01-01)
 - Restored Aristotle's sentence on habits from the *Nicomachean Ethics* (Book II, chapter 1, D. P. Chase translation, 1847), now quoted as the whole sentence instead of the earlier cut piece; the other five languages are marked AI translations (Claude Opus 5.5) from the English. `verify` found all 233 sourced wordings; 168 quotations. Content version 11, so today's message changes once.
 - Content standard: quote whole sentences and give no explanation; difficult or old wording is no reason to leave a passage out.
+
+### Added — Dhammapada, Marcus Aurelius, Laozi (2027-01-01)
+- Added 71 quotations: 31 verses of the *Dhammapada* (F. Max Müller, 1881), 28 passages of Marcus Aurelius's *Meditations* (George Long, 1862; book and section recorded) and 12 passages of the *Tao Te Ching* (James Legge, 1891). Each is a whole verse or whole sentences, with the translator's brackets kept; the other five languages are marked AI translations (Claude Opus 5.5) from the English.
+- Completed five earlier quotations that had been cut mid-sentence: Emerson ("Trust thyself: every heart vibrates to that iron string.", now checked against the plain 1841 text, Gutenberg 2944), Gibran on marriage, Kabir's river (Poem XIV), Booker T. Washington and Laozi chapter 64.
+- 239 quotations in 39 themes; `verify` found all 304 sourced wordings word for word. Content version 12, so today's message changes once.

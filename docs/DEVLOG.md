@@ -1,5 +1,9 @@
 # Development journal
 
+## 2027-01-01 — The Dhammapada, Marcus Aurelius and Laozi
+
+The library grew from 168 to 239 quotations with three of the oldest books of daily wisdom, each quoted as whole verses or whole sentences: the *Dhammapada* in Müller's translation, Marcus Aurelius in Long's and the *Tao Te Ching* in Legge's, with their brackets and old forms kept. Checking every earlier quotation against its surrounding text showed five more that had been cut mid-sentence, among them Emerson's "Trust thyself", which continues "every heart vibrates to that iron string"; they are now complete. Claude Code (Claude Opus 5.5) selected the passages, made the marked translations and ran the checks; all sourced wordings were found word for word.
+
 ## 2027-01-01 — Quotes are there to make you think
 
 I had Aristotle's sentence on habits taken out because, cut at a colon and in 1847 English, it seemed unclear without the reflection that used to sit under it. That was the wrong reason. The point of a quotation like this is that it makes me think and wonder what it could mean; if it does, I open the source and read the book. It does not need explaining, and nobody needs pampering. The cut was the real flaw: the earlier library had quoted only half a sentence. Claude Code (Claude Opus 5.5) restored it as the whole sentence from D. P. Chase's translation, verified word for word, and the content standard now says to quote whole sentences without explanation.
