@@ -26,5 +26,6 @@ The birthday and the day are read symbolically as before ([ALGORITHM.md](ALGORIT
 | --- | --- | --- | --- |
 | 2027-01-01 | 103 | 32 editions + calendar | 36 rechecked earlier quotations, 67 from Tagore's *Stray Birds*; non-original languages are marked AI translations by Claude Opus 5.5 |
 | 2027-01-01 | 167 | 35 editions + calendar | 64 French, German and Spanish proverbs from Bohn's *Polyglot of Foreign Proverbs* (1857): original and English wording both from the edition (the German in its 1857 spelling), the other four languages marked AI translations from the original |
+| 2027-01-01 | 168 | 36 editions + calendar | Aristotle restored with the whole sentence from D. P. Chase's 1847 *Nicomachean Ethics* (Book II); content version 11. Whole sentences, no explanations ([CONTENT_STANDARD.md](CONTENT_STANDARD.md)) |
 
 Target: 1,000 quotations, with published public-domain translations used where they can be found and checked.

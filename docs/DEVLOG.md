@@ -1,5 +1,9 @@
 # Development journal
 
+## 2027-01-01 — Quotes are there to make you think
+
+I had Aristotle's sentence on habits taken out because, cut at a colon and in 1847 English, it seemed unclear without the reflection that used to sit under it. That was the wrong reason. The point of a quotation like this is that it makes me think and wonder what it could mean; if it does, I open the source and read the book. It does not need explaining, and nobody needs pampering. The cut was the real flaw: the earlier library had quoted only half a sentence. Claude Code (Claude Opus 5.5) restored it as the whole sentence from D. P. Chase's translation, verified word for word, and the content standard now says to quote whole sentences without explanation.
+
 ## 2026-12-03 — About before sources
 
 The About & sources page used to start straight with the list of sources. Now it first says in two sentences what BabuniVibez is and then explains how it chooses each day's message, before the sources follow under their own heading. Claude Code (Claude Opus 5.5) built it from the same explanation as the question mark; the Chromium test passed locally.

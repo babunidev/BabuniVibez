@@ -9,7 +9,7 @@ from datetime import date
 from prototype import ROOT, THEMES, ALL_THEMES, RELATED, WEST, ANIMALS, ELEMENTS, Draw, digest
 from quotes import LOCALES, load, check
 
-CONTENT_VERSION = '10'
+CONTENT_VERSION = '11'
 RULES_VERSION = '4'
 SCHEMA_VERSION = '3'
 

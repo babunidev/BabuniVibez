@@ -219,3 +219,7 @@ Claude Code (Claude Opus 5.5): new worker test passed locally and fails against 
 ### Added — proverbs from Bohn's Polyglot (2027-01-01)
 - Added 64 French, German and Spanish proverbs from Henry G. Bohn's *A Polyglot of Foreign Proverbs* (1857), each with the original and Bohn's English wording from the edition; the other languages are marked AI translations (Claude Opus 5.5) from the original. The library now holds 167 quotations in 39 themes; `verify` found all 232 sourced wordings.
 - Fixed the release packager for the new data module (it still expected the removed text records) and its test; `release.json` now reports quotations, AI translations and themes.
+
+### Changed — Aristotle back, as a whole sentence (2027-01-01)
+- Restored Aristotle's sentence on habits from the *Nicomachean Ethics* (Book II, chapter 1, D. P. Chase translation, 1847), now quoted as the whole sentence instead of the earlier cut piece; the other five languages are marked AI translations (Claude Opus 5.5) from the English. `verify` found all 233 sourced wordings; 168 quotations. Content version 11, so today's message changes once.
+- Content standard: quote whole sentences and give no explanation; difficult or old wording is no reason to leave a passage out.
