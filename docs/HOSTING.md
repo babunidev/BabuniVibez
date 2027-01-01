@@ -100,3 +100,7 @@ Claude Code (Claude Opus 5.5) deployed the artifact of CI run 47070999752 (commi
 ## Update deployment — 2026-12-03 (About & sources begins with the app)
 
 Claude Code (Claude Opus 5.5) deployed the artifact of CI run 47072310266 (commit f62f39e, Chromium and WebKit passed; cache `release-c728f0939ee93c09`) as `babunideploy`. Checksums passed and public files matched the source. Release ID `d992c9d9b20c0b067f0955d20c4826c99cdc1c2400606c13fc3db7d3dddba9cf`; rollback target `13d666ef4a9a0c8817809b7be7527a35fa6201331b32d5846d009fabe0bac616`. After activation all eleven served files were byte-identical, security headers present, reminder API healthy, private paths 404, POST 403; www.babuni.dev and Morkahja returned 200.
+
+## Update deployment — 2027-01-01 (only real quotations, D017)
+
+Claude Code (Claude Opus 5.5) deployed the artifact of CI run 53160279946 (commit 67c2f70, Chromium and WebKit passed; cache `release-143044e996b1eaf0`; content version 10, rules version 4, 167 quotations) as `babunideploy`. The previous push (run 53159716944) had failed at packaging and was not deployed. Checksums passed and public files matched the source. Release ID `b1a990a7eb9d76137f62282d9c6b1ddc1f2a843a504c7d2b6c4f18a8e9f7ece7`; rollback target `d992c9d9b20c0b067f0955d20c4826c99cdc1c2400606c13fc3db7d3dddba9cf`. After activation all eleven served files were byte-identical, security headers present, reminder API healthy, private paths 404, POST 403; www.babuni.dev and Morkahja returned 200.
