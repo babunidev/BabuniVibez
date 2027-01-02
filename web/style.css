@@ -28,7 +28,6 @@ h1 { font-family:Georgia,serif; font-size:clamp(2rem,7vw,3rem); font-weight:400;
 h2 { font-weight:550; }
 .intro { font-size:1.1rem; line-height:1.65; }
 .byline { margin-top:.2rem; font-size:1.05rem; color:var(--muted, #59614f); }
-.ai-note { margin-top:-.4rem; font-size:.85rem; color:var(--muted, #59614f); }
 .wisdom { white-space:pre-line; font-family:Georgia,serif; font-size:clamp(1.65rem,5.4vw,2.65rem);
   line-height:1.45; overflow-wrap:anywhere; margin:1.4rem 0; }
 .eyebrow,.fine,.attribution,#status { color:var(--muted); font-size:.88rem; line-height:1.55; }
@@ -110,6 +109,9 @@ footer { position:sticky; bottom:0; background:var(--bg); z-index:1; }
 .language-cycle .globe { display:inline-grid; place-items:center; width:28px; height:28px; color:var(--muted); opacity:.75; }
 .language-cycle .globe svg { width:20px; height:20px; }
 .language-cycle .icon-button svg { width:19px; height:19px; }
+/* The daily buttons (share, source, languages) are a little larger for fingers. */
+#daily .icon-button { width:50px; height:50px; min-height:50px; flex-basis:50px; }
+#daily .icon-button svg, #daily .language-cycle .icon-button svg { width:23px; height:23px; }
 
 /* Soft motion. Views rise in when shown, panels fade out before hiding, text crossfades. */
 @keyframes vibez-rise { from { opacity:0; transform:translateY(.6rem); } to { opacity:1; transform:none; } }
@@ -123,8 +125,8 @@ footer { position:sticky; bottom:0; background:var(--bg); z-index:1; }
 #settings-header:not([hidden]), #settings-info:not([hidden]) { animation:vibez-fade-in .3s ease-out; }
 .leaving { animation:vibez-fade-out .2s ease-in forwards !important; pointer-events:none; }
 #status.boot { animation:vibez-fade-in .3s ease .6s backwards; }
-#today, #message, #byline, #ai-note { transition:opacity .32s ease, filter .32s ease; }
-#daily.fading :is(#today, #message, #byline, #ai-note) { opacity:0; filter:blur(2px); transition-duration:.2s; }
+#today, #message, #byline { transition:opacity .32s ease, filter .32s ease; }
+#daily.fading :is(#today, #message, #byline) { opacity:0; filter:blur(2px); transition-duration:.2s; }
 dialog[open] { animation:vibez-dialog-in .25s cubic-bezier(.2,.7,.2,1); }
 dialog[open]::backdrop { animation:vibez-fade-in .25s ease-out; }
 dialog.closing { animation:vibez-fade-out .2s ease-in forwards; }

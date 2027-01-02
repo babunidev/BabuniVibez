@@ -265,6 +265,10 @@ Claude Code (Claude Opus 5.5): new worker test passed locally and fails against 
 - A quotation may now carry its verified original in a language the app does not show (`original_text`); its six versions are then marked AI translations of that original, and the source dialog shows the original wording.
 - 105 of 195 countries are covered. Content version 17.
 
+### Changed — cleaner daily view (2027-01-02)
+- The "AI translation" note no longer appears under the quotation; as Babuni asked, it is shown only in the source dialog (with the model and the wording it was translated from). Shared text and the share card still carry it.
+- The share, source and language buttons of the daily view are slightly larger (50 px instead of 44 px).
+
 ### Added — 1,000 quotations (D017, 2027-01-02)
 - 309 quotations, each checked word for word: European classics in their own languages, many with a pre-1931 English translation also sourced (Goethe, Nietzsche, Chamfort, Gracián, La Bruyère, Pascal, Cervantes, Antonio Machado, Joubert, Vauvenargues, Tegnér, Ebner-Eschenbach, Maironis, Victor Hugo, Concepción Arenal, Bécquer, Samuel Johnson; Swedish and Lithuanian proverbs); English-language and classical writers (Emerson, Thoreau, Whitman, Dickinson, Twain, Shakespeare, the Brontës, Ruskin, Stevenson, Wilde, Chesterton, Douglass, Heraclitus, Aesop, Sappho, Seneca, Cicero, Zhuangzi, Mencius, the Upanishads, the Panchatantra, Saadi, Hafiz); 85 traditional proverbs in 25 languages from Wikiquote (Japanese, Persian, Yiddish, Welsh, Greek, Turkish, Vietnamese, Basque, Tamil, Swahili, Georgian, Hawaiian and others); and more for the 23 countries that had only one (Maeterlinck and Amiel in French, Lawson, Paterson, Rizal in Spanish, Uzbek, Sudanese and Ndebele proverbs). All other app languages are marked AI translations (Claude Opus 5.5). 1,009 quotations in all; every country except Burundi has two or more.
 

@@ -84,7 +84,7 @@ function showWelcome(isEdit=false) {
   edit=isEdit; current=null; renderedDay='';
   $('daily').classList.remove('fading'); $('daily').removeAttribute('aria-busy');
   $('today').textContent=''; $('message').textContent='';
-  showField('byline','');showField('ai-note','');
+  showField('byline','');
   $('details-body').replaceChildren();
   if($('details').open)$('details').close();
   $('details').classList.remove('closing');
@@ -114,7 +114,6 @@ async function renderDaily(note='') {
     $('today').textContent=new Intl.DateTimeFormat(locale,{dateStyle:'full'}).format(new Date());
     $('message').textContent=message.text;
     showField('byline',byline(message));
-    showField('ai-note',message.ai?t('AI translation'):'');
     box.hidden=false; box.classList.remove('fading'); box.removeAttribute('aria-busy'); status(note);
     if(reminder?.on)stashNotes();
     prepareCard(message);

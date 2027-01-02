@@ -209,9 +209,8 @@ def run(executable, engine='chromium'):
                 page.locator('#source').click()
                 expect(page.locator('#details')).to_be_visible()
                 assert page.locator('#details-body article').count() == 1
-                # A marked AI translation shows its model and the verified wording it was made from.
-                ai = page.locator('#ai-note').is_visible()
-                assert ('AI translation (' in page.locator('#details-body').inner_text()) == ai
+                # The AI note stays out of the daily view; only the source dialog names the model (when AI-translated).
+                assert page.locator('#ai-note').count() == 0
                 page.locator('#details .close').click()
                 page.locator('#settings-button').click()
                 expect(page.locator('#settings-header')).to_be_visible()
@@ -257,8 +256,6 @@ def run(executable, engine='chromium'):
                 german = page.locator('#message').inner_text()
                 assert german.strip() and german != initial
                 assert page.locator('#byline').inner_text().startswith('— ')
-                if page.locator('#ai-note').is_visible():
-                    expect(page.locator('#ai-note')).to_have_text('KI-Übersetzung')
                 assert page.locator('#translation-note').count() == 0
                 page.reload(wait_until='load')
                 expect(page.locator('#message')).to_have_text(german)

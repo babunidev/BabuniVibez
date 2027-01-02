@@ -242,3 +242,7 @@ The fourth search round found the last four: Dzongkha sayings for Bhutan, a nine
 ## 2027-01-02 — 1,000
 
 Babuni asked to make it 1,000. Four research agents of Claude Code (Claude Opus 5.5) worked in parallel (European classics, English and classical writers, world proverbs, and countries with a single quotation) after a usage-limit pause, and wrote their results in one shared format that a small builder turned into library files. Every wording was checked against its edition by `tools/quotes.py verify`: 1,156 sourced wordings in 365 texts. The library now holds 1,009 quotations from all 195 countries.
+
+## 2027-01-02 — Less on the screen
+
+Babuni found the "AI translation" line under the quotation distracting. Claude Code (Claude Opus 5.5) removed it from the daily view; the source dialog still names the AI model and shows the wording each translation was made from, so the disclosure stays one tap away. The share, source and language buttons grew a little for easier tapping on phones.
